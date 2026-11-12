@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>L11 universe view</title>
+<link rel="stylesheet" href="../../src/core/tokens.css">
+<link rel="stylesheet" href="../../src/core/core.css">
+<link rel="stylesheet" href="../../src/screens/universe.css">
+</head>
+<body>
+<!-- Renders My Universe from whatever journal is already in gate0.* storage (no fixtures, no writes). -->
+<div class="g0-stage">
+  <main class="g0-frame" data-g0-frame data-stars="2d" lang="ko">
+    <div class="g0-layer g0-stars2d" aria-hidden="true"><canvas data-g0-stars2d></canvas></div>
+    <div class="g0-layer g0-starsgl" data-g0-starsgl aria-hidden="true"></div>
+    <div class="g0-screens" data-g0-screens aria-live="polite"></div>
+    <div class="g0-layer g0-grain" aria-hidden="true"></div>
+  </main>
+</div>
+<script src="../../src/core/core.js"></script>
+<script src="../../src/core/copy.js"></script>
+<script src="../../src/core/fx.js"></script>
+<script src="../../src/screens/universe.js"></script>
+<script>Gate0.fx.stars(true); Gate0.go("universe");</script>
+</body>
+</html>

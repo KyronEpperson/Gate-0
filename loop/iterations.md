@@ -79,3 +79,23 @@ Core: make `ui.later(..., {pausable:true})` also resume on pageshow, focus and r
 
 ## L11 — prompt
 Arrival (s9): a night must be recorded even if the app is closed before the closing step. Write the journal entry as soon as arrival begins and update the same entry as the affirmation, action and tick are chosen; never create two entries for one night. Verified by tests that abandon the night at each of the six steps and check exactly one entry with the fields known so far, and by the existing arrival runner.
+
+### L09 — results (PASS, counted)
+s5 timed beats count only while shown. check.py 171/0 (old s5 fails 43/158); test/mind/run.py 126/0.
+
+### L10 — results (PASS, counted)
+Core pausable timers resume on visibility, pageshow, focus, resume; ui.reveal pausable. timers_test.js 281/0 (old core fails 121); monologue hand-off 33.1 s unchanged.
+
+### L11 — results (PASS, counted)
+s9 writes the journal at arrival and updates the same entry. check.py 79/79; arrival runner 265/265.
+
+### Batch 3 gate (lead, alone): see loop/batch3_quick.txt. Passed so far: 11/50.
+
+## L12 — prompt
+Core accessibility: on every screen change move keyboard and screen-reader focus to the new screen (its heading if it has one, otherwise the section) without scrolling or showing a focus ring on touch, announce it politely once, and keep the leaving screen out of the tab order. Verified by a test that walks s1 to home with the keyboard only and checks document.activeElement, tab order and aria attributes on each screen.
+
+## L13 — prompt
+Ride card (s7): make its timed sequence hold while the page is hidden and resume on return, make a second tap or key press during the flip harmless, and make the reveal and the board button reachable by keyboard. Verified by a test with a paused clock and visibility signals at five moments of the sequence for all six rides, plus keyboard-only operation.
+
+## L14 — prompt
+Layout audit, test only: write test/layout/audit.py that drives every screen and state at 320x568, 360x740, 390x844, 414x896 and 844x390 (landscape) and reports any horizontal overflow, clipped or overlapping text, touch target under 44px, text block wider than 85%, or control hidden below the fold with no scroll; fix nothing. Verified by the report listing every screen at every size with screenshots, and by seeding one deliberate fault to prove the audit catches it.

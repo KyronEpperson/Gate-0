@@ -1,0 +1,34 @@
+mail-config
+  ok   config shape: formAction, userId, audienceId, fields
+  ok   default merge tags
+  ok   empty settings: pending at once, nothing loaded
+  ok   core Gate0.mail.subscribe delegates -> pending
+  ok   no settings + email undefined: pending, no throw
+  ok   no settings + email null: pending, no throw
+  ok   no settings + email 42: pending, no throw
+  ok   no settings + email {}: pending, no throw
+  ok   no settings + email "not-an-email": pending, no throw
+  ok   success -> sent
+  ok   uses /subscribe/post-json on the form host
+  ok   u and id kept
+  ok   EMAIL sent
+  ok   merge fields sent (Korean intact)
+  ok   bot-trap field present and empty
+  ok   JSONP callback name
+  ok   callback cleaned up
+  ok   fields map renames tags
+  ok   values cut to 255 characters
+  ok   empty merge values are not sent
+  ok   u / id filled from userId / audienceId
+  ok   already subscribed -> sent, already:true
+  ok   Mailchimp error -> error with clean reason
+  ok   script blocked / offline -> error network
+  ok   invalid email with settings -> error email
+  ok   core passes errors through
+  ok   refuses https://evil.example.com/subscribe/post?u=a&id=b
+  ok   refuses javascript:alert(1)
+  ok   refuses https://list-manage.com.evil.io/subscribe/post?u=a&id=b
+  ok   refuses not a url
+  ok   no answer -> error timeout after 8s
+  ok   exception inside -> resolves error, never throws
+ALL PASSED

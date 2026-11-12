@@ -1,0 +1,174 @@
+PASS plain hide@mount+100 via vis: nothing new while hidden :: 1 -> 1
+PASS plain hide@mount+100 via vis: next() ran once :: 1
+PASS plain hide@mount+100 via vis: nameIn on screen 1700 ms (>= 1700)
+PASS plain hide@mount+100 via vis: nameOut on screen 800 ms (>= 800)
+PASS plain hide@mount+100 via vis: first beat after return (nameOut) >= 1000 ms later :: 1350 ms
+PASS plain hide@mount+100 via vis: no errors
+PASS plain hide@mount+1600 via bfcache: nothing new while hidden :: 2 -> 2
+PASS plain hide@mount+1600 via bfcache: next() ran once :: 1
+PASS plain hide@mount+1600 via bfcache: nameIn on screen 1699 ms (>= 1700)
+PASS plain hide@mount+1600 via bfcache: nameOut on screen 1158 ms (>= 800)
+PASS plain hide@mount+1600 via bfcache: first beat after return (next) >= 1000 ms later :: 1000 ms
+PASS plain hide@mount+1600 via bfcache: no errors
+PASS plain hide@mount+2400 via pageshow-only: nothing new while hidden :: 3 -> 3
+PASS plain hide@mount+2400 via pageshow-only: next() ran once :: 1
+PASS plain hide@mount+2400 via pageshow-only: nameIn on screen 1700 ms (>= 1700)
+PASS plain hide@mount+2400 via pageshow-only: nameOut on screen 800 ms (>= 800)
+PASS plain hide@mount+2400 via pageshow-only: no errors
+PASS hopeful hide@mount+100 via focus-only: nothing new while hidden :: 1 -> 1
+PASS hopeful hide@mount+100 via focus-only: next() ran once :: 1
+PASS hopeful hide@mount+100 via focus-only: nameIn on screen 1700 ms (>= 1700)
+PASS hopeful hide@mount+100 via focus-only: nameOut on screen 800 ms (>= 800)
+PASS hopeful hide@mount+100 via focus-only: first beat after return (nameOut) >= 1000 ms later :: 1341 ms
+PASS hopeful hide@mount+100 via focus-only: no errors
+PASS hopeful hide@mount+1600 via touch-only: nothing new while hidden :: 2 -> 2
+PASS hopeful hide@mount+1600 via touch-only: next() ran once :: 1
+PASS hopeful hide@mount+1600 via touch-only: nameIn on screen 1699 ms (>= 1700)
+PASS hopeful hide@mount+1600 via touch-only: nameOut on screen 1155 ms (>= 800)
+PASS hopeful hide@mount+1600 via touch-only: first beat after return (next) >= 1000 ms later :: 1000 ms
+PASS hopeful hide@mount+1600 via touch-only: no errors
+PASS hopeful hide@mount+2400 via freeze: nothing new while hidden :: 3 -> 3
+PASS hopeful hide@mount+2400 via freeze: next() ran once :: 1
+PASS hopeful hide@mount+2400 via freeze: nameIn on screen 1700 ms (>= 1700)
+PASS hopeful hide@mount+2400 via freeze: nameOut on screen 800 ms (>= 800)
+PASS hopeful hide@mount+2400 via freeze: no errors
+PASS heavy hide@click+1500 via vis: nothing new while hidden :: 0 -> 0
+PASS heavy hide@click+1500 via vis: effect held its place while hidden :: t 1.248 -> 1.248
+PASS heavy hide@click+1500 via vis: effect did not jump on return :: t 1.248 -> 1.296 after 48 ms
+PASS heavy hide@click+1500 via vis: next() ran once :: 1
+PASS heavy hide@click+1500 via vis: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@click+1500 via vis: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@click+1500 via vis: first beat after return (line0) follows the held effect :: 1144 ms, effect t 1.248
+PASS heavy hide@click+1500 via vis: no errors
+PASS heavy hide@line0+100 via bfcache: nothing new while hidden :: 1 -> 1
+PASS heavy hide@line0+100 via bfcache: effect held its place while hidden :: t 2.512 -> 2.512
+PASS heavy hide@line0+100 via bfcache: effect did not jump on return :: t 2.512 -> 2.56 after 48 ms
+PASS heavy hide@line0+100 via bfcache: next() ran once :: 1
+PASS heavy hide@line0+100 via bfcache: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@line0+100 via bfcache: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@line0+100 via bfcache: first beat after return (line1) >= 1000 ms later :: 2486 ms
+PASS heavy hide@line0+100 via bfcache: no errors
+PASS heavy hide@line0+2500 via pageshow-only: nothing new while hidden :: 1 -> 1
+PASS heavy hide@line0+2500 via pageshow-only: effect held its place while hidden :: t 4.912 -> 4.912
+PASS heavy hide@line0+2500 via pageshow-only: effect did not jump on return :: t 4.912 -> 4.96 after 48 ms
+PASS heavy hide@line0+2500 via pageshow-only: next() ran once :: 1
+PASS heavy hide@line0+2500 via pageshow-only: line0 on screen 3511 ms (>= 2600)
+PASS heavy hide@line0+2500 via pageshow-only: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@line0+2500 via pageshow-only: first beat after return (line1) >= 1000 ms later :: 1000 ms
+PASS heavy hide@line0+2500 via pageshow-only: no errors
+PASS heavy hide@line1+2000 via focus-only: nothing new while hidden :: 2 -> 2
+PASS heavy hide@line1+2000 via focus-only: effect held its place while hidden :: t 7.008 -> 7.008
+PASS heavy hide@line1+2000 via focus-only: effect did not jump on return :: t 7.008 -> 7.056 after 48 ms
+PASS heavy hide@line1+2000 via focus-only: next() ran once :: 1
+PASS heavy hide@line1+2000 via focus-only: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@line1+2000 via focus-only: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@line1+2000 via focus-only: first beat after return (next) >= 1000 ms later :: 2087 ms
+PASS heavy hide@line1+2000 via focus-only: no errors
+PASS heavy hide@line1+4000 via touch-only: nothing new while hidden :: 2 -> 2
+PASS heavy hide@line1+4000 via touch-only: effect held its place while hidden :: t 9.008 -> 9.008
+PASS heavy hide@line1+4000 via touch-only: effect did not jump on return :: t 9.008 -> 9.056 after 48 ms
+PASS heavy hide@line1+4000 via touch-only: next() ran once :: 1
+PASS heavy hide@line1+4000 via touch-only: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@line1+4000 via touch-only: line1 on screen 5011 ms (>= 4100)
+PASS heavy hide@line1+4000 via touch-only: first beat after return (next) >= 1000 ms later :: 1000 ms
+PASS heavy hide@line1+4000 via touch-only: no errors
+PASS wish hide@click+2000 via freeze: nothing new while hidden :: 0 -> 0
+PASS wish hide@click+2000 via freeze: effect held its place while hidden :: t 1.744 -> 1.744
+PASS wish hide@click+2000 via freeze: effect did not jump on return :: t 1.744 -> 1.792 after 48 ms
+PASS wish hide@click+2000 via freeze: next() ran once :: 1
+PASS wish hide@click+2000 via freeze: line0 on screen 5100 ms (>= 5100)
+PASS wish hide@click+2000 via freeze: first beat after return (line0) follows the held effect :: 4994 ms, effect t 1.744
+PASS wish hide@click+2000 via freeze: no errors
+PASS wish hide@click+5500 via vis: nothing new while hidden :: 0 -> 0
+PASS wish hide@click+5500 via vis: effect held its place while hidden :: t 5.248 -> 5.248
+PASS wish hide@click+5500 via vis: effect did not jump on return :: t 5.248 -> 5.296 after 48 ms
+PASS wish hide@click+5500 via vis: next() ran once :: 1
+PASS wish hide@click+5500 via vis: line0 on screen 5100 ms (>= 5100)
+PASS wish hide@click+5500 via vis: first beat after return (line0) follows the held effect :: 1500 ms, effect t 5.248
+PASS wish hide@click+5500 via vis: no errors
+PASS wish hide@line0+100 via bfcache: nothing new while hidden :: 1 -> 1
+PASS wish hide@line0+100 via bfcache: effect held its place while hidden :: t 6.848 -> 6.848
+PASS wish hide@line0+100 via bfcache: effect did not jump on return :: t 6.848 -> 6.896 after 48 ms
+PASS wish hide@line0+100 via bfcache: next() ran once :: 1
+PASS wish hide@line0+100 via bfcache: line0 on screen 5309 ms (>= 5100)
+PASS wish hide@line0+100 via bfcache: first beat after return (next) >= 1000 ms later :: 5200 ms
+PASS wish hide@line0+100 via bfcache: no errors
+PASS wish hide@line0+2500 via pageshow-only: nothing new while hidden :: 1 -> 1
+PASS wish hide@line0+2500 via pageshow-only: effect held its place while hidden :: t 9.248 -> 9.248
+PASS wish hide@line0+2500 via pageshow-only: effect did not jump on return :: t 9.248 -> 9.296 after 48 ms
+PASS wish hide@line0+2500 via pageshow-only: next() ran once :: 1
+PASS wish hide@line0+2500 via pageshow-only: line0 on screen 5100 ms (>= 5100)
+PASS wish hide@line0+2500 via pageshow-only: first beat after return (next) >= 1000 ms later :: 2599 ms
+PASS wish hide@line0+2500 via pageshow-only: no errors
+PASS wish hide@line0+4800 via focus-only: nothing new while hidden :: 1 -> 1
+PASS wish hide@line0+4800 via focus-only: effect held its place while hidden :: t 11.552 -> 11.552
+PASS wish hide@line0+4800 via focus-only: effect did not jump on return :: t 11.552 -> 11.6 after 48 ms
+PASS wish hide@line0+4800 via focus-only: next() ran once :: 1
+PASS wish hide@line0+4800 via focus-only: line0 on screen 5804 ms (>= 5100)
+PASS wish hide@line0+4800 via focus-only: first beat after return (next) >= 1000 ms later :: 1000 ms
+PASS wish hide@line0+4800 via focus-only: no errors
+PASS heavy hide@line0+1200 via vis: nothing new while hidden :: 1 -> 1
+PASS heavy hide@line0+1200 via vis: effect held its place while hidden :: t 3.600 -> 3.600
+PASS heavy hide@line0+1200 via vis: effect did not jump on return :: t 3.600 -> 3.648 after 48 ms
+PASS heavy hide@line0+1200 via vis: next() ran once :: 1
+PASS heavy hide@line0+1200 via vis: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@line0+1200 via vis: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@line0+1200 via vis: first beat after return (line1) >= 1000 ms later :: 1389 ms
+PASS heavy hide@line0+1200 via vis: no errors
+PASS heavy hide@line0+1200 via bfcache: nothing new while hidden :: 1 -> 1
+PASS heavy hide@line0+1200 via bfcache: effect held its place while hidden :: t 3.600 -> 3.600
+PASS heavy hide@line0+1200 via bfcache: effect did not jump on return :: t 3.600 -> 3.648 after 48 ms
+PASS heavy hide@line0+1200 via bfcache: next() ran once :: 1
+PASS heavy hide@line0+1200 via bfcache: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@line0+1200 via bfcache: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@line0+1200 via bfcache: first beat after return (line1) >= 1000 ms later :: 1386 ms
+PASS heavy hide@line0+1200 via bfcache: no errors
+PASS heavy hide@line0+1200 via pageshow-only: nothing new while hidden :: 1 -> 1
+PASS heavy hide@line0+1200 via pageshow-only: effect held its place while hidden :: t 3.600 -> 3.600
+PASS heavy hide@line0+1200 via pageshow-only: effect did not jump on return :: t 3.600 -> 3.648 after 48 ms
+PASS heavy hide@line0+1200 via pageshow-only: next() ran once :: 1
+PASS heavy hide@line0+1200 via pageshow-only: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@line0+1200 via pageshow-only: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@line0+1200 via pageshow-only: first beat after return (line1) >= 1000 ms later :: 1386 ms
+PASS heavy hide@line0+1200 via pageshow-only: no errors
+PASS heavy hide@line0+1200 via focus-only: nothing new while hidden :: 1 -> 1
+PASS heavy hide@line0+1200 via focus-only: effect held its place while hidden :: t 3.600 -> 3.600
+PASS heavy hide@line0+1200 via focus-only: effect did not jump on return :: t 3.600 -> 3.648 after 48 ms
+PASS heavy hide@line0+1200 via focus-only: next() ran once :: 1
+PASS heavy hide@line0+1200 via focus-only: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@line0+1200 via focus-only: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@line0+1200 via focus-only: first beat after return (line1) >= 1000 ms later :: 1393 ms
+PASS heavy hide@line0+1200 via focus-only: no errors
+PASS heavy hide@line0+1200 via touch-only: nothing new while hidden :: 1 -> 1
+PASS heavy hide@line0+1200 via touch-only: effect held its place while hidden :: t 3.600 -> 3.600
+PASS heavy hide@line0+1200 via touch-only: effect did not jump on return :: t 3.600 -> 3.648 after 48 ms
+PASS heavy hide@line0+1200 via touch-only: next() ran once :: 1
+PASS heavy hide@line0+1200 via touch-only: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@line0+1200 via touch-only: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@line0+1200 via touch-only: first beat after return (line1) >= 1000 ms later :: 1392 ms
+PASS heavy hide@line0+1200 via touch-only: no errors
+PASS heavy hide@line0+1200 via freeze: nothing new while hidden :: 1 -> 1
+PASS heavy hide@line0+1200 via freeze: effect held its place while hidden :: t 3.600 -> 3.600
+PASS heavy hide@line0+1200 via freeze: effect did not jump on return :: t 3.600 -> 3.648 after 48 ms
+PASS heavy hide@line0+1200 via freeze: next() ran once :: 1
+PASS heavy hide@line0+1200 via freeze: line0 on screen 2600 ms (>= 2600)
+PASS heavy hide@line0+1200 via freeze: line1 on screen 4100 ms (>= 4100)
+PASS heavy hide@line0+1200 via freeze: first beat after return (line1) >= 1000 ms later :: 1392 ms
+PASS heavy hide@line0+1200 via freeze: no errors
+PASS heavy reduced hide@line0+1200 via vis: nothing new while hidden :: 1 -> 1
+PASS heavy reduced hide@line0+1200 via vis: next() ran once :: 1
+PASS heavy reduced hide@line0+1200 via vis: line0 on screen 2600 ms (>= 2600)
+PASS heavy reduced hide@line0+1200 via vis: line1 on screen 4100 ms (>= 4100)
+PASS heavy reduced hide@line0+1200 via vis: first beat after return (line1) >= 500 ms later :: 1387 ms
+PASS heavy reduced hide@line0+1200 via vis: no errors
+PASS wish reduced hide@line0+1200 via bfcache: nothing new while hidden :: 1 -> 1
+PASS wish reduced hide@line0+1200 via bfcache: next() ran once :: 1
+PASS wish reduced hide@line0+1200 via bfcache: line0 on screen 5100 ms (>= 5100)
+PASS wish reduced hide@line0+1200 via bfcache: first beat after return (next) >= 500 ms later :: 3891 ms
+PASS wish reduced hide@line0+1200 via bfcache: no errors
+PASS heavy debugger 5 s during line 0 (no signal, real clock): line0 live on screen 2691 ms (>= 2600, halt 5006 ms)
+PASS heavy debugger 5 s during line 0 (no signal, real clock): next() ran once
+PASS heavy debugger 5 s during line 0 (no signal, real clock): no errors
+
+171 checks, 0 failed
+exit 0

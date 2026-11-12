@@ -3,7 +3,7 @@
  "errors": [],
  "checks": {
   "first_frame": {
-   "dtMs": 4.800000000745058,
+   "dtMs": 7.900000002235174,
    "skipText": "건너뛰기",
    "skipEffectiveOpacity": 1,
    "skipRect": [
@@ -29,9 +29,9 @@
   "monologue": [
    {
     "t": 3,
-    "readAtMs": 3006,
-    "shotStartMs": 3017,
-    "shotEndMs": 3101,
+    "readAtMs": 3003,
+    "shotStartMs": 3006,
+    "shotEndMs": 3097,
     "lines": 1,
     "skip": {
      "ok": true,
@@ -50,7 +50,7 @@
     "t": 8,
     "readAtMs": 8004,
     "shotStartMs": 8006,
-    "shotEndMs": 8086,
+    "shotEndMs": 8084,
     "lines": 3,
     "skip": {
      "ok": true,
@@ -67,9 +67,9 @@
    },
    {
     "t": 14,
-    "readAtMs": 14004,
-    "shotStartMs": 14006,
-    "shotEndMs": 14081,
+    "readAtMs": 14003,
+    "shotStartMs": 14005,
+    "shotEndMs": 14084,
     "lines": 5,
     "skip": {
      "ok": true,
@@ -86,9 +86,9 @@
    },
    {
     "t": 22,
-    "readAtMs": 22012,
+    "readAtMs": 22011,
     "shotStartMs": 22014,
-    "shotEndMs": 22084,
+    "shotEndMs": 22080,
     "lines": 8,
     "skip": {
      "ok": true,
@@ -105,9 +105,9 @@
    },
    {
     "t": 31,
-    "readAtMs": 31014,
-    "shotStartMs": 31018,
-    "shotEndMs": 31085,
+    "readAtMs": 31010,
+    "shotStartMs": 31014,
+    "shotEndMs": 31083,
     "lines": 10,
     "skip": {
      "ok": true,
@@ -125,6 +125,6 @@
   ]
  },
  "times": {
-  "s1_to_s2_ms": 33849
+  "s1_to_s2_ms": 33797
  }
 }

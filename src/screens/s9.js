@@ -94,7 +94,18 @@
   }
 
   // ---------- journal ----------
-  var written = typeof WeakSet === "function" ? new WeakSet() : null;
+  // One entry per night. The entry is written as soon as arrival begins and the SAME entry is updated as
+  // each step is reached, so a night closed before the closing step is still recorded with what is known.
+  // Tonight's entry is identified in memory per session object: a reload or Gate0.newNight() is a new
+  // session, which becomes a new entry only when that night reaches arrival.
+  // `seen` = what she has been shown so far: the affirmation from step 2, the small move from step 4.
+  var nights = typeof WeakMap === "function" ? new WeakMap() : null;
+  var lastNight = null; // fallback when WeakMap is missing: { s, rec }
+  function record(s) {
+    if (nights) { if (!nights.has(s)) nights.set(s, { index: -1, seen: {} }); return nights.get(s); }
+    if (!lastNight || lastNight.s !== s) lastNight = { s: s, rec: { index: -1, seen: {} } };
+    return lastNight.rec;
+  }
   function today() {
     var d = new Date();
     function p2(n) { return (n < 10 ? "0" : "") + n; }
@@ -103,23 +114,31 @@
   function summarize(text) {
     return Array.from(String(text || "").replace(/\s+/g, " ").trim()).slice(0, 20).join("");
   }
-  function writeJournal(s) {
-    if (written && written.has(s)) return;
+  // reached: "affirmation" | "action" | "all" (closing) | undefined (just keep the entry current)
+  function writeJournal(s, reached) {
+    var rec = record(s);
+    if (reached === "all") { rec.seen.affirmation = true; rec.seen.action = true; }
+    else if (reached) rec.seen[reached] = true;
+    var j = G.store.get("journal", []);
+    if (!Array.isArray(j)) j = [];
+    var prev = rec.index >= 0 && rec.index < j.length && j[rec.index] && typeof j[rec.index] === "object" ? j[rec.index] : null;
     var entry = {
       date: today(),
       night: s.night || "plain",
       wishCategory: s.night === "wish" ? (s.wishCategory || null) : null,
       ride: s.ride || null,
       summary: summarize(s.text),
-      action: s.action || "",
+      action: rec.seen.action ? (s.action || "") : "",
       actionDone: false,
-      affirmation: s.affirmation || ""
+      affirmation: rec.seen.affirmation ? (s.affirmation || "") : ""
     };
-    var j = G.store.get("journal", []);
-    if (!Array.isArray(j)) j = [];
-    j.push(entry);
+    // only overwrite if that slot still holds tonight's entry (the journal was not rewritten meanwhile)
+    if (prev && (prev.night !== entry.night || prev.ride !== entry.ride || prev.summary !== entry.summary)) prev = null;
+    // a tick she later gives it in My Universe is kept if s9 updates the entry again
+    if (prev && prev.actionDone === true) entry.actionDone = true;
+    if (prev) j[rec.index] = entry;
+    else { j.push(entry); rec.index = j.length - 1; }
     G.store.set("journal", j);
-    if (written) written.add(s);
   }
 
   // ---------- card image (canvas) ----------
@@ -315,6 +334,8 @@
         current = box;
         stage.appendChild(box);
         stage.scrollTop = 0;
+        // the night is recorded from the first step; the same entry is updated as she goes on
+        writeJournal(s, i === 1 ? "affirmation" : i === 3 ? "action" : i === 5 ? "all" : undefined);
         steps[i](box, function () { show(i + 1); });
         requestAnimationFrame(function () { requestAnimationFrame(function () { box.classList.add("is-in"); }); });
       };
@@ -400,7 +421,10 @@
       var lab = ui.el("label", "s9-check");
       var input = document.createElement("input");
       input.type = "checkbox"; input.checked = !!s.actionAccepted;
-      input.addEventListener("change", function () { s.actionAccepted = input.checked; });
+      input.addEventListener("change", function () {
+        s.actionAccepted = input.checked;
+        writeJournal(s); // the schema has no field for the tick; this keeps the entry current, content unchanged
+      });
       lab.appendChild(input);
       lab.appendChild(ui.el("span", "s9-box"));
       lab.appendChild(ui.el("span", "s9-check-text", copy("actionCheck")));
@@ -471,7 +495,6 @@
 
     // 6. closing, then the journal entry and the way home
     function stepClosing(box) {
-      writeJournal(s);
       var lines = ui.el("div", "s9-closing");
       box.appendChild(lines);
       var texts = [[copy("closing")], [copy("foreshadow")]]; // two stanzas

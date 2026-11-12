@@ -1,0 +1,12 @@
+FAIL abandon@1: after step 1 shown, exactly one entry
+PASS abandon@1: no page errors
+FAIL abandon@1: stored journal after close has exactly one entry
+FAIL abandon@1: reload -> arrival of the next night adds exactly one entry
+Traceback (most recent call last):
+  File "/home/claude/gate0_app/loop/L11/check.py", line 160, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/gate0_app/loop/L11/check.py", line 131, in main
+    check(f"{tag}: previous night's partial entry left untouched", j[0] == stored[0], j[0] if j else None)
+                                                                   ~^^^
+IndexError: list index out of range

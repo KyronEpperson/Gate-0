@@ -12,7 +12,7 @@
     "strings": 118,
     "mismatches": 0
    },
-   "log": "/tmp/gate0_run_all.0epgy5/copy_check.log"
+   "log": "/tmp/gate0_run_all.MC9Xf8/copy_check.log"
   },
   {
    "name": "node_check",
@@ -24,23 +24,23 @@
     "files": 17,
     "failed": 0
    },
-   "log": "/tmp/gate0_run_all.0epgy5/node_check.log"
+   "log": "/tmp/gate0_run_all.MC9Xf8/node_check.log"
   },
   {
    "name": "full_flow",
    "command": "python3 test/full_flow.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 328.7,
+   "seconds": 327.1,
    "counts": {
     "passes": 2,
     "passes_ok": 2,
     "failures": 0,
     "script_errors": 0
    },
-   "log": "/tmp/gate0_run_all.0epgy5/full_flow.log"
+   "log": "/tmp/gate0_run_all.MC9Xf8/full_flow.log"
   }
  ],
  "failed": [],
- "logs": "/tmp/gate0_run_all.0epgy5"
+ "logs": "/tmp/gate0_run_all.MC9Xf8"
 }

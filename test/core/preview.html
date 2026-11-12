@@ -583,8 +583,10 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     },
 
     // Lines appear one by one inside container. "" or a stanza boundary adds stanzaGap.
+    // Pausable by default (lines never advance while the page is hidden); opts.pausable === false opts out.
     reveal: function (container, lines, opts) {
       opts = opts || {};
+      var timing = opts.pausable === false ? null : { pausable: true };
       var gap = opts.gap != null ? opts.gap : 1400;
       var stanzaGap = opts.stanzaGap != null ? opts.stanzaGap : 2200;
       var stanzas = toStanzas(lines);
@@ -603,13 +605,13 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       return new Promise(function (resolve) {
         var i = 0;
         (function step() {
-          if (i >= queue.length) { ui.later(resolve, 900); return; }
+          if (i >= queue.length) { ui.later(resolve, 900, timing); return; }
           var item = queue[i++];
           ui.later(function () {
             item.node.classList.remove("g0-pending");
             item.node.classList.add("g0-shown");
             step();
-          }, item.wait);
+          }, item.wait, timing);
         })();
       });
     },
@@ -656,12 +658,32 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   G.ui = ui;
 
   function nowMs() { return window.performance ? performance.now() : Date.now(); }
+  // Page lifecycle for pausable timers. Hide signals: visibilitychange (hidden), pagehide, freeze. Return
+  // signals: visibilitychange (visible), pageshow, focus, resume (resume only once the document is not
+  // hidden). A browser may send any one of them without the others (bfcache, phone lock, tab freeze), so
+  // the core keeps its own "away" state: every return signal re-arms all paused timers, and a timer made
+  // after a return starts at once even if document.hidden is stale. Listeners are attached once, guarded
+  // for a bare window.
+  var win = typeof window !== "undefined" ? window : null;
+  var pageAway = !!(doc && doc.hidden);
+  var live = [];   // active pausable timers: { away(), back() }
+  function pageHide() { pageAway = true; live.slice().forEach(function (x) { x.away(); }); }
+  function pageBack() { pageAway = false; live.slice().forEach(function (x) { x.back(); }); }
+  on(doc, "visibilitychange", function () { if (doc.hidden) pageHide(); else pageBack(); });
+  on(doc, "freeze", pageHide);
+  on(doc, "resume", function () { if (!doc.hidden) pageBack(); });
+  on(win, "pagehide", pageHide);
+  on(win, "pageshow", pageBack);
+  on(win, "focus", pageBack);
+
   function pausable(s, fn, ms) {
     var left = ms, startedAt = 0, t = null, done = false;
+    var me = { away: away, back: back };
     var h = { cancel: function () { stopIt(); finish(); } };
     function finish() {
       done = true;
-      off(doc, "visibilitychange", onVis);
+      var i = live.indexOf(me);
+      if (i >= 0) live.splice(i, 1);
       var k = s.cleanups.indexOf(h.cancel);
       if (k >= 0) s.cleanups.splice(k, 1);
     }
@@ -670,19 +692,20 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       startedAt = nowMs();
       t = setTimeout(function () {
         t = null;
+        if (done) return;
         finish();
         if (!s.dead) { try { fn(); } catch (e) { report(e); } }
       }, Math.max(0, left));
     }
-    function onVis() {
-      if (done) return;
-      if (doc && doc.hidden) {
-        if (t != null) { stopIt(); left -= nowMs() - startedAt; }
-      } else if (t == null) run();
+    function away() {
+      if (done || t == null) return;
+      stopIt();
+      left = Math.max(0, left - (nowMs() - startedAt));
     }
-    on(doc, "visibilitychange", onVis);
+    function back() { if (!done && t == null) run(); }
+    live.push(me);
     s.cleanups.push(h.cancel);
-    if (!(doc && doc.hidden)) run();
+    if (!pageAway) run();
     return h;
   }
 

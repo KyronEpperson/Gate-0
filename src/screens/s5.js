@@ -6,7 +6,11 @@
    Effects: 2D canvas by default; Three.js points (soft depth) for the dust when THREE is already loaded,
    drawn only through the core's shared renderer (fx canvas("gl").render). If that is unavailable, lent, or
    fails at any frame (render() false or an exception), the same particles carry on in 2D from that frame;
-   simple fades with reduced motion. All handoff wording comes from Gate0.copy. */
+   simple fades with reduced motion. All handoff wording comes from Gate0.copy.
+   L09: every timed beat (the night-name beat, the pauses before, between and after her closing lines, the
+   auto-advance) runs on a clock that counts only while the page is shown. Hidden, frozen or cached time does
+   not count, the dust and the star hold their place, and on return the screen holds still a short moment
+   before the next beat; next() runs once. Handled inside s5 (does not rely on core's pausable timers). */
 (function () {
   "use strict";
   var G = window.Gate0;
@@ -15,6 +19,10 @@
   var MAX_P = 2000;          // particle cap
   var SUMMARY_LEN = 20;      // journal summary: first ~20 characters
   var GOLD = "#F4C95D", CREAM = "#FBF9F6";
+  var BACK_MS = 1000;        // on return from a hidden page: nothing moves on for at least this long (our own timing)
+  var BACK_REDUCED_MS = 500;
+  var LATE_MS = 400;         // a wake-up this late means the page was halted (no signal): that time does not count
+  var WAKE_MS = 250;         // while a beat is pending the clock checks in at least this often
 
   /* ------------------------------------------------------------ copy */
   // Exact handoff text, used only if a key is missing from Gate0.copy (the copy check compares both).
@@ -139,6 +147,7 @@
     this.mode = opts.mode;              // "scatter" | "gather"
     this.three = opts.three || null;
     this.onEvent = opts.onEvent;        // (name) -> void : "lines", "settled"
+    this.held = opts.held || null;      // () -> true while the page is hidden: the timeline holds its place
     this.dead = false;
     this.t = 0;
     this.n = 0;
@@ -269,6 +278,7 @@
 
   Effect.prototype.loop = function (now) {
     if (this.dead) return;
+    if (this.held && this.held()) { this.last = 0; this.raf = requestAnimationFrame(this.loop); return; }
     var dt = this.last ? (now - this.last) / 1000 : 0.016;
     this.last = now;
     if (dt > 0.05) dt = 0.05;  // tab hidden / slow frame: no jumps
@@ -566,6 +576,130 @@
     return c;
   }
 
+  /* ------------------------------------------------------------ the page-shown clock */
+  // Timers on a clock that runs only while the page is shown. A hide signal (visibilitychange->hidden,
+  // pagehide, freeze) stops it; any return signal (visibilitychange->visible, pageshow, focus, resume, and as
+  // a last resort the first touch) starts it again. A timer that fires far too late (JS was halted with no
+  // signal) does not count the halt. On every return the next beat is at least BACK away, so what is on
+  // screen is seen again; the order and spacing of the beats never change. Each timer runs at most once.
+  function ShownClock(s) {
+    var back = ui.reduced() ? BACK_REDUCED_MS : BACK_MS;
+    var base = 0, since = null, items = [], timer = null, dead = false, seq = 0;
+    var armedAt = 0, armedFor = 0, armedV = 0;   // real time and clock time of the last wake-up
+    var c = this;
+    function rnow() { return window.performance ? performance.now() : Date.now(); }
+    function vnow() { return base + (since != null ? rnow() - since : 0); }
+    function disarm() { if (timer != null) { ui.cancel(timer); timer = null; } }
+    function earliest() {
+      var m = null;
+      for (var i = 0; i < items.length; i++) if (m == null || items[i].due < m) m = items[i].due;
+      return m;
+    }
+    // While beats are pending the clock wakes at least every WAKE_MS, so a halt is never counted for long.
+    function arm() {
+      disarm();
+      if (dead || since == null || !items.length) return;
+      var d = Math.min(WAKE_MS, Math.max(0, earliest() - vnow()));
+      armedAt = rnow(); armedFor = d; armedV = vnow();
+      timer = ui.later(tick, d);
+    }
+    function grace() {   // the next beat is at least `back` away: shift the whole clock back (gaps unchanged)
+      var e = earliest();
+      if (e == null) return;
+      var r = e - vnow();
+      if (r < back) base -= back - r;
+    }
+    // A wake-up far later than asked: the page was halted (no signal). Nothing since the last wake-up counts.
+    function frozen() {
+      if (rnow() - armedAt - armedFor <= LATE_MS) return false;
+      base = armedV; since = rnow();
+      grace();
+      return true;
+    }
+    function tick() {
+      timer = null;
+      if (dead || since == null) return;
+      if (frozen()) { arm(); return; }
+      var v = vnow();
+      var due = items.filter(function (x) { return x.due <= v; }).sort(function (a, b) { return a.due - b.due || a.id - b.id; });
+      items = items.filter(function (x) { return x.due > v; });
+      due.forEach(function (x) {
+        if (x.ran || dead) return;
+        x.ran = true;
+        try { x.fn(); } catch (e) { if (window.console) console.error("[s5]", e); }
+      });
+      arm();
+    }
+    this.after = function (fn, ms) {
+      var x = { id: ++seq, due: vnow() + (ms || 0), fn: fn, ran: false };
+      items.push(x);
+      arm();
+      return x.id;
+    };
+    this.paused = function () { return since == null; };
+    this.pause = function () {
+      if (dead || since == null) return;
+      // Hidden right after a halt nobody signalled: the halt does not count either.
+      if (timer != null && rnow() - armedAt - armedFor > LATE_MS) base = armedV; else base = vnow();
+      since = null;
+      disarm();
+    };
+    this.resume = function () {
+      if (dead) return;
+      if (since == null) { since = rnow(); grace(); arm(); return; }
+      // Already running but the wake-up is overdue (frozen, not fired yet): do not count that time.
+      if (timer != null && frozen()) arm();
+    };
+    this.stop = function () { dead = true; disarm(); items = []; };
+
+    function hidden() { return !!document.hidden; }
+    function onVis() { if (hidden()) c.pause(); else c.resume(); }
+    function onBack() { if (!hidden()) c.resume(); }
+    function onTouch() {
+      if (since != null || hidden()) return;
+      s.eatTap = true;   // this touch only brings the page back; it does not also skip ahead
+      ui.later(function () { s.eatTap = false; }, 700);
+      c.resume();
+    }
+    on(s, document, "visibilitychange", onVis);
+    on(s, document, "freeze", c.pause);
+    on(s, window, "pagehide", c.pause);
+    on(s, document, "resume", onBack);
+    on(s, window, "pageshow", onBack);
+    on(s, window, "focus", onBack);
+    on(s, document, "pointerdown", onTouch, true);
+    if (!hidden()) since = rnow();
+  }
+
+  // A tap moves on (after her lines, or during the night-name beat), unless that tap brought the page back.
+  function tapOn(s) {
+    on(s, s.root, "click", function () {
+      if (s.eatTap) { s.eatTap = false; return; }
+      finish(s);
+    });
+  }
+
+  // Her lines one by one (same markup as ui.reveal), every wait on the page-shown clock.
+  // done() runs `tail` ms after the last line.
+  function revealLines(s, container, lines, gap, tail, done) {
+    var box = container.appendChild(el("div", "g0-text"));
+    var st = box.appendChild(el("div", "g0-stanza"));
+    var spans = lines.map(function (line) { return st.appendChild(el("span", "g0-line g0-pending", line)); });
+    var i = 0;
+    (function step() {
+      if (state !== s) return;
+      if (i >= spans.length) { s.clock.after(done, tail); return; }
+      var node = spans[i];
+      s.clock.after(function () {
+        if (state !== s) return;
+        node.classList.remove("g0-pending");
+        node.classList.add("g0-shown");
+        i++;
+        step();
+      }, i === 0 ? 0 : gap);
+    })();
+  }
+
   /* ------------------------------------------------------------ the screen */
   var state = null;
 
@@ -574,6 +708,7 @@
     if (night !== "heavy" && night !== "wish" && night !== "hopeful") night = "plain";
     state = { root: root, night: night, effect: null, three: null, done: false, cleanups: [] };
     var s = state;
+    s.clock = new ShownClock(s);
     root.classList.add("s5", "s5--" + night);
     root.setAttribute("data-night", night);
     try { if (G.fx && G.fx.stars) G.fx.stars(true); } catch (e) {}
@@ -595,6 +730,7 @@
     state = null;
     if (!s) return;
     s.done = true;
+    if (s.clock) s.clock.stop();
     if (s.effect) { s.effect.destroy(); s.effect = null; }
     s.cleanups.forEach(function (fn) { try { fn(); } catch (e) {} });
     s.cleanups.length = 0;
@@ -617,10 +753,18 @@
     var label = el("p", "s5-beat__name", nightName(s.night));
     wrap.appendChild(label);
     s.root.appendChild(wrap);
-    requestAnimationFrame(function () { label.classList.add("is-in"); });
-    ui.later(function () { label.classList.remove("is-in"); label.classList.add("is-out"); }, 1700);
-    ui.later(function () { finish(s); }, 2500);
-    on(s, s.root, "click", function () { finish(s); });
+    // The beat counts from the frame the name starts to appear (a timer stands in if no frame comes).
+    var started = false;
+    function start() {
+      if (started || state !== s) return;
+      started = true;
+      label.classList.add("is-in");
+      s.clock.after(function () { label.classList.remove("is-in"); label.classList.add("is-out"); }, 1700);
+      s.clock.after(function () { finish(s); }, 2500);
+    }
+    requestAnimationFrame(start);
+    ui.later(start, 250);
+    tapOn(s);
   }
 
   /* ---- wish: category first */
@@ -763,10 +907,10 @@
     var showLines = function () {
       if (state !== s || s.linesShown) return;
       s.linesShown = true;
-      ui.reveal(after, lines, { gap: 2600 }).then(function () {
+      revealLines(s, after, lines, 2600, 900, function () {
         if (state !== s) return;
-        on(s, s.root, "click", function () { finish(s); });
-        ui.later(function () { finish(s); }, wish ? 4200 : 3200);
+        tapOn(s);
+        s.clock.after(function () { finish(s); }, wish ? 4200 : 3200);
       });
     };
     var clearField = function () {
@@ -776,15 +920,15 @@
 
     if (reduced) {
       s.form.classList.add("s5-write--fade");
-      ui.later(clearField, 1300);
+      s.clock.after(clearField, 1300);
       if (wish) {
         var star = el("div", "s5-star");
         star.setAttribute("aria-hidden", "true");
         s.root.appendChild(star);
-        ui.later(function () { star.classList.add("is-in"); s.root.classList.add("s5--kept"); }, 900);
-        ui.later(showLines, 2300);
+        s.clock.after(function () { star.classList.add("is-in"); s.root.classList.add("s5--kept"); }, 900);
+        s.clock.after(showLines, 2300);
       } else {
-        ui.later(showLines, 1400);
+        s.clock.after(showLines, 1400);
       }
       return;
     }
@@ -794,7 +938,7 @@
     var c2 = makeCanvas(s, "2d");
     if (!m || !c2) { // no canvas: behave like reduced motion
       s.form.classList.add("s5-write--fade");
-      ui.later(showLines, 1400);
+      s.clock.after(showLines, 1400);
       return;
     }
     s.ta.classList.add("s5-field--taken"); // the canvas now draws the letters
@@ -804,6 +948,7 @@
     var fx = new Effect({
       mode: wish ? "gather" : "scatter",
       three: gl ? s.three : null,
+      held: function () { return s.clock.paused(); },
       onEvent: function (name) {
         if (name === "settled") s.root.classList.add("s5--kept");
         if (name === "lines" || name === "settled") showLines();
@@ -812,7 +957,7 @@
     });
     s.effect = fx;
     fx.setup(m, c2, gl);
-    if (wish) ui.later(clearField, 1500);
+    if (wish) s.clock.after(clearField, 1500);
   }
 
   function makeCanvas(s, kind) {
