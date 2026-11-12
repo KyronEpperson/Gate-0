@@ -5,7 +5,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 6.2000000001862645,
+    "dtMs": 4.099999999627471,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 0.8,
     "skipRect": [
@@ -72,8 +72,8 @@
     "s1Background": "none / rgba(0, 0, 0, 0)"
    },
    "first_frame_pixels": {
-    "exact_1B1A3A_pct": 99.52,
-    "near_but_not_bg_pct": 0.044,
+    "exact_1B1A3A_pct": 99.53,
+    "near_but_not_bg_pct": 0.043,
     "corners_and_top": [
      [
       27,
@@ -109,78 +109,78 @@
     {
      "from": "s1",
      "to": "s2",
-     "old_gone_after_ms": 518,
+     "old_gone_after_ms": 507,
      "new_mounted_after_ms": 555,
-     "new_fully_in_after_ms": 1264
+     "new_fully_in_after_ms": 1223
     },
     {
      "from": "s2",
      "to": "s3",
-     "old_gone_after_ms": 590,
-     "new_mounted_after_ms": 815,
-     "new_fully_in_after_ms": 1451
+     "old_gone_after_ms": 496,
+     "new_mounted_after_ms": 710,
+     "new_fully_in_after_ms": 1348
     },
     {
      "from": "s3",
      "to": "s4",
-     "old_gone_after_ms": 502,
-     "new_mounted_after_ms": 558,
-     "new_fully_in_after_ms": 1214
+     "old_gone_after_ms": 491,
+     "new_mounted_after_ms": 567,
+     "new_fully_in_after_ms": 1217
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 526,
-     "new_mounted_after_ms": 551,
+     "old_gone_after_ms": 549,
+     "new_mounted_after_ms": 610,
+     "new_fully_in_after_ms": 1258
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 522,
+     "new_mounted_after_ms": 558,
      "new_fully_in_after_ms": 1241
     },
     {
-     "from": "s5",
-     "to": "s4",
-     "old_gone_after_ms": 497,
-     "new_mounted_after_ms": 552,
-     "new_fully_in_after_ms": 1203
-    },
-    {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 504,
-     "new_mounted_after_ms": 560,
-     "new_fully_in_after_ms": 1225
+     "old_gone_after_ms": 547,
+     "new_mounted_after_ms": 547,
+     "new_fully_in_after_ms": 1251
     },
     {
      "from": "s5",
      "to": "s4",
-     "old_gone_after_ms": 516,
-     "new_mounted_after_ms": 560,
-     "new_fully_in_after_ms": 1214
+     "old_gone_after_ms": 514,
+     "new_mounted_after_ms": 576,
+     "new_fully_in_after_ms": 1234
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 643,
-     "new_mounted_after_ms": 643,
-     "new_fully_in_after_ms": 1388
-    },
-    {
-     "from": "s5",
-     "to": "s4",
-     "old_gone_after_ms": 499,
-     "new_mounted_after_ms": 550,
-     "new_fully_in_after_ms": 1192
-    },
-    {
-     "from": "s4",
-     "to": "s5",
-     "old_gone_after_ms": 497,
+     "old_gone_after_ms": 510,
      "new_mounted_after_ms": 564,
-     "new_fully_in_after_ms": 1214
+     "new_fully_in_after_ms": 1226
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 551,
+     "new_mounted_after_ms": 551,
+     "new_fully_in_after_ms": 1300
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 499,
+     "new_mounted_after_ms": 549,
+     "new_fully_in_after_ms": 1261
     }
    ],
    "monologue": [
     {
      "t": 3,
-     "readAtMs": 3019,
+     "readAtMs": 3007,
      "lines": 1,
      "expected": [
       1,
@@ -189,13 +189,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      3032,
-      3381
+      3009,
+      3090
      ]
     },
     {
      "t": 8,
-     "readAtMs": 8009,
+     "readAtMs": 8006,
      "lines": 3,
      "expected": [
       3,
@@ -204,13 +204,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      8014,
-      8169
+      8008,
+      8100
      ]
     },
     {
      "t": 14,
-     "readAtMs": 14009,
+     "readAtMs": 14006,
      "lines": 5,
      "expected": [
       5,
@@ -219,13 +219,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      14045,
-      14196
+      14009,
+      14238
      ]
     },
     {
      "t": 22,
-     "readAtMs": 22046,
+     "readAtMs": 22025,
      "lines": 8,
      "expected": [
       8,
@@ -234,13 +234,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      22165,
-      22493
+      22057,
+      22159
      ]
     },
     {
      "t": 31,
-     "readAtMs": 31013,
+     "readAtMs": 31024,
      "lines": 10,
      "expected": [
       10,
@@ -249,15 +249,15 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      31015,
-      31146
+      31032,
+      31138
      ]
     }
    ],
    "monologue_pacing_ok": true,
    "skip_visible_all_checkpoints": true,
    "s1_to_s2_ms": [
-    33144,
+    33136,
     33100
    ],
    "text_rules_s1": "ok",
@@ -268,19 +268,23 @@
    "handoff": [
     {
      "night": "plain",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 413
     },
     {
      "night": "hopeful",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 698
     },
     {
      "night": "heavy",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 397
     },
     {
      "night": "wish",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 397
     }
    ],
    "handoff_ok": true
@@ -290,7 +294,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 3.199999999254942,
+    "dtMs": 3.800000000745058,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 0.8,
     "skipRect": [
@@ -394,78 +398,78 @@
     {
      "from": "s1",
      "to": "s2",
-     "old_gone_after_ms": 500,
-     "new_mounted_after_ms": 578,
-     "new_fully_in_after_ms": 1285
+     "old_gone_after_ms": 508,
+     "new_mounted_after_ms": 550,
+     "new_fully_in_after_ms": 1484
     },
     {
      "from": "s2",
      "to": "s3",
-     "old_gone_after_ms": 514,
-     "new_mounted_after_ms": 557,
-     "new_fully_in_after_ms": 1233
+     "old_gone_after_ms": 541,
+     "new_mounted_after_ms": 562,
+     "new_fully_in_after_ms": 1242
     },
     {
      "from": "s3",
      "to": "s4",
-     "old_gone_after_ms": 571,
-     "new_mounted_after_ms": 587,
-     "new_fully_in_after_ms": 1225
+     "old_gone_after_ms": 502,
+     "new_mounted_after_ms": 563,
+     "new_fully_in_after_ms": 1207
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 576,
-     "new_mounted_after_ms": 576,
-     "new_fully_in_after_ms": 1301
+     "old_gone_after_ms": 542,
+     "new_mounted_after_ms": 582,
+     "new_fully_in_after_ms": 1355
     },
     {
      "from": "s5",
      "to": "s4",
-     "old_gone_after_ms": 609,
-     "new_mounted_after_ms": 609,
-     "new_fully_in_after_ms": 1273
+     "old_gone_after_ms": 516,
+     "new_mounted_after_ms": 554,
+     "new_fully_in_after_ms": 1204
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 832,
+     "new_mounted_after_ms": 832,
+     "new_fully_in_after_ms": 1635
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 505,
+     "new_mounted_after_ms": 505,
+     "new_fully_in_after_ms": 1214
     },
     {
      "from": "s4",
      "to": "s5",
      "old_gone_after_ms": 565,
      "new_mounted_after_ms": 565,
-     "new_fully_in_after_ms": 1240
+     "new_fully_in_after_ms": 1249
     },
     {
      "from": "s5",
      "to": "s4",
-     "old_gone_after_ms": 508,
-     "new_mounted_after_ms": 558,
+     "old_gone_after_ms": 566,
+     "new_mounted_after_ms": 566,
      "new_fully_in_after_ms": 1260
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 667,
-     "new_mounted_after_ms": 687,
-     "new_fully_in_after_ms": 1326
-    },
-    {
-     "from": "s5",
-     "to": "s4",
-     "old_gone_after_ms": 504,
-     "new_mounted_after_ms": 520,
-     "new_fully_in_after_ms": 1287
-    },
-    {
-     "from": "s4",
-     "to": "s5",
-     "old_gone_after_ms": 597,
-     "new_mounted_after_ms": 615,
-     "new_fully_in_after_ms": 1424
+     "old_gone_after_ms": 518,
+     "new_mounted_after_ms": 607,
+     "new_fully_in_after_ms": 1244
     }
    ],
    "monologue": [
     {
      "t": 3,
-     "readAtMs": 3026,
+     "readAtMs": 3014,
      "lines": 1,
      "expected": [
       1,
@@ -474,13 +478,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      3034,
-      3146
+      3016,
+      3149
      ]
     },
     {
      "t": 8,
-     "readAtMs": 8037,
+     "readAtMs": 8012,
      "lines": 3,
      "expected": [
       3,
@@ -489,13 +493,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      8151,
-      8404
+      8015,
+      8129
      ]
     },
     {
      "t": 14,
-     "readAtMs": 14032,
+     "readAtMs": 14012,
      "lines": 5,
      "expected": [
       5,
@@ -504,8 +508,8 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      14038,
-      14704
+      14014,
+      14160
      ]
     },
     {
@@ -519,13 +523,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      22019,
-      22196
+      22031,
+      22160
      ]
     },
     {
      "t": 31,
-     "readAtMs": 31012,
+     "readAtMs": 31010,
      "lines": 10,
      "expected": [
       10,
@@ -534,15 +538,15 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      31018,
-      31134
+      31013,
+      31190
      ]
     }
    ],
    "monologue_pacing_ok": true,
    "skip_visible_all_checkpoints": true,
    "s1_to_s2_ms": [
-    33111,
+    33131,
     33100
    ],
    "text_rules_s1": "ok",
@@ -553,19 +557,23 @@
    "handoff": [
     {
      "night": "plain",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 371
     },
     {
      "night": "hopeful",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 483
     },
     {
      "night": "heavy",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 398
     },
     {
      "night": "wish",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 499
     }
    ],
    "handoff_ok": true
@@ -575,7 +583,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 7.7000000001862645,
+    "dtMs": 3.5,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 0.8,
     "skipRect": [
@@ -643,7 +651,7 @@
    },
    "first_frame_pixels": {
     "exact_1B1A3A_pct": 99.54,
-    "near_but_not_bg_pct": 0.04,
+    "near_but_not_bg_pct": 0.042,
     "corners_and_top": [
      [
       27,
@@ -682,8 +690,8 @@
      ]
     },
     "greetings_seen_in_30_entries": [
-     "어서 오세요. 오늘 밤도 문이 열렸어요.",
      "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?",
+     "어서 오세요. 오늘 밤도 문이 열렸어요.",
      "여행자님, 오늘 밤도 무사히 도착하셨네요."
     ],
     "hidden_pause": {
@@ -720,7 +728,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 2.800000000745058,
+    "dtMs": 3.599999999627471,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 0.8,
     "skipRect": [
@@ -787,8 +795,8 @@
     "s1Background": "none / rgba(0, 0, 0, 0)"
    },
    "first_frame_pixels": {
-    "exact_1B1A3A_pct": 99.53,
-    "near_but_not_bg_pct": 0.049,
+    "exact_1B1A3A_pct": 99.52,
+    "near_but_not_bg_pct": 0.046,
     "corners_and_top": [
      [
       27,
@@ -824,78 +832,78 @@
     {
      "from": "s1",
      "to": "s2",
-     "old_gone_after_ms": 508,
-     "new_mounted_after_ms": 562,
-     "new_fully_in_after_ms": 1301
+     "old_gone_after_ms": 497,
+     "new_mounted_after_ms": 545,
+     "new_fully_in_after_ms": 1209
     },
     {
      "from": "s2",
      "to": "s3",
-     "old_gone_after_ms": 517,
-     "new_mounted_after_ms": 612,
-     "new_fully_in_after_ms": 1337
+     "old_gone_after_ms": 516,
+     "new_mounted_after_ms": 571,
+     "new_fully_in_after_ms": 1309
     },
     {
      "from": "s3",
      "to": "s4",
-     "old_gone_after_ms": 588,
-     "new_mounted_after_ms": 597,
-     "new_fully_in_after_ms": 1420
+     "old_gone_after_ms": 494,
+     "new_mounted_after_ms": 583,
+     "new_fully_in_after_ms": 1246
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 514,
-     "new_mounted_after_ms": 566,
-     "new_fully_in_after_ms": 1257
+     "old_gone_after_ms": 489,
+     "new_mounted_after_ms": 539,
+     "new_fully_in_after_ms": 1189
     },
     {
      "from": "s5",
      "to": "s4",
-     "old_gone_after_ms": 499,
-     "new_mounted_after_ms": 567,
-     "new_fully_in_after_ms": 1245
+     "old_gone_after_ms": 522,
+     "new_mounted_after_ms": 539,
+     "new_fully_in_after_ms": 1191
     },
     {
      "from": "s4",
      "to": "s5",
+     "old_gone_after_ms": 535,
+     "new_mounted_after_ms": 560,
+     "new_fully_in_after_ms": 1201
+    },
+    {
+     "from": "s5",
+     "to": "s4",
      "old_gone_after_ms": 516,
-     "new_mounted_after_ms": 639,
-     "new_fully_in_after_ms": 1315
-    },
-    {
-     "from": "s5",
-     "to": "s4",
-     "old_gone_after_ms": 444,
-     "new_mounted_after_ms": 432,
-     "new_fully_in_after_ms": 1126
+     "new_mounted_after_ms": 550,
+     "new_fully_in_after_ms": 1215
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 482,
-     "new_mounted_after_ms": 560,
-     "new_fully_in_after_ms": 1339
+     "old_gone_after_ms": 547,
+     "new_mounted_after_ms": 547,
+     "new_fully_in_after_ms": 1216
     },
     {
      "from": "s5",
      "to": "s4",
-     "old_gone_after_ms": 501,
-     "new_mounted_after_ms": 560,
-     "new_fully_in_after_ms": 1207
+     "old_gone_after_ms": 503,
+     "new_mounted_after_ms": 550,
+     "new_fully_in_after_ms": 1246
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 481,
-     "new_mounted_after_ms": 565,
-     "new_fully_in_after_ms": 1222
+     "old_gone_after_ms": 502,
+     "new_mounted_after_ms": 553,
+     "new_fully_in_after_ms": 1200
     }
    ],
    "monologue": [
     {
      "t": 3,
-     "readAtMs": 3058,
+     "readAtMs": 3012,
      "lines": 1,
      "expected": [
       1,
@@ -904,13 +912,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      3072,
-      3166
+      3016,
+      3152
      ]
     },
     {
      "t": 8,
-     "readAtMs": 8077,
+     "readAtMs": 8015,
      "lines": 3,
      "expected": [
       3,
@@ -919,13 +927,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      8086,
-      8222
+      8034,
+      8150
      ]
     },
     {
      "t": 14,
-     "readAtMs": 14006,
+     "readAtMs": 14049,
      "lines": 5,
      "expected": [
       5,
@@ -934,13 +942,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      14008,
-      14389
+      14052,
+      14147
      ]
     },
     {
      "t": 22,
-     "readAtMs": 22041,
+     "readAtMs": 22017,
      "lines": 8,
      "expected": [
       8,
@@ -949,13 +957,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      22122,
-      22433
+      22019,
+      22148
      ]
     },
     {
      "t": 31,
-     "readAtMs": 31035,
+     "readAtMs": 31014,
      "lines": 10,
      "expected": [
       10,
@@ -964,15 +972,15 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      31082,
-      31473
+      31017,
+      31150
      ]
     }
    ],
    "monologue_pacing_ok": true,
    "skip_visible_all_checkpoints": true,
    "s1_to_s2_ms": [
-    33116,
+    33118,
     33100
    ],
    "text_rules_s1": "ok",
@@ -983,19 +991,23 @@
    "handoff": [
     {
      "night": "plain",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 463
     },
     {
      "night": "hopeful",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 561
     },
     {
      "night": "heavy",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 546
     },
     {
      "night": "wish",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 392
     }
    ],
    "handoff_ok": true
@@ -1005,7 +1017,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 2.400000000372529,
+    "dtMs": 3.099999999627471,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 0.8,
     "skipRect": [
@@ -1073,7 +1085,7 @@
    },
    "first_frame_pixels": {
     "exact_1B1A3A_pct": 99.54,
-    "near_but_not_bg_pct": 0.037,
+    "near_but_not_bg_pct": 0.042,
     "corners_and_top": [
      [
       27,
@@ -1109,78 +1121,78 @@
     {
      "from": "s1",
      "to": "s2",
-     "old_gone_after_ms": 506,
-     "new_mounted_after_ms": 562,
-     "new_fully_in_after_ms": 1229
+     "old_gone_after_ms": 499,
+     "new_mounted_after_ms": 552,
+     "new_fully_in_after_ms": 1248
     },
     {
      "from": "s2",
      "to": "s3",
-     "old_gone_after_ms": 555,
-     "new_mounted_after_ms": 565,
-     "new_fully_in_after_ms": 1262
+     "old_gone_after_ms": 522,
+     "new_mounted_after_ms": 571,
+     "new_fully_in_after_ms": 1320
     },
     {
      "from": "s3",
      "to": "s4",
-     "old_gone_after_ms": 511,
-     "new_mounted_after_ms": 608,
-     "new_fully_in_after_ms": 1313
+     "old_gone_after_ms": 598,
+     "new_mounted_after_ms": 598,
+     "new_fully_in_after_ms": 1349
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 502,
-     "new_mounted_after_ms": 550,
+     "old_gone_after_ms": 507,
+     "new_mounted_after_ms": 555,
+     "new_fully_in_after_ms": 1267
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 487,
+     "new_mounted_after_ms": 566,
      "new_fully_in_after_ms": 1203
     },
     {
-     "from": "s5",
-     "to": "s4",
-     "old_gone_after_ms": 507,
-     "new_mounted_after_ms": 642,
-     "new_fully_in_after_ms": 1333
-    },
-    {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 520,
-     "new_mounted_after_ms": 626,
-     "new_fully_in_after_ms": 1265
+     "old_gone_after_ms": 537,
+     "new_mounted_after_ms": 566,
+     "new_fully_in_after_ms": 1279
     },
     {
      "from": "s5",
      "to": "s4",
-     "old_gone_after_ms": 505,
+     "old_gone_after_ms": 487,
      "new_mounted_after_ms": 559,
-     "new_fully_in_after_ms": 1230
+     "new_fully_in_after_ms": 1217
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 639,
-     "new_mounted_after_ms": 639,
-     "new_fully_in_after_ms": 1330
+     "old_gone_after_ms": 540,
+     "new_mounted_after_ms": 552,
+     "new_fully_in_after_ms": 1199
     },
     {
      "from": "s5",
      "to": "s4",
-     "old_gone_after_ms": 673,
-     "new_mounted_after_ms": 673,
-     "new_fully_in_after_ms": 1341
+     "old_gone_after_ms": 498,
+     "new_mounted_after_ms": 549,
+     "new_fully_in_after_ms": 1223
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 514,
-     "new_mounted_after_ms": 570,
-     "new_fully_in_after_ms": 1338
+     "old_gone_after_ms": 546,
+     "new_mounted_after_ms": 583,
+     "new_fully_in_after_ms": 1247
     }
    ],
    "monologue": [
     {
      "t": 3,
-     "readAtMs": 3058,
+     "readAtMs": 3033,
      "lines": 1,
      "expected": [
       1,
@@ -1189,13 +1201,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      3106,
-      3372
+      3040,
+      3254
      ]
     },
     {
      "t": 8,
-     "readAtMs": 8022,
+     "readAtMs": 8023,
      "lines": 3,
      "expected": [
       3,
@@ -1204,13 +1216,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      8041,
-      8157
+      8035,
+      8153
      ]
     },
     {
      "t": 14,
-     "readAtMs": 14018,
+     "readAtMs": 14020,
      "lines": 5,
      "expected": [
       5,
@@ -1219,13 +1231,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      14042,
-      14215
+      14068,
+      14287
      ]
     },
     {
      "t": 22,
-     "readAtMs": 22007,
+     "readAtMs": 22023,
      "lines": 8,
      "expected": [
       8,
@@ -1234,13 +1246,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      22024,
-      22156
+      22038,
+      22171
      ]
     },
     {
      "t": 31,
-     "readAtMs": 31034,
+     "readAtMs": 31019,
      "lines": 10,
      "expected": [
       10,
@@ -1249,8 +1261,8 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      31036,
-      31316
+      31023,
+      31150
      ]
     }
    ],
@@ -1268,19 +1280,23 @@
    "handoff": [
     {
      "night": "plain",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 387
     },
     {
      "night": "hopeful",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 404
     },
     {
      "night": "heavy",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 309
     },
     {
      "night": "wish",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 399
     }
    ],
    "handoff_ok": true
@@ -1290,7 +1306,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 6,
+    "dtMs": 3.199999999254942,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 0.8,
     "skipRect": [
@@ -1394,78 +1410,78 @@
     {
      "from": "s1",
      "to": "s2",
-     "old_gone_after_ms": 231,
-     "new_mounted_after_ms": 252,
-     "new_fully_in_after_ms": 516
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 250,
+     "new_fully_in_after_ms": 520
     },
     {
      "from": "s2",
      "to": "s3",
-     "old_gone_after_ms": 241,
-     "new_mounted_after_ms": 260,
-     "new_fully_in_after_ms": 554
+     "old_gone_after_ms": 246,
+     "new_mounted_after_ms": 246,
+     "new_fully_in_after_ms": 571
     },
     {
      "from": "s3",
      "to": "s4",
-     "old_gone_after_ms": 238,
-     "new_mounted_after_ms": 254,
-     "new_fully_in_after_ms": 522
-    },
-    {
-     "from": "s4",
-     "to": "s5",
-     "old_gone_after_ms": 238,
-     "new_mounted_after_ms": 250,
-     "new_fully_in_after_ms": 538
-    },
-    {
-     "from": "s5",
-     "to": "s4",
-     "old_gone_after_ms": 229,
-     "new_mounted_after_ms": 245,
-     "new_fully_in_after_ms": 537
-    },
-    {
-     "from": "s4",
-     "to": "s5",
      "old_gone_after_ms": 237,
-     "new_mounted_after_ms": 251,
-     "new_fully_in_after_ms": 520
-    },
-    {
-     "from": "s5",
-     "to": "s4",
-     "old_gone_after_ms": 242,
-     "new_mounted_after_ms": 260,
-     "new_fully_in_after_ms": 560
+     "new_mounted_after_ms": 256,
+     "new_fully_in_after_ms": 566
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 233,
+     "old_gone_after_ms": 238,
+     "new_mounted_after_ms": 255,
+     "new_fully_in_after_ms": 500
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 230,
+     "new_mounted_after_ms": 263,
+     "new_fully_in_after_ms": 525
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 232,
+     "new_mounted_after_ms": 252,
+     "new_fully_in_after_ms": 509
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 231,
+     "new_mounted_after_ms": 267,
+     "new_fully_in_after_ms": 515
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 250,
      "new_mounted_after_ms": 250,
      "new_fully_in_after_ms": 500
     },
     {
      "from": "s5",
      "to": "s4",
-     "old_gone_after_ms": 225,
-     "new_mounted_after_ms": 242,
-     "new_fully_in_after_ms": 508
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 249,
+     "new_fully_in_after_ms": 503
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 232,
+     "old_gone_after_ms": 234,
      "new_mounted_after_ms": 251,
-     "new_fully_in_after_ms": 515
+     "new_fully_in_after_ms": 501
     }
    ],
    "monologue": [
     {
      "t": 3,
-     "readAtMs": 3020,
+     "readAtMs": 3005,
      "lines": 1,
      "expected": [
       1,
@@ -1474,8 +1490,8 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      3023,
-      3148
+      3008,
+      3085
      ]
     },
     {
@@ -1489,13 +1505,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      8005,
-      8124
+      8006,
+      8100
      ]
     },
     {
      "t": 14,
-     "readAtMs": 14017,
+     "readAtMs": 14006,
      "lines": 5,
      "expected": [
       5,
@@ -1504,8 +1520,8 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      14022,
-      14116
+      14012,
+      14086
      ]
     },
     {
@@ -1519,13 +1535,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      22021,
-      22132
+      22013,
+      22073
      ]
     },
     {
      "t": 31,
-     "readAtMs": 31014,
+     "readAtMs": 31013,
      "lines": 10,
      "expected": [
       10,
@@ -1534,15 +1550,15 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      31019,
-      31121
+      31016,
+      31107
      ]
     }
    ],
    "monologue_pacing_ok": true,
    "skip_visible_all_checkpoints": true,
    "s1_to_s2_ms": [
-    33121,
+    33112,
     33100
    ],
    "text_rules_s1": "ok",
@@ -1553,19 +1569,23 @@
    "handoff": [
     {
      "night": "plain",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 172
     },
     {
      "night": "hopeful",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 172
     },
     {
      "night": "heavy",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 186
     },
     {
      "night": "wish",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 175
     }
    ],
    "handoff_ok": true
@@ -1575,7 +1595,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 3.400000000372529,
+    "dtMs": 5,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 0.8,
     "skipRect": [
@@ -1682,9 +1702,9 @@
      ]
     },
     "greetings_seen_in_30_entries": [
-     "여행자님, 오늘 밤도 무사히 도착하셨네요.",
      "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?",
-     "어서 오세요. 오늘 밤도 문이 열렸어요."
+     "어서 오세요. 오늘 밤도 문이 열렸어요.",
+     "여행자님, 오늘 밤도 무사히 도착하셨네요."
     ],
     "hidden_pause": {
      "lines_at_8s_hidden_since_2s": 1,
@@ -1720,7 +1740,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 16.200000000186265,
+    "dtMs": 4.700000001117587,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 0.8,
     "skipRect": [
@@ -1824,78 +1844,78 @@
     {
      "from": "s1",
      "to": "s2",
-     "old_gone_after_ms": 230,
-     "new_mounted_after_ms": 267,
-     "new_fully_in_after_ms": 527
+     "old_gone_after_ms": 234,
+     "new_mounted_after_ms": 250,
+     "new_fully_in_after_ms": 517
     },
     {
      "from": "s2",
      "to": "s3",
-     "old_gone_after_ms": 224,
-     "new_mounted_after_ms": 248,
-     "new_fully_in_after_ms": 542
+     "old_gone_after_ms": 238,
+     "new_mounted_after_ms": 261,
+     "new_fully_in_after_ms": 541
     },
     {
      "from": "s3",
      "to": "s4",
-     "old_gone_after_ms": 243,
-     "new_mounted_after_ms": 279,
-     "new_fully_in_after_ms": 580
-    },
-    {
-     "from": "s4",
-     "to": "s5",
-     "old_gone_after_ms": 241,
-     "new_mounted_after_ms": 260,
-     "new_fully_in_after_ms": 527
-    },
-    {
-     "from": "s5",
-     "to": "s4",
-     "old_gone_after_ms": 226,
-     "new_mounted_after_ms": 241,
-     "new_fully_in_after_ms": 497
-    },
-    {
-     "from": "s4",
-     "to": "s5",
-     "old_gone_after_ms": 237,
-     "new_mounted_after_ms": 256,
-     "new_fully_in_after_ms": 517
-    },
-    {
-     "from": "s5",
-     "to": "s4",
-     "old_gone_after_ms": 233,
-     "new_mounted_after_ms": 250,
+     "old_gone_after_ms": 225,
+     "new_mounted_after_ms": 242,
      "new_fully_in_after_ms": 528
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 312,
-     "new_mounted_after_ms": 312,
-     "new_fully_in_after_ms": 582
+     "old_gone_after_ms": 247,
+     "new_mounted_after_ms": 247,
+     "new_fully_in_after_ms": 497
     },
     {
      "from": "s5",
      "to": "s4",
-     "old_gone_after_ms": 229,
-     "new_mounted_after_ms": 286,
-     "new_fully_in_after_ms": 523
+     "old_gone_after_ms": 231,
+     "new_mounted_after_ms": 247,
+     "new_fully_in_after_ms": 497
     },
     {
      "from": "s4",
      "to": "s5",
-     "old_gone_after_ms": 245,
-     "new_mounted_after_ms": 245,
+     "old_gone_after_ms": 239,
+     "new_mounted_after_ms": 249,
+     "new_fully_in_after_ms": 498
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 231,
+     "new_mounted_after_ms": 259,
+     "new_fully_in_after_ms": 514
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 250,
+     "new_fully_in_after_ms": 500
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 249,
+     "new_fully_in_after_ms": 503
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 250,
      "new_fully_in_after_ms": 499
     }
    ],
    "monologue": [
     {
      "t": 3,
-     "readAtMs": 3006,
+     "readAtMs": 3005,
      "lines": 1,
      "expected": [
       1,
@@ -1904,13 +1924,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      3016,
-      3214
+      3007,
+      3088
      ]
     },
     {
      "t": 8,
-     "readAtMs": 8017,
+     "readAtMs": 8005,
      "lines": 3,
      "expected": [
       3,
@@ -1919,8 +1939,8 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      8029,
-      8174
+      8015,
+      8116
      ]
     },
     {
@@ -1934,13 +1954,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      14013,
-      14155
+      14007,
+      14096
      ]
     },
     {
      "t": 22,
-     "readAtMs": 22011,
+     "readAtMs": 22005,
      "lines": 8,
      "expected": [
       8,
@@ -1949,13 +1969,13 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      22013,
-      22132
+      22007,
+      22090
      ]
     },
     {
      "t": 31,
-     "readAtMs": 31024,
+     "readAtMs": 31007,
      "lines": 10,
      "expected": [
       10,
@@ -1964,15 +1984,15 @@
      "skipOk": true,
      "skipOpacity": 0.8,
      "shotMs": [
-      31030,
-      31243
+      31020,
+      31135
      ]
     }
    ],
    "monologue_pacing_ok": true,
    "skip_visible_all_checkpoints": true,
    "s1_to_s2_ms": [
-    33116,
+    33118,
     33100
    ],
    "text_rules_s1": "ok",
@@ -1983,19 +2003,23 @@
    "handoff": [
     {
      "night": "plain",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 193
     },
     {
      "night": "hopeful",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 151
     },
     {
      "night": "heavy",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 153
     },
     {
      "night": "wish",
-     "screen": "s5"
+     "screen": "s5",
+     "ms": 170
     }
    ],
    "handoff_ok": true
@@ -2005,7 +2029,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 5.8999999994412065,
+    "dtMs": 8,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 1,
     "skipRect": [
@@ -2030,7 +2054,7 @@
    "monologue": [
     {
      "t": 3,
-     "readAtMs": 3011,
+     "readAtMs": 3008,
      "lines": 1,
      "expected": [
       1,
@@ -2039,13 +2063,13 @@
      "skipOk": true,
      "skipOpacity": 1,
      "shotMs": [
-      3017,
-      3100
+      3012,
+      3080
      ]
     },
     {
      "t": 8,
-     "readAtMs": 8015,
+     "readAtMs": 8006,
      "lines": 3,
      "expected": [
       3,
@@ -2054,13 +2078,13 @@
      "skipOk": true,
      "skipOpacity": 1,
      "shotMs": [
-      8018,
-      8149
+      8009,
+      8079
      ]
     },
     {
      "t": 14,
-     "readAtMs": 14012,
+     "readAtMs": 14008,
      "lines": 5,
      "expected": [
       5,
@@ -2069,13 +2093,13 @@
      "skipOk": true,
      "skipOpacity": 1,
      "shotMs": [
-      14015,
-      14150
+      14010,
+      14076
      ]
     },
     {
      "t": 22,
-     "readAtMs": 22007,
+     "readAtMs": 22008,
      "lines": 8,
      "expected": [
       8,
@@ -2084,13 +2108,13 @@
      "skipOk": true,
      "skipOpacity": 1,
      "shotMs": [
-      22009,
-      22114
+      22010,
+      22067
      ]
     },
     {
      "t": 31,
-     "readAtMs": 31013,
+     "readAtMs": 31009,
      "lines": 10,
      "expected": [
       10,
@@ -2099,15 +2123,15 @@
      "skipOk": true,
      "skipOpacity": 1,
      "shotMs": [
-      31015,
-      31093
+      31012,
+      31108
      ]
     }
    ],
    "monologue_pacing_ok": true,
    "skip_visible_all_checkpoints": true,
    "s1_to_s2_ms": [
-    33777,
+    33775,
     33100
    ]
   },
@@ -2116,7 +2140,7 @@
    "first_screen_is_s1": true,
    "skip_visible_first_frame": true,
    "first_frame": {
-    "dtMs": 5.7999999998137355,
+    "dtMs": 5.5,
     "skipText": "건너뛰기",
     "skipEffectiveOpacity": 1,
     "skipRect": [
@@ -2141,7 +2165,7 @@
    "monologue": [
     {
      "t": 3,
-     "readAtMs": 3007,
+     "readAtMs": 3008,
      "lines": 1,
      "expected": [
       1,
@@ -2151,12 +2175,12 @@
      "skipOpacity": 1,
      "shotMs": [
       3010,
-      3106
+      3076
      ]
     },
     {
      "t": 8,
-     "readAtMs": 8009,
+     "readAtMs": 8006,
      "lines": 3,
      "expected": [
       3,
@@ -2165,13 +2189,13 @@
      "skipOk": true,
      "skipOpacity": 1,
      "shotMs": [
-      8018,
-      8263
+      8009,
+      8080
      ]
     },
     {
      "t": 14,
-     "readAtMs": 14016,
+     "readAtMs": 14006,
      "lines": 5,
      "expected": [
       5,
@@ -2180,119 +2204,8 @@
      "skipOk": true,
      "skipOpacity": 1,
      "shotMs": [
-      14023,
-      14110
-     ]
-    },
-    {
-     "t": 22,
-     "readAtMs": 22021,
-     "lines": 8,
-     "expected": [
-      8,
-      8
-     ],
-     "skipOk": true,
-     "skipOpacity": 1,
-     "shotMs": [
-      22023,
-      22124
-     ]
-    },
-    {
-     "t": 31,
-     "readAtMs": 31012,
-     "lines": 10,
-     "expected": [
-      10,
-      10
-     ],
-     "skipOk": true,
-     "skipOpacity": 1,
-     "shotMs": [
-      31021,
-      31123
-     ]
-    }
-   ],
-   "monologue_pacing_ok": true,
-   "skip_visible_all_checkpoints": true,
-   "s1_to_s2_ms": [
-    33786,
-    33100
-   ]
-  },
-  "proto_reduced_390": {
-   "errors": [],
-   "first_screen_is_s1": true,
-   "skip_visible_first_frame": true,
-   "first_frame": {
-    "dtMs": 3.7000000001862645,
-    "skipText": "건너뛰기",
-    "skipEffectiveOpacity": 1,
-    "skipRect": [
-     147,
-     782,
-     96,
-     44
-    ],
-    "sections": null,
-    "shownLines": 0
-   },
-   "fit": {
-    "fontPx": 14.7,
-    "boxW": 332,
-    "frameW": 390,
-    "boxRatio": 0.851,
-    "widestLine": 332,
-    "wrapped": 0,
-    "wrapMode": false,
-    "lines": 10
-   },
-   "monologue": [
-    {
-     "t": 3,
-     "readAtMs": 3004,
-     "lines": 1,
-     "expected": [
-      1,
-      1
-     ],
-     "skipOk": true,
-     "skipOpacity": 1,
-     "shotMs": [
-      3006,
-      3080
-     ]
-    },
-    {
-     "t": 8,
-     "readAtMs": 8014,
-     "lines": 3,
-     "expected": [
-      3,
-      3
-     ],
-     "skipOk": true,
-     "skipOpacity": 1,
-     "shotMs": [
-      8026,
-      8114
-     ]
-    },
-    {
-     "t": 14,
-     "readAtMs": 14010,
-     "lines": 5,
-     "expected": [
-      5,
-      5
-     ],
-     "skipOk": true,
-     "skipOpacity": 1,
-     "shotMs": [
-      14012,
-      14105
+      14010,
+      14082
      ]
     },
     {
@@ -2306,13 +2219,13 @@
      "skipOk": true,
      "skipOpacity": 1,
      "shotMs": [
-      22011,
-      22122
+      22012,
+      22083
      ]
     },
     {
      "t": 31,
-     "readAtMs": 31007,
+     "readAtMs": 31009,
      "lines": 10,
      "expected": [
       10,
@@ -2322,14 +2235,125 @@
      "skipOpacity": 1,
      "shotMs": [
       31012,
-      31184
+      31079
      ]
     }
    ],
    "monologue_pacing_ok": true,
    "skip_visible_all_checkpoints": true,
    "s1_to_s2_ms": [
-    33484,
+    33777,
+    33100
+   ]
+  },
+  "proto_reduced_390": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 3.400000000372529,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 1,
+    "skipRect": [
+     147,
+     782,
+     96,
+     44
+    ],
+    "sections": null,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 14.7,
+    "boxW": 332,
+    "frameW": 390,
+    "boxRatio": 0.851,
+    "widestLine": 332,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3008,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      3011,
+      3097
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8004,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      8007,
+      8066
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14006,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      14009,
+      14080
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22009,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      22012,
+      22078
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31009,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      31012,
+      31081
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33475,
     33100
    ]
   }

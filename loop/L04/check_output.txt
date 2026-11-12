@@ -1,0 +1,62 @@
+healthy            PASS  mode=gl minVisible=1.00 samples=67 modes=2d>gl reason=''
+healthy-reduced    PASS  mode=gl minVisible=1.00 samples=54 modes=2d>gl reason=''
+script-404         PASS  mode=2d minVisible=1.00 samples=58 modes=2d reason='three.js script failed to load (error or 404)'
+script-blocked     PASS  mode=2d minVisible=1.00 samples=60 modes=2d reason='three.js script failed to load (error or 404)'
+script-error       PASS  mode=2d minVisible=1.00 samples=62 modes=2d reason='three.js script ran but THREE is missing (script error)'
+slow-load          PASS  mode=2d minVisible=1.00 samples=290 modes=2d reason='three.js load slower than 4000 ms'
+no-webgl           PASS  mode=2d minVisible=1.00 samples=63 modes=2d reason='WebGL unavailable: Error creating WebGL context.'
+shader-fail        PASS  mode=2d minVisible=1.00 samples=64 modes=2d reason='shader compile failure'
+context-lost       PASS  mode=2d minVisible=1.00 samples=104 modes=2d>gl>2d reason='WebGL context lost'
+loop-throw         PASS  mode=2d minVisible=1.00 samples=74 modes=2d>gl>2d reason='exception while rendering: stub: simulated exception in render'
+lost-during-lease  PASS  mode=2d minVisible=1.00 samples=103 modes=2d>gl>2d reason='WebGL context lost'
+THREE members touched by fx.js (all cases):
+    BufferGeometry.setAttribute
+    Euler.z=
+    PerspectiveCamera.aspect=
+    PerspectiveCamera.position
+    PerspectiveCamera.updateProjectionMatrix
+    Points.position
+    Points.rotation
+    Scene.add
+    ShaderMaterial.uniforms
+    THREE.BufferAttribute
+    THREE.BufferGeometry
+    THREE.PerspectiveCamera
+    THREE.Points
+    THREE.REVISION
+    THREE.Scene
+    THREE.ShaderMaterial
+    THREE.WebGLRenderer
+    Vector3.set
+    Vector3.x=
+    Vector3.y=
+    Vector3.z=
+    WebGLInfo.programs
+    WebGLRenderer.clear
+    WebGLRenderer.debug
+    WebGLRenderer.dispose
+    WebGLRenderer.domElement
+    WebGLRenderer.getContext
+    WebGLRenderer.info
+    WebGLRenderer.render
+    WebGLRenderer.setClearColor
+    WebGLRenderer.setPixelRatio
+    WebGLRenderer.setRenderTarget
+    WebGLRenderer.setSize
+    attribute:aColor
+    attribute:phase
+    attribute:position
+    attribute:size
+    new BufferAttribute(Float32Array,1)
+    new BufferAttribute(Float32Array,3)
+    new BufferGeometry()
+    new PerspectiveCamera(number,number,number,number)
+    new Points(geometry,material)
+    new Scene()
+    new ShaderMaterial(depthWrite,fragmentShader,transparent,uniforms,vertexShader)
+    new WebGLRenderer(alpha,antialias,powerPreference)
+    uniform:uDpr
+    uniform:uStill
+    uniform:uTime
+allowed but not exercised: ['WebGLRenderer.compile']
+11/11 cases pass

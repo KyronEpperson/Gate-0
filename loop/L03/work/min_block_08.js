@@ -1,0 +1,103 @@
+
+(function () {
+"use strict";
+var G = window.Gate0;
+var FLAP_CHARS = "ABCDEGILMNORT0";
+var FLAP_STEP = 170, FLAP_LIFE = 200;
+function at(ms, fn) { return G.ui.later(fn, ms, { pausable: true }); }
+var live = null;
+G.screen("s3", {
+mount: function (root) {
+var ui = G.ui, copy = G.copy.s3;
+var reduced = ui.reduced();
+var state = { starsOff: false, ready: false, gone: false };
+live = state;
+root.classList.add("s3");
+var slot = ui.imageSlot("terminal");
+if (slot) {
+root.insertBefore(slot, root.firstChild);
+root.classList.add("s3-has-img");
+at(900, function () {
+if (G.fx && G.fx.stars) { G.fx.stars(false); state.starsOff = true; }
+});
+}
+var box = ui.el("div", "s3-box");
+var words = String(copy.sign).split(" ");
+var rows = [[words.slice(0, -1).join(" "), ""], [words[words.length - 1], "s3-row--small"]];
+var sign = ui.el("div", "s3-sign");
+sign.setAttribute("role", "img");
+sign.setAttribute("aria-label", copy.sign);
+rows.forEach(function (r) {
+var row = ui.el("div", "s3-row " + r[1]);
+row.setAttribute("aria-hidden", "true");
+Array.prototype.forEach.call(r[0], function (c) {
+var tile = ui.el("span", "s3-tile" + (c === " " ? " s3-tile--blank" : ""));
+tile.setAttribute("data-c", c);
+tile.appendChild(ui.el("span", "s3-ch"));
+row.appendChild(tile);
+});
+sign.appendChild(row);
+});
+box.appendChild(sign);
+var say1 = ui.el("p", "s3-say s3-say--sub", copy.lines[0]);
+var say2 = ui.el("p", "s3-say", copy.lines[1]);
+box.appendChild(say1);
+box.appendChild(say2);
+var lights = ui.el("div", "s3-lights");
+lights.setAttribute("aria-hidden", "true");
+for (var i = 0; i < 5; i++) lights.appendChild(ui.el("i"));
+box.appendChild(lights);
+var door = ui.button(copy.button, function () {
+if (!state.ready || state.gone) return;
+state.gone = true;
+G.next();
+}, "primary");
+door.classList.add("s3-door");
+door.setAttribute("tabindex", "-1");
+door.setAttribute("aria-hidden", "true");
+box.appendChild(door);
+root.appendChild(box);
+function setTile(t, c) { t.firstChild.textContent = c; }
+function flipTo(t, c, steps, delay) {
+if (reduced) { setTile(t, c); return; }
+var n = 0, prev = "";
+var step = function () {
+var next = n < steps ? FLAP_CHARS.charAt(Math.floor(Math.random() * FLAP_CHARS.length)) : c;
+var flap = ui.el("span", "s3-flap");
+flap.appendChild(ui.el("span", null, prev));
+t.appendChild(flap);
+setTile(t, next);
+void flap.offsetWidth;
+flap.classList.add("s3-go");
+at(FLAP_LIFE, function () { if (flap.parentNode) flap.parentNode.removeChild(flap); });
+prev = next;
+n++;
+if (n <= steps) at(FLAP_STEP, step);
+};
+at(delay, step);
+}
+var tiles = Array.prototype.slice.call(sign.querySelectorAll(".s3-tile:not(.s3-tile--blank)"));
+tiles.forEach(function (t, k) {
+setTile(t, "");
+flipTo(t, t.getAttribute("data-c"), 3 + (k % 3), 500 + k * 120);
+});
+var signDone = (reduced ? 600 : 500 + tiles.length * 120 + 6 * FLAP_STEP + 300);
+at(signDone, function () { sign.classList.add("s3-glow"); root.setAttribute("data-s3", "sign"); });
+at(signDone + 700, function () { say1.classList.add("s3-on"); });
+at(signDone + 700 + 2600, function () { say2.classList.add("s3-on"); });
+at(signDone + 700 + 2600 + 1800, function () {
+lights.classList.add("s3-on");
+door.classList.add("s3-on");
+door.removeAttribute("tabindex");
+door.removeAttribute("aria-hidden");
+state.ready = true;
+root.setAttribute("data-s3", "ready");
+});
+},
+unmount: function () {
+if (!live) return;
+if (live.starsOff && G.fx && G.fx.stars) G.fx.stars(true);
+live = null;
+}
+});
+})();

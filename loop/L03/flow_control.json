@@ -1,0 +1,222 @@
+{
+ "normal": [
+  {
+   "label": "blocked",
+   "status": "PASS",
+   "fails": [],
+   "errors": 0,
+   "gaps": [],
+   "notes": [
+    "max screens visible at once, first load: 1",
+    "reload -> s1",
+    "max screens visible at once after reload: 1"
+   ],
+   "journal": [
+    {
+     "date": "2026-11-12",
+     "night": "plain",
+     "wishCategory": null,
+     "ride": "ferry",
+     "summary": "",
+     "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요",
+     "actionDone": false,
+     "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "hopeful",
+     "wishCategory": null,
+     "ride": "mist",
+     "summary": "",
+     "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+     "actionDone": false,
+     "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "heavy",
+     "wishCategory": null,
+     "ride": "comet",
+     "summary": "오늘 회의에서 했던 말이 계속 마음에",
+     "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+     "actionDone": false,
+     "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "wish",
+     "wishCategory": "love",
+     "ride": "mist",
+     "summary": "그 사람과 다시 편하게 웃으며 이야기",
+     "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요",
+     "actionDone": false,
+     "affirmation": "당신은 사랑받기에 충분한 사람입니다."
+    }
+   ]
+  },
+  {
+   "label": "reduced",
+   "status": "PASS",
+   "fails": [],
+   "errors": 0,
+   "gaps": [],
+   "notes": [
+    "max screens visible at once, first load: 1",
+    "reload -> s1",
+    "max screens visible at once after reload: 1"
+   ],
+   "journal": [
+    {
+     "date": "2026-11-12",
+     "night": "plain",
+     "wishCategory": null,
+     "ride": "mist",
+     "summary": "",
+     "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+     "actionDone": false,
+     "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "hopeful",
+     "wishCategory": null,
+     "ride": "elevator",
+     "summary": "",
+     "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+     "actionDone": false,
+     "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "heavy",
+     "wishCategory": null,
+     "ride": "mist",
+     "summary": "오늘 회의에서 했던 말이 계속 마음에",
+     "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+     "actionDone": false,
+     "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "wish",
+     "wishCategory": "love",
+     "ride": "elevator",
+     "summary": "그 사람과 다시 편하게 웃으며 이야기",
+     "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+     "actionDone": false,
+     "affirmation": "당신은 사랑받기에 충분한 사람입니다."
+    }
+   ]
+  }
+ ],
+ "normal2": [
+  {
+   "label": "blocked",
+   "status": "PASS",
+   "fails": [],
+   "errors": 0,
+   "gaps": [],
+   "notes": [
+    "max screens visible at once, first load: 1",
+    "reload -> s1",
+    "max screens visible at once after reload: 1"
+   ],
+   "journal": [
+    {
+     "date": "2026-11-12",
+     "night": "plain",
+     "wishCategory": null,
+     "ride": "ferry",
+     "summary": "",
+     "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요",
+     "actionDone": false,
+     "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "hopeful",
+     "wishCategory": null,
+     "ride": "mist",
+     "summary": "",
+     "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+     "actionDone": false,
+     "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "heavy",
+     "wishCategory": null,
+     "ride": "comet",
+     "summary": "오늘 회의에서 했던 말이 계속 마음에",
+     "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요",
+     "actionDone": false,
+     "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "wish",
+     "wishCategory": "love",
+     "ride": "elevator",
+     "summary": "그 사람과 다시 편하게 웃으며 이야기",
+     "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+     "actionDone": false,
+     "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+    }
+   ]
+  },
+  {
+   "label": "reduced",
+   "status": "PASS",
+   "fails": [],
+   "errors": 0,
+   "gaps": [],
+   "notes": [
+    "max screens visible at once, first load: 1",
+    "reload -> s1",
+    "max screens visible at once after reload: 1"
+   ],
+   "journal": [
+    {
+     "date": "2026-11-12",
+     "night": "plain",
+     "wishCategory": null,
+     "ride": "mist",
+     "summary": "",
+     "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+     "actionDone": false,
+     "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "hopeful",
+     "wishCategory": null,
+     "ride": "elevator",
+     "summary": "",
+     "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+     "actionDone": false,
+     "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "heavy",
+     "wishCategory": null,
+     "ride": "mist",
+     "summary": "오늘 회의에서 했던 말이 계속 마음에",
+     "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+     "actionDone": false,
+     "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."
+    },
+    {
+     "date": "2026-11-12",
+     "night": "wish",
+     "wishCategory": "love",
+     "ride": "elevator",
+     "summary": "그 사람과 다시 편하게 웃으며 이야기",
+     "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+     "actionDone": false,
+     "affirmation": "당신은 사랑받기에 충분한 사람입니다."
+    }
+   ]
+  }
+ ]
+}

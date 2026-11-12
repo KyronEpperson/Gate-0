@@ -325,6 +325,58 @@ body {
   white-space: nowrap;
 }
 
+/* ---------- #debug field diagnostic (only with location.hash "#debug"). Top-left, small, and it lets
+   every tap through except on its own "copy" control, so it never takes a tap from a screen. */
+.g0-debug {
+  position: absolute;
+  top: max(6px, env(safe-area-inset-top));
+  left: 6px;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  max-width: min(72%, 280px);
+  padding: 4px 4px 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--text2);
+  pointer-events: none;
+}
+.g0-debug__text {
+  margin: 0;
+  padding: 2px 0;
+  font-family: var(--font-sign);
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+  white-space: pre-wrap;
+  word-break: break-all;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.g0-debug__copy {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding: 0 6px;
+  font: inherit;
+  font-family: var(--font-sign);
+  font-size: var(--fs-xs);
+  color: var(--gold);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+/* The way-on control added to a screen that failed and offers nothing else. */
+.g0-wayout {
+  margin: auto auto 0;
+  text-align: center;
+}
+
 /* screens/s1.css */
 /* Gate 0 — S1 opening monologue. Stars and her text only. */
 
@@ -579,9 +631,19 @@ body {
   color: var(--text2);
   word-break: keep-all;
 }
+.g0-card--choice.s4-choice { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+/* The touch itself shows: a soft lift while the finger is down. */
+.g0-card--choice.s4-choice:active { border-color: rgba(244, 201, 93, 0.45); }
+/* The chosen card lights at once (no transition), the others dim and stop taking taps. */
 .s4-choice[aria-pressed="true"] {
   border-color: var(--gold);
   box-shadow: 0 0 0 1px rgba(244, 201, 93, 0.55), 0 0 26px rgba(244, 201, 93, 0.28);
+  transition: none;
+}
+.s4--chosen .s4-choice { pointer-events: none; }
+.s4--chosen .s4-choice[aria-pressed="false"] { opacity: 0.45; transition: opacity 0.25s var(--ease); }
+@media (prefers-reduced-motion: reduce) {
+  .s4--chosen .s4-choice[aria-pressed="false"] { transition: none; }
 }
 
 
@@ -1839,10 +1901,61 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   G._scope = function () { return scope; }; // internal: fx.js and audio register cleanups here
   G._onUnmount = function (fn) { scope.cleanups.push(fn); };
 
-  function report(e) { if (window.console) console.error("[Gate0]", e); }
+  // Event listeners guarded for a bare window/document (Node test stand-ins have no addEventListener).
+  function on(target, type, fn, opts) {
+    try {
+      if (target && typeof target.addEventListener === "function") { target.addEventListener(type, fn, opts); return true; }
+    } catch (e) { /* no events here */ }
+    return false;
+  }
+  function off(target, type, fn, opts) {
+    try { if (target && typeof target.removeEventListener === "function") target.removeEventListener(type, fn, opts); }
+    catch (e) { /* ignore */ }
+  }
+  var doc = typeof document !== "undefined" ? document : null;
+
+  /* ---------------------------------------------------------------- error record */
+  // Every error the core catches, plus window errors and unhandled rejections, is recorded here (never
+  // alerted). The last few show in the #debug overlay and in Gate0.debug.snapshot().
+  var errLog = [];
+  var errTotal = 0;
+  var ERR_KEEP = 20;
+  function errText(e) {
+    if (e == null) return "unknown";
+    if (typeof e === "string") return e;
+    var m = e.message || (e.reason && e.reason.message) || "";
+    try { m = m || String(e); } catch (x) { m = "unknown"; }
+    return m;
+  }
+  function record(e, kind, quiet) {
+    var item = {
+      message: String(errText(e)).slice(0, 240),
+      screen: current ? current.id : null,
+      kind: kind || "error",
+      at: Date.now()
+    };
+    errLog.push(item);
+    errTotal++;
+    if (errLog.length > ERR_KEEP) errLog.shift();
+    if (!quiet && window.console) { try { console.error("[Gate0]", kind || "", e); } catch (x) { /* ignore */ } }
+    if (debugView) debugView.render();
+    return item;
+  }
+  function report(e, kind) { record(e, kind); }
+
+  // Window-level errors: recorded only. The browser already logs them, so no console call here.
+  on(window, "error", function (ev) {
+    if (!ev || (ev.target && ev.target !== window)) return; // resource load errors (fonts, CDN) are not bugs
+    record(ev.error || ev.message, "window", true);
+  });
+  on(window, "unhandledrejection", function (ev) {
+    record(ev && ev.reason != null ? ev.reason : "rejected promise", "rejection", true);
+  });
 
   /* ---------------------------------------------------------------- ui */
-  var reducedMQ = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+  var reducedMQ = null;
+  try { reducedMQ = typeof window.matchMedia === "function" ? window.matchMedia("(prefers-reduced-motion: reduce)") : null; }
+  catch (e) { reducedMQ = null; }
 
   var ui = {
     el: function (tag, cls, text) {
@@ -1951,7 +2064,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     var h = { cancel: function () { stopIt(); finish(); } };
     function finish() {
       done = true;
-      document.removeEventListener("visibilitychange", onVis);
+      off(doc, "visibilitychange", onVis);
       var k = s.cleanups.indexOf(h.cancel);
       if (k >= 0) s.cleanups.splice(k, 1);
     }
@@ -1966,13 +2079,13 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     }
     function onVis() {
       if (done) return;
-      if (document.hidden) {
+      if (doc && doc.hidden) {
         if (t != null) { stopIt(); left -= nowMs() - startedAt; }
       } else if (t == null) run();
     }
-    document.addEventListener("visibilitychange", onVis);
+    on(doc, "visibilitychange", onVis);
     s.cleanups.push(h.cancel);
-    if (!document.hidden) run();
+    if (!(doc && doc.hidden)) run();
     return h;
   }
 
@@ -2007,7 +2120,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   var gestured = false;
   function markGesture() { gestured = true; }
   ["pointerdown", "keydown", "touchstart"].forEach(function (t) {
-    document.addEventListener(t, markGesture, { capture: true, passive: true });
+    on(doc, t, markGesture, { capture: true, passive: true });
   });
   var silent = { stop: function () {}, playing: false };
 
@@ -2141,7 +2254,9 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   G._nextOf = nextOf; // exposed for tests
 
   G.next = function (params) {
-    return G.go(nextOf(current ? current.id : null), params);
+    var to;
+    try { to = nextOf(current ? current.id : null); } catch (e) { report(e, "next"); to = "home"; }
+    return G.go(to, params);
   };
 
   // Screens that need the flat navy background with stars only (no glow, no paper grain).
@@ -2166,23 +2281,58 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     } catch (e) { return ui.reduced() ? 250 : FADE_MS; }
   }
 
-  G.go = function (id, params) {
+  var WATCHDOG_MS = 3000;  // a next screen not mounted by then is mounted at once
+  var watchdog = 0;
+
+  function hasWayOut(section) {
+    return !!section.querySelector("button:not([disabled]), a[href], input, textarea, select, [role=button]");
+  }
+
+  // Leave the user a quiet way on: the placeholder's continue control, added to what is already there.
+  function addWayOut(entry) {
+    try {
+      if (!entry.section.parentNode || hasWayOut(entry.section)) return;
+      var holder = document.createElement("div");
+      placeholder(entry.id, true).mount(holder);
+      var box = holder.firstChild;
+      box.classList.add("g0-wayout");
+      entry.section.appendChild(box);
+    } catch (e) { report(e, "wayout"); }
+  }
+
+  // Replace a screen whose mount failed with the placeholder (its timers and cleanups are dropped first).
+  function fallBack(entry, ctx) {
+    try { if (entry.def && entry.def.unmount) entry.def.unmount(); } catch (e) { record(e, "unmount", true); }
+    disposeScope(scope);
+    scope = newScope();
+    entry.def = placeholder(entry.id, true);
+    entry.section.textContent = "";
+    entry.section.className = "g0-screen";
+    entry.def.mount(entry.section, ctx);
+  }
+
+  function goInner(id, params) {
     if (!container) container = document.querySelector("[data-g0-screens]");
-    if (!container) { report("screen container missing"); return; }
+    if (!container) { report("screen container missing", "go"); return; }
     var token = ++navToken;
     var prev = current;
+    var errCountAtStart = errTotal;
     if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+    if (watchdog) { clearTimeout(watchdog); watchdog = 0; }
 
     // 1. Unmount the old screen now (its timers, canvases and looping sounds go), then fade it fully out.
+    //    A throwing unmount is recorded and the navigation carries on.
     if (prev && prev.mounted) {
-      try { if (prev.def && prev.def.unmount) prev.def.unmount(); } catch (e) { report(e); }
-      var old = prev.section;
-      old.classList.add("g0-leaving");
-      old.setAttribute("aria-hidden", "true");
-      old.inert = true;
-      var ms = fadeOutMs(old);
-      leavingUntil = Math.max(leavingUntil, now() + ms);
-      setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, ms + 20);
+      try { if (prev.def && prev.def.unmount) prev.def.unmount(); } catch (e) { report(e, "unmount"); }
+      try {
+        var old = prev.section;
+        old.classList.add("g0-leaving");
+        old.setAttribute("aria-hidden", "true");
+        old.inert = true;
+        var ms = fadeOutMs(old);
+        leavingUntil = Math.max(leavingUntil, now() + ms);
+        setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, ms + 20);
+      } catch (e) { report(e, "unmount"); }
     }
     if (prev) disposeScope(scope);
     scope = newScope();
@@ -2193,7 +2343,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     var section = document.createElement("section");
     section.className = "g0-screen" + (prev ? " g0-entering" : "");
     section.setAttribute("data-screen", id);
-    var entry = { id: id, def: def, section: section, mounted: false };
+    var entry = { id: id, def: def, section: section, mounted: false, mountedAt: 0 };
     current = entry;
     var ctx = {
       id: id,
@@ -2205,9 +2355,16 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       later: ui.later
     };
 
-    var doMount = function () {
+    var doMount = function (forced) {
       pendingMount = 0;
-      if (token !== navToken) return;
+      if (token !== navToken || entry.mounted) return;
+      if (forced) {
+        // The old screen is still fading after the deadline: take it away now so only one shows.
+        Array.prototype.slice.call(container.querySelectorAll(".g0-leaving")).forEach(function (n) {
+          if (n.parentNode) n.parentNode.removeChild(n);
+        });
+        leavingUntil = 0;
+      }
       var frame = container.parentNode;
       try {
         frame.setAttribute("data-current", id);
@@ -2215,13 +2372,20 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       } catch (e) { /* ignore */ }
       container.appendChild(section);
       entry.mounted = true;
+      entry.mountedAt = now();
       try {
-        def.mount(section, ctx);
+        var r = def.mount(section, ctx);
+        if (r && typeof r.then === "function") {
+          // An async mount that rejects: record it and, if the screen offers no way on, add one.
+          r.then(null, function (e) {
+            report(e, "mount");
+            if (token === navToken) addWayOut(entry);
+          });
+        }
       } catch (e) {
-        report(e);
+        report(e, "mount");
         if (token === navToken) {
-          section.textContent = "";
-          placeholder(id, true).mount(section, ctx);
+          try { fallBack(entry, ctx); } catch (e2) { report(e2, "mount"); }
         }
       }
       if (prev) {
@@ -2230,11 +2394,63 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
           requestAnimationFrame(function () { section.classList.remove("g0-entering"); });
         });
       }
+      if (debugView) debugView.render();
     };
+    var safeMount = function (forced) {
+      try { doMount(forced); } catch (e) {
+        report(e, "mount");
+        try { if (token === navToken) { entry.mounted = true; entry.mountedAt = now(); fallBack(entry, ctx); } }
+        catch (e2) { report(e2, "mount"); }
+      }
+    };
+
+    // 3. Watchdog: about 3 s after go, the screen must be mounted. If it is not, mount it now. If it
+    //    mounted but errors have been recorded since and it shows nothing at all, give it a way on.
+    watchdog = setTimeout(function () {
+      watchdog = 0;
+      if (token !== navToken) return;
+      if (!entry.mounted) {
+        record("screen " + id + " not mounted after " + WATCHDOG_MS + " ms", "watchdog", true);
+        if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+        safeMount(true);
+        return;
+      }
+      if (errTotal > errCountAtStart && section.parentNode && !hasWayOut(section) && !section.textContent.trim()) addWayOut(entry);
+    }, WATCHDOG_MS);
+
     var wait = leavingUntil - now();
-    if (wait > 0) pendingMount = setTimeout(doMount, wait);
-    else doMount();
+    if (wait > 0) pendingMount = setTimeout(safeMount, wait);
+    else safeMount();
     return section;
+  }
+
+  // Last resort when navigation itself throws: show the placeholder for the intended screen.
+  function rescue(id) {
+    try {
+      if (!container) container = document.querySelector("[data-g0-screens]");
+      if (!container) return null;
+      if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+      Array.prototype.slice.call(container.children).forEach(function (n) { container.removeChild(n); });
+      disposeScope(scope);
+      scope = newScope();
+      navToken++;
+      leavingUntil = 0;
+      var section = document.createElement("section");
+      section.className = "g0-screen";
+      section.setAttribute("data-screen", id);
+      var entry = { id: id, def: placeholder(id, true), section: section, mounted: true, mountedAt: now() };
+      current = entry;
+      container.appendChild(section);
+      entry.def.mount(section, {});
+      return section;
+    } catch (e) { record(e, "rescue"); return null; }
+  }
+
+  G.go = function (id, params) {
+    try { return goInner(id, params); } catch (e) {
+      report(e, "go");
+      return rescue(id);
+    }
   };
 
   function placeholder(id, failed) {
@@ -2252,17 +2468,139 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     };
   }
 
+  /* ---------------------------------------------------------------- debug */
+  // Field diagnostic. Gate0.debug.snapshot() always works; the overlay shows only when location.hash is
+  // exactly "#debug" (no query strings where the app is published).
+  function snapshot() {
+    var mode = null;
+    try { if (G.fx && typeof G.fx.mode === "function") mode = G.fx.mode(); } catch (e) { mode = null; }
+    return {
+      screen: current ? current.id : null,
+      sinceMountMs: current && current.mounted ? Math.max(0, Math.round(now() - current.mountedAt)) : null,
+      starfield: mode,
+      three: !!window.THREE,
+      viewport: { width: window.innerWidth, height: window.innerHeight },
+      dpr: window.devicePixelRatio || 1,
+      reducedMotion: ui.reduced(),
+      errors: errLog.slice(-3).map(function (x) { return { message: x.message, screen: x.screen }; })
+    };
+  }
+  function snapshotText(s) {
+    var lines = [
+      "screen " + (s.screen || "-") + " · " + (s.sinceMountMs == null ? "-" : (s.sinceMountMs / 1000).toFixed(1) + "s"),
+      "stars " + (s.starfield || "-") + " · THREE " + (s.three ? "yes" : "no"),
+      s.viewport.width + "×" + s.viewport.height + " @" + s.dpr + " · reduced " + (s.reducedMotion ? "on" : "off")
+    ];
+    if (!s.errors.length) lines.push("errors none");
+    s.errors.forEach(function (x) { lines.push("! " + (x.message.length > 80 ? x.message.slice(0, 79) + "…" : x.message) + " (" + (x.screen || "-") + ")"); });
+    return lines.join("\n");
+  }
+
+  var debugView = null;
+  function makeDebugView() {
+    var box = ui.el("div", "g0-debug");
+    box.setAttribute("data-g0-debug", "");
+    box.setAttribute("aria-hidden", "true");
+    var pre = ui.el("pre", "g0-debug__text");
+    var copyBtn = ui.el("button", "g0-debug__copy", "copy");
+    copyBtn.type = "button";
+    copyBtn.tabIndex = -1;
+    copyBtn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      view.render();
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(pre);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      } catch (e) { /* selection unavailable */ }
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(pre.textContent).then(null, function () { /* selected only */ });
+        }
+      } catch (e) { /* selected only */ }
+    });
+    box.appendChild(pre);
+    box.appendChild(copyBtn);
+    var timer = 0;
+    var view = {
+      node: box,
+      render: function () {
+        var t = snapshotText(snapshot());
+        // Keep a user's selection intact between refreshes.
+        if (pre.textContent !== t && !(window.getSelection && String(window.getSelection()).length &&
+            box.contains(window.getSelection().anchorNode))) pre.textContent = t;
+      },
+      show: function () {
+        var frame = document.querySelector("[data-g0-frame]") || document.body;
+        if (box.parentNode !== frame) frame.appendChild(box);
+        view.render();
+        if (!timer) timer = setInterval(view.render, 500);
+      },
+      hide: function () {
+        if (timer) { clearInterval(timer); timer = 0; }
+        if (box.parentNode) box.parentNode.removeChild(box);
+      }
+    };
+    return view;
+  }
+  function syncDebug() {
+    var want = false;
+    try { want = !!window.location && window.location.hash === "#debug"; } catch (e) { want = false; }
+    if (want) {
+      if (!debugView) debugView = makeDebugView();
+      debugView.show();
+    } else if (debugView) {
+      debugView.hide();
+      debugView = null;
+    }
+  }
+  on(window, "hashchange", syncDebug);
+
+  G.debug = {
+    snapshot: snapshot
+  };
+
+  // Three.js / effects guard: a failure in the shared starfield or an effect canvas is recorded and
+  // never stops a screen. three() always resolves (null on any failure); a "gl" canvas that throws
+  // falls back to a "2d" one. Applied once at boot, after fx.js has loaded.
+  function guardFx() {
+    var fx = G.fx;
+    if (!fx || fx.__guarded) return;
+    var stars = fx.stars, three = fx.three, canvas = fx.canvas;
+    if (typeof stars === "function") fx.stars = function (on) {
+      try { return stars.apply(fx, arguments); } catch (e) { report(e, "fx"); }
+    };
+    if (typeof three === "function") fx.three = function () {
+      var p;
+      try { p = three.apply(fx, arguments); } catch (e) { report(e, "fx"); return Promise.resolve(null); }
+      return Promise.resolve(p).then(function (T) { return T || null; },
+        function (e) { report(e, "fx"); return null; });
+    };
+    if (typeof canvas === "function") fx.canvas = function (kind) {
+      try { return canvas.apply(fx, arguments); } catch (e) {
+        report(e, "fx");
+        if (kind === "gl") return canvas.call(fx, "2d");
+        throw e;
+      }
+    };
+    fx.__guarded = true;
+  }
+
   /* ---------------------------------------------------------------- boot */
   var booted = false;
   G.boot = function () {
     if (booted) return;
     booted = true;
     var start = function () {
-      try { if (G.fx && G.fx.stars) G.fx.stars(true); } catch (e) { report(e); }
+      try { guardFx(); } catch (e) { report(e, "fx"); }
+      try { if (G.fx && G.fx.stars) G.fx.stars(true); } catch (e) { report(e, "fx"); }
+      try { syncDebug(); } catch (e) { record(e, "debug", true); }
       G.go("s1"); // the app always opens on S1
     };
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
-    else start();
+    if (doc && doc.readyState === "loading" && on(doc, "DOMContentLoaded", start)) return;
+    start();
   };
 })();
 
@@ -2521,47 +2859,148 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     };
   }
 
+  /* ------------------------------------------------------------ 3D state for the session
+     Any 3D failure (script error or 404, slow load, no WebGL, shader compile failure, context lost,
+     an exception while rendering) calls off3d(reason) once: the starfield drops to 2D and stays there,
+     three() resolves null, gl overlay canvases refuse to render, and the reason is kept in
+     Gate0.debug.fx3d and Gate0.fx.status(), with one console.warn. Nothing here throws into a screen. */
+  var THREE_WAIT_MS = 4000;     // "a few seconds": later than this and the session stays 2D
+  var REV = "128";              // the cdnjs build we load; another revision is used but noted
+  var dead3d = false, reason3d = "", state3d = "pending";
+
+  function note3d(state, why) {
+    state3d = state;
+    var rec = { state: state, reason: why || "", revision: (window.THREE && window.THREE.REVISION) || null,
+      at: Math.round(window.performance ? performance.now() : 0) };
+    try {
+      var d = G.debug;
+      if (!d || (typeof d !== "object" && typeof d !== "function")) d = G.debug = {};
+      d.fx3d = rec;
+    } catch (e) { /* debug is optional */ }
+  }
+
+  function off3d(why) {
+    if (dead3d) return;
+    dead3d = true;
+    reason3d = String(why || "unknown");
+    note3d("off", reason3d);
+    try { if (window.console && console.warn) console.warn("[Gate0 fx] 3D off for this session: " + reason3d); } catch (e) { /* ignore */ }
+    try { fallBack2d(); } catch (e) { /* the 2D layer is still there */ }
+  }
+
   /* ------------------------------------------------------------ Three.js loading */
   var threePromise = null;
   function threeScript() { return document.getElementById("g0-three"); }
+  // Watch the tag from the moment fx.js runs, so an early 404 is seen as an error, not as a timeout.
+  var scriptFailed = false;
+  (function watchScript() {
+    var s = threeScript();
+    if (!s) return;
+    s.addEventListener("error", function () { scriptFailed = true; });
+  })();
+
+  function usableThree() {
+    var T = window.THREE;
+    if (!T || typeof T.WebGLRenderer !== "function") return null;
+    return T;
+  }
+
   function three() {
-    if (window.THREE) return Promise.resolve(window.THREE);
+    if (dead3d) return Promise.resolve(null);
     if (threePromise) return threePromise;
     threePromise = new Promise(function (resolve) {
-      var s = threeScript();
-      if (!s) { resolve(null); return; }
       var settled = false;
-      var done = function () {
+      var finish = function (T, why) {
         if (settled) return;
         settled = true;
-        resolve(window.THREE || null);
+        if (!T) off3d(why);
+        resolve(dead3d ? null : T);
       };
-      s.addEventListener("load", done);
-      s.addEventListener("error", done);
-      setTimeout(done, 8000);
+      var now = usableThree();
+      if (now) { finish(now); return; }
+      if (window.THREE) { finish(null, "THREE present but has no WebGLRenderer"); return; }
+      var s = threeScript();
+      if (!s) { finish(null, "no three.js script tag"); return; }
+      if (scriptFailed) { finish(null, "three.js script failed to load (error or 404)"); return; }
+      s.addEventListener("load", function () {
+        var T = usableThree();
+        finish(T, T ? "" : (window.THREE ? "THREE present but has no WebGLRenderer" : "three.js script ran but THREE is missing (script error)"));
+      });
+      s.addEventListener("error", function () { finish(null, "three.js script failed to load (error or 404)"); });
+      setTimeout(function () {
+        if (usableThree()) finish(usableThree());
+        else finish(null, "three.js load slower than " + THREE_WAIT_MS + " ms");
+      }, THREE_WAIT_MS);
     });
-    // A late load still upgrades later callers.
-    threePromise.then(function (T) { if (!T) threePromise = null; });
     return threePromise;
   }
 
   /* ------------------------------------------------------------ shared renderer */
   var renderer = null, rendererFailed = false;
   function sharedRenderer() {
-    if (renderer || rendererFailed || !window.THREE) return renderer;
+    if (dead3d) return null;
+    if (renderer || rendererFailed || !usableThree()) return renderer;
     try {
+      // r128: WebGLRenderer(parameters) tries webgl2 then webgl; throws "Error creating WebGL context."
       renderer = new window.THREE.WebGLRenderer({ alpha: true, antialias: false, powerPreference: "low-power" });
+      if (renderer.debug) renderer.debug.checkShaderErrors = true; // r128 default; needed for diagnostics
       renderer.setPixelRatio(dpr());
       renderer.setClearColor(0x000000, 0);
       var sz = frameSize();
       renderer.setSize(sz.w, sz.h);
       renderer.domElement.className = "g0-stars-canvas";
       renderer.domElement.setAttribute("aria-hidden", "true");
+      // r128 calls preventDefault on webglcontextlost and rebuilds on restore; we stay 2D either way.
+      renderer.domElement.addEventListener("webglcontextlost", function () { off3d("WebGL context lost"); }, false);
+      renderer.domElement.addEventListener("webglcontextrestored", function () {
+        note3d("off", reason3d + " (context restored later; staying 2D)");
+      }, false);
+      if (String(window.THREE.REVISION) !== REV && window.console && console.info) {
+        console.info("[Gate0 fx] THREE.REVISION " + window.THREE.REVISION + ", expected r" + REV);
+      }
     } catch (e) {
       rendererFailed = true;
       renderer = null;
+      off3d("WebGL unavailable: " + (e && e.message ? e.message : e));
     }
     return renderer;
+  }
+
+  // After a render: did any new program fail to compile or link, or did the context go away?
+  // r128: renderer.info.programs is the program cache array; each WebGLProgram has .program (the raw
+  // WebGLProgram) and, with debug.checkShaderErrors, .diagnostics = { runnable, programLog, ... }.
+  // Three.js logs the failure with console.error but never throws, so it must be looked for.
+  function glHealthy(r) {
+    var g = null;
+    try { g = r.getContext ? r.getContext() : null; } catch (e) { g = null; }
+    if (g && g.isContextLost && g.isContextLost()) return "WebGL context lost";
+    var list = r.info && r.info.programs;
+    if (!list || !list.length) return "";
+    for (var i = 0; i < list.length; i++) {
+      var p = list[i];
+      if (!p || p.__g0ok) continue;
+      if (p.diagnostics && p.diagnostics.runnable === false) return "shader compile failure";
+      if (g && p.program && g.getProgramParameter && g.getProgramParameter(p.program, g.LINK_STATUS) === false) {
+        return "shader compile failure";
+      }
+      p.__g0ok = true;
+    }
+    return "";
+  }
+
+  // Render through the shared renderer; any trouble switches 3D off and returns false (never throws).
+  function safeRender(r, scene, camera) {
+    if (dead3d) return false;
+    try {
+      r.setRenderTarget(null);
+      r.render(scene, camera);
+    } catch (e) {
+      off3d("exception while rendering: " + (e && e.message ? e.message : e));
+      return false;
+    }
+    var bad = glHealthy(r);
+    if (bad) { off3d(bad); return false; }
+    return true;
   }
 
   /* ------------------------------------------------------------ 2D starfield */
@@ -2666,6 +3105,12 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   function build3d(T) {
     var r = sharedRenderer();
     if (!r) return false;
+    try { return build3dScene(T, r); } catch (e) {
+      off3d("exception while building the 3D starfield: " + (e && e.message ? e.message : e));
+      return false;
+    }
+  }
+  function build3dScene(T, r) {
     var rand = rng(97111213);
     var N = 1400;
     var pos = new Float32Array(N * 3), col = new Float32Array(N * 3);
@@ -2682,7 +3127,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     }
     var geo = new T.BufferGeometry();
     geo.setAttribute("position", new T.BufferAttribute(pos, 3));
-    geo.setAttribute("color", new T.BufferAttribute(col, 3));
+    geo.setAttribute("aColor", new T.BufferAttribute(col, 3)); // not "color": r128 declares that itself when vertexColors is on
     geo.setAttribute("size", new T.BufferAttribute(size, 1));
     geo.setAttribute("phase", new T.BufferAttribute(phase, 1));
     var mat = new T.ShaderMaterial({
@@ -2690,13 +3135,13 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       depthWrite: false,
       uniforms: { uTime: { value: 0 }, uDpr: { value: dpr() }, uStill: { value: 0 } },
       vertexShader: [
-        "attribute float size; attribute float phase; attribute vec3 color;",
+        "attribute float size; attribute float phase; attribute vec3 aColor;",
         "uniform float uTime; uniform float uDpr; uniform float uStill;",
         "varying vec3 vColor; varying float vAlpha; varying float vPhase;",
         "void main(){",
         "  vec4 mv = modelViewMatrix * vec4(position, 1.0);",
         "  float tw = mix(0.72 + 0.28 * sin(uTime * (0.5 + fract(phase) * 1.3) + phase), 1.0, uStill);",
-        "  vColor = color; vPhase = phase;",
+        "  vColor = aColor; vPhase = phase;",
         "  vAlpha = tw * clamp(1.2 - (-mv.z) / 150.0, 0.25, 1.0);",
         "  gl_PointSize = size * uDpr * (60.0 / -mv.z) + 0.6 * uDpr;",
         "  gl_Position = projectionMatrix * mv;",
@@ -2726,19 +3171,29 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   }
 
   function resize3d() {
-    if (!renderer) return;
-    var sz = frameSize();
-    renderer.setPixelRatio(dpr());
-    renderer.setSize(sz.w, sz.h);
-    if (gl) {
-      gl.camera.aspect = sz.w / sz.h;
-      gl.camera.updateProjectionMatrix();
-      gl.mat.uniforms.uDpr.value = dpr();
-    }
+    if (!renderer || dead3d) return;
+    try {
+      var sz = frameSize();
+      renderer.setPixelRatio(dpr());
+      renderer.setSize(sz.w, sz.h);
+      if (gl) {
+        gl.camera.aspect = sz.w / sz.h;
+        gl.camera.updateProjectionMatrix();
+        gl.mat.uniforms.uDpr.value = dpr();
+      }
+    } catch (e) { off3d("exception while resizing: " + (e && e.message ? e.message : e)); }
   }
 
+  // Returns false when 3D could not draw (and has been switched off for the session).
   function draw3d(t) {
-    if (!gl || !renderer || lease) return;
+    if (!gl || !renderer || lease) return !dead3d;
+    try { pose3d(t); } catch (e) {
+      off3d("exception in the render loop: " + (e && e.message ? e.message : e));
+      return false;
+    }
+    return safeRender(renderer, gl.scene, gl.camera);
+  }
+  function pose3d(t) {
     var still = reduced();
     var sec = t / 1000;
     gl.mat.uniforms.uStill.value = still ? 1 : 0;
@@ -2751,23 +3206,29 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     } else {
       gl.points.rotation.z = 0; gl.camera.position.set(0, 0, 0); gl.points.position.z = 0;
     }
-    renderer.setRenderTarget(null);
-    renderer.render(gl.scene, gl.camera);
   }
 
   /* ------------------------------------------------------------ loop */
   // While the shared canvas is lent, the starfield falls back to its 2D layer.
   function eff() { return mode === "gl" && !lease ? "gl" : "2d"; }
 
+  // One drawing step; a failing 3D draw has already switched to 2D, so draw the 2D field in the same frame.
+  var warned2d = false;
+  function drawAt(t) {
+    if (eff() === "gl" && draw3d(t)) return;
+    if (!ctx2d) return;
+    try { draw2d(t); } catch (e) {
+      if (!warned2d && window.console) { warned2d = true; console.warn("[Gate0 fx] 2D stars draw failed", e); }
+    }
+  }
   function frame(t) {
     raf = 0;
     if (!running) return;
-    if (eff() === "gl") draw3d(t - t0); else if (ctx2d) draw2d(t - t0);
+    drawAt(t - t0);
     if (!reduced()) raf = requestAnimationFrame(frame);
   }
   function drawOnce() {
-    var t = (window.performance ? performance.now() : Date.now()) - t0;
-    if (eff() === "gl") draw3d(t); else if (ctx2d) draw2d(t);
+    drawAt((window.performance ? performance.now() : Date.now()) - t0);
   }
   function start() {
     if (running || !starsOn || document.hidden) return;
@@ -2788,14 +3249,56 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     }
   }
 
+  // Switch the starfield to 3D only after one frame has rendered cleanly (shaders linked, context alive),
+  // so the 2D stars never fade out in favour of an empty canvas.
   function upgrade(T) {
-    if (!T || mode === "gl") return;
+    if (!T || mode === "gl" || dead3d) return;
     if (!build3d(T)) return;
-    mode = "gl";
-    setLayers();
     resize3d();
-    drawOnce();
+    if (dead3d) return;
+    try { pose3d((window.performance ? performance.now() : Date.now()) - t0); } catch (e) {
+      off3d("exception in the render loop: " + (e && e.message ? e.message : e));
+      return;
+    }
+    if (lease) {
+      // The canvas is lent right now: compile the field without drawing over the lender's frame.
+      try { if (renderer.compile) renderer.compile(gl.scene, gl.camera); } catch (e) {
+        off3d("exception while compiling: " + (e && e.message ? e.message : e));
+        return;
+      }
+      var bad = glHealthy(renderer);
+      if (bad) { off3d(bad); return; }
+    } else if (!safeRender(renderer, gl.scene, gl.camera)) {
+      return;
+    }
+    mode = "gl";
+    note3d("on", "");
+    setLayers();
     if (starsOn) { stop(); start(); }
+  }
+
+  // Show the 2D layer at once, freshly drawn, with no cross-fade (used when the GL layer empties suddenly).
+  function snapTo2d() {
+    var l2 = c2d && c2d.parentNode, lg = document.querySelector("[data-g0-starsgl]");
+    [l2, lg].forEach(function (n) { if (n && n.style) n.style.transition = "none"; });
+    if (ctx2d) { try { draw2d((window.performance ? performance.now() : Date.now()) - t0); } catch (e) { /* ignore */ } }
+    setLayers();
+    if (l2) void l2.offsetWidth; // apply the opacity change before transitions come back
+    setTimeout(function () { [l2, lg].forEach(function (n) { if (n && n.style) n.style.transition = ""; }); }, 60);
+  }
+
+  // Back to 2D for the rest of the session: the 2D layer shows at once (no cross-fade through an
+  // empty sky), the GL canvas leaves the starfield layer, and the shared renderer is let go.
+  function fallBack2d() {
+    var wasGl = mode === "gl";
+    mode = "2d";
+    snapTo2d();
+    if (renderer && !lease) {
+      var cv = renderer.domElement;
+      if (cv && cv.parentNode) cv.parentNode.removeChild(cv);
+      try { renderer.dispose(); } catch (e) { /* ignore */ }
+    }
+    if (wasGl && starsOn) { stop(); start(); }
   }
 
   var inited = false;
@@ -2831,10 +3334,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       if (mq.addEventListener) mq.addEventListener("change", onMq);
       else if (mq.addListener) mq.addListener(onMq);
     }
-    // Upgrade whenever THREE turns up, without ever waiting for it.
-    three().then(upgrade);
-    var s = threeScript();
-    if (s) s.addEventListener("load", function () { upgrade(window.THREE); });
+    // Upgrade when THREE turns up within THREE_WAIT_MS, without ever waiting for it. A later arrival
+    // is ignored for the session (three() has already resolved null and recorded why).
+    three().then(function (T) {
+      try { upgrade(T); } catch (e) { off3d("exception while upgrading: " + (e && e.message ? e.message : e)); }
+    }, function () { /* never rejects */ });
   }
 
   /* ------------------------------------------------------------ overlay canvases */
@@ -2855,8 +3359,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
      unmount) the canvas goes back behind every screen and the starfield takes it back. */
   var lease = null;
   function directCanvas() {
-    var r = window.THREE ? sharedRenderer() : null;
-    if (!r || lease) return null;
+    var r = usableThree() ? sharedRenderer() : null;
+    if (!r || lease || dead3d) return null;
     var cv = r.domElement;
     var sz = frameSize();
     lease = { cv: cv };
@@ -2868,10 +3372,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     cv.cssWidth = sz.w;
     cv.cssHeight = sz.h;
     cv.render = function (scene, camera) {
-      if (!lease || lease.cv !== cv) return false;
-      r.setRenderTarget(null);
-      r.render(scene, camera);
-      return true;
+      if (!lease || lease.cv !== cv || dead3d) return false;
+      return safeRender(r, scene, camera);
     };
     var host = document.querySelector("[data-g0-screens] .g0-screen:last-child") ||
       document.querySelector("[data-g0-screens]");
@@ -2893,14 +3395,20 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         r.setSize(s.w, s.h);
         r.clear();
       } catch (e) { /* ignore */ }
-      var layer = document.querySelector("[data-g0-starsgl]");
-      if (layer) layer.appendChild(cv);
+      if (dead3d) {
+        // 3D went away while lent: the canvas does not go back; the 2D field is already showing.
+        if (cv.parentNode) cv.parentNode.removeChild(cv);
+        try { r.dispose(); } catch (e) { /* ignore */ }
+      } else {
+        var layer = document.querySelector("[data-g0-starsgl]");
+        if (layer) layer.appendChild(cv);
+      }
       setLayers();
       if (starsOn) { stop(); start(); } else if (mode === "gl") drawOnce();
     };
     cv.release = remove;
     if (G._onUnmount) G._onUnmount(remove);
-    setLayers();
+    snapTo2d(); // the GL canvas has just left the starfield layer: 2D shows at once
     if (starsOn) { stop(); start(); }
     return cv;
   }
@@ -2919,20 +3427,25 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     var c2 = cv.getContext("2d");
     if (cv.kind === "gl") {
       // Draws a scene with the one shared renderer, then copies the frame onto this canvas.
-      cv.gl = !!(window.THREE && sharedRenderer());
+      cv.gl = !!(usableThree() && sharedRenderer());
       cv.render = function (scene, camera) {
         var r = sharedRenderer();
-        if (!r || lease) return false; // the canvas is lent to a direct effect
+        if (!r || lease || dead3d) return false; // no 3D, or the canvas is lent to a direct effect
         if (!r.domElement.parentNode) {
           var layer = document.querySelector("[data-g0-starsgl]");
           if (layer) layer.appendChild(r.domElement);
         }
-        r.setRenderTarget(null);
-        r.render(scene, camera);
-        c2.clearRect(0, 0, cv.width, cv.height);
-        c2.drawImage(r.domElement, 0, 0, cv.width, cv.height);
-        // Put the starfield back on the shared canvas in the same task, so it never flickers.
-        if (eff() === "gl") drawOnce(); else r.clear();
+        if (!safeRender(r, scene, camera)) { cv.gl = false; return false; }
+        try {
+          c2.clearRect(0, 0, cv.width, cv.height);
+          c2.drawImage(r.domElement, 0, 0, cv.width, cv.height);
+          // Put the starfield back on the shared canvas in the same task, so it never flickers.
+          if (eff() === "gl") drawOnce(); else r.clear();
+        } catch (e) {
+          off3d("exception while copying a gl frame: " + (e && e.message ? e.message : e));
+          cv.gl = false;
+          return false;
+        }
         return true;
       };
     } else {
@@ -2954,18 +3467,28 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   }
 
   /* ------------------------------------------------------------ public */
+  function report(e) { try { if (window.console) console.error("[Gate0 fx]", e); } catch (x) { /* ignore */ } }
   G.fx = {
     stars: function (on) {
-      init();
-      starsOn = on !== false;
-      setLayers();
-      if (starsOn) start(); else stop();
+      try {
+        init();
+        starsOn = on !== false;
+        setLayers();
+        if (starsOn) start(); else stop();
+      } catch (e) { report(e); }
     },
-    three: three,
-    canvas: overlayCanvas,
+    three: function () {
+      try { return three(); } catch (e) { report(e); return Promise.resolve(null); }
+    },
+    canvas: function (kind, opts) {
+      try { return overlayCanvas(kind, opts); } catch (e) { report(e); return null; }
+    },
     mode: function () { return mode; }, // "2d" | "gl" (for tests and screens that want to know)
-    lent: function () { return !!lease; } // true while a direct "gl" canvas holds the shared renderer
+    lent: function () { return !!lease; }, // true while a direct "gl" canvas holds the shared renderer
+    // { three: "pending" | "on" | "off", reason } — why 3D is off, for Gate0.debug and tests.
+    status: function () { return { mode: mode, three: state3d, reason: reason3d }; }
   };
+  note3d("pending", "");
 })();
 
 </script>
@@ -3474,16 +3997,41 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 <script>/* screens/s4.js */
 /* Gate 0 — S4, night choice (handoff 4 S4). Ported from the approved Stage 1 prototype.
    Her title and four nights from Gate0.copy.s4. Choosing one sets Gate0.session.night
-   (plain | hopeful | heavy | wish) and goes on with Gate0.next(). */
+   (plain | hopeful | heavy | wish), lights the chosen card at once and goes on with Gate0.next()
+   after a short beat (L01: the choice must visibly register and always reach S5). */
 (function () {
   "use strict";
   var G = window.Gate0;
+  var HOLD_MS = 380;          // the gold light is seen before the screen fades (core fade follows)
+  var HOLD_REDUCED_MS = 150;
 
   G.screen("s4", {
     mount: function (root) {
       var ui = G.ui, copy = G.copy.s4;
       var chosen = false;
       root.classList.add("s4");
+
+      // A choice registers at once: the chosen card lights gold and the others dim and stop taking taps;
+      // after a short beat (so the light is seen before the screen fades) the flow goes on to S5.
+      // One choice only: a second tap, a double tap or a key repeat does nothing.
+      function choose(b, id) {
+        if (chosen) return;
+        chosen = true;
+        // A tap during the fade-in: show the screen fully at once, so the lit card is really seen.
+        if (parseFloat(getComputedStyle(root).opacity) < 0.99) {
+          root.classList.remove("g0-entering");
+          root.style.transition = "none";
+          void root.offsetWidth;
+          root.style.transition = "";
+        }
+        b.setAttribute("aria-pressed", "true");
+        root.classList.add("s4--chosen");
+        G.session.night = id;
+        ui.later(function () {
+          try { G.next(); } catch (e) { if (window.console) console.error("[Gate0] s4", e); }
+          if (G.current() === "s4") G.go("s5"); // never left on S4 after a choice
+        }, ui.reduced() ? HOLD_REDUCED_MS : HOLD_MS);
+      }
 
       var box = ui.el("div", "s4-box");
       var title = ui.el("h1", "g0-title s4-title", copy.title);
@@ -3497,13 +4045,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         b.setAttribute("aria-pressed", "false");
         b.appendChild(ui.el("span", "s4-name", n.name));
         b.appendChild(ui.el("span", "s4-desc", n.desc));
-        b.addEventListener("click", function () {
-          if (chosen) return;
-          chosen = true;
-          b.setAttribute("aria-pressed", "true");
-          G.session.night = n.id;
-          G.next();
-        });
+        b.addEventListener("click", function () { choose(b, n.id); });
         list.appendChild(b);
       });
       box.appendChild(list);
@@ -5282,7 +5824,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       var q = d / 100; q *= q;
       this.X[i] = this.sx[i] + (tx - this.sx[i]) * T + bend * bx * q;
       this.Y[i] = this.sy[i] + (ty - this.sy[i]) * T + bend * by * q;
-      var a = (0.6 + 0.4 * (this.ss[i] - 0.6) / 1.4) * (1 - sm(120, DFAR, d)) * sm(DNEAR, 5, d);
+      var a = (0.72 + 0.28 * (this.ss[i] - 0.6) / 1.4) * (1 - sm(140, DFAR, d)) * sm(DNEAR, 5, d);
       a *= clamp01((vis - this.sb[i]) / 0.06);
       a *= 1 - 0.3 * calm * (0.5 + 0.5 * Math.sin(time * this.tw[i] + this.ph[i]));
       this.A[i] = a;
@@ -5350,7 +5892,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       this.qx[i] = ox + s.X[i] / td * f;
       this.qy[i] = oy - s.Y[i] / td * f;
       var rr = s.ss[i] * f / d * 0.05;
-      this.pr[i] = rr < 0.6 ? 0.6 : rr > 2.8 ? 2.8 : rr;
+      this.pr[i] = rr < 0.8 ? 0.8 : rr > 2.8 ? 2.8 : rr;
       b = a < 0.29 ? 0 : a < 0.52 ? 1 : a < 0.77 ? 2 : 3;
       this.pb[i] = s.sc[i] * 4 + b;
     }

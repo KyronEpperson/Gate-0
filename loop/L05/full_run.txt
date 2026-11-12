@@ -1,0 +1,48 @@
+waiting for /tmp/gate0.lock ...
+Gate 0 tests (full mode), logs in /tmp/gate0_run_all.L05full
+  copy_check       ... exit 0
+  node_check       ... exit 0
+  full_flow        ... exit 0
+  probe_built      ... exit 0
+  core             ... exit 0
+  entrance         ... exit 0
+  mind             ... exit 0
+  ride             ... exit 0
+  ride_copy        ... exit 0
+  records          ... exit 0
+  records_mail     ... exit 1
+  arrival          ... exit 0
+  s8direct         ... exit 0
+  layout_probe     ... exit 0
+
+runner         status   secs  counts
+-------------- ------ ------  ----------------------------------------
+copy_check     PASS      0.1  strings 118, mismatches 0
+node_check     PASS      0.5  files 17, failed 0
+full_flow      PASS    628.6  passes 2, passes_ok 2, failures 0, script_errors 0
+probe_built    PASS     89.8  failures 0
+core           PASS     82.3  runs 4, failed 0
+entrance       FAIL    213.1  cases 11, copy_strings 159, problems 7
+mind           PASS    123.5  checks 126, failed 0
+ride           PASS    343.9  failures 0
+ride_copy      PASS      0.1  strings 195, records 29
+records        PASS     54.0  checks 74, failed 0
+records_mail   FAIL      0.0  -
+arrival        PASS    386.2  checks 265, failed 0
+s8direct       PASS     25.6  nights 2
+layout_probe   PASS     16.8  -
+
+FAIL entrance (/tmp/gate0_run_all.L05full/entrance.log):
+    app_blocked_360: handoff_ok false
+    app_blocked_390: handoff_ok false
+    app_default_360: handoff_ok false
+    app_default_390: monologue_pacing_ok false
+    app_default_390: handoff_ok false
+    app_reduced_360: handoff_ok false
+    copy: {"strings_checked": 159, "all_three_greetings_seen": true, "mismatches": [], "ok": true}
+FAIL records_mail (/tmp/gate0_run_all.L05full/records_mail.log):
+    TypeError: window.addEventListener is not a function
+        at /home/claude/gate0_app/src/core/core.js:101:10
+        at Object.<anonymous> (/home/claude/gate0_app/src/core/core.js:757:3)
+12/14 runners passed. Summary: /home/claude/gate0_app/test/summary.json
+EXIT 1

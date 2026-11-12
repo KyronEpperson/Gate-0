@@ -1,0 +1,187 @@
+{
+ "mode": "full",
+ "ok": false,
+ "runners": [
+  {
+   "name": "copy_check",
+   "command": "python3 test/copy_check.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 0.1,
+   "counts": {
+    "strings": 118,
+    "mismatches": 0
+   },
+   "log": "/tmp/gate0_run_all.L05full/copy_check.log"
+  },
+  {
+   "name": "node_check",
+   "command": "bash -c node_check",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 0.5,
+   "counts": {
+    "files": 17,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.L05full/node_check.log"
+  },
+  {
+   "name": "full_flow",
+   "command": "python3 test/full_flow.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 628.6,
+   "counts": {
+    "passes": 2,
+    "passes_ok": 2,
+    "failures": 0,
+    "script_errors": 0
+   },
+   "log": "/tmp/gate0_run_all.L05full/full_flow.log"
+  },
+  {
+   "name": "probe_built",
+   "command": "python3 test/ride/probe_built.py runall",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 89.8,
+   "counts": {
+    "failures": 0
+   },
+   "log": "/tmp/gate0_run_all.L05full/probe_built.log"
+  },
+  {
+   "name": "core",
+   "command": "python3 test/core/run_core.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 82.3,
+   "counts": {
+    "runs": 4,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.L05full/core.log"
+  },
+  {
+   "name": "entrance",
+   "command": "python3 test/entrance/run_all.py",
+   "status": "fail",
+   "exit_code": 0,
+   "seconds": 213.1,
+   "counts": {
+    "cases": 11,
+    "copy_strings": 159,
+    "problems": 7
+   },
+   "log": "/tmp/gate0_run_all.L05full/entrance.log",
+   "first_error_lines": [
+    "app_blocked_360: handoff_ok false",
+    "app_blocked_390: handoff_ok false",
+    "app_default_360: handoff_ok false",
+    "app_default_390: monologue_pacing_ok false",
+    "app_default_390: handoff_ok false",
+    "app_reduced_360: handoff_ok false",
+    "copy: {\"strings_checked\": 159, \"all_three_greetings_seen\": true, \"mismatches\": [], \"ok\": true}"
+   ]
+  },
+  {
+   "name": "mind",
+   "command": "python3 test/mind/run.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 123.5,
+   "counts": {
+    "checks": 126,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.L05full/mind.log"
+  },
+  {
+   "name": "ride",
+   "command": "python3 test/ride/run_ride.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 343.9,
+   "counts": {
+    "failures": 0
+   },
+   "log": "/tmp/gate0_run_all.L05full/ride.log"
+  },
+  {
+   "name": "ride_copy",
+   "command": "python3 test/ride/compare_copy.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 0.1,
+   "counts": {
+    "strings": 195,
+    "records": 29
+   },
+   "log": "/tmp/gate0_run_all.L05full/ride_copy.log"
+  },
+  {
+   "name": "records",
+   "command": "python3 test/records/run.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 54.0,
+   "counts": {
+    "checks": 74,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.L05full/records.log"
+  },
+  {
+   "name": "records_mail",
+   "command": "node test/records/mail_test.js",
+   "status": "fail",
+   "exit_code": 1,
+   "seconds": 0.0,
+   "counts": {},
+   "log": "/tmp/gate0_run_all.L05full/records_mail.log",
+   "first_error_lines": [
+    "TypeError: window.addEventListener is not a function",
+    "    at /home/claude/gate0_app/src/core/core.js:101:10",
+    "    at Object.<anonymous> (/home/claude/gate0_app/src/core/core.js:757:3)"
+   ]
+  },
+  {
+   "name": "arrival",
+   "command": "python3 test/arrival/run.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 386.2,
+   "counts": {
+    "checks": 265,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.L05full/arrival.log"
+  },
+  {
+   "name": "s8direct",
+   "command": "python3 test/core/s8direct/run.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 25.6,
+   "counts": {
+    "nights": 2
+   },
+   "log": "/tmp/gate0_run_all.L05full/s8direct.log"
+  },
+  {
+   "name": "layout_probe",
+   "command": "python3 test/core/layout_probe.py /tmp/gate0_run_all.L05full/layout_probe.json",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 16.8,
+   "counts": {},
+   "log": "/tmp/gate0_run_all.L05full/layout_probe.log"
+  }
+ ],
+ "failed": [
+  "entrance",
+  "records_mail"
+ ],
+ "logs": "/tmp/gate0_run_all.L05full"
+}

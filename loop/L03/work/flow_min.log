@@ -1,0 +1,30 @@
+built /home/claude/gate0_app/loop/L03/index.html: 283,025 bytes (276.4 KB)
+built /home/claude/gate0_app/loop/L03/index.min.html: 215,825 bytes (210.8 KB)
+[blocked]
+  [blocked] plain: s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 0 -> 1, 82s)
+  [blocked] hopeful: s4 > s5 > s7 > s8 > s9 > home  (journal 1 -> 2, 72s)
+  [blocked] heavy: s1 > s2 > s3 > s4 > s5 > s7 > s8 > s9 > home  (journal 2 -> 3, 111s)
+  [blocked] wish: s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 3 -> 4, 105s)
+[reduced]
+  [reduced] plain: s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 0 -> 1, 25s)
+  [reduced] hopeful: s4 > s5 > s7 > s8 > s9 > home  (journal 1 -> 2, 21s)
+  [reduced] heavy: s1 > s2 > s3 > s4 > s5 > s7 > s8 > s9 > home  (journal 2 -> 3, 29s)
+  [reduced] wish: s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 3 -> 4, 28s)
+[blocked]
+  [blocked] plain: s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 0 -> 1, 92s)
+  [blocked] hopeful: s4 > s5 > s7 > s8 > s9 > home  (journal 1 -> 2, 69s)
+  [blocked] heavy: s1 > s2 > s3 > s4 > s5 > s7 > s8 > s9 > home  (journal 2 -> 3, 112s)
+  [blocked] wish: s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 3 -> 4, 92s)
+[reduced]
+  [reduced] plain: s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 0 -> 1, 24s)
+  [reduced] hopeful: s4 > s5 > s7 > s8 > s9 > home  (journal 1 -> 2, 20s)
+  [reduced] heavy: s1 > s2 > s3 > s4 > s5 > s7 > s8 > s9 > home  (journal 2 -> 3, 29s)
+  [reduced] wish: s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 3 -> 4, 27s)
+[normal blocked] PASS: 0 failure(s), 0 script error(s), gaps: none, 4 journal entries
+[normal reduced] PASS: 0 failure(s), 0 script error(s), gaps: none, 4 journal entries
+[min blocked] PASS: 0 failure(s), 0 script error(s), gaps: none, 4 journal entries
+[min reduced] PASS: 0 failure(s), 0 script error(s), gaps: none, 4 journal entries
+[blocked] normal vs min: results and notes identical; journal entries identical except 6 randomly drawn field(s)
+[reduced] normal vs min: results and notes identical; journal entries identical
+normal vs min: equivalent
+RESULT: PASS

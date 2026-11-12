@@ -1,0 +1,49 @@
+waiting for /tmp/gate0.lock ...
+Gate 0 tests (full mode), logs in /tmp/gate0_run_all.L05full2
+  copy_check       ... exit 0
+  node_check       ... exit 0
+  full_flow        ... exit 0
+  probe_built      ... exit 0
+  core             ... exit 0
+  entrance         ... exit 0
+  mind             ... exit 0
+  ride             ... exit 0
+  ride_copy        ... exit 0
+  records          ... exit 0
+  records_mail     ... exit 0
+  arrival          ... exit 0
+  s8direct         ... exit 0
+  layout_probe     ... exit 0
+
+runner         status   secs  counts
+-------------- ------ ------  ----------------------------------------
+copy_check     PASS      0.1  strings 118, mismatches 0
+node_check     PASS      0.5  files 17, failed 0
+full_flow      PASS    335.6  passes 2, passes_ok 2, failures 0, script_errors 0
+probe_built    PASS     37.4  failures 0
+core           PASS     72.5  runs 4, failed 0
+entrance       FAIL    177.0  cases 11, copy_strings 159, problems 6
+mind           PASS    105.5  checks 126, failed 0
+ride           PASS    261.3  failures 0
+ride_copy      PASS      0.0  strings 195, records 29
+records        PASS     47.6  checks 74, failed 0
+records_mail   PASS      8.1  checks 32, failed 0
+arrival        PASS    378.9  checks 265, failed 0
+s8direct       PASS     25.6  nights 2
+layout_probe   PASS     16.9  -
+
+FAIL entrance (/tmp/gate0_run_all.L05full2/entrance.log):
+    app_blocked_360: handoff_ok false
+    app_blocked_390: handoff_ok false
+    app_default_360: handoff_ok false
+    app_default_390: handoff_ok false
+    app_reduced_360: handoff_ok false
+    app_reduced_390: handoff_ok false
+     }
+    }
+    copy: {"strings_checked": 159, "all_three_greetings_seen": true, "mismatches": [], "ok": true}
+    colours: {'s1.css': {'outside_tokens': []}, 's1.js': {'outside_tokens': []}, 's2.css': {'outside_tokens': []}, 's2.js': {'outside_tokens': []}, 's3.css': {'outside_tokens': []}, 's3.js': {'outside_tok
+    retyped Hangul in code (outside comments): {'s1.css': [], 's1.js': [], 's2.css': [], 's2.js': [], 's3.css': [], 's3.js': [], 's4.css': [], 's4.js': []}
+    sheets: ['side_390_s1.png', 'side_390_s2-s4.png', 'side_360_s1.png', 'side_360_s2-s4.png', 'side_390_reduced_s1.png', 'side_390_reduced_s2-s4.png']
+13/14 runners passed. Summary: /home/claude/gate0_app/test/summary.json
+EXIT 1

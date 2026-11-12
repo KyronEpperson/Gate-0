@@ -125,14 +125,14 @@ def run_s7(run, tag, strings, rides=RIDES, viewport_label="390"):
         if ride == rides[0]:
             shot(page, f"s7_{tag}_{viewport_label}_1_facedown")
         page.click(".s7-card")
+        if run.mode == "mock":  # checked at once: the GL card hands over to the DOM card at 1.8 s
+            dm = page.evaluate(S7_DUMP)
+            check(dm["gl"] and "is-gl" in dm["cardCls"], f"{tag}/{ride}: GL path not taken with THREE present")
         if ride == rides[0]:
             page.wait_for_timeout(650)
             shot(page, f"s7_{tag}_{viewport_label}_2_midflip_a")
             page.wait_for_timeout(450)
             shot(page, f"s7_{tag}_{viewport_label}_3_midflip_b")
-            if run.mode == "mock":
-                dm = page.evaluate(S7_DUMP)
-                check(dm["gl"] and "is-gl" in dm["cardCls"], f"{tag}: GL path not taken with THREE present")
         page.wait_for_function("() => { const b = document.querySelector('.s7-after .g0-btn'); return b && !b.disabled; }",
                                timeout=9000)
         page.wait_for_timeout(1200)

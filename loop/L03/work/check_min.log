@@ -1,0 +1,9 @@
+normal build vs pre-L03 build.py: fragment identical (283,025 bytes), standalone identical (283,294 bytes)
+size orig: 283,025 bytes, 7,238 lines
+size min: 215,825 bytes, 6,332 lines
+saving: 67,200 bytes (23.7%), 906 lines
+js: 19 script blocks, node --check passed 19/19; acorn: 53,609 tokens identical incl. line-break flags, ASTs identical; literals equal in order: 1,840 strings, 9 templates, 27 regexes (1 containing a URL)
+css: 32 strings/url() equal in order (0 unquoted url(), 3 quoted url(), 3 with data: URIs)
+css: Chrome CSSOM: 381 top-level rules, 379 identical, 2 differ only in whitespace inside a custom property value
+html: 19 tags outside script/style identical in order (attribute URLs included)
+RESULT: PASS

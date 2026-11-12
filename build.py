@@ -9,14 +9,20 @@ Order (ARCHITECTURE.md section 2): title, font links, all CSS, markup shell, cor
 - Each JS file gets its own <script> tag, so one broken screen cannot stop the others.
 - Three.js r128 from cdnjs, async and optional.
 Fails loudly when a core file is missing. Prints the output size.
-Usage: python3 build.py [--standalone] [--screens id,id,...] [--out path]
+Usage: python3 build.py [--standalone] [--screens id,id,...] [--out path] [--min]
   --standalone  also write site/index.html: a complete page for hosting (doctype, lang="ko", charset,
                 viewport with viewport-fit=cover, theme colour) around the same content, and copy every
                 file the manifest points to into site/. dist/index.html stays a fragment.
   --screens     include only these screen ids (tests use this to see core placeholders)
   --out         write the fragment somewhere other than dist/index.html
+  --min         publishing build: comments, blank lines and indentation removed from the CSS, JS and
+                markup shell by a tokenizer (strings, template literals, regexes, url(...) and data URIs
+                are copied unchanged; one statement per line, no lines joined, nothing renamed, so ASI and
+                line-based error reports are unaffected). Combines with --out and --standalone. Without
+                --min the output is byte-for-byte what it always was.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -60,6 +66,315 @@ def read(p):
         die(f"cannot read {p}: {e}")
 
 
+# ---------------------------------------------------------------------------------------------------
+# --min: a conservative stripper. Each stripper tokenizes its language into code, comments and
+# protected spans (literals, raw elements). Comments are dropped; then every line is stripped of
+# leading/trailing blanks and blank lines are dropped, except where the line break sits inside a
+# protected span (a multi-line template literal, an escaped newline in a string, a multi-line tag).
+# When the tokenizer is unsure it leaves text as it was.
+
+_BLANKS = " \t\r\f\v"
+
+
+def _strip_lines(out, spans):
+    """out: text; spans: sorted, non-overlapping [a, b) ranges that must not be touched."""
+    inside = bytearray(len(out) + 1)  # 1 where a newline at that index is inside a protected span
+    for a, b in spans:
+        for i in range(a, b):
+            if out[i] == "\n":
+                inside[i] = 1
+    lines, start = [], 0
+    while start <= len(out):
+        end = out.find("\n", start)
+        last = end == -1
+        if last:
+            end = len(out)
+        line = out[start:end]
+        head_in = start > 0 and inside[start - 1]
+        tail_in = not last and inside[end]
+        if not head_in:
+            line = line.lstrip(_BLANKS)
+        if not tail_in:
+            line = line.rstrip(_BLANKS)
+        if line or head_in or tail_in:
+            lines.append((line, tail_in))
+        if last:
+            break
+        start = end + 1
+    return "\n".join(l for l, _ in lines)
+
+
+def _assemble(segments):
+    """segments: (kind, text). 'code' is kept, 'lit' is kept and protected, 'cut' is removed (a line
+    comment; its line ending stays), 'drop' becomes a newline when it held one, else a space."""
+    buf, spans, n = [], [], 0
+    for kind, text in segments:
+        if kind == "cut":
+            continue
+        if kind == "drop":
+            text = "\n" if "\n" in text else " "
+        elif kind == "lit":
+            spans.append((n, n + len(text)))
+        buf.append(text)
+        n += len(text)
+    return _strip_lines("".join(buf), spans)
+
+
+_JS_WORD = re.compile(r"[A-Za-z0-9_$\u0080-￿\\#]+")
+_JS_REGEX_AFTER_WORD = {"return", "typeof", "instanceof", "in", "of", "new", "delete", "void", "throw",
+                        "case", "do", "else", "yield", "await"}
+
+
+class _Unsure(Exception):
+    pass
+
+
+def _js_string(src, i):
+    q, j, n = src[i], i + 1, len(src)
+    while j < n:
+        c = src[j]
+        if c == "\\":
+            j += 2
+            continue
+        if c == q:
+            return j + 1
+        if c == "\n":
+            raise _Unsure(f"unterminated string at {i}")
+        j += 1
+    raise _Unsure(f"unterminated string at {i}")
+
+
+def _js_regex(src, i):
+    """End index of the regex literal starting at src[i] == '/', or None when it is not one."""
+    j, n, cls = i + 1, len(src), False
+    while j < n:
+        c = src[j]
+        if c == "\n":
+            return None
+        if c == "\\":
+            j += 2
+            continue
+        if cls:
+            if c == "]":
+                cls = False
+        elif c == "[":
+            cls = True
+        elif c == "/":
+            j += 1
+            while j < n and (src[j].isalnum() or src[j] == "_" or src[j] == "$"):
+                j += 1
+            return j
+        j += 1
+    return None
+
+
+def _js_template(src, i):
+    """End index of the template literal starting at src[i] == '`' (nested ${...} lexed as JS)."""
+    j, n = i + 1, len(src)
+    while j < n:
+        c = src[j]
+        if c == "\\":
+            j += 2
+            continue
+        if c == "`":
+            return j + 1
+        if c == "$" and j + 1 < n and src[j + 1] == "{":
+            _, j = _js_lex(src, j + 2, in_expr=True)
+            j += 1  # the closing }
+            continue
+        j += 1
+    raise _Unsure(f"unterminated template at {i}")
+
+
+def _js_lex(src, i=0, in_expr=False):
+    """Split JS into segments. With in_expr, stop at the unmatched '}' and return its index."""
+    segs, n, depth = [], len(src), 0
+    prev = ""        # last significant token: a word, or a punctuator character
+    prev2 = ""       # the significant token before prev
+    code_start = i
+
+    def flush(upto):
+        if upto > code_start:
+            segs.append(("code", src[code_start:upto]))
+
+    while i < n:
+        c = src[i]
+        if c in " \t\r\n\f\v ﻿":
+            i += 1
+            continue
+        nxt = src[i + 1] if i + 1 < n else ""
+        if c == "/" and nxt == "/":
+            end = src.find("\n", i)
+            end = n if end == -1 else end
+            flush(i)
+            segs.append(("cut", src[i:end]))
+            i = code_start = end
+            continue
+        if c == "/" and nxt == "*":
+            end = src.find("*/", i + 2)
+            if end == -1:
+                raise _Unsure(f"unterminated comment at {i}")
+            flush(i)
+            segs.append(("drop", src[i:end + 2]))
+            i = code_start = end + 2
+            continue
+        if c in "'\"" or c == "`" or c == "/":
+            if c == "`":
+                end = _js_template(src, i)
+            elif c == "/":
+                regex_ok = (prev == "" or
+                            (prev in _JS_REGEX_AFTER_WORD and prev2 != ".") or
+                            (not _JS_WORD.fullmatch(prev) and prev not in ")]}"
+                             and prev not in ("++", "--")))
+                end = _js_regex(src, i) if regex_ok else None
+                if end is None and prev in ")]}":
+                    # ')' ']' '}' usually end an expression (so '/' divides), but '}' can end a block and
+                    # 'if (x) /re/' is legal. If the text would also read as a regex holding comment or
+                    # quote characters, the two readings strip differently: leave the file as it is.
+                    alt = _js_regex(src, i)
+                    if alt is not None and any(t in src[i + 1:alt] for t in ("//", "/*", "'", '"', "`")):
+                        raise _Unsure(f"'/' after '{prev}' at {i} could start a regex")
+                if end is None:  # division operator
+                    prev2, prev = prev, "/"
+                    i += 1
+                    continue
+            else:
+                end = _js_string(src, i)
+            flush(i)
+            segs.append(("lit", src[i:end]))
+            prev2, prev = prev, "x"  # a literal acts like a word: a following '/' divides
+            i = code_start = end
+            continue
+        m = _JS_WORD.match(src, i)
+        if m:
+            prev2, prev = prev, m.group(0)
+            i = m.end()
+            continue
+        if in_expr:
+            if c == "{":
+                depth += 1
+            elif c == "}":
+                if depth == 0:
+                    flush(i)
+                    return segs, i
+                depth -= 1
+        if c in "+-" and nxt == c:
+            prev2, prev = prev, c + c
+            i += 2
+            continue
+        prev2, prev = prev, c
+        i += 1
+    if in_expr:
+        raise _Unsure("unterminated ${ in template")
+    flush(n)
+    return segs, n
+
+
+UNSURE = []  # (name, reason) for inputs the strippers left unchanged
+
+
+def strip_js(src, name="js"):
+    """Comments, indentation and blank lines removed; literals untouched. Unsure -> source unchanged."""
+    try:
+        segs, _ = _js_lex(src)
+    except _Unsure as e:
+        UNSURE.append((name, str(e)))
+        return src
+    return _assemble(segs)
+
+
+def strip_css(src):
+    segs, i, n, start = [], 0, len(src), 0
+    try:
+        while i < n:
+            c = src[i]
+            if c == "/" and src.startswith("/*", i):
+                end = src.find("*/", i + 2)
+                if end == -1:
+                    raise _Unsure("unterminated comment")
+                segs.append(("code", src[start:i]))
+                segs.append(("drop", src[i:end + 2]))
+                i = start = end + 2
+                continue
+            if c in "'\"":
+                end = _js_string(src, i)  # CSS strings: same escape and newline rules
+                segs.append(("code", src[start:i]))
+                segs.append(("lit", src[i:end]))
+                i = start = end
+                continue
+            if (c in "uU" and src[i:i + 4].lower() == "url(" and
+                    (i == 0 or not (src[i - 1].isalnum() or src[i - 1] in "-_\\"))):
+                j = i + 4
+                while j < n and src[j] in " \t\r\n\f":
+                    j += 1
+                if j < n and src[j] not in "'\"":  # unquoted url: protect up to the closing paren
+                    end = src.find(")", j)
+                    if end == -1:
+                        raise _Unsure("unterminated url(")
+                    segs.append(("code", src[start:i]))
+                    segs.append(("lit", src[i:end + 1]))
+                    i = start = end + 1
+                    continue
+                i += 4  # quoted url: the string branch protects it
+                continue
+            i += 1
+        segs.append(("code", src[start:]))
+    except _Unsure as e:
+        UNSURE.append(("css", str(e)))
+        return src
+    return _assemble(segs)
+
+
+_HTML_RAW = re.compile(r"<(script|style|pre|textarea)\b", re.I)
+
+
+def strip_html(src):
+    """HTML comments, indentation and blank lines removed; tags and raw elements untouched."""
+    segs, i, n, start = [], 0, len(src), 0
+    try:
+        while i < n:
+            if src[i] != "<":
+                i += 1
+                continue
+            if src.startswith("<!--", i):
+                end = src.find("-->", i + 4)
+                if end == -1:
+                    raise _Unsure("unterminated comment")
+                segs.append(("code", src[start:i]))
+                segs.append(("drop", src[i:end + 3]))
+                i = start = end + 3
+                continue
+            m = _HTML_RAW.match(src, i)
+            if m:
+                close = re.compile(r"</" + m.group(1) + r"\s*>", re.I).search(src, i)
+                if not close:
+                    raise _Unsure("unclosed raw element")
+                end = close.end()
+            else:
+                j, q = i + 1, ""
+                while j < n:
+                    ch = src[j]
+                    if q:
+                        if ch == q:
+                            q = ""
+                    elif ch in "'\"":
+                        q = ch
+                    elif ch == ">":
+                        break
+                    j += 1
+                if j >= n:
+                    raise _Unsure("unterminated tag")
+                end = j + 1
+            segs.append(("code", src[start:i]))
+            segs.append(("lit", src[i:end]))
+            i = start = end
+        segs.append(("code", src[start:]))
+    except _Unsure as e:
+        UNSURE.append(("html", str(e)))
+        return src
+    return _assemble(segs)
+
+
 def screen_order(paths):
     def key(p):
         stem = p.stem
@@ -67,9 +382,14 @@ def screen_order(paths):
     return sorted(paths, key=key)
 
 
+MINIFY = False  # set by --min
+
+
 def script(code, name):
     if "</script" in code.lower():
         die(f"{name} contains a literal </script> and would break the page")
+    if MINIFY:
+        return f"<script>\n{strip_js(code, name)}\n</script>"
     return f"<script>/* {name} */\n{code}\n</script>"
 
 
@@ -105,7 +425,10 @@ def main():
     ap.add_argument("--screens", default=None)
     ap.add_argument("--out", default=None)
     ap.add_argument("--standalone", action="store_true")
+    ap.add_argument("--min", action="store_true")
     args = ap.parse_args()
+    global MINIFY
+    MINIFY = args.min
     only = set(x for x in args.screens.split(",") if x) if args.screens is not None else None
     dist = Path(args.out).resolve() if args.out else DIST
 
@@ -130,12 +453,16 @@ def main():
     for p in screen_css:
         css.append(f"/* screens/{p.name} */\n" + read(p))
     style = "<style>\n" + "\n".join(css) + "\n</style>"
+    shell = read(CORE / "shell.html").strip()
+    if MINIFY:
+        style = "<style>\n" + strip_css("\n".join(css)) + "\n</style>"
+        shell = strip_html(shell)
 
     parts = [
         "<title>Gate 0</title>",
         FONTS,
         style,
-        read(CORE / "shell.html").strip(),
+        shell,
         THREE,
         script("window.GATE0_MANIFEST = " + json.dumps(manifest, ensure_ascii=False) + ";",
                "assets/manifest.json"),
@@ -159,6 +486,9 @@ def main():
     print(f"built {dist}: {size:,} bytes ({size / 1024:.1f} KB)")
     if args.standalone:
         write_site(parts, manifest)
+    if MINIFY:
+        print(f"  min: {len(UNSURE)} input(s) left unstripped" +
+              "".join(f"\n    {n}: {why}" for n, why in UNSURE))
     print(f"  screens css: {', '.join(p.name for p in screen_css) or 'none'}")
     print(f"  screens js:  {', '.join(p.name for p in screen_js) or 'none'}")
     print(f"  content js:  {', '.join(p.name for p in content_js) or 'none'}")

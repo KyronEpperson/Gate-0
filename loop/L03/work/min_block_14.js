@@ -1,0 +1,508 @@
+
+(function () {
+"use strict";
+var G = window.Gate0;
+var UI = {
+next: "계속",
+share: "카드 저장·공유",
+wallpaper: "배경화면 받기",
+holdToSave: "이미지를 길게 눌러 저장하세요.",
+download: "파일로 저장",
+close: "닫기",
+emailPlaceholder: "이메일 주소",
+emailSubmit: "받기",
+emailInvalid: "이메일 주소를 한 번 더 확인해 주세요.",
+consent: "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.",
+mailPendingNote: "이메일은 이 기기에 기억해 둘게요.",
+mailSent: "내일 아침, 이메일로 찾아갈게요.",
+mailError: "지금은 연결이 어려워요. 그대로 계속해도 괜찮아요.",
+home: "홈으로"
+};
+var FALLBACK = {
+arrival: "도착했습니다. 당신은 새로운 Verse에 착륙했습니다.",
+affirmationLabel: "오늘의 확언",
+futureLabel: "미래의 나로부터",
+actionLabel: "내일의 작은 이동",
+actionExample: "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+actionCheck: "내일 해볼게요",
+emailLabel: "아침 도착 리포트 받기",
+mailPending: "준비 중",
+closing: "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.",
+foreshadow: "눈을 감으면, 여행은 계속됩니다."
+};
+var NIGHT_KO = { plain: "평범한 밤", hopeful: "기대되는 밤", heavy: "무거운 밤", wish: "간절한 밤" };
+var RIDE_KO = { train: "별빛 열차", ferry: "레조넌스 페리", comet: "코멧 캐리지", liner: "드리프트 라이너",
+mist: "미스트 크로싱", elevator: "문 엘리베이터" };
+var TOKENS = { bg: "#1B1A3A", card: "#26254D", text2: "#C9B6E4", gold: "#F4C95D", cream: "#FBF9F6" };
+var SIZES = { share: [1080, 1350], wallpaper: [1170, 2532] };
+function copy(key) {
+var c = G.copy && G.copy.s9;
+return c && typeof c[key] === "string" ? c[key] : FALLBACK[key];
+}
+function nightName(id) {
+var n = G.copy && typeof G.copy.night === "function" ? G.copy.night(id) : null;
+return (n && n.name) || NIGHT_KO[id] || "";
+}
+function rideName(id) {
+var r = G.copy && typeof G.copy.ride === "function" ? G.copy.ride(id) : null;
+return (r && r.ko) || RIDE_KO[id] || "";
+}
+function brand() { return (G.copy && G.copy.brand && G.copy.brand.app) || "Gate 0"; }
+function pool() {
+var A = (G.content && G.content.affirmations) || {};
+return {
+night: function (night, cat) {
+if (night === "wish") {
+var w = A.wish || {};
+return (w[cat] && w[cat].length ? w[cat] : w.other) || [];
+}
+return A[night] || A.plain || [];
+},
+future: A.futureFallback || [],
+actions: A.actions && A.actions.length ? A.actions : [copy("actionExample")]
+};
+}
+function pick(list, avoid) {
+var l = (list || []).filter(function (x) { return typeof x === "string" && x.trim(); });
+if (l.length > 1 && avoid) l = l.filter(function (x) { return x !== avoid; });
+return l.length ? l[Math.floor(Math.random() * l.length)] : "";
+}
+function lastEntry() {
+var j = G.store.get("journal", []);
+return Array.isArray(j) && j.length ? j[j.length - 1] : null;
+}
+function futureFromProfile() {
+var p = G.store.get("profile", null);
+if (!p || !Array.isArray(p.answers)) return null;
+var a = p.answers.filter(function (x) { return typeof x === "string" && x.trim(); });
+if (!a.length) return null;
+var sig = [p.name, p.year].filter(function (x) { return x != null && String(x).trim(); }).join(", ");
+return { text: a[Math.floor(Math.random() * a.length)].trim(), sig: sig };
+}
+var written = typeof WeakSet === "function" ? new WeakSet() : null;
+function today() {
+var d = new Date();
+function p2(n) { return (n < 10 ? "0" : "") + n; }
+return d.getFullYear() + "-" + p2(d.getMonth() + 1) + "-" + p2(d.getDate());
+}
+function summarize(text) {
+return Array.from(String(text || "").replace(/\s+/g, " ").trim()).slice(0, 20).join("");
+}
+function writeJournal(s) {
+if (written && written.has(s)) return;
+var entry = {
+date: today(),
+night: s.night || "plain",
+wishCategory: s.night === "wish" ? (s.wishCategory || null) : null,
+ride: s.ride || null,
+summary: summarize(s.text),
+action: s.action || "",
+actionDone: false,
+affirmation: s.affirmation || ""
+};
+var j = G.store.get("journal", []);
+if (!Array.isArray(j)) j = [];
+j.push(entry);
+G.store.set("journal", j);
+if (written) written.add(s);
+}
+function rng(seed) {
+var x = seed >>> 0 || 1;
+return function () { x ^= x << 13; x ^= x >>> 17; x ^= x << 5; return ((x >>> 0) % 100000) / 100000; };
+}
+function loadImage(url) {
+return new Promise(function (res) {
+if (!url) return res(null);
+var img = new Image();
+img.crossOrigin = "anonymous";
+img.onload = function () { res(img); };
+img.onerror = function () { res(null); };
+img.src = url;
+});
+}
+function wrap(ctx, text, maxW) {
+var words = String(text).split(/\s+/), out = [], line = "";
+words.forEach(function (w) {
+var t = line ? line + " " + w : w;
+if (ctx.measureText(t).width <= maxW || !line) line = t; else { out.push(line); line = w; }
+while (ctx.measureText(line).width > maxW && line.length > 1) {
+var cut = line.length - 1;
+while (cut > 1 && ctx.measureText(line.slice(0, cut)).width > maxW) cut--;
+out.push(line.slice(0, cut)); line = line.slice(cut);
+}
+});
+if (line) out.push(line);
+return out;
+}
+function roundRect(ctx, x, y, w, h, r) {
+ctx.beginPath();
+ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+ctx.lineTo(x + w, y + h - r); ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+ctx.lineTo(x + r, y + h); ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+}
+function sparkle(ctx, cx, cy, r) {
+ctx.beginPath();
+for (var i = 0; i < 8; i++) {
+var a = (Math.PI / 4) * i - Math.PI / 2, rr = i % 2 ? r * 0.28 : r;
+ctx.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr);
+}
+ctx.closePath();
+}
+function grain(size, seed) {
+var c = document.createElement("canvas"); c.width = c.height = size;
+var x = c.getContext("2d"), d = x.createImageData(size, size), r = rng(seed);
+for (var i = 0; i < d.data.length; i += 4) d.data[i + 3] = Math.floor(r() * 16);
+x.putImageData(d, 0, 0);
+return c;
+}
+function drawCard(kind, text, family, img) {
+var W = SIZES[kind][0], H = SIZES[kind][1];
+var cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+var ctx = cv.getContext("2d");
+ctx.fillStyle = TOKENS.bg; ctx.fillRect(0, 0, W, H);
+if (img) {
+var s = Math.max(W / img.naturalWidth, H / img.naturalHeight);
+var iw = img.naturalWidth * s, ih = img.naturalHeight * s;
+ctx.drawImage(img, (W - iw) / 2, (H - ih) / 2, iw, ih);
+ctx.fillStyle = "rgba(0,0,0,0.5)"; ctx.fillRect(0, 0, W, H);
+} else {
+var g = ctx.createRadialGradient(W / 2, H * 0.3, 0, W / 2, H * 0.3, H * 0.8);
+g.addColorStop(0, TOKENS.card); g.addColorStop(1, TOKENS.bg);
+ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+var r = rng(W * 7 + H), n = Math.round((W * H) / 7000);
+for (var i = 0; i < n; i++) {
+var px = r() * W, py = r() * H, rad = 0.6 + Math.pow(r(), 3) * 2.6, k = r();
+ctx.globalAlpha = 0.25 + r() * 0.65;
+ctx.fillStyle = k < 0.06 ? TOKENS.gold : k < 0.4 ? TOKENS.text2 : TOKENS.cream;
+ctx.beginPath(); ctx.arc(px, py, rad * (W / 1080), 0, Math.PI * 2); ctx.fill();
+}
+ctx.globalAlpha = 1;
+for (var j = 0; j < 5; j++) {
+ctx.save(); ctx.shadowColor = TOKENS.gold; ctx.shadowBlur = 18; ctx.fillStyle = TOKENS.gold;
+sparkle(ctx, r() * W, r() * H * 0.9, (7 + r() * 8) * (W / 1080)); ctx.fill(); ctx.restore();
+}
+}
+var u = W / 1080, cw = W * (kind === "wallpaper" ? 0.8 : 0.78), pad = 78 * u;
+var fs = 54 * u, lh = fs * 1.5, labelFs = 26 * u;
+ctx.font = "500 " + fs + "px " + family;
+var maxW = cw - pad * 2, lines = wrap(ctx, text, maxW);
+if (lines.length > 1) {
+var lo = maxW * 0.5, hi = maxW;
+for (var it = 0; it < 14; it++) {
+var mid = (lo + hi) / 2;
+if (wrap(ctx, text, mid).length > lines.length) lo = mid; else hi = mid;
+}
+lines = wrap(ctx, text, hi);
+}
+var orn = 30 * u, top = pad + orn * 2 + labelFs * 1.5 + 36 * u;
+var ch = top + lines.length * lh + pad * 0.9;
+var cx = W / 2, cy = kind === "wallpaper" ? H * 0.56 : H * 0.48;
+ctx.save();
+ctx.translate(cx, cy); ctx.rotate(-0.008); ctx.translate(-cw / 2, -ch / 2);
+ctx.save();
+ctx.shadowColor = "rgba(0,0,0,0.5)"; ctx.shadowBlur = 50 * u; ctx.shadowOffsetY = 18 * u;
+ctx.fillStyle = TOKENS.cream; roundRect(ctx, 0, 0, cw, ch, 10 * u); ctx.fill();
+ctx.restore();
+ctx.save(); roundRect(ctx, 0, 0, cw, ch, 10 * u); ctx.clip();
+ctx.fillStyle = ctx.createPattern(grain(160, 97), "repeat"); ctx.fillRect(0, 0, cw, ch);
+var v = ctx.createRadialGradient(cw / 2, ch / 2, Math.min(cw, ch) * 0.35, cw / 2, ch / 2, Math.max(cw, ch) * 0.75);
+v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,0.13)");
+ctx.fillStyle = v; ctx.fillRect(0, 0, cw, ch);
+ctx.restore();
+ctx.strokeStyle = "rgba(0,0,0,0.22)"; ctx.lineWidth = 2 * u;
+ctx.strokeRect(22 * u, 22 * u, cw - 44 * u, ch - 44 * u);
+ctx.strokeStyle = "rgba(0,0,0,0.1)"; ctx.lineWidth = 1.5 * u;
+ctx.strokeRect(31 * u, 31 * u, cw - 62 * u, ch - 62 * u);
+ctx.fillStyle = TOKENS.gold; ctx.strokeStyle = "rgba(0,0,0,0.35)"; ctx.lineWidth = 1.5 * u;
+sparkle(ctx, cw / 2, pad + orn * 0.5, orn * 0.55); ctx.fill(); ctx.stroke();
+ctx.textAlign = "center"; ctx.textBaseline = "middle";
+ctx.fillStyle = "rgba(0,0,0,0.55)";
+ctx.font = "500 " + labelFs + "px " + family;
+if ("letterSpacing" in ctx) ctx.letterSpacing = (labelFs * 0.18) + "px";
+ctx.fillText(copy("affirmationLabel"), cw / 2, pad + orn * 1.5 + labelFs * 0.6);
+if ("letterSpacing" in ctx) ctx.letterSpacing = "0px";
+ctx.fillStyle = TOKENS.bg; ctx.font = "500 " + fs + "px " + family;
+lines.forEach(function (l, k) { ctx.fillText(l, cw / 2, top + lh * (k + 0.5)); });
+ctx.restore();
+ctx.textAlign = "center"; ctx.textBaseline = "middle";
+ctx.fillStyle = TOKENS.text2; ctx.globalAlpha = 0.85;
+ctx.font = "500 " + (26 * u) + "px " + family;
+if ("letterSpacing" in ctx) ctx.letterSpacing = (26 * u * 0.3) + "px";
+ctx.fillText(brand().toUpperCase(), W / 2, kind === "wallpaper" ? H * 0.9 : H - 70 * u);
+ctx.globalAlpha = 1;
+return cv;
+}
+function renderCard(kind, text, family) {
+var ready = document.fonts && document.fonts.ready ? document.fonts.ready.catch(function () {}) : Promise.resolve();
+return ready.then(function () { return loadImage(G.assets && G.assets.url ? G.assets.url("arrival") : null); })
+.then(function (img) {
+var cv = drawCard(kind, text, family, img);
+try { cv.toDataURL("image/png").length; } catch (e) { cv = drawCard(kind, text, family, null); }
+return cv;
+});
+}
+function toBlob(cv) {
+return new Promise(function (res) {
+try { cv.toBlob(function (b) { res(b); }, "image/png"); } catch (e) { res(null); }
+});
+}
+var state = null;
+function mount(root) {
+var ui = G.ui, s = G.session || (G.session = {});
+var P = pool();
+var st = state = { alive: true, urls: [], root: root, cards: {} };
+root.classList.add("s9");
+if (G.fx && G.fx.stars) G.fx.stars(true);
+var last = lastEntry();
+if (!s.affirmation) s.affirmation = pick(P.night(s.night, s.wishCategory), last && last.affirmation);
+var fromProfile = futureFromProfile();
+var futureSig = "";
+if (!s.futureNote) {
+if (fromProfile) { s.futureNote = fromProfile.text; futureSig = fromProfile.sig; }
+else s.futureNote = pick(P.future);
+} else if (fromProfile) futureSig = fromProfile.sig;
+if (!s.action) s.action = pick(P.actions, last && last.action);
+if (typeof s.actionAccepted !== "boolean") s.actionAccepted = false;
+var reduced = ui.reduced();
+var slow = function (ms) { return reduced ? Math.round(ms * 0.5) : ms; };
+var backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
+if (backdrop) { backdrop.classList.add("s9-backdrop"); root.appendChild(backdrop); }
+var stage = ui.el("div", "s9-stage");
+stage.setAttribute("aria-live", "polite");
+root.appendChild(stage);
+var steps = [stepArrival, stepAffirmation, stepFuture, stepAction, stepEmail, stepClosing];
+var current = null;
+function show(i) {
+if (!st.alive) return;
+var prev = current;
+var build = function () {
+if (!st.alive) return;
+if (prev && prev.parentNode) prev.parentNode.removeChild(prev);
+var box = ui.el("div", "s9-step s9-step--" + (i + 1));
+box.setAttribute("data-step", String(i + 1));
+current = box;
+stage.appendChild(box);
+stage.scrollTop = 0;
+steps[i](box, function () { show(i + 1); });
+requestAnimationFrame(function () { requestAnimationFrame(function () { box.classList.add("is-in"); }); });
+};
+if (prev) {
+prev.classList.remove("is-in"); prev.classList.add("is-out");
+if (i === 1 && backdrop) backdrop.classList.add("is-gone");
+ui.later(build, slow(700));
+} else build();
+}
+function cont(box, onNext, delay, label) {
+var row = ui.el("div", "s9-next");
+var b = ui.button(label || UI.next, function () {
+if (b.disabled) return; b.disabled = true; onNext();
+}, "text");
+row.appendChild(b);
+box.appendChild(row);
+ui.later(function () { row.classList.add("is-in"); }, slow(delay == null ? 1600 : delay));
+return row;
+}
+function label(text) { return ui.el("p", "s9-label", text); }
+function sentences(node) {
+var parts = node.textContent.replace(/\.\s+/g, ".\u0000").split("\u0000");
+if (parts.length < 2) return node;
+node.textContent = "";
+parts.forEach(function (t, k) {
+if (k) node.appendChild(document.createTextNode(" "));
+node.appendChild(ui.el("span", "s9-sent", t));
+});
+return node;
+}
+function stepArrival(box, next) {
+var p = ui.el("p", "s9-arrival");
+var parts = copy("arrival").replace(/\.\s+/g, ".\u0000").split("\u0000");
+parts.forEach(function (t, k) {
+if (k) p.appendChild(document.createTextNode(" "));
+var sp = ui.el("span", "s9-part", t);
+sp.style.transitionDelay = (k * slow(1400)) + "ms";
+p.appendChild(sp);
+});
+box.appendChild(p);
+cont(box, next, 1400 * parts.length + 1200);
+}
+function stepAffirmation(box, next) {
+box.appendChild(label(copy("affirmationLabel")));
+var card = ui.el("div", "s9-paper s9-paper--affirm");
+card.appendChild(ui.el("span", "s9-orn", "✦"));
+var t = ui.el("p", "s9-affirm", s.affirmation);
+card.appendChild(t);
+box.appendChild(card);
+var tools = ui.el("div", "s9-tools");
+tools.appendChild(ui.button(UI.share, function () { deliver("share"); }, "text"));
+tools.appendChild(ui.button(UI.wallpaper, function () { deliver("wallpaper"); }, "text"));
+box.appendChild(tools);
+ui.later(function () { tools.classList.add("is-in"); }, slow(2200));
+cont(box, next, 2600);
+st.family = getComputedStyle(t).fontFamily || "sans-serif";
+ui.later(function () { prerender("share"); prerender("wallpaper"); }, 400);
+}
+function stepFuture(box, next) {
+box.appendChild(label(copy("futureLabel")));
+var card = ui.el("div", "s9-paper s9-paper--letter");
+card.appendChild(ui.el("p", "s9-letter", s.futureNote));
+if (futureSig) card.appendChild(ui.el("p", "s9-sig", "— " + futureSig));
+box.appendChild(card);
+cont(box, next, 2400);
+}
+function stepAction(box, next) {
+box.appendChild(label(copy("actionLabel")));
+box.appendChild(ui.el("p", "s9-action", s.action));
+var lab = ui.el("label", "s9-check");
+var input = document.createElement("input");
+input.type = "checkbox"; input.checked = !!s.actionAccepted;
+input.addEventListener("change", function () { s.actionAccepted = input.checked; });
+lab.appendChild(input);
+lab.appendChild(ui.el("span", "s9-box"));
+lab.appendChild(ui.el("span", "s9-check-text", copy("actionCheck")));
+box.appendChild(lab);
+cont(box, next, 1800);
+}
+function stepEmail(box, next) {
+var h = ui.el("p", "s9-label s9-label--email", copy("emailLabel"));
+h.id = "s9-email-label";
+box.appendChild(h);
+var form = ui.el("form", "s9-form");
+form.setAttribute("novalidate", "");
+var input = document.createElement("input");
+input.type = "email"; input.name = "email"; input.className = "s9-email";
+input.autocomplete = "email"; input.inputMode = "email"; input.spellcheck = false;
+input.setAttribute("autocapitalize", "off");
+input.placeholder = UI.emailPlaceholder;
+input.setAttribute("aria-labelledby", "s9-email-label");
+input.value = G.store.get("email", "") || s.email || "";
+form.appendChild(input);
+var consent = ui.el("p", "s9-consent", UI.consent);
+consent.id = "s9-email-consent";
+input.setAttribute("aria-describedby", "s9-email-consent");
+form.appendChild(consent);
+var note = ui.el("p", "s9-note");
+note.setAttribute("role", "status");
+var row = ui.el("div", "s9-form-row");
+var send = ui.button(UI.emailSubmit, function () { submit(); }, "primary");
+var skip = ui.button((G.copy && G.copy.s1 && G.copy.s1.skip) || "건너뛰기", function () {
+if (skip.disabled) return; skip.disabled = true; next();
+}, "text");
+row.appendChild(send); row.appendChild(skip);
+form.appendChild(row);
+form.addEventListener("submit", function (e) { e.preventDefault(); submit(); });
+box.appendChild(form);
+box.appendChild(note);
+var busy = false;
+function submit() {
+if (busy) return;
+var email = input.value.trim();
+if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { note.textContent = UI.emailInvalid; note.className = "s9-note is-in"; return; }
+busy = true; send.disabled = true; input.readOnly = true;
+G.store.set("email", email);
+s.email = email;
+var call;
+try {
+call = Promise.resolve(G.mail.subscribe(email, { STATE: nightName(s.night), VEHICLE: rideName(s.ride), ACTION: s.action || "" }));
+} catch (e) { call = Promise.resolve({ status: "error" }); }
+var timeout = new Promise(function (res) { ui.later(function () { res({ status: "pending" }); }, 8000); });
+Promise.race([call, timeout]).catch(function () { return { status: "error" }; }).then(function (r) {
+if (!st.alive) return;
+var status = r && r.status;
+note.innerHTML = "";
+if (status === "sent") note.textContent = UI.mailSent;
+else if (status === "pending") {
+note.appendChild(ui.el("span", "s9-tag", copy("mailPending")));
+note.appendChild(ui.el("span", null, UI.mailPendingNote));
+} else note.textContent = UI.mailError;
+note.className = "s9-note is-in";
+form.classList.add("is-done");
+row.style.display = "none";
+cont(box, next, 900);
+});
+}
+}
+function stepClosing(box) {
+writeJournal(s);
+var lines = ui.el("div", "s9-closing");
+box.appendChild(lines);
+var texts = [[copy("closing")], [copy("foreshadow")]];
+var done = function () {
+if (!st.alive) return;
+cont(box, function () { G.go("home"); }, 1400, UI.home);
+};
+if (ui.reveal) {
+var revealing = ui.reveal(lines, texts, { gap: slow(2200), stanzaGap: slow(2600) });
+[].forEach.call(lines.querySelectorAll(".g0-line"), sentences);
+revealing.then(done, done);
+} else { texts.forEach(function (t) { lines.appendChild(sentences(ui.el("p", null, t[0]))); }); done(); }
+}
+function prerender(kind) {
+if (st.cards[kind]) return st.cards[kind];
+st.cards[kind] = renderCard(kind, s.affirmation, st.family || "sans-serif").then(function (cv) {
+return toBlob(cv).then(function (blob) {
+var name = kind === "wallpaper" ? "gate0-wallpaper.png" : "gate0-card.png";
+var file = null;
+try { if (blob) file = new File([blob], name, { type: "image/png" }); } catch (e) {}
+return { canvas: cv, blob: blob, file: file, name: name, ready: true };
+});
+});
+st.cards[kind].then(function (c) { st.cards[kind + "Ready"] = c; });
+return st.cards[kind];
+}
+function canShare(file) {
+try { return !!(file && navigator.share && navigator.canShare && navigator.canShare({ files: [file] })); }
+catch (e) { return false; }
+}
+function deliver(kind) {
+var ready = st.cards[kind + "Ready"];
+if (ready && canShare(ready.file)) { share(ready, kind); return; }
+prerender(kind).then(function (c) {
+if (!st.alive) return;
+if (canShare(c.file)) share(c, kind); else preview(c, kind);
+});
+}
+function share(c, kind) {
+navigator.share({ files: [c.file], title: brand() }).catch(function (err) {
+if (err && err.name === "AbortError") return;
+if (st.alive) preview(c, kind);
+});
+}
+function preview(c, kind) {
+closePreview();
+var ov = ui.el("div", "s9-preview s9-preview--" + kind);
+ov.setAttribute("role", "dialog");
+ov.setAttribute("aria-modal", "true");
+var img = document.createElement("img");
+img.className = "s9-preview-img";
+img.alt = s.affirmation;
+try { img.src = c.canvas.toDataURL("image/png"); } catch (e) {}
+ov.appendChild(img);
+ov.appendChild(ui.el("p", "s9-hint", UI.holdToSave));
+var row = ui.el("div", "s9-preview-row");
+if (c.blob && window.URL && URL.createObjectURL) {
+var u = URL.createObjectURL(c.blob); st.urls.push(u);
+var a = ui.el("a", "s9-download", UI.download);
+a.href = u; a.download = c.name;
+row.appendChild(a);
+}
+row.appendChild(ui.button(UI.close, closePreview, "text"));
+ov.appendChild(row);
+root.appendChild(ov);
+st.preview = ov;
+requestAnimationFrame(function () { ov.classList.add("is-in"); });
+}
+function closePreview() {
+if (st.preview && st.preview.parentNode) st.preview.parentNode.removeChild(st.preview);
+st.preview = null;
+}
+show(0);
+}
+function unmount() {
+if (!state) return;
+state.alive = false;
+state.urls.forEach(function (u) { try { URL.revokeObjectURL(u); } catch (e) {} });
+state = null;
+}
+G.screen("s9", { mount: mount, unmount: unmount });
+})();

@@ -40,8 +40,18 @@
   color: var(--text2);
   word-break: keep-all;
 }
+.g0-card--choice.s4-choice { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+/* The touch itself shows: a soft lift while the finger is down. */
+.g0-card--choice.s4-choice:active { border-color: rgba(244, 201, 93, 0.45); }
+/* The chosen card lights at once (no transition), the others dim and stop taking taps. */
 .s4-choice[aria-pressed="true"] {
   border-color: var(--gold);
   box-shadow: 0 0 0 1px rgba(244, 201, 93, 0.55), 0 0 26px rgba(244, 201, 93, 0.28);
+  transition: none;
+}
+.s4--chosen .s4-choice { pointer-events: none; }
+.s4--chosen .s4-choice[aria-pressed="false"] { opacity: 0.45; transition: opacity 0.25s var(--ease); }
+@media (prefers-reduced-motion: reduce) {
+  .s4--chosen .s4-choice[aria-pressed="false"] { transition: none; }
 }
 

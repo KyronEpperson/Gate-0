@@ -68,10 +68,61 @@
   G._scope = function () { return scope; }; // internal: fx.js and audio register cleanups here
   G._onUnmount = function (fn) { scope.cleanups.push(fn); };
 
-  function report(e) { if (window.console) console.error("[Gate0]", e); }
+  // Event listeners guarded for a bare window/document (Node test stand-ins have no addEventListener).
+  function on(target, type, fn, opts) {
+    try {
+      if (target && typeof target.addEventListener === "function") { target.addEventListener(type, fn, opts); return true; }
+    } catch (e) { /* no events here */ }
+    return false;
+  }
+  function off(target, type, fn, opts) {
+    try { if (target && typeof target.removeEventListener === "function") target.removeEventListener(type, fn, opts); }
+    catch (e) { /* ignore */ }
+  }
+  var doc = typeof document !== "undefined" ? document : null;
+
+  /* ---------------------------------------------------------------- error record */
+  // Every error the core catches, plus window errors and unhandled rejections, is recorded here (never
+  // alerted). The last few show in the #debug overlay and in Gate0.debug.snapshot().
+  var errLog = [];
+  var errTotal = 0;
+  var ERR_KEEP = 20;
+  function errText(e) {
+    if (e == null) return "unknown";
+    if (typeof e === "string") return e;
+    var m = e.message || (e.reason && e.reason.message) || "";
+    try { m = m || String(e); } catch (x) { m = "unknown"; }
+    return m;
+  }
+  function record(e, kind, quiet) {
+    var item = {
+      message: String(errText(e)).slice(0, 240),
+      screen: current ? current.id : null,
+      kind: kind || "error",
+      at: Date.now()
+    };
+    errLog.push(item);
+    errTotal++;
+    if (errLog.length > ERR_KEEP) errLog.shift();
+    if (!quiet && window.console) { try { console.error("[Gate0]", kind || "", e); } catch (x) { /* ignore */ } }
+    if (debugView) debugView.render();
+    return item;
+  }
+  function report(e, kind) { record(e, kind); }
+
+  // Window-level errors: recorded only. The browser already logs them, so no console call here.
+  on(window, "error", function (ev) {
+    if (!ev || (ev.target && ev.target !== window)) return; // resource load errors (fonts, CDN) are not bugs
+    record(ev.error || ev.message, "window", true);
+  });
+  on(window, "unhandledrejection", function (ev) {
+    record(ev && ev.reason != null ? ev.reason : "rejected promise", "rejection", true);
+  });
 
   /* ---------------------------------------------------------------- ui */
-  var reducedMQ = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+  var reducedMQ = null;
+  try { reducedMQ = typeof window.matchMedia === "function" ? window.matchMedia("(prefers-reduced-motion: reduce)") : null; }
+  catch (e) { reducedMQ = null; }
 
   var ui = {
     el: function (tag, cls, text) {
@@ -180,7 +231,7 @@
     var h = { cancel: function () { stopIt(); finish(); } };
     function finish() {
       done = true;
-      document.removeEventListener("visibilitychange", onVis);
+      off(doc, "visibilitychange", onVis);
       var k = s.cleanups.indexOf(h.cancel);
       if (k >= 0) s.cleanups.splice(k, 1);
     }
@@ -195,13 +246,13 @@
     }
     function onVis() {
       if (done) return;
-      if (document.hidden) {
+      if (doc && doc.hidden) {
         if (t != null) { stopIt(); left -= nowMs() - startedAt; }
       } else if (t == null) run();
     }
-    document.addEventListener("visibilitychange", onVis);
+    on(doc, "visibilitychange", onVis);
     s.cleanups.push(h.cancel);
-    if (!document.hidden) run();
+    if (!(doc && doc.hidden)) run();
     return h;
   }
 
@@ -236,7 +287,7 @@
   var gestured = false;
   function markGesture() { gestured = true; }
   ["pointerdown", "keydown", "touchstart"].forEach(function (t) {
-    document.addEventListener(t, markGesture, { capture: true, passive: true });
+    on(doc, t, markGesture, { capture: true, passive: true });
   });
   var silent = { stop: function () {}, playing: false };
 
@@ -370,7 +421,9 @@
   G._nextOf = nextOf; // exposed for tests
 
   G.next = function (params) {
-    return G.go(nextOf(current ? current.id : null), params);
+    var to;
+    try { to = nextOf(current ? current.id : null); } catch (e) { report(e, "next"); to = "home"; }
+    return G.go(to, params);
   };
 
   // Screens that need the flat navy background with stars only (no glow, no paper grain).
@@ -395,23 +448,58 @@
     } catch (e) { return ui.reduced() ? 250 : FADE_MS; }
   }
 
-  G.go = function (id, params) {
+  var WATCHDOG_MS = 3000;  // a next screen not mounted by then is mounted at once
+  var watchdog = 0;
+
+  function hasWayOut(section) {
+    return !!section.querySelector("button:not([disabled]), a[href], input, textarea, select, [role=button]");
+  }
+
+  // Leave the user a quiet way on: the placeholder's continue control, added to what is already there.
+  function addWayOut(entry) {
+    try {
+      if (!entry.section.parentNode || hasWayOut(entry.section)) return;
+      var holder = document.createElement("div");
+      placeholder(entry.id, true).mount(holder);
+      var box = holder.firstChild;
+      box.classList.add("g0-wayout");
+      entry.section.appendChild(box);
+    } catch (e) { report(e, "wayout"); }
+  }
+
+  // Replace a screen whose mount failed with the placeholder (its timers and cleanups are dropped first).
+  function fallBack(entry, ctx) {
+    try { if (entry.def && entry.def.unmount) entry.def.unmount(); } catch (e) { record(e, "unmount", true); }
+    disposeScope(scope);
+    scope = newScope();
+    entry.def = placeholder(entry.id, true);
+    entry.section.textContent = "";
+    entry.section.className = "g0-screen";
+    entry.def.mount(entry.section, ctx);
+  }
+
+  function goInner(id, params) {
     if (!container) container = document.querySelector("[data-g0-screens]");
-    if (!container) { report("screen container missing"); return; }
+    if (!container) { report("screen container missing", "go"); return; }
     var token = ++navToken;
     var prev = current;
+    var errCountAtStart = errTotal;
     if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+    if (watchdog) { clearTimeout(watchdog); watchdog = 0; }
 
     // 1. Unmount the old screen now (its timers, canvases and looping sounds go), then fade it fully out.
+    //    A throwing unmount is recorded and the navigation carries on.
     if (prev && prev.mounted) {
-      try { if (prev.def && prev.def.unmount) prev.def.unmount(); } catch (e) { report(e); }
-      var old = prev.section;
-      old.classList.add("g0-leaving");
-      old.setAttribute("aria-hidden", "true");
-      old.inert = true;
-      var ms = fadeOutMs(old);
-      leavingUntil = Math.max(leavingUntil, now() + ms);
-      setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, ms + 20);
+      try { if (prev.def && prev.def.unmount) prev.def.unmount(); } catch (e) { report(e, "unmount"); }
+      try {
+        var old = prev.section;
+        old.classList.add("g0-leaving");
+        old.setAttribute("aria-hidden", "true");
+        old.inert = true;
+        var ms = fadeOutMs(old);
+        leavingUntil = Math.max(leavingUntil, now() + ms);
+        setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, ms + 20);
+      } catch (e) { report(e, "unmount"); }
     }
     if (prev) disposeScope(scope);
     scope = newScope();
@@ -422,7 +510,7 @@
     var section = document.createElement("section");
     section.className = "g0-screen" + (prev ? " g0-entering" : "");
     section.setAttribute("data-screen", id);
-    var entry = { id: id, def: def, section: section, mounted: false };
+    var entry = { id: id, def: def, section: section, mounted: false, mountedAt: 0 };
     current = entry;
     var ctx = {
       id: id,
@@ -434,9 +522,16 @@
       later: ui.later
     };
 
-    var doMount = function () {
+    var doMount = function (forced) {
       pendingMount = 0;
-      if (token !== navToken) return;
+      if (token !== navToken || entry.mounted) return;
+      if (forced) {
+        // The old screen is still fading after the deadline: take it away now so only one shows.
+        Array.prototype.slice.call(container.querySelectorAll(".g0-leaving")).forEach(function (n) {
+          if (n.parentNode) n.parentNode.removeChild(n);
+        });
+        leavingUntil = 0;
+      }
       var frame = container.parentNode;
       try {
         frame.setAttribute("data-current", id);
@@ -444,13 +539,20 @@
       } catch (e) { /* ignore */ }
       container.appendChild(section);
       entry.mounted = true;
+      entry.mountedAt = now();
       try {
-        def.mount(section, ctx);
+        var r = def.mount(section, ctx);
+        if (r && typeof r.then === "function") {
+          // An async mount that rejects: record it and, if the screen offers no way on, add one.
+          r.then(null, function (e) {
+            report(e, "mount");
+            if (token === navToken) addWayOut(entry);
+          });
+        }
       } catch (e) {
-        report(e);
+        report(e, "mount");
         if (token === navToken) {
-          section.textContent = "";
-          placeholder(id, true).mount(section, ctx);
+          try { fallBack(entry, ctx); } catch (e2) { report(e2, "mount"); }
         }
       }
       if (prev) {
@@ -459,11 +561,63 @@
           requestAnimationFrame(function () { section.classList.remove("g0-entering"); });
         });
       }
+      if (debugView) debugView.render();
     };
+    var safeMount = function (forced) {
+      try { doMount(forced); } catch (e) {
+        report(e, "mount");
+        try { if (token === navToken) { entry.mounted = true; entry.mountedAt = now(); fallBack(entry, ctx); } }
+        catch (e2) { report(e2, "mount"); }
+      }
+    };
+
+    // 3. Watchdog: about 3 s after go, the screen must be mounted. If it is not, mount it now. If it
+    //    mounted but errors have been recorded since and it shows nothing at all, give it a way on.
+    watchdog = setTimeout(function () {
+      watchdog = 0;
+      if (token !== navToken) return;
+      if (!entry.mounted) {
+        record("screen " + id + " not mounted after " + WATCHDOG_MS + " ms", "watchdog", true);
+        if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+        safeMount(true);
+        return;
+      }
+      if (errTotal > errCountAtStart && section.parentNode && !hasWayOut(section) && !section.textContent.trim()) addWayOut(entry);
+    }, WATCHDOG_MS);
+
     var wait = leavingUntil - now();
-    if (wait > 0) pendingMount = setTimeout(doMount, wait);
-    else doMount();
+    if (wait > 0) pendingMount = setTimeout(safeMount, wait);
+    else safeMount();
     return section;
+  }
+
+  // Last resort when navigation itself throws: show the placeholder for the intended screen.
+  function rescue(id) {
+    try {
+      if (!container) container = document.querySelector("[data-g0-screens]");
+      if (!container) return null;
+      if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+      Array.prototype.slice.call(container.children).forEach(function (n) { container.removeChild(n); });
+      disposeScope(scope);
+      scope = newScope();
+      navToken++;
+      leavingUntil = 0;
+      var section = document.createElement("section");
+      section.className = "g0-screen";
+      section.setAttribute("data-screen", id);
+      var entry = { id: id, def: placeholder(id, true), section: section, mounted: true, mountedAt: now() };
+      current = entry;
+      container.appendChild(section);
+      entry.def.mount(section, {});
+      return section;
+    } catch (e) { record(e, "rescue"); return null; }
+  }
+
+  G.go = function (id, params) {
+    try { return goInner(id, params); } catch (e) {
+      report(e, "go");
+      return rescue(id);
+    }
   };
 
   function placeholder(id, failed) {
@@ -481,16 +635,138 @@
     };
   }
 
+  /* ---------------------------------------------------------------- debug */
+  // Field diagnostic. Gate0.debug.snapshot() always works; the overlay shows only when location.hash is
+  // exactly "#debug" (no query strings where the app is published).
+  function snapshot() {
+    var mode = null;
+    try { if (G.fx && typeof G.fx.mode === "function") mode = G.fx.mode(); } catch (e) { mode = null; }
+    return {
+      screen: current ? current.id : null,
+      sinceMountMs: current && current.mounted ? Math.max(0, Math.round(now() - current.mountedAt)) : null,
+      starfield: mode,
+      three: !!window.THREE,
+      viewport: { width: window.innerWidth, height: window.innerHeight },
+      dpr: window.devicePixelRatio || 1,
+      reducedMotion: ui.reduced(),
+      errors: errLog.slice(-3).map(function (x) { return { message: x.message, screen: x.screen }; })
+    };
+  }
+  function snapshotText(s) {
+    var lines = [
+      "screen " + (s.screen || "-") + " · " + (s.sinceMountMs == null ? "-" : (s.sinceMountMs / 1000).toFixed(1) + "s"),
+      "stars " + (s.starfield || "-") + " · THREE " + (s.three ? "yes" : "no"),
+      s.viewport.width + "×" + s.viewport.height + " @" + s.dpr + " · reduced " + (s.reducedMotion ? "on" : "off")
+    ];
+    if (!s.errors.length) lines.push("errors none");
+    s.errors.forEach(function (x) { lines.push("! " + (x.message.length > 80 ? x.message.slice(0, 79) + "…" : x.message) + " (" + (x.screen || "-") + ")"); });
+    return lines.join("\n");
+  }
+
+  var debugView = null;
+  function makeDebugView() {
+    var box = ui.el("div", "g0-debug");
+    box.setAttribute("data-g0-debug", "");
+    box.setAttribute("aria-hidden", "true");
+    var pre = ui.el("pre", "g0-debug__text");
+    var copyBtn = ui.el("button", "g0-debug__copy", "copy");
+    copyBtn.type = "button";
+    copyBtn.tabIndex = -1;
+    copyBtn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      view.render();
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(pre);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      } catch (e) { /* selection unavailable */ }
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(pre.textContent).then(null, function () { /* selected only */ });
+        }
+      } catch (e) { /* selected only */ }
+    });
+    box.appendChild(pre);
+    box.appendChild(copyBtn);
+    var timer = 0;
+    var view = {
+      node: box,
+      render: function () {
+        var t = snapshotText(snapshot());
+        // Keep a user's selection intact between refreshes.
+        if (pre.textContent !== t && !(window.getSelection && String(window.getSelection()).length &&
+            box.contains(window.getSelection().anchorNode))) pre.textContent = t;
+      },
+      show: function () {
+        var frame = document.querySelector("[data-g0-frame]") || document.body;
+        if (box.parentNode !== frame) frame.appendChild(box);
+        view.render();
+        if (!timer) timer = setInterval(view.render, 500);
+      },
+      hide: function () {
+        if (timer) { clearInterval(timer); timer = 0; }
+        if (box.parentNode) box.parentNode.removeChild(box);
+      }
+    };
+    return view;
+  }
+  function syncDebug() {
+    var want = false;
+    try { want = !!window.location && window.location.hash === "#debug"; } catch (e) { want = false; }
+    if (want) {
+      if (!debugView) debugView = makeDebugView();
+      debugView.show();
+    } else if (debugView) {
+      debugView.hide();
+      debugView = null;
+    }
+  }
+  on(window, "hashchange", syncDebug);
+
+  G.debug = {
+    snapshot: snapshot
+  };
+
+  // Three.js / effects guard: a failure in the shared starfield or an effect canvas is recorded and
+  // never stops a screen. three() always resolves (null on any failure); a "gl" canvas that throws
+  // falls back to a "2d" one. Applied once at boot, after fx.js has loaded.
+  function guardFx() {
+    var fx = G.fx;
+    if (!fx || fx.__guarded) return;
+    var stars = fx.stars, three = fx.three, canvas = fx.canvas;
+    if (typeof stars === "function") fx.stars = function (on) {
+      try { return stars.apply(fx, arguments); } catch (e) { report(e, "fx"); }
+    };
+    if (typeof three === "function") fx.three = function () {
+      var p;
+      try { p = three.apply(fx, arguments); } catch (e) { report(e, "fx"); return Promise.resolve(null); }
+      return Promise.resolve(p).then(function (T) { return T || null; },
+        function (e) { report(e, "fx"); return null; });
+    };
+    if (typeof canvas === "function") fx.canvas = function (kind) {
+      try { return canvas.apply(fx, arguments); } catch (e) {
+        report(e, "fx");
+        if (kind === "gl") return canvas.call(fx, "2d");
+        throw e;
+      }
+    };
+    fx.__guarded = true;
+  }
+
   /* ---------------------------------------------------------------- boot */
   var booted = false;
   G.boot = function () {
     if (booted) return;
     booted = true;
     var start = function () {
-      try { if (G.fx && G.fx.stars) G.fx.stars(true); } catch (e) { report(e); }
+      try { guardFx(); } catch (e) { report(e, "fx"); }
+      try { if (G.fx && G.fx.stars) G.fx.stars(true); } catch (e) { report(e, "fx"); }
+      try { syncDebug(); } catch (e) { record(e, "debug", true); }
       G.go("s1"); // the app always opens on S1
     };
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
-    else start();
+    if (doc && doc.readyState === "loading" && on(doc, "DOMContentLoaded", start)) return;
+    start();
   };
 })();

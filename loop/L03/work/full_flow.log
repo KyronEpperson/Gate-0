@@ -1,0 +1,31 @@
+built /home/claude/gate0_app/dist/index.html: 282,418 bytes (275.8 KB)
+  screens css: s1.css, s2.css, s3.css, s4.css, s5.css, s6.css, s7.css, s8.css, s9.css, home.css, universe.css, profile.css
+  screens js:  s1.js, s2.js, s3.js, s4.js, s5.js, s6.js, s7.js, s8.js, s9.js, home.js, universe.js, profile.js
+  content js:  affirmations.js
+[blocked]
+  [blocked] plain: s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 0 -> 1, 53s)
+  [blocked] hopeful: s4 > s5 > s7 > s8 > s9 > home  (journal 1 -> 2, 45s)
+  [blocked] heavy: s1 > s2 > s3 > s4 > s5 > s7 > s8 > s9 > home  (journal 2 -> 3, 67s)
+  [blocked] wish: s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 3 -> 4, 58s)
+[reduced]
+  [reduced] plain: s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 0 -> 1, 21s)
+  [reduced] hopeful: s4 > s5 > s7 > s8 > s9 > home  (journal 1 -> 2, 18s)
+  [reduced] heavy: s1 > s2 > s3 > s4 > s5 > s7 > s8 > s9 > home  (journal 2 -> 3, 26s)
+  [reduced] wish: s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 3 -> 4, 23s)
+
+[blocked] PASS: 0 failure(s), 0 script error(s), gaps (unregistered screens): none
+    note: max screens visible at once, first load: 1
+    note: reload -> s1
+    note: max screens visible at once after reload: 1
+    journal: {"date": "2026-11-12", "night": "plain", "wishCategory": null, "ride": "mist", "summary": "", "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요", "actionDone": false, "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."}
+    journal: {"date": "2026-11-12", "night": "hopeful", "wishCategory": null, "ride": "ferry", "summary": "", "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요", "actionDone": false, "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."}
+    journal: {"date": "2026-11-12", "night": "heavy", "wishCategory": null, "ride": "elevator", "summary": "오늘 회의에서 했던 말이 계속 마음에", "action": "내일, 떠오른 생각 하나를 메모에 적어보세요", "actionDone": false, "affirmation": "당신은 오늘도 충분히 애썼습니다."}
+    journal: {"date": "2026-11-12", "night": "wish", "wishCategory": "love", "ride": "comet", "summary": "그 사람과 다시 편하게 웃으며 이야기", "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요", "actionDone": false, "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."}
+[reduced] PASS: 0 failure(s), 0 script error(s), gaps (unregistered screens): none
+    note: max screens visible at once, first load: 1
+    note: reload -> s1
+    note: max screens visible at once after reload: 1
+    journal: {"date": "2026-11-12", "night": "plain", "wishCategory": null, "ride": "liner", "summary": "", "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요", "actionDone": false, "affirmation": "오늘 하루를 지나온 것만으로 충분합니다."}
+    journal: {"date": "2026-11-12", "night": "hopeful", "wishCategory": null, "ride": "mist", "summary": "", "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요", "actionDone": false, "affirmation": "당신은 반가운 내일을 맞이할 준비가 되어 있습니다."}
+    journal: {"date": "2026-11-12", "night": "heavy", "wishCategory": null, "ride": "comet", "summary": "오늘 회의에서 했던 말이 계속 마음에", "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요", "actionDone": false, "affirmation": "어두운 밤에도 당신 곁에는 작은 불빛이 켜져 있습니다."}
+    journal: {"date": "2026-11-12", "night": "wish", "wishCategory": "love", "ride": "mist", "summary": "그 사람과 다시 편하게 웃으며 이야기", "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요", "actionDone": false, "affirmation": "당신은 이미 다정한 사랑이 머무는 타임라인에 존재합니다."}

@@ -121,7 +121,7 @@
       var q = d / 100; q *= q;
       this.X[i] = this.sx[i] + (tx - this.sx[i]) * T + bend * bx * q;
       this.Y[i] = this.sy[i] + (ty - this.sy[i]) * T + bend * by * q;
-      var a = (0.6 + 0.4 * (this.ss[i] - 0.6) / 1.4) * (1 - sm(120, DFAR, d)) * sm(DNEAR, 5, d);
+      var a = (0.72 + 0.28 * (this.ss[i] - 0.6) / 1.4) * (1 - sm(140, DFAR, d)) * sm(DNEAR, 5, d);
       a *= clamp01((vis - this.sb[i]) / 0.06);
       a *= 1 - 0.3 * calm * (0.5 + 0.5 * Math.sin(time * this.tw[i] + this.ph[i]));
       this.A[i] = a;
@@ -189,7 +189,7 @@
       this.qx[i] = ox + s.X[i] / td * f;
       this.qy[i] = oy - s.Y[i] / td * f;
       var rr = s.ss[i] * f / d * 0.05;
-      this.pr[i] = rr < 0.6 ? 0.6 : rr > 2.8 ? 2.8 : rr;
+      this.pr[i] = rr < 0.8 ? 0.8 : rr > 2.8 ? 2.8 : rr;
       b = a < 0.29 ? 0 : a < 0.52 ? 1 : a < 0.77 ? 2 : 3;
       this.pb[i] = s.sc[i] * 4 + b;
     }

@@ -286,3 +286,55 @@ body {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* ---------- #debug field diagnostic (only with location.hash "#debug"). Top-left, small, and it lets
+   every tap through except on its own "copy" control, so it never takes a tap from a screen. */
+.g0-debug {
+  position: absolute;
+  top: max(6px, env(safe-area-inset-top));
+  left: 6px;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  max-width: min(72%, 280px);
+  padding: 4px 4px 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--text2);
+  pointer-events: none;
+}
+.g0-debug__text {
+  margin: 0;
+  padding: 2px 0;
+  font-family: var(--font-sign);
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+  white-space: pre-wrap;
+  word-break: break-all;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.g0-debug__copy {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding: 0 6px;
+  font: inherit;
+  font-family: var(--font-sign);
+  font-size: var(--fs-xs);
+  color: var(--gold);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+/* The way-on control added to a screen that failed and offers nothing else. */
+.g0-wayout {
+  margin: auto auto 0;
+  text-align: center;
+}

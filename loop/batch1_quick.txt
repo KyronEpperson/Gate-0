@@ -1,0 +1,21 @@
+waiting for /tmp/gate0.lock ...
+Gate 0 tests (quick mode), logs in /tmp/gate0_run_all.Ywtq5N
+  copy_check       ... exit 0
+  node_check       ... exit 0
+  full_flow        ... Terminated
+exit 143
+
+runner         status   secs  counts
+-------------- ------ ------  ----------------------------------------
+copy_check     PASS      0.1  strings 118, mismatches 0
+node_check     PASS      0.5  files 17, failed 0
+full_flow      FAIL    107.8  -
+
+FAIL full_flow (/tmp/gate0_run_all.Ywtq5N/full_flow.log):
+      screens css: s1.css, s2.css, s3.css, s4.css, s5.css, s6.css, s7.css, s8.css, s9.css, home.css, universe.css, profile.css
+      screens js:  s1.js, s2.js, s3.js, s4.js, s5.js, s6.js, s7.js, s8.js, s9.js, home.js, universe.js, profile.js
+      content js:  affirmations.js
+    [blocked]
+      [blocked] plain: s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 0 -> 1, 53s)
+      [blocked] hopeful: s4 > s5 > s7 > s8 > s9 > home  (journal 1 -> 2, 48s)
+2/3 runners passed. Summary: /home/claude/gate0_app/test/summary.json

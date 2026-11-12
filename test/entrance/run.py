@@ -276,8 +276,15 @@ def main():
                         page.evaluate("() => { Gate0.newNight(); Gate0.go('s4'); }")
                         page.wait_for_timeout(1600)
                     page.click(f".g0-screen[data-screen='s4']:not(.g0-leaving) .s4-choice[data-night='{night}']")
-                    page.wait_for_timeout(120)
+                    # S4 holds the lit card for a short beat (380 ms, 150 ms reduced) before Gate0.next(), so
+                    # wait for the hand-off (up to 3 s, the limit in s4_choice.py) instead of reading at +120 ms.
+                    tap = now()
+                    try:
+                        page.wait_for_function("() => Gate0.current() === 's5'", timeout=3000, polling=20)
+                    except Exception:
+                        pass
                     after = page.evaluate("() => ({ screen: Gate0.current(), night: Gate0.session.night })")
+                    after["ms"] = round(now() - tap)
                     page.wait_for_timeout(1500)
                     shot(f"06_s5_{night}")
                     hand.append({"night": night, **after})
