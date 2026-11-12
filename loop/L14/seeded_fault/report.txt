@@ -1,0 +1,31 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L14/fault/index.html  seed 20261112  2026-11-12 21:15
+states measured: 3 (3 states x sizes 390x844)
+issues: 4 (from 12 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== src/screens/s2.css  (4 issues, top score 89.0)
+   1. [offscreen] score 89.0  section.g0-screen.s2 > div.s2-box > p.s2-greet
+      text: "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+      worst: s2 greeting-1 @ 390x844: {"textLeft": 329.3, "textRight": 748.9, "frameLeft": 0, "frameRight": 390, "pastBy": 358.9}
+      where (3 states, sizes 390x844): s2 greeting-1 @ 390x844; s2 greeting-2 @ 390x844; s2 greeting-3 @ 390x844
+      crop: crops/s2_greeting-1__390x844__offscreen__95d5d13e76.png  (+2)
+   2. [clipped] score 79.0  section.g0-screen.s2 > div.s2-box > p.s2-greet
+      text: "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+      worst: s2 greeting-1 @ 390x844: {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 329.3, "t": 370, "r": 748.9, "b": 399}, "box": {"l": 0, "t": 0, "r": 390, "b": 844}}
+      where (3 states, sizes 390x844): s2 greeting-1 @ 390x844; s2 greeting-2 @ 390x844; s2 greeting-3 @ 390x844
+      crop: crops/s2_greeting-1__390x844__clipped__075675dc61.png  (+2)
+   3. [target] score 57.0  section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter
+      text: "입장하기"
+      worst: s2 greeting-1 @ 390x844: {"width": 180, "height": 30, "min": 44, "disabled": false}
+      where (3 states, sizes 390x844): s2 greeting-1 @ 390x844; s2 greeting-2 @ 390x844; s2 greeting-3 @ 390x844
+      crop: crops/s2_greeting-1__390x844__target__5b3173dd00.png  (+2)
+   4. [measure] score 24.0  section.g0-screen.s2 > div.s2-box > p.s2-greet
+      text: "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+      worst: s2 greeting-1 @ 390x844: {"inkWidth": 419.6, "boxWidth": 331.5, "frameWidth": 390, "pct": 107.6, "maxPct": 85}
+      where (3 states, sizes 390x844): s2 greeting-1 @ 390x844; s2 greeting-2 @ 390x844; s2 greeting-3 @ 390x844
+      crop: crops/s2_greeting-1__390x844__measure__404df79b2d.png  (+2)
+
+== coverage: every state at every size (screenshot, findings)
+  s2 greeting-1                        390x844    4  shots/s2_greeting-1__390x844.jpg
+  s2 greeting-2                        390x844    4  shots/s2_greeting-2__390x844.jpg
+  s2 greeting-3                        390x844    4  shots/s2_greeting-3__390x844.jpg

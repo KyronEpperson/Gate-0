@@ -3,7 +3,7 @@
  "errors": [],
  "checks": {
   "first_frame": {
-   "dtMs": 3.699999999254942,
+   "dtMs": 3.400000002235174,
    "skipText": "건너뛰기",
    "skipEffectiveOpacity": 0.8,
    "skipRect": [
@@ -57,6 +57,17 @@
     },
     {
      "tag": "div",
+     "cls": "g0-layer g0-announce",
+     "z": "auto",
+     "opacity": "1",
+     "blend": "normal",
+     "pointer": "none",
+     "children": 1,
+     "text": "",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
      "cls": "g0-layer g0-grain",
      "z": "3",
      "opacity": "0",
@@ -101,9 +112,9 @@
     ]
    },
    "greetings_seen_in_30_entries": [
-    "여행자님, 오늘 밤도 무사히 도착하셨네요.",
+    "어서 오세요. 오늘 밤도 문이 열렸어요.",
     "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?",
-    "어서 오세요. 오늘 밤도 문이 열렸어요."
+    "여행자님, 오늘 밤도 무사히 도착하셨네요."
    ],
    "hidden_pause": {
     "lines_at_8s_hidden_since_2s": 1,

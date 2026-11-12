@@ -1,0 +1,7 @@
+  FAIL keyboard walk aborted: Page.evaluate: TypeError: Cannot read properties of undefined (reading 'log')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:13)
+    at eval (<anonymous>)
+    at UtilityScript.evaluate (<anonymous>:311:30)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+  FAIL keys: every core focus move shows no outline ([])
+L12 check: 5 passed, 2 failed

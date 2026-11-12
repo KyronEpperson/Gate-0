@@ -1,0 +1,1037 @@
+PASS css/train visible throughout input='Enter': tap took
+PASS css/train visible throughout input='Enter': cardIn at 60 ms shown :: 50
+FAIL css/train visible throughout input='Enter': leadOn at 1100 ms shown :: 1087
+PASS css/train visible throughout input='Enter': leadOff at 1600 ms shown :: 1600
+PASS css/train visible throughout input='Enter': flipped at 1800 ms shown :: 1800
+PASS css/train visible throughout input='Enter': words at 2200 ms shown :: 2200
+PASS css/train visible throughout input='Enter': announce at 3000 ms shown :: 3000
+PASS css/train visible throughout input='Enter': board at 4300 ms shown :: 4300
+PASS css/train visible throughout input='Enter': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+FAIL css/train visible throughout input='Enter': board focus yes :: focus=BODY
+PASS css/train visible throughout input='Enter': no page errors
+FAIL css/train hide@mount+700 (before tap) via vis input='mouse': nothing new while hidden :: new=[['leadOn', 1181]]
+FAIL css/train hide@mount+700 (before tap) via vis input='mouse': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': tap took
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': cardIn at 60 ms shown :: 282
+FAIL css/train hide@mount+700 (before tap) via vis input='mouse': leadOn at 1100 ms shown :: 700
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': words at 2200 ms shown :: 2200
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': announce at 3000 ms shown :: 3000
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': board at 4300 ms shown :: 4300
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': board focus no :: focus=BODY
+PASS css/train hide@mount+700 (before tap) via vis input='mouse': no page errors
+PASS css/train hide@tap+900 (mid-flip) via bfcache input='dbl': tap took
+FAIL css/train hide@tap+900 (mid-flip) via bfcache input='dbl': nothing new while hidden :: new=[['leadOff', 3414], ['flipped', 3614], ['words', 4014], ['announce', 4814], ['board', 6114]]
+FAIL css/train hide@tap+900 (mid-flip) via bfcache input='dbl': CSS animations held :: opacity@s7-card vanished at 1049.9909999986064/1100, transform@s7-card vanished at 1049.9909999986064/1400, s7-shadow@s7-shadow vanished at 533.3449999985693/1800, s7-flip@s7-inner vanished at 533.3449999985693/1800, s7-sheen@s7-light vanished at 533.3449999985693/1800, s7-sheen@s7-light vanished at 533.3449999985693/1800, s7-run@svg vanished at 533.3449999985693/3300, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/train hide@tap+900 (mid-flip) via bfcache input='dbl': cardIn at 60 ms shown :: 284
+FAIL css/train hide@tap+900 (mid-flip) via bfcache input='dbl': leadOn at 1100 ms shown :: 1079
+FAIL css/train hide@tap+900 (mid-flip) via bfcache input='dbl': leadOff at 1600 ms shown :: 900
+FAIL css/train hide@tap+900 (mid-flip) via bfcache input='dbl': flipped at 1800 ms shown :: 900
+FAIL css/train hide@tap+900 (mid-flip) via bfcache input='dbl': words at 2200 ms shown :: 900
+FAIL css/train hide@tap+900 (mid-flip) via bfcache input='dbl': announce at 3000 ms shown :: 900
+FAIL css/train hide@tap+900 (mid-flip) via bfcache input='dbl': board at 4300 ms shown :: 900
+PASS css/train hide@tap+900 (mid-flip) via bfcache input='dbl': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS css/train hide@tap+900 (mid-flip) via bfcache input='dbl': board focus no :: focus=BODY
+PASS css/train hide@tap+900 (mid-flip) via bfcache input='dbl': no page errors
+PASS css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': tap took
+FAIL css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': nothing new while hidden :: new=[['words', 4004], ['announce', 4804], ['board', 6104]]
+FAIL css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': cardIn at 60 ms shown :: 285
+FAIL css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': leadOn at 1100 ms shown :: 1084
+PASS css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': leadOff at 1600 ms shown :: 1600
+PASS css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': flipped at 1800 ms shown :: 1800
+FAIL css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': words at 2200 ms shown :: 2000
+FAIL css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': announce at 3000 ms shown :: 2000
+FAIL css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': board at 4300 ms shown :: 2000
+PASS css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+FAIL css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': board focus yes :: focus=BODY
+PASS css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': no page errors
+PASS css/train hide@tap+2600 (words, before line) via focus-only input='mouse': tap took
+FAIL css/train hide@tap+2600 (words, before line) via focus-only input='mouse': nothing new while hidden :: new=[['announce', 4805], ['board', 6105]]
+FAIL css/train hide@tap+2600 (words, before line) via focus-only input='mouse': CSS animations held :: opacity@s7-lead vanished at 583.3990000000271/1100, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/train hide@tap+2600 (words, before line) via focus-only input='mouse': cardIn at 60 ms shown :: 282
+FAIL css/train hide@tap+2600 (words, before line) via focus-only input='mouse': leadOn at 1100 ms shown :: 1085
+PASS css/train hide@tap+2600 (words, before line) via focus-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/train hide@tap+2600 (words, before line) via focus-only input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/train hide@tap+2600 (words, before line) via focus-only input='mouse': words at 2200 ms shown :: 2200
+FAIL css/train hide@tap+2600 (words, before line) via focus-only input='mouse': announce at 3000 ms shown :: 2600
+FAIL css/train hide@tap+2600 (words, before line) via focus-only input='mouse': board at 4300 ms shown :: 2600
+PASS css/train hide@tap+2600 (words, before line) via focus-only input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS css/train hide@tap+2600 (words, before line) via focus-only input='mouse': board focus no :: focus=BODY
+PASS css/train hide@tap+2600 (words, before line) via focus-only input='mouse': no page errors
+PASS css/train hide@tap+3600 (line, before button) via touch-only input='dbl': tap took
+FAIL css/train hide@tap+3600 (line, before button) via touch-only input='dbl': nothing new while hidden :: new=[['board', 6108]]
+FAIL css/train hide@tap+3600 (line, before button) via touch-only input='dbl': CSS animations held :: opacity@s7-lead vanished at 1066.7059999977414/1100, new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/train hide@tap+3600 (line, before button) via touch-only input='dbl': cardIn at 60 ms shown :: 279
+FAIL css/train hide@tap+3600 (line, before button) via touch-only input='dbl': leadOn at 1100 ms shown :: 1083
+PASS css/train hide@tap+3600 (line, before button) via touch-only input='dbl': leadOff at 1600 ms shown :: 1600
+PASS css/train hide@tap+3600 (line, before button) via touch-only input='dbl': flipped at 1800 ms shown :: 1800
+PASS css/train hide@tap+3600 (line, before button) via touch-only input='dbl': words at 2200 ms shown :: 2200
+PASS css/train hide@tap+3600 (line, before button) via touch-only input='dbl': announce at 3000 ms shown :: 3000
+FAIL css/train hide@tap+3600 (line, before button) via touch-only input='dbl': board at 4300 ms shown :: 3600
+PASS css/train hide@tap+3600 (line, before button) via touch-only input='dbl': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS css/train hide@tap+3600 (line, before button) via touch-only input='dbl': board focus no :: focus=BODY
+PASS css/train hide@tap+3600 (line, before button) via touch-only input='dbl': no page errors
+PASS css/ferry visible throughout input='mouse': tap took
+FAIL css/ferry visible throughout input='mouse': cardIn at 60 ms shown :: 45
+FAIL css/ferry visible throughout input='mouse': leadOn at 1100 ms shown :: 1079
+PASS css/ferry visible throughout input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/ferry visible throughout input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/ferry visible throughout input='mouse': words at 2200 ms shown :: 2200
+PASS css/ferry visible throughout input='mouse': announce at 3000 ms shown :: 3000
+PASS css/ferry visible throughout input='mouse': board at 4300 ms shown :: 4300
+PASS css/ferry visible throughout input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS css/ferry visible throughout input='mouse': board focus no :: focus=BODY
+PASS css/ferry visible throughout input='mouse': no page errors
+FAIL css/ferry hide@mount+700 (before tap) via bfcache input='Enter': nothing new while hidden :: new=[['leadOn', 1183]]
+FAIL css/ferry hide@mount+700 (before tap) via bfcache input='Enter': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/ferry hide@mount+700 (before tap) via bfcache input='Enter': tap took
+FAIL css/ferry hide@mount+700 (before tap) via bfcache input='Enter': cardIn at 60 ms shown :: 45
+FAIL css/ferry hide@mount+700 (before tap) via bfcache input='Enter': leadOn at 1100 ms shown :: 700
+PASS css/ferry hide@mount+700 (before tap) via bfcache input='Enter': leadOff at 1600 ms shown :: 1600
+PASS css/ferry hide@mount+700 (before tap) via bfcache input='Enter': flipped at 1800 ms shown :: 1800
+PASS css/ferry hide@mount+700 (before tap) via bfcache input='Enter': words at 2200 ms shown :: 2200
+PASS css/ferry hide@mount+700 (before tap) via bfcache input='Enter': announce at 3000 ms shown :: 3000
+PASS css/ferry hide@mount+700 (before tap) via bfcache input='Enter': board at 4300 ms shown :: 4300
+PASS css/ferry hide@mount+700 (before tap) via bfcache input='Enter': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+FAIL css/ferry hide@mount+700 (before tap) via bfcache input='Enter': board focus yes :: focus=BODY
+PASS css/ferry hide@mount+700 (before tap) via bfcache input='Enter': no page errors
+PASS css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': tap took
+FAIL css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': nothing new while hidden :: new=[['leadOff', 3398], ['flipped', 3598], ['words', 3998], ['announce', 4798], ['board', 6098]]
+FAIL css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': CSS animations held :: opacity@s7-card vanished at 1033.3810000022495/1100, transform@s7-card vanished at 1033.3810000022495/1400, s7-shadow@s7-shadow vanished at 566.7330000008077/1800, s7-flip@s7-inner vanished at 566.7330000008077/1800, s7-sheen@s7-light vanished at 566.7330000008077/1800, s7-sheen@s7-light vanished at 566.7330000008077/1800, s7-run@svg vanished at 566.7330000008077/3300, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': cardIn at 60 ms shown :: 280
+FAIL css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': leadOn at 1100 ms shown :: 1089
+FAIL css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': leadOff at 1600 ms shown :: 900
+FAIL css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': flipped at 1800 ms shown :: 900
+FAIL css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': words at 2200 ms shown :: 900
+FAIL css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': announce at 3000 ms shown :: 900
+FAIL css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': board at 4300 ms shown :: 900
+PASS css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': board focus no :: focus=BODY
+PASS css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': no page errors
+PASS css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': tap took
+FAIL css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': nothing new while hidden :: new=[['words', 3992], ['announce', 4792], ['board', 6092]]
+FAIL css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': cardIn at 60 ms shown :: 277
+FAIL css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': leadOn at 1100 ms shown :: 1085
+PASS css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': flipped at 1800 ms shown :: 1800
+FAIL css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': words at 2200 ms shown :: 2000
+FAIL css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': announce at 3000 ms shown :: 2000
+FAIL css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': board at 4300 ms shown :: 2000
+PASS css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': board focus no :: focus=BODY
+PASS css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': no page errors
+PASS css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': tap took
+FAIL css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': nothing new while hidden :: new=[['announce', 4791], ['board', 6091]]
+FAIL css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': CSS animations held :: opacity@s7-lead vanished at 666.6730000015058/1100, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': cardIn at 60 ms shown :: 277
+FAIL css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': leadOn at 1100 ms shown :: 1087
+PASS css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': leadOff at 1600 ms shown :: 1600
+PASS css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': flipped at 1800 ms shown :: 1800
+PASS css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': words at 2200 ms shown :: 2200
+FAIL css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': announce at 3000 ms shown :: 2600
+FAIL css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': board at 4300 ms shown :: 2600
+PASS css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': board focus no :: focus=BODY
+PASS css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': no page errors
+PASS css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': tap took
+FAIL css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': nothing new while hidden :: new=[['board', 6125]]
+FAIL css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': CSS animations held :: opacity@svg vanished at 966.7229999981562/1600, opacity@s7-tag vanished at 700.0669999983718/1200, opacity@s7-words vanished at 700.0669999983718/1200, opacity@s7-announce vanished at 216.6579999999998/1100, s7-breathe@s7-face still running (running/running)
+PASS css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': cardIn at 60 ms shown :: 282
+FAIL css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': leadOn at 1100 ms shown :: 1085
+PASS css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': words at 2200 ms shown :: 2200
+PASS css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': announce at 3000 ms shown :: 3000
+FAIL css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': board at 4300 ms shown :: 3600
+PASS css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': board focus no :: focus=BODY
+PASS css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': no page errors
+PASS css/comet visible throughout input='Enter': tap took
+FAIL css/comet visible throughout input='Enter': cardIn at 60 ms shown :: 44
+FAIL css/comet visible throughout input='Enter': leadOn at 1100 ms shown :: 1082
+PASS css/comet visible throughout input='Enter': leadOff at 1600 ms shown :: 1600
+PASS css/comet visible throughout input='Enter': flipped at 1800 ms shown :: 1800
+PASS css/comet visible throughout input='Enter': words at 2200 ms shown :: 2200
+PASS css/comet visible throughout input='Enter': announce at 3000 ms shown :: 3000
+PASS css/comet visible throughout input='Enter': board at 4300 ms shown :: 4300
+PASS css/comet visible throughout input='Enter': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+FAIL css/comet visible throughout input='Enter': board focus yes :: focus=BODY
+PASS css/comet visible throughout input='Enter': no page errors
+FAIL css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': nothing new while hidden :: new=[['leadOn', 1166]]
+FAIL css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': tap took
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': cardIn at 60 ms shown :: 286
+FAIL css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': leadOn at 1100 ms shown :: 700
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': leadOff at 1600 ms shown :: 1600
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': flipped at 1800 ms shown :: 1800
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': words at 2200 ms shown :: 2200
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': announce at 3000 ms shown :: 3000
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': board at 4300 ms shown :: 4300
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': board focus no :: focus=BODY
+PASS css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': no page errors
+PASS css/comet hide@tap+900 (mid-flip) via focus-only input=' ': tap took
+FAIL css/comet hide@tap+900 (mid-flip) via focus-only input=' ': nothing new while hidden :: new=[['leadOff', 3386], ['flipped', 3586], ['words', 3986], ['announce', 4786], ['board', 6086]]
+FAIL css/comet hide@tap+900 (mid-flip) via focus-only input=' ': CSS animations held :: opacity@s7-card vanished at 999.9709999978717/1100, transform@s7-card vanished at 999.9709999978717/1400, s7-shadow@s7-shadow vanished at 516.6570000005362/1800, s7-flip@s7-inner vanished at 516.6570000005362/1800, s7-sheen@s7-light vanished at 516.6570000005362/1800, s7-sheen@s7-light vanished at 516.6570000005362/1800, s7-run@svg vanished at 516.6570000005362/3300, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/comet hide@tap+900 (mid-flip) via focus-only input=' ': cardIn at 60 ms shown :: 266
+FAIL css/comet hide@tap+900 (mid-flip) via focus-only input=' ': leadOn at 1100 ms shown :: 1087
+FAIL css/comet hide@tap+900 (mid-flip) via focus-only input=' ': leadOff at 1600 ms shown :: 900
+FAIL css/comet hide@tap+900 (mid-flip) via focus-only input=' ': flipped at 1800 ms shown :: 900
+FAIL css/comet hide@tap+900 (mid-flip) via focus-only input=' ': words at 2200 ms shown :: 900
+FAIL css/comet hide@tap+900 (mid-flip) via focus-only input=' ': announce at 3000 ms shown :: 900
+FAIL css/comet hide@tap+900 (mid-flip) via focus-only input=' ': board at 4300 ms shown :: 900
+PASS css/comet hide@tap+900 (mid-flip) via focus-only input=' ': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+FAIL css/comet hide@tap+900 (mid-flip) via focus-only input=' ': board focus yes :: focus=BODY
+PASS css/comet hide@tap+900 (mid-flip) via focus-only input=' ': no page errors
+PASS css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': tap took
+FAIL css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': nothing new while hidden :: new=[['words', 3986], ['announce', 4786], ['board', 6086]]
+FAIL css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': cardIn at 60 ms shown :: 265
+FAIL css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': leadOn at 1100 ms shown :: 1088
+PASS css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': flipped at 1800 ms shown :: 1800
+FAIL css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': words at 2200 ms shown :: 2000
+FAIL css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': announce at 3000 ms shown :: 2000
+FAIL css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': board at 4300 ms shown :: 2000
+PASS css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': board focus no :: focus=BODY
+PASS css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': no page errors
+PASS css/comet hide@tap+2600 (words, before line) via freeze input='dbl': tap took
+FAIL css/comet hide@tap+2600 (words, before line) via freeze input='dbl': nothing new while hidden :: new=[['announce', 4813], ['board', 6113]]
+FAIL css/comet hide@tap+2600 (words, before line) via freeze input='dbl': CSS animations held :: opacity@svg vanished at 499.99100000032024/1600, opacity@s7-tag vanished at 250.00100000006765/1200, opacity@s7-words vanished at 250.00100000006765/1200, opacity@s7-lead vanished at 633.3190000002124/1100, s7-breathe@s7-face still running (running/running)
+PASS css/comet hide@tap+2600 (words, before line) via freeze input='dbl': cardIn at 60 ms shown :: 284
+FAIL css/comet hide@tap+2600 (words, before line) via freeze input='dbl': leadOn at 1100 ms shown :: 1083
+PASS css/comet hide@tap+2600 (words, before line) via freeze input='dbl': leadOff at 1600 ms shown :: 1600
+PASS css/comet hide@tap+2600 (words, before line) via freeze input='dbl': flipped at 1800 ms shown :: 1800
+PASS css/comet hide@tap+2600 (words, before line) via freeze input='dbl': words at 2200 ms shown :: 2200
+FAIL css/comet hide@tap+2600 (words, before line) via freeze input='dbl': announce at 3000 ms shown :: 2600
+FAIL css/comet hide@tap+2600 (words, before line) via freeze input='dbl': board at 4300 ms shown :: 2600
+PASS css/comet hide@tap+2600 (words, before line) via freeze input='dbl': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS css/comet hide@tap+2600 (words, before line) via freeze input='dbl': board focus no :: focus=BODY
+PASS css/comet hide@tap+2600 (words, before line) via freeze input='dbl': no page errors
+PASS css/comet hide@tap+3600 (line, before button) via vis input=' ': tap took
+FAIL css/comet hide@tap+3600 (line, before button) via vis input=' ': nothing new while hidden :: new=[['board', 6092]]
+FAIL css/comet hide@tap+3600 (line, before button) via vis input=' ': CSS animations held :: new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/comet hide@tap+3600 (line, before button) via vis input=' ': cardIn at 60 ms shown :: 279
+FAIL css/comet hide@tap+3600 (line, before button) via vis input=' ': leadOn at 1100 ms shown :: 1087
+PASS css/comet hide@tap+3600 (line, before button) via vis input=' ': leadOff at 1600 ms shown :: 1600
+PASS css/comet hide@tap+3600 (line, before button) via vis input=' ': flipped at 1800 ms shown :: 1800
+PASS css/comet hide@tap+3600 (line, before button) via vis input=' ': words at 2200 ms shown :: 2200
+PASS css/comet hide@tap+3600 (line, before button) via vis input=' ': announce at 3000 ms shown :: 3000
+FAIL css/comet hide@tap+3600 (line, before button) via vis input=' ': board at 4300 ms shown :: 3600
+PASS css/comet hide@tap+3600 (line, before button) via vis input=' ': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+FAIL css/comet hide@tap+3600 (line, before button) via vis input=' ': board focus yes :: focus=BODY
+PASS css/comet hide@tap+3600 (line, before button) via vis input=' ': no page errors
+PASS css/liner visible throughout input='mouse': tap took
+PASS css/liner visible throughout input='mouse': cardIn at 60 ms shown :: 288
+FAIL css/liner visible throughout input='mouse': leadOn at 1100 ms shown :: 1087
+PASS css/liner visible throughout input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/liner visible throughout input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/liner visible throughout input='mouse': words at 2200 ms shown :: 2200
+PASS css/liner visible throughout input='mouse': announce at 3000 ms shown :: 3000
+PASS css/liner visible throughout input='mouse': board at 4300 ms shown :: 4300
+PASS css/liner visible throughout input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS css/liner visible throughout input='mouse': board focus no :: focus=BODY
+PASS css/liner visible throughout input='mouse': no page errors
+FAIL css/liner hide@mount+700 (before tap) via focus-only input='mouse': nothing new while hidden :: new=[['leadOn', 1179]]
+FAIL css/liner hide@mount+700 (before tap) via focus-only input='mouse': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': tap took
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': cardIn at 60 ms shown :: 264
+FAIL css/liner hide@mount+700 (before tap) via focus-only input='mouse': leadOn at 1100 ms shown :: 700
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': words at 2200 ms shown :: 2200
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': announce at 3000 ms shown :: 3000
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': board at 4300 ms shown :: 4300
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': board focus no :: focus=BODY
+PASS css/liner hide@mount+700 (before tap) via focus-only input='mouse': no page errors
+PASS css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': tap took
+FAIL css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': nothing new while hidden :: new=[['leadOff', 3415], ['flipped', 3615], ['words', 4015], ['announce', 4815], ['board', 6115]]
+FAIL css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': CSS animations held :: opacity@s7-card vanished at 950.0320000029471/1100, transform@s7-card vanished at 950.0320000029471/1400, s7-shadow@s7-shadow vanished at 500.0500000010373/1800, s7-flip@s7-inner vanished at 500.0500000010373/1800, s7-sheen@s7-light vanished at 500.0500000010373/1800, s7-sheen@s7-light vanished at 500.0500000010373/1800, s7-run@svg vanished at 500.0500000010373/3300, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': cardIn at 60 ms shown :: 279
+FAIL css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': leadOn at 1100 ms shown :: 1086
+FAIL css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': leadOff at 1600 ms shown :: 900
+FAIL css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': flipped at 1800 ms shown :: 900
+FAIL css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': words at 2200 ms shown :: 900
+FAIL css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': announce at 3000 ms shown :: 900
+FAIL css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': board at 4300 ms shown :: 900
+PASS css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': board focus no :: focus=BODY
+PASS css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': no page errors
+PASS css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': tap took
+FAIL css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': nothing new while hidden :: new=[['words', 3979], ['announce', 4779], ['board', 6079]]
+FAIL css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': CSS animations held :: opacity@svg vanished at 133.33099999891894/1600, opacity@s7-lead vanished at 249.99299999927936/1100, s7-breathe@s7-face still running (running/running)
+PASS css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': cardIn at 60 ms shown :: 292
+FAIL css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': leadOn at 1100 ms shown :: 1088
+PASS css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': leadOff at 1600 ms shown :: 1600
+PASS css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': flipped at 1800 ms shown :: 1800
+FAIL css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': words at 2200 ms shown :: 2000
+FAIL css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': announce at 3000 ms shown :: 2000
+FAIL css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': board at 4300 ms shown :: 2000
+PASS css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+FAIL css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': board focus yes :: focus=BODY
+PASS css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': no page errors
+PASS css/liner hide@tap+2600 (words, before line) via vis input='mouse': tap took
+FAIL css/liner hide@tap+2600 (words, before line) via vis input='mouse': nothing new while hidden :: new=[['announce', 4805], ['board', 6105]]
+FAIL css/liner hide@tap+2600 (words, before line) via vis input='mouse': CSS animations held :: opacity@s7-lead vanished at 600.0660000016289/1100, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/liner hide@tap+2600 (words, before line) via vis input='mouse': cardIn at 60 ms shown :: 270
+FAIL css/liner hide@tap+2600 (words, before line) via vis input='mouse': leadOn at 1100 ms shown :: 1086
+PASS css/liner hide@tap+2600 (words, before line) via vis input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/liner hide@tap+2600 (words, before line) via vis input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/liner hide@tap+2600 (words, before line) via vis input='mouse': words at 2200 ms shown :: 2200
+FAIL css/liner hide@tap+2600 (words, before line) via vis input='mouse': announce at 3000 ms shown :: 2600
+FAIL css/liner hide@tap+2600 (words, before line) via vis input='mouse': board at 4300 ms shown :: 2600
+PASS css/liner hide@tap+2600 (words, before line) via vis input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS css/liner hide@tap+2600 (words, before line) via vis input='mouse': board focus no :: focus=BODY
+PASS css/liner hide@tap+2600 (words, before line) via vis input='mouse': no page errors
+PASS css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': tap took
+FAIL css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': nothing new while hidden :: new=[['board', 6107]]
+FAIL css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': CSS animations held :: opacity@s7-lead vanished at 1033.3810000003573/1100, new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': cardIn at 60 ms shown :: 282
+FAIL css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': leadOn at 1100 ms shown :: 1085
+PASS css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': words at 2200 ms shown :: 2200
+PASS css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': announce at 3000 ms shown :: 3000
+FAIL css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': board at 4300 ms shown :: 3600
+PASS css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': board focus no :: focus=BODY
+PASS css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': no page errors
+PASS css/mist visible throughout input='Enter': tap took
+PASS css/mist visible throughout input='Enter': cardIn at 60 ms shown :: 287
+FAIL css/mist visible throughout input='Enter': leadOn at 1100 ms shown :: 1088
+PASS css/mist visible throughout input='Enter': leadOff at 1600 ms shown :: 1600
+PASS css/mist visible throughout input='Enter': flipped at 1800 ms shown :: 1800
+PASS css/mist visible throughout input='Enter': words at 2200 ms shown :: 2200
+PASS css/mist visible throughout input='Enter': announce at 3000 ms shown :: 3000
+PASS css/mist visible throughout input='Enter': board at 4300 ms shown :: 4300
+PASS css/mist visible throughout input='Enter': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+FAIL css/mist visible throughout input='Enter': board focus yes :: focus=BODY
+PASS css/mist visible throughout input='Enter': no page errors
+FAIL css/mist hide@mount+700 (before tap) via touch-only input=' ': nothing new while hidden :: new=[['leadOn', 1182]]
+FAIL css/mist hide@mount+700 (before tap) via touch-only input=' ': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/mist hide@mount+700 (before tap) via touch-only input=' ': tap took
+PASS css/mist hide@mount+700 (before tap) via touch-only input=' ': cardIn at 60 ms shown :: 282
+FAIL css/mist hide@mount+700 (before tap) via touch-only input=' ': leadOn at 1100 ms shown :: 700
+PASS css/mist hide@mount+700 (before tap) via touch-only input=' ': leadOff at 1600 ms shown :: 1600
+PASS css/mist hide@mount+700 (before tap) via touch-only input=' ': flipped at 1800 ms shown :: 1800
+PASS css/mist hide@mount+700 (before tap) via touch-only input=' ': words at 2200 ms shown :: 2200
+PASS css/mist hide@mount+700 (before tap) via touch-only input=' ': announce at 3000 ms shown :: 3000
+PASS css/mist hide@mount+700 (before tap) via touch-only input=' ': board at 4300 ms shown :: 4300
+PASS css/mist hide@mount+700 (before tap) via touch-only input=' ': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+FAIL css/mist hide@mount+700 (before tap) via touch-only input=' ': board focus yes :: focus=BODY
+PASS css/mist hide@mount+700 (before tap) via touch-only input=' ': no page errors
+PASS css/mist hide@tap+900 (mid-flip) via freeze input='mouse': tap took
+FAIL css/mist hide@tap+900 (mid-flip) via freeze input='mouse': nothing new while hidden :: new=[['leadOff', 3402], ['flipped', 3602], ['words', 4002], ['announce', 4802], ['board', 6102]]
+FAIL css/mist hide@tap+900 (mid-flip) via freeze input='mouse': CSS animations held :: opacity@s7-card vanished at 1016.7029999992035/1100, transform@s7-card vanished at 1016.7029999992035/1400, opacity@s7-lead vanished at 766.6519999999999/1100, s7-shadow@s7-shadow vanished at 550.0550000013998/1800, s7-flip@s7-inner vanished at 550.0550000013998/1800, s7-sheen@s7-light vanished at 550.0550000013998/1800, s7-sheen@s7-light vanished at 550.0550000013998/1800, s7-run@svg vanished at 550.0550000013998/3300, s7-breathe@s7-face still running (running/running)
+PASS css/mist hide@tap+900 (mid-flip) via freeze input='mouse': cardIn at 60 ms shown :: 276
+FAIL css/mist hide@tap+900 (mid-flip) via freeze input='mouse': leadOn at 1100 ms shown :: 1079
+FAIL css/mist hide@tap+900 (mid-flip) via freeze input='mouse': leadOff at 1600 ms shown :: 900
+FAIL css/mist hide@tap+900 (mid-flip) via freeze input='mouse': flipped at 1800 ms shown :: 900
+FAIL css/mist hide@tap+900 (mid-flip) via freeze input='mouse': words at 2200 ms shown :: 900
+FAIL css/mist hide@tap+900 (mid-flip) via freeze input='mouse': announce at 3000 ms shown :: 900
+FAIL css/mist hide@tap+900 (mid-flip) via freeze input='mouse': board at 4300 ms shown :: 900
+PASS css/mist hide@tap+900 (mid-flip) via freeze input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS css/mist hide@tap+900 (mid-flip) via freeze input='mouse': board focus no :: focus=BODY
+PASS css/mist hide@tap+900 (mid-flip) via freeze input='mouse': no page errors
+PASS css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': tap took
+FAIL css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': nothing new while hidden :: new=[['words', 4000], ['announce', 4800], ['board', 6100]]
+FAIL css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': cardIn at 60 ms shown :: 269
+FAIL css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': leadOn at 1100 ms shown :: 1085
+PASS css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': leadOff at 1600 ms shown :: 1600
+PASS css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': flipped at 1800 ms shown :: 1800
+FAIL css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': words at 2200 ms shown :: 2000
+FAIL css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': announce at 3000 ms shown :: 2000
+FAIL css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': board at 4300 ms shown :: 2000
+PASS css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': board focus no :: focus=BODY
+PASS css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': no page errors
+PASS css/mist hide@tap+2600 (words, before line) via bfcache input=' ': tap took
+FAIL css/mist hide@tap+2600 (words, before line) via bfcache input=' ': nothing new while hidden :: new=[['announce', 4781], ['board', 6081]]
+FAIL css/mist hide@tap+2600 (words, before line) via bfcache input=' ': CSS animations held :: opacity@s7-lead vanished at 600.0280000008527/1100, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/mist hide@tap+2600 (words, before line) via bfcache input=' ': cardIn at 60 ms shown :: 269
+FAIL css/mist hide@tap+2600 (words, before line) via bfcache input=' ': leadOn at 1100 ms shown :: 1088
+PASS css/mist hide@tap+2600 (words, before line) via bfcache input=' ': leadOff at 1600 ms shown :: 1600
+PASS css/mist hide@tap+2600 (words, before line) via bfcache input=' ': flipped at 1800 ms shown :: 1800
+PASS css/mist hide@tap+2600 (words, before line) via bfcache input=' ': words at 2200 ms shown :: 2200
+FAIL css/mist hide@tap+2600 (words, before line) via bfcache input=' ': announce at 3000 ms shown :: 2600
+FAIL css/mist hide@tap+2600 (words, before line) via bfcache input=' ': board at 4300 ms shown :: 2600
+PASS css/mist hide@tap+2600 (words, before line) via bfcache input=' ': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+FAIL css/mist hide@tap+2600 (words, before line) via bfcache input=' ': board focus yes :: focus=BODY
+PASS css/mist hide@tap+2600 (words, before line) via bfcache input=' ': no page errors
+PASS css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': tap took
+FAIL css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': nothing new while hidden :: new=[['board', 6108]]
+FAIL css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': CSS animations held :: opacity@s7-lead vanished at 1050.0469999975471/1100, new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': cardIn at 60 ms shown :: 281
+FAIL css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': leadOn at 1100 ms shown :: 1081
+PASS css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': words at 2200 ms shown :: 2200
+PASS css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': announce at 3000 ms shown :: 3000
+FAIL css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': board at 4300 ms shown :: 3600
+PASS css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': board focus no :: focus=BODY
+PASS css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': no page errors
+PASS css/elevator visible throughout input='mouse': tap took
+PASS css/elevator visible throughout input='mouse': cardIn at 60 ms shown :: 283
+FAIL css/elevator visible throughout input='mouse': leadOn at 1100 ms shown :: 1088
+PASS css/elevator visible throughout input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/elevator visible throughout input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/elevator visible throughout input='mouse': words at 2200 ms shown :: 2200
+PASS css/elevator visible throughout input='mouse': announce at 3000 ms shown :: 3000
+PASS css/elevator visible throughout input='mouse': board at 4300 ms shown :: 4300
+PASS css/elevator visible throughout input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS css/elevator visible throughout input='mouse': board focus no :: focus=BODY
+PASS css/elevator visible throughout input='mouse': no page errors
+FAIL css/elevator hide@mount+700 (before tap) via freeze input='mouse': nothing new while hidden :: new=[['leadOn', 1179]]
+FAIL css/elevator hide@mount+700 (before tap) via freeze input='mouse': CSS animations held :: opacity@s7-card vanished at 116.69899999791522/1100, transform@s7-card vanished at 116.69899999791522/1400, s7-breathe@s7-face still running (running/running)
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': tap took
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': cardIn at 60 ms shown :: 283
+FAIL css/elevator hide@mount+700 (before tap) via freeze input='mouse': leadOn at 1100 ms shown :: 700
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': words at 2200 ms shown :: 2200
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': announce at 3000 ms shown :: 3000
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': board at 4300 ms shown :: 4300
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': board focus no :: focus=BODY
+PASS css/elevator hide@mount+700 (before tap) via freeze input='mouse': no page errors
+PASS css/elevator hide@tap+900 (mid-flip) via vis input='Enter': tap took
+FAIL css/elevator hide@tap+900 (mid-flip) via vis input='Enter': nothing new while hidden :: new=[['leadOff', 3396], ['flipped', 3596], ['words', 3996], ['announce', 4796], ['board', 6096]]
+FAIL css/elevator hide@tap+900 (mid-flip) via vis input='Enter': CSS animations held :: opacity@s7-card vanished at 1066.5820000020497/1100, transform@s7-card vanished at 1066.5820000020497/1400, s7-shadow@s7-shadow vanished at 566.6020000015444/1800, s7-flip@s7-inner vanished at 566.6020000015444/1800, s7-sheen@s7-light vanished at 566.6020000015444/1800, s7-sheen@s7-light vanished at 566.6020000015444/1800, s7-run@svg vanished at 566.6020000015444/3300, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/elevator hide@tap+900 (mid-flip) via vis input='Enter': cardIn at 60 ms shown :: 277
+FAIL css/elevator hide@tap+900 (mid-flip) via vis input='Enter': leadOn at 1100 ms shown :: 1087
+FAIL css/elevator hide@tap+900 (mid-flip) via vis input='Enter': leadOff at 1600 ms shown :: 900
+FAIL css/elevator hide@tap+900 (mid-flip) via vis input='Enter': flipped at 1800 ms shown :: 900
+FAIL css/elevator hide@tap+900 (mid-flip) via vis input='Enter': words at 2200 ms shown :: 900
+FAIL css/elevator hide@tap+900 (mid-flip) via vis input='Enter': announce at 3000 ms shown :: 900
+FAIL css/elevator hide@tap+900 (mid-flip) via vis input='Enter': board at 4300 ms shown :: 900
+PASS css/elevator hide@tap+900 (mid-flip) via vis input='Enter': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+FAIL css/elevator hide@tap+900 (mid-flip) via vis input='Enter': board focus yes :: focus=BODY
+PASS css/elevator hide@tap+900 (mid-flip) via vis input='Enter': no page errors
+PASS css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': tap took
+FAIL css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': nothing new while hidden :: new=[['words', 3987], ['announce', 4787], ['board', 6087]]
+FAIL css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': cardIn at 60 ms shown :: 272
+FAIL css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': leadOn at 1100 ms shown :: 1089
+PASS css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': flipped at 1800 ms shown :: 1800
+FAIL css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': words at 2200 ms shown :: 2000
+FAIL css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': announce at 3000 ms shown :: 2000
+FAIL css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': board at 4300 ms shown :: 2000
+PASS css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': board focus no :: focus=BODY
+PASS css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': no page errors
+PASS css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': tap took
+FAIL css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': nothing new while hidden :: new=[['announce', 4822], ['board', 6122]]
+FAIL css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': CSS animations held :: opacity@s7-lead vanished at 650.072000001193/1100, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': cardIn at 60 ms shown :: 52
+FAIL css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': leadOn at 1100 ms shown :: 1082
+PASS css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': flipped at 1800 ms shown :: 1800
+PASS css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': words at 2200 ms shown :: 2200
+FAIL css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': announce at 3000 ms shown :: 2600
+FAIL css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': board at 4300 ms shown :: 2600
+PASS css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': board focus no :: focus=BODY
+PASS css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': no page errors
+PASS css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': tap took
+FAIL css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': nothing new while hidden :: new=[['board', 6097]]
+FAIL css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': CSS animations held :: opacity@s7-lead vanished at 1066.6270000014456/1100, new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': cardIn at 60 ms shown :: 270
+FAIL css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': leadOn at 1100 ms shown :: 1082
+PASS css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': leadOff at 1600 ms shown :: 1600
+PASS css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': flipped at 1800 ms shown :: 1800
+PASS css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': words at 2200 ms shown :: 2200
+PASS css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': announce at 3000 ms shown :: 3000
+FAIL css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': board at 4300 ms shown :: 3600
+PASS css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': one flip, one ride :: {'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+FAIL css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': board focus yes :: focus=BODY
+PASS css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': no page errors
+PASS css/comet keyboard only: Tab reaches the card as a button named by her line :: {"focused": true, "role": "button", "tab": 0, "name": "오늘 당신을 데리러 올 것은..."}
+FAIL css/comet keyboard only: revealed card read as text in order en, ko, desc, quote, tag :: positions=[1, 2, 3, 4, 0] ax='- paragraph: A BOLDER ME\n- paragraph: Comet Carriage\n- paragraph: 코멧 캐리지\n- paragraph: 별똥별을 타고, 찰나의 순간에. 당신의 소원이 향하는 곳으로 이동해요.\n- paragraph: "\\"지금, 상상하는 그곳이 이미 가까워요.\\""'
+FAIL css/comet keyboard only: focus stays on the card after the flip
+FAIL css/comet keyboard only: board button takes focus when it appears
+FAIL css/comet keyboard only: Enter on the board goes on exactly once :: next calls=0 (after first press 0)
+PASS css/comet keyboard only: one flip
+PASS css/comet keyboard only: no page errors
+PASS gl/train visible throughout input='Enter': tap took
+PASS gl/train visible throughout input='Enter': cardIn at 60 ms shown :: 265
+FAIL gl/train visible throughout input='Enter': leadOn at 1100 ms shown :: 1082
+PASS gl/train visible throughout input='Enter': leadOff at 1600 ms shown :: 1600
+PASS gl/train visible throughout input='Enter': flipped at 1800 ms shown :: 1816
+PASS gl/train visible throughout input='Enter': words at 2200 ms shown :: 2200
+PASS gl/train visible throughout input='Enter': announce at 3000 ms shown :: 3000
+PASS gl/train visible throughout input='Enter': board at 4300 ms shown :: 4300
+PASS gl/train visible throughout input='Enter': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS gl/train visible throughout input='Enter': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/train visible throughout input='Enter': board focus yes :: focus=BODY
+PASS gl/train visible throughout input='Enter': no page errors
+FAIL gl/train hide@mount+700 (before tap) via vis input='mouse': nothing new while hidden :: new=[['leadOn', 1176]]
+FAIL gl/train hide@mount+700 (before tap) via vis input='mouse': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': tap took
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': cardIn at 60 ms shown :: 267
+FAIL gl/train hide@mount+700 (before tap) via vis input='mouse': leadOn at 1100 ms shown :: 700
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': flipped at 1800 ms shown :: 1820
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': words at 2200 ms shown :: 2200
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': announce at 3000 ms shown :: 3000
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': board at 4300 ms shown :: 4300
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': board focus no :: focus=BODY
+PASS gl/train hide@mount+700 (before tap) via vis input='mouse': no page errors
+PASS gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': tap took
+FAIL gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': nothing new while hidden :: new=[['leadOff', 3438], ['flipped', 3648], ['words', 4038], ['announce', 4838], ['board', 6138]]
+FAIL gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': CSS animations held :: opacity@s7-card vanished at 850.05800000014/1100, transform@s7-card vanished at 850.05800000014/1400, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': cardIn at 60 ms shown :: 262
+FAIL gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': leadOn at 1100 ms shown :: 1083
+FAIL gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': leadOff at 1600 ms shown :: 900
+FAIL gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': flipped at 1800 ms shown :: 900
+FAIL gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': words at 2200 ms shown :: 900
+FAIL gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': announce at 3000 ms shown :: 900
+FAIL gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': board at 4300 ms shown :: 900
+PASS gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': board focus no :: focus=BODY
+PASS gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': no page errors
+PASS gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': tap took
+FAIL gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': nothing new while hidden :: new=[['words', 3997], ['announce', 4797], ['board', 6097]]
+FAIL gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': cardIn at 60 ms shown :: 264
+FAIL gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': leadOn at 1100 ms shown :: 1082
+PASS gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': leadOff at 1600 ms shown :: 1600
+PASS gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': flipped at 1800 ms shown :: 1819
+FAIL gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': words at 2200 ms shown :: 2000
+FAIL gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': announce at 3000 ms shown :: 2000
+FAIL gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': board at 4300 ms shown :: 2000
+PASS gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': board focus yes :: focus=BODY
+PASS gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': no page errors
+PASS gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': tap took
+FAIL gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': nothing new while hidden :: new=[['announce', 4798], ['board', 6098]]
+FAIL gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': CSS animations held :: opacity@s7-lead vanished at 516.7000000000002/1096.5225778442334, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': cardIn at 60 ms shown :: 277
+FAIL gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': leadOn at 1100 ms shown :: 1080
+PASS gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': flipped at 1800 ms shown :: 1818
+PASS gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': words at 2200 ms shown :: 2200
+FAIL gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': announce at 3000 ms shown :: 2600
+FAIL gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': board at 4300 ms shown :: 2600
+PASS gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': board focus no :: focus=BODY
+PASS gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': no page errors
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': tap took
+FAIL gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': nothing new while hidden :: new=[['board', 6098]]
+FAIL gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': CSS animations held :: opacity@s7-lead vanished at 1049.958/1097.8010125632488, new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': cardIn at 60 ms shown :: 264
+FAIL gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': leadOn at 1100 ms shown :: 1084
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': leadOff at 1600 ms shown :: 1600
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': flipped at 1800 ms shown :: 1818
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': words at 2200 ms shown :: 2200
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': announce at 3000 ms shown :: 3000
+FAIL gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': board at 4300 ms shown :: 3600
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': board focus no :: focus=BODY
+PASS gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': no page errors
+PASS gl/ferry visible throughout input='mouse': tap took
+PASS gl/ferry visible throughout input='mouse': cardIn at 60 ms shown :: 265
+FAIL gl/ferry visible throughout input='mouse': leadOn at 1100 ms shown :: 1074
+PASS gl/ferry visible throughout input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/ferry visible throughout input='mouse': flipped at 1800 ms shown :: 1822
+PASS gl/ferry visible throughout input='mouse': words at 2200 ms shown :: 2200
+PASS gl/ferry visible throughout input='mouse': announce at 3000 ms shown :: 3000
+PASS gl/ferry visible throughout input='mouse': board at 4300 ms shown :: 4300
+PASS gl/ferry visible throughout input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS gl/ferry visible throughout input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/ferry visible throughout input='mouse': board focus no :: focus=BODY
+PASS gl/ferry visible throughout input='mouse': no page errors
+FAIL gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': nothing new while hidden :: new=[['leadOn', 1176]]
+FAIL gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': tap took
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': cardIn at 60 ms shown :: 265
+FAIL gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': leadOn at 1100 ms shown :: 700
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': leadOff at 1600 ms shown :: 1600
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': flipped at 1800 ms shown :: 1823
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': words at 2200 ms shown :: 2200
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': announce at 3000 ms shown :: 3000
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': board at 4300 ms shown :: 4300
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': board focus yes :: focus=BODY
+PASS gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': no page errors
+PASS gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': tap took
+FAIL gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': nothing new while hidden :: new=[['leadOff', 3399], ['flipped', 3616], ['words', 3999], ['announce', 4799], ['board', 6099]]
+FAIL gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': CSS animations held :: opacity@s7-card vanished at 850.009999997291/1100, transform@s7-card vanished at 850.009999997291/1400, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': cardIn at 60 ms shown :: 272
+FAIL gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': leadOn at 1100 ms shown :: 1082
+FAIL gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': leadOff at 1600 ms shown :: 900
+FAIL gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': flipped at 1800 ms shown :: 900
+FAIL gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': words at 2200 ms shown :: 900
+FAIL gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': announce at 3000 ms shown :: 900
+FAIL gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': board at 4300 ms shown :: 900
+PASS gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': board focus no :: focus=BODY
+PASS gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': no page errors
+PASS gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': tap took
+FAIL gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': nothing new while hidden :: new=[['words', 4010], ['announce', 4810], ['board', 6110]]
+FAIL gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': cardIn at 60 ms shown :: 265
+FAIL gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': leadOn at 1100 ms shown :: 1080
+PASS gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': flipped at 1800 ms shown :: 1822
+FAIL gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': words at 2200 ms shown :: 2000
+FAIL gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': announce at 3000 ms shown :: 2000
+FAIL gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': board at 4300 ms shown :: 2000
+PASS gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': board focus no :: focus=BODY
+PASS gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': no page errors
+PASS gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': tap took
+FAIL gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': nothing new while hidden :: new=[['announce', 4815], ['board', 6115]]
+FAIL gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': CSS animations held :: opacity@s7-lead vanished at 533.3119999999998/1096.5296053310062, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': cardIn at 60 ms shown :: 267
+FAIL gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': leadOn at 1100 ms shown :: 1074
+PASS gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': leadOff at 1600 ms shown :: 1600
+PASS gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': flipped at 1800 ms shown :: 1817
+PASS gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': words at 2200 ms shown :: 2200
+FAIL gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': announce at 3000 ms shown :: 2600
+FAIL gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': board at 4300 ms shown :: 2600
+PASS gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': board focus no :: focus=BODY
+PASS gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': no page errors
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': tap took
+FAIL gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': nothing new while hidden :: new=[['board', 6120]]
+FAIL gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': CSS animations held :: opacity@svg vanished at 916.6459999990067/1600, opacity@s7-tag vanished at 699.9880000014556/1200, opacity@s7-words vanished at 699.9880000014556/1200, opacity@s7-lead vanished at 1049.9999999999998/1094.933066868072, opacity@s7-announce vanished at 283.3000000000001/1100, s7-breathe@s7-face still running (running/running)
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': cardIn at 60 ms shown :: 269
+FAIL gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': leadOn at 1100 ms shown :: 1078
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': flipped at 1800 ms shown :: 1812
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': words at 2200 ms shown :: 2200
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': announce at 3000 ms shown :: 3000
+FAIL gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': board at 4300 ms shown :: 3600
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': board focus no :: focus=BODY
+PASS gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': no page errors
+PASS gl/comet visible throughout input='Enter': tap took
+PASS gl/comet visible throughout input='Enter': cardIn at 60 ms shown :: 284
+FAIL gl/comet visible throughout input='Enter': leadOn at 1100 ms shown :: 1086
+PASS gl/comet visible throughout input='Enter': leadOff at 1600 ms shown :: 1600
+PASS gl/comet visible throughout input='Enter': flipped at 1800 ms shown :: 1821
+PASS gl/comet visible throughout input='Enter': words at 2200 ms shown :: 2200
+PASS gl/comet visible throughout input='Enter': announce at 3000 ms shown :: 3000
+PASS gl/comet visible throughout input='Enter': board at 4300 ms shown :: 4300
+PASS gl/comet visible throughout input='Enter': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS gl/comet visible throughout input='Enter': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/comet visible throughout input='Enter': board focus yes :: focus=BODY
+PASS gl/comet visible throughout input='Enter': no page errors
+FAIL gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': nothing new while hidden :: new=[['leadOn', 1181]]
+FAIL gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': tap took
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': cardIn at 60 ms shown :: 265
+FAIL gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': leadOn at 1100 ms shown :: 700
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': leadOff at 1600 ms shown :: 1600
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': flipped at 1800 ms shown :: 1816
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': words at 2200 ms shown :: 2200
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': announce at 3000 ms shown :: 3000
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': board at 4300 ms shown :: 4300
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': board focus no :: focus=BODY
+PASS gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': no page errors
+PASS gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': tap took
+FAIL gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': nothing new while hidden :: new=[['leadOff', 3403], ['flipped', 3616], ['words', 4003], ['announce', 4803], ['board', 6103]]
+FAIL gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': CSS animations held :: opacity@s7-card vanished at 850.0419999997048/1100, transform@s7-card vanished at 850.0419999997048/1400, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': cardIn at 60 ms shown :: 278
+FAIL gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': leadOn at 1100 ms shown :: 1081
+FAIL gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': leadOff at 1600 ms shown :: 900
+FAIL gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': flipped at 1800 ms shown :: 900
+FAIL gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': words at 2200 ms shown :: 900
+FAIL gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': announce at 3000 ms shown :: 900
+FAIL gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': board at 4300 ms shown :: 900
+PASS gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': board focus yes :: focus=BODY
+PASS gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': no page errors
+PASS gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': tap took
+FAIL gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': nothing new while hidden :: new=[['words', 4030], ['announce', 4830], ['board', 6130]]
+FAIL gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+FAIL gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': cardIn at 60 ms shown :: 42
+FAIL gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': leadOn at 1100 ms shown :: 1077
+PASS gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': flipped at 1800 ms shown :: 1818
+FAIL gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': words at 2200 ms shown :: 2000
+FAIL gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': announce at 3000 ms shown :: 2000
+FAIL gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': board at 4300 ms shown :: 2000
+PASS gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': board focus no :: focus=BODY
+PASS gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': no page errors
+PASS gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': tap took
+FAIL gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': nothing new while hidden :: new=[['announce', 4819], ['board', 6119]]
+FAIL gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': CSS animations held :: opacity@svg vanished at 400.0740000019025/1600, opacity@s7-tag vanished at 200.08200000024522/1200, opacity@s7-words vanished at 200.08200000024522/1200, opacity@s7-lead vanished at 533.312/1099.4633029648262, s7-breathe@s7-face still running (running/running)
+PASS gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': cardIn at 60 ms shown :: 268
+FAIL gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': leadOn at 1100 ms shown :: 1080
+PASS gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': leadOff at 1600 ms shown :: 1600
+PASS gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': flipped at 1800 ms shown :: 1813
+PASS gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': words at 2200 ms shown :: 2200
+FAIL gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': announce at 3000 ms shown :: 2600
+FAIL gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': board at 4300 ms shown :: 2600
+PASS gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': board focus no :: focus=BODY
+PASS gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': no page errors
+PASS gl/comet hide@tap+3600 (line, before button) via vis input=' ': tap took
+FAIL gl/comet hide@tap+3600 (line, before button) via vis input=' ': nothing new while hidden :: new=[['board', 6102]]
+FAIL gl/comet hide@tap+3600 (line, before button) via vis input=' ': CSS animations held :: opacity@s7-lead vanished at 1049.958/1094.9500170524168, new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/comet hide@tap+3600 (line, before button) via vis input=' ': cardIn at 60 ms shown :: 265
+FAIL gl/comet hide@tap+3600 (line, before button) via vis input=' ': leadOn at 1100 ms shown :: 1081
+PASS gl/comet hide@tap+3600 (line, before button) via vis input=' ': leadOff at 1600 ms shown :: 1600
+PASS gl/comet hide@tap+3600 (line, before button) via vis input=' ': flipped at 1800 ms shown :: 1814
+PASS gl/comet hide@tap+3600 (line, before button) via vis input=' ': words at 2200 ms shown :: 2200
+PASS gl/comet hide@tap+3600 (line, before button) via vis input=' ': announce at 3000 ms shown :: 3000
+FAIL gl/comet hide@tap+3600 (line, before button) via vis input=' ': board at 4300 ms shown :: 3600
+PASS gl/comet hide@tap+3600 (line, before button) via vis input=' ': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS gl/comet hide@tap+3600 (line, before button) via vis input=' ': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/comet hide@tap+3600 (line, before button) via vis input=' ': board focus yes :: focus=BODY
+PASS gl/comet hide@tap+3600 (line, before button) via vis input=' ': no page errors
+PASS gl/liner visible throughout input='mouse': tap took
+PASS gl/liner visible throughout input='mouse': cardIn at 60 ms shown :: 277
+FAIL gl/liner visible throughout input='mouse': leadOn at 1100 ms shown :: 1084
+PASS gl/liner visible throughout input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/liner visible throughout input='mouse': flipped at 1800 ms shown :: 1821
+PASS gl/liner visible throughout input='mouse': words at 2200 ms shown :: 2200
+PASS gl/liner visible throughout input='mouse': announce at 3000 ms shown :: 3000
+PASS gl/liner visible throughout input='mouse': board at 4300 ms shown :: 4300
+PASS gl/liner visible throughout input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS gl/liner visible throughout input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/liner visible throughout input='mouse': board focus no :: focus=BODY
+PASS gl/liner visible throughout input='mouse': no page errors
+FAIL gl/liner hide@mount+700 (before tap) via focus-only input='mouse': nothing new while hidden :: new=[['leadOn', 1187]]
+FAIL gl/liner hide@mount+700 (before tap) via focus-only input='mouse': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': tap took
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': cardIn at 60 ms shown :: 280
+FAIL gl/liner hide@mount+700 (before tap) via focus-only input='mouse': leadOn at 1100 ms shown :: 700
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': flipped at 1800 ms shown :: 1823
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': words at 2200 ms shown :: 2200
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': announce at 3000 ms shown :: 3000
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': board at 4300 ms shown :: 4300
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': board focus no :: focus=BODY
+PASS gl/liner hide@mount+700 (before tap) via focus-only input='mouse': no page errors
+PASS gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': tap took
+FAIL gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': nothing new while hidden :: new=[['leadOff', 3406], ['flipped', 3616], ['words', 4006], ['announce', 4806], ['board', 6106]]
+FAIL gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': CSS animations held :: opacity@s7-card vanished at 816.6490000009827/1100, transform@s7-card vanished at 816.6490000009827/1400, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': cardIn at 60 ms shown :: 270
+FAIL gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': leadOn at 1100 ms shown :: 1083
+FAIL gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': leadOff at 1600 ms shown :: 900
+FAIL gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': flipped at 1800 ms shown :: 900
+FAIL gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': words at 2200 ms shown :: 900
+FAIL gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': announce at 3000 ms shown :: 900
+FAIL gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': board at 4300 ms shown :: 900
+PASS gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': board focus no :: focus=BODY
+PASS gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': no page errors
+PASS gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': tap took
+FAIL gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': nothing new while hidden :: new=[['words', 4005], ['announce', 4805], ['board', 6105]]
+FAIL gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': CSS animations held :: opacity@svg vanished at 83.42300000137914/1600, opacity@s7-lead vanished at 199.99200000000016/1097.8035733258346, s7-breathe@s7-face still running (running/running)
+PASS gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': cardIn at 60 ms shown :: 270
+FAIL gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': leadOn at 1100 ms shown :: 1082
+PASS gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': leadOff at 1600 ms shown :: 1600
+PASS gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': flipped at 1800 ms shown :: 1811
+FAIL gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': words at 2200 ms shown :: 2000
+FAIL gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': announce at 3000 ms shown :: 2000
+FAIL gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': board at 4300 ms shown :: 2000
+PASS gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': board focus yes :: focus=BODY
+PASS gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': no page errors
+PASS gl/liner hide@tap+2600 (words, before line) via vis input='mouse': tap took
+FAIL gl/liner hide@tap+2600 (words, before line) via vis input='mouse': nothing new while hidden :: new=[['announce', 4802], ['board', 6102]]
+FAIL gl/liner hide@tap+2600 (words, before line) via vis input='mouse': CSS animations held :: opacity@s7-lead vanished at 533.1999999999999/1097.8073442415025, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/liner hide@tap+2600 (words, before line) via vis input='mouse': cardIn at 60 ms shown :: 263
+FAIL gl/liner hide@tap+2600 (words, before line) via vis input='mouse': leadOn at 1100 ms shown :: 1083
+PASS gl/liner hide@tap+2600 (words, before line) via vis input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/liner hide@tap+2600 (words, before line) via vis input='mouse': flipped at 1800 ms shown :: 1814
+PASS gl/liner hide@tap+2600 (words, before line) via vis input='mouse': words at 2200 ms shown :: 2200
+FAIL gl/liner hide@tap+2600 (words, before line) via vis input='mouse': announce at 3000 ms shown :: 2600
+FAIL gl/liner hide@tap+2600 (words, before line) via vis input='mouse': board at 4300 ms shown :: 2600
+PASS gl/liner hide@tap+2600 (words, before line) via vis input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS gl/liner hide@tap+2600 (words, before line) via vis input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/liner hide@tap+2600 (words, before line) via vis input='mouse': board focus no :: focus=BODY
+PASS gl/liner hide@tap+2600 (words, before line) via vis input='mouse': no page errors
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': tap took
+FAIL gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': nothing new while hidden :: new=[['board', 6124]]
+FAIL gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': CSS animations held :: opacity@s7-lead vanished at 1050.066/1099.4571620336922, new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': cardIn at 60 ms shown :: 277
+FAIL gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': leadOn at 1100 ms shown :: 1076
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': flipped at 1800 ms shown :: 1824
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': words at 2200 ms shown :: 2200
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': announce at 3000 ms shown :: 3000
+FAIL gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': board at 4300 ms shown :: 3600
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': board focus no :: focus=BODY
+PASS gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': no page errors
+PASS gl/mist visible throughout input='Enter': tap took
+PASS gl/mist visible throughout input='Enter': cardIn at 60 ms shown :: 267
+FAIL gl/mist visible throughout input='Enter': leadOn at 1100 ms shown :: 1082
+PASS gl/mist visible throughout input='Enter': leadOff at 1600 ms shown :: 1600
+PASS gl/mist visible throughout input='Enter': flipped at 1800 ms shown :: 1815
+PASS gl/mist visible throughout input='Enter': words at 2200 ms shown :: 2200
+PASS gl/mist visible throughout input='Enter': announce at 3000 ms shown :: 3000
+PASS gl/mist visible throughout input='Enter': board at 4300 ms shown :: 4300
+PASS gl/mist visible throughout input='Enter': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS gl/mist visible throughout input='Enter': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/mist visible throughout input='Enter': board focus yes :: focus=BODY
+PASS gl/mist visible throughout input='Enter': no page errors
+FAIL gl/mist hide@mount+700 (before tap) via touch-only input=' ': nothing new while hidden :: new=[['leadOn', 1189]]
+FAIL gl/mist hide@mount+700 (before tap) via touch-only input=' ': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running), transform@s7-card still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': tap took
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': cardIn at 60 ms shown :: 262
+FAIL gl/mist hide@mount+700 (before tap) via touch-only input=' ': leadOn at 1100 ms shown :: 700
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': leadOff at 1600 ms shown :: 1600
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': flipped at 1800 ms shown :: 1822
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': words at 2200 ms shown :: 2200
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': announce at 3000 ms shown :: 3000
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': board at 4300 ms shown :: 4300
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/mist hide@mount+700 (before tap) via touch-only input=' ': board focus yes :: focus=BODY
+PASS gl/mist hide@mount+700 (before tap) via touch-only input=' ': no page errors
+PASS gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': tap took
+FAIL gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': nothing new while hidden :: new=[['leadOff', 3410], ['flipped', 3632], ['words', 4010], ['announce', 4810], ['board', 6110]]
+FAIL gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': CSS animations held :: opacity@s7-card vanished at 850.0119999983755/1100, transform@s7-card vanished at 850.0119999983755/1400, opacity@s7-lead vanished at 633.4/1100, s7-breathe@s7-face still running (running/running)
+PASS gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': cardIn at 60 ms shown :: 265
+FAIL gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': leadOn at 1100 ms shown :: 1081
+FAIL gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': leadOff at 1600 ms shown :: 900
+FAIL gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': flipped at 1800 ms shown :: 900
+FAIL gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': words at 2200 ms shown :: 900
+FAIL gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': announce at 3000 ms shown :: 900
+FAIL gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': board at 4300 ms shown :: 900
+PASS gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': board focus no :: focus=BODY
+PASS gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': no page errors
+PASS gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': tap took
+FAIL gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': nothing new while hidden :: new=[['words', 4011], ['announce', 4811], ['board', 6111]]
+FAIL gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': cardIn at 60 ms shown :: 268
+FAIL gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': leadOn at 1100 ms shown :: 1077
+PASS gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': leadOff at 1600 ms shown :: 1600
+PASS gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': flipped at 1800 ms shown :: 1821
+FAIL gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': words at 2200 ms shown :: 2000
+FAIL gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': announce at 3000 ms shown :: 2000
+FAIL gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': board at 4300 ms shown :: 2000
+PASS gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': board focus no :: focus=BODY
+PASS gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': no page errors
+PASS gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': tap took
+FAIL gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': nothing new while hidden :: new=[['announce', 4806], ['board', 6106]]
+FAIL gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': CSS animations held :: opacity@s7-lead vanished at 533.312/1096.5236067259082, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': cardIn at 60 ms shown :: 265
+FAIL gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': leadOn at 1100 ms shown :: 1083
+PASS gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': leadOff at 1600 ms shown :: 1600
+PASS gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': flipped at 1800 ms shown :: 1810
+PASS gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': words at 2200 ms shown :: 2200
+FAIL gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': announce at 3000 ms shown :: 2600
+FAIL gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': board at 4300 ms shown :: 2600
+PASS gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': board focus yes :: focus=BODY
+PASS gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': no page errors
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': tap took
+FAIL gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': nothing new while hidden :: new=[['board', 6097]]
+FAIL gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': CSS animations held :: opacity@s7-lead vanished at 1049.9999999999998/1097.800608089887, new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': cardIn at 60 ms shown :: 275
+FAIL gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': leadOn at 1100 ms shown :: 1083
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': flipped at 1800 ms shown :: 1819
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': words at 2200 ms shown :: 2200
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': announce at 3000 ms shown :: 3000
+FAIL gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': board at 4300 ms shown :: 3600
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': board focus no :: focus=BODY
+PASS gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': no page errors
+PASS gl/elevator visible throughout input='mouse': tap took
+PASS gl/elevator visible throughout input='mouse': cardIn at 60 ms shown :: 273
+FAIL gl/elevator visible throughout input='mouse': leadOn at 1100 ms shown :: 1082
+PASS gl/elevator visible throughout input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/elevator visible throughout input='mouse': flipped at 1800 ms shown :: 1817
+PASS gl/elevator visible throughout input='mouse': words at 2200 ms shown :: 2200
+PASS gl/elevator visible throughout input='mouse': announce at 3000 ms shown :: 3000
+PASS gl/elevator visible throughout input='mouse': board at 4300 ms shown :: 4300
+PASS gl/elevator visible throughout input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS gl/elevator visible throughout input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/elevator visible throughout input='mouse': board focus no :: focus=BODY
+PASS gl/elevator visible throughout input='mouse': no page errors
+FAIL gl/elevator hide@mount+700 (before tap) via freeze input='mouse': nothing new while hidden :: new=[['leadOn', 1190]]
+FAIL gl/elevator hide@mount+700 (before tap) via freeze input='mouse': CSS animations held :: opacity@s7-card vanished at 99.98000000207685/1100, transform@s7-card vanished at 99.98000000207685/1400, s7-breathe@s7-face still running (running/running)
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': tap took
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': cardIn at 60 ms shown :: 264
+FAIL gl/elevator hide@mount+700 (before tap) via freeze input='mouse': leadOn at 1100 ms shown :: 700
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': flipped at 1800 ms shown :: 1823
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': words at 2200 ms shown :: 2200
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': announce at 3000 ms shown :: 3000
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': board at 4300 ms shown :: 4300
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': board focus no :: focus=BODY
+PASS gl/elevator hide@mount+700 (before tap) via freeze input='mouse': no page errors
+PASS gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': tap took
+FAIL gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': nothing new while hidden :: new=[['leadOff', 3426], ['flipped', 3648], ['words', 4026], ['announce', 4826], ['board', 6126]]
+FAIL gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': CSS animations held :: opacity@s7-card vanished at 866.7180000009564/1100, transform@s7-card vanished at 866.7180000009564/1400, new animations while hidden: opacity@svg, opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': cardIn at 60 ms shown :: 278
+FAIL gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': leadOn at 1100 ms shown :: 1078
+FAIL gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': leadOff at 1600 ms shown :: 900
+FAIL gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': flipped at 1800 ms shown :: 900
+FAIL gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': words at 2200 ms shown :: 900
+FAIL gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': announce at 3000 ms shown :: 900
+FAIL gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': board at 4300 ms shown :: 900
+PASS gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': board focus yes :: focus=BODY
+PASS gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': no page errors
+PASS gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': tap took
+FAIL gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': nothing new while hidden :: new=[['words', 4002], ['announce', 4802], ['board', 6102]]
+FAIL gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-lead still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': cardIn at 60 ms shown :: 271
+FAIL gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': leadOn at 1100 ms shown :: 1081
+PASS gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': flipped at 1800 ms shown :: 1814
+FAIL gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': words at 2200 ms shown :: 2000
+FAIL gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': announce at 3000 ms shown :: 2000
+FAIL gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': board at 4300 ms shown :: 2000
+PASS gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': board focus no :: focus=BODY
+PASS gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': no page errors
+PASS gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': tap took
+FAIL gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': nothing new while hidden :: new=[['announce', 4795], ['board', 6095]]
+FAIL gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': CSS animations held :: opacity@s7-lead vanished at 533.3999999999999/1098.777661604646, new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': cardIn at 60 ms shown :: 272
+FAIL gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': leadOn at 1100 ms shown :: 1083
+PASS gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': leadOff at 1600 ms shown :: 1600
+PASS gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': flipped at 1800 ms shown :: 1821
+PASS gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': words at 2200 ms shown :: 2200
+FAIL gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': announce at 3000 ms shown :: 2600
+FAIL gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': board at 4300 ms shown :: 2600
+PASS gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+PASS gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': board focus no :: focus=BODY
+PASS gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': no page errors
+PASS gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': tap took
+FAIL gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': nothing new while hidden :: new=[['board', 6109]]
+FAIL gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': CSS animations held :: opacity@s7-lead vanished at 1066.6239999999998/1097.80505516049, new animations while hidden: opacity@g0-btn, opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running), s7-breathe@s7-face still running (running/running)
+PASS gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': cardIn at 60 ms shown :: 280
+FAIL gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': leadOn at 1100 ms shown :: 1079
+PASS gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': leadOff at 1600 ms shown :: 1600
+PASS gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': flipped at 1800 ms shown :: 1823
+PASS gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': words at 2200 ms shown :: 2200
+PASS gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': announce at 3000 ms shown :: 3000
+FAIL gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': board at 4300 ms shown :: 3600
+PASS gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': one flip, one ride :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator
+PASS gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': GL path taken :: {'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}
+FAIL gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': board focus yes :: focus=BODY
+PASS gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': no page errors
+PASS gl/liner keyboard only: Tab reaches the card as a button named by her line :: {"focused": true, "role": "button", "tab": 0, "name": "오늘 당신을 데리러 올 것은..."}
+FAIL gl/liner keyboard only: revealed card read as text in order en, ko, desc, quote, tag :: positions=[1, 2, 3, 4, 0] ax='- paragraph: A FREER ME\n- paragraph: Drift Liner\n- paragraph: 드리프트 라이너\n- paragraph: 정해진 노선은 없어요. 어디로 갈지는 타봐야 알 수 있어요.\n- paragraph: "\\"모르는 길이 더 멋진 풍경을 보여줄지 몰라요.\\""'
+FAIL gl/liner keyboard only: focus stays on the card after the flip
+FAIL gl/liner keyboard only: board button takes focus when it appears
+FAIL gl/liner keyboard only: Enter on the board goes on exactly once :: next calls=0 (after first press 0)
+PASS gl/liner keyboard only: one flip
+PASS gl/liner keyboard only: no page errors
+FAIL reduced/train hide@mount+300 (before tap) via vis input='mouse': nothing new while hidden :: new=[['leadOn', 570]]
+FAIL reduced/train hide@mount+300 (before tap) via vis input='mouse': CSS animations held :: new animations while hidden: opacity@s7-lead, opacity@s7-card still running (running/running)
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': tap took
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': cardIn at 60 ms shown :: 268
+FAIL reduced/train hide@mount+300 (before tap) via vis input='mouse': leadOn at 500 ms shown :: 300
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': leadOff at 100 ms shown :: 100
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': flipped at 0 ms shown :: 0
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': words at 700 ms shown :: 700
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': announce at 1500 ms shown :: 1500
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': board at 2600 ms shown :: 2600
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': board focus no :: focus=BODY
+PASS reduced/train hide@mount+300 (before tap) via vis input='mouse': no page errors
+PASS reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': tap took
+FAIL reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': nothing new while hidden :: new=[['words', 2492], ['announce', 3292], ['board', 4392]]
+FAIL reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-card still running (running/running), opacity@s7-face still running (running/running), opacity@s7-face still running (running/running), opacity@svg still running (running/running)
+PASS reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': cardIn at 60 ms shown :: 268
+FAIL reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': leadOn at 500 ms shown :: 485
+PASS reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': leadOff at 100 ms shown :: 100
+PASS reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': flipped at 0 ms shown :: 0
+FAIL reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': words at 700 ms shown :: 140
+FAIL reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': announce at 1500 ms shown :: 140
+FAIL reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': board at 2600 ms shown :: 140
+PASS reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': one flip, one ride :: {'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry
+FAIL reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': board focus yes :: focus=BODY
+PASS reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': no page errors
+PASS reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': tap took
+FAIL reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': nothing new while hidden :: new=[['words', 2505], ['announce', 3305], ['board', 4405]]
+FAIL reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': CSS animations held :: new animations while hidden: opacity@s7-tag, opacity@s7-words, opacity@s7-announce, opacity@g0-btn, opacity@s7-card still running (running/running), opacity@s7-face still running (running/running), opacity@s7-face still running (running/running), opacity@svg still running (running/running)
+PASS reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': cardIn at 60 ms shown :: 269
+FAIL reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': leadOn at 500 ms shown :: 487
+PASS reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': leadOff at 100 ms shown :: 100
+PASS reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': flipped at 0 ms shown :: 0
+FAIL reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': words at 700 ms shown :: 400
+FAIL reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': announce at 1500 ms shown :: 400
+FAIL reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': board at 2600 ms shown :: 400
+PASS reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': one flip, one ride :: {'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet
+PASS reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': board focus no :: focus=BODY
+PASS reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': no page errors
+PASS reduced/liner hide@tap+1000 (words) via focus-only input=' ': tap took
+FAIL reduced/liner hide@tap+1000 (words) via focus-only input=' ': nothing new while hidden :: new=[['announce', 3303], ['board', 4403]]
+FAIL reduced/liner hide@tap+1000 (words) via focus-only input=' ': CSS animations held :: new animations while hidden: opacity@s7-announce, opacity@g0-btn, opacity@s7-card still running (running/running), opacity@s7-face still running (running/running), opacity@s7-face still running (running/running), opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running)
+PASS reduced/liner hide@tap+1000 (words) via focus-only input=' ': cardIn at 60 ms shown :: 279
+FAIL reduced/liner hide@tap+1000 (words) via focus-only input=' ': leadOn at 500 ms shown :: 487
+PASS reduced/liner hide@tap+1000 (words) via focus-only input=' ': leadOff at 100 ms shown :: 100
+PASS reduced/liner hide@tap+1000 (words) via focus-only input=' ': flipped at 0 ms shown :: 0
+PASS reduced/liner hide@tap+1000 (words) via focus-only input=' ': words at 700 ms shown :: 700
+FAIL reduced/liner hide@tap+1000 (words) via focus-only input=' ': announce at 1500 ms shown :: 1000
+FAIL reduced/liner hide@tap+1000 (words) via focus-only input=' ': board at 2600 ms shown :: 1000
+PASS reduced/liner hide@tap+1000 (words) via focus-only input=' ': one flip, one ride :: {'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner
+FAIL reduced/liner hide@tap+1000 (words) via focus-only input=' ': board focus yes :: focus=BODY
+PASS reduced/liner hide@tap+1000 (words) via focus-only input=' ': no page errors
+PASS reduced/mist hide@tap+2000 (line) via touch-only input='dbl': tap took
+FAIL reduced/mist hide@tap+2000 (line) via touch-only input='dbl': nothing new while hidden :: new=[['board', 4422]]
+FAIL reduced/mist hide@tap+2000 (line) via touch-only input='dbl': CSS animations held :: new animations while hidden: opacity@g0-btn, opacity@s7-card still running (running/running), opacity@s7-face still running (running/running), opacity@s7-face still running (running/running), opacity@svg still running (running/running), opacity@s7-tag still running (running/running), opacity@s7-words still running (running/running), opacity@s7-announce still running (running/running)
+PASS reduced/mist hide@tap+2000 (line) via touch-only input='dbl': cardIn at 60 ms shown :: 280
+FAIL reduced/mist hide@tap+2000 (line) via touch-only input='dbl': leadOn at 500 ms shown :: 477
+PASS reduced/mist hide@tap+2000 (line) via touch-only input='dbl': leadOff at 100 ms shown :: 100
+PASS reduced/mist hide@tap+2000 (line) via touch-only input='dbl': flipped at 0 ms shown :: 0
+PASS reduced/mist hide@tap+2000 (line) via touch-only input='dbl': words at 700 ms shown :: 700
+PASS reduced/mist hide@tap+2000 (line) via touch-only input='dbl': announce at 1500 ms shown :: 1500
+FAIL reduced/mist hide@tap+2000 (line) via touch-only input='dbl': board at 2600 ms shown :: 2000
+PASS reduced/mist hide@tap+2000 (line) via touch-only input='dbl': one flip, one ride :: {'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist
+PASS reduced/mist hide@tap+2000 (line) via touch-only input='dbl': board focus no :: focus=BODY
+PASS reduced/mist hide@tap+2000 (line) via touch-only input='dbl': no page errors
+PASS reduced/mist keyboard only: Tab reaches the card as a button named by her line :: {"focused": true, "role": "button", "tab": 0, "name": "오늘 당신을 데리러 올 것은..."}
+FAIL reduced/mist keyboard only: revealed card read as text in order en, ko, desc, quote, tag :: positions=[1, 2, 3, 4, 0] ax='- paragraph: A DEEPER ME\n- paragraph: Mist Crossing\n- paragraph: 미스트 크로싱\n- paragraph: 안개 속을 지나, 보이지 않는 반대편으로. 지금은 흐릿해도, 분명히 닿을 수 있어요.\n- paragraph: "\\"보이지 않아도, 길은 이어져 있어요.\\""'
+FAIL reduced/mist keyboard only: focus stays on the card after the flip
+FAIL reduced/mist keyboard only: board button takes focus when it appears
+FAIL reduced/mist keyboard only: Enter on the board goes on exactly once :: next calls=0 (after first press 0)
+PASS reduced/mist keyboard only: one flip
+PASS reduced/mist keyboard only: no page errors
+
+1034 checks, 390 failed
+exit 1

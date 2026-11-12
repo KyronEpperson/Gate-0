@@ -1,2 +1,1 @@
-release/v1/index.html (frozen after batch 1, commit 683c69c): lead has read lines 1-4360 of 6332 (through s5, s6, start of s7). Continue from 4361. Publish only after 6332.
-061b2e2b303aae178e440d180192d1b6  release/v1/index.html
+read ALL 6332 lines of release/v1/index.html (md5 061b2e2b303aae178e440d180192d1b6); published

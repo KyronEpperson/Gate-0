@@ -3,7 +3,7 @@
  "errors": [],
  "checks": {
   "first_frame": {
-   "dtMs": 3.800000000745058,
+   "dtMs": 2.5,
    "skipText": "건너뛰기",
    "skipEffectiveOpacity": 0.8,
    "skipRect": [
@@ -57,6 +57,17 @@
     },
     {
      "tag": "div",
+     "cls": "g0-layer g0-announce",
+     "z": "auto",
+     "opacity": "1",
+     "blend": "normal",
+     "pointer": "none",
+     "children": 1,
+     "text": "",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
      "cls": "g0-layer g0-grain",
      "z": "3",
      "opacity": "0",
@@ -94,9 +105,9 @@
   "monologue": [
    {
     "t": 3,
-    "readAtMs": 3014,
-    "shotStartMs": 3016,
-    "shotEndMs": 3164,
+    "readAtMs": 3020,
+    "shotStartMs": 3034,
+    "shotEndMs": 3231,
     "lines": 1,
     "skip": {
      "ok": true,
@@ -113,9 +124,9 @@
    },
    {
     "t": 8,
-    "readAtMs": 8026,
-    "shotStartMs": 8036,
-    "shotEndMs": 8168,
+    "readAtMs": 8019,
+    "shotStartMs": 8032,
+    "shotEndMs": 8179,
     "lines": 3,
     "skip": {
      "ok": true,
@@ -132,9 +143,9 @@
    },
    {
     "t": 14,
-    "readAtMs": 14035,
-    "shotStartMs": 14048,
-    "shotEndMs": 14118,
+    "readAtMs": 14014,
+    "shotStartMs": 14017,
+    "shotEndMs": 14129,
     "lines": 5,
     "skip": {
      "ok": true,
@@ -151,9 +162,9 @@
    },
    {
     "t": 22,
-    "readAtMs": 22018,
-    "shotStartMs": 22045,
-    "shotEndMs": 22166,
+    "readAtMs": 22017,
+    "shotStartMs": 22022,
+    "shotEndMs": 22118,
     "lines": 8,
     "skip": {
      "ok": true,
@@ -170,9 +181,9 @@
    },
    {
     "t": 31,
-    "readAtMs": 31012,
-    "shotStartMs": 31014,
-    "shotEndMs": 31101,
+    "readAtMs": 31010,
+    "shotStartMs": 31013,
+    "shotEndMs": 31077,
     "lines": 10,
     "skip": {
      "ok": true,
@@ -209,103 +220,103 @@
    {
     "night": "plain",
     "screen": "s5",
-    "ms": 404
+    "ms": 361
    },
    {
     "night": "hopeful",
     "screen": "s5",
-    "ms": 408
+    "ms": 447
    },
    {
     "night": "heavy",
     "screen": "s5",
-    "ms": 406
+    "ms": 422
    },
    {
     "night": "wish",
     "screen": "s5",
-    "ms": 399
+    "ms": 413
    }
   ],
   "screens_lifecycle": {
    "maxVisible": 1,
    "overlaps": [],
-   "frames": 3523,
+   "frames": 3557,
    "secs": [
     {
      "id": "s1",
-     "seen": 310,
-     "full": 310,
-     "leaving": 33424,
-     "gone": 33922
+     "seen": 289,
+     "full": 289,
+     "leaving": 33398,
+     "gone": 33880
     },
     {
      "id": "s2",
-     "seen": 33965,
-     "full": 34629,
-     "leaving": 35952,
-     "gone": 36427
+     "seen": 33954,
+     "full": 34614,
+     "leaving": 35773,
+     "gone": 36274
     },
     {
      "id": "s3",
-     "seen": 36510,
-     "full": 37163,
-     "leaving": 47194,
-     "gone": 47743
+     "seen": 36332,
+     "full": 37051,
+     "leaving": 47918,
+     "gone": 48420
     },
     {
      "id": "s4",
-     "seen": 47837,
-     "full": 48560,
-     "leaving": 50293,
-     "gone": 50793
+     "seen": 48487,
+     "full": 49150,
+     "leaving": 51042,
+     "gone": 51564
     },
     {
      "id": "s5",
-     "seen": 50843,
-     "full": 51493,
-     "leaving": 52110,
-     "gone": 52618
+     "seen": 51616,
+     "full": 52273,
+     "leaving": 52890,
+     "gone": 53414
     },
     {
      "id": "s4",
-     "seen": 52674,
-     "full": 53343,
-     "leaving": 54160,
-     "gone": 54698
+     "seen": 53459,
+     "full": 54106,
+     "leaving": 54998,
+     "gone": 55870
     },
     {
      "id": "s5",
-     "seen": 54710,
-     "full": 55376,
-     "leaving": 55891,
-     "gone": 56380
+     "seen": 55870,
+     "full": 56540,
+     "leaving": 56884,
+     "gone": 57401
     },
     {
      "id": "s4",
-     "seen": 56504,
-     "full": 57204,
-     "leaving": 58176,
-     "gone": 58679
+     "seen": 57413,
+     "full": 58068,
+     "leaving": 59000,
+     "gone": 59506
     },
     {
      "id": "s5",
-     "seen": 58747,
-     "full": 59393,
-     "leaving": 60165,
-     "gone": 60669
+     "seen": 59557,
+     "full": 60235,
+     "leaving": 60839,
+     "gone": 61362
     },
     {
      "id": "s4",
-     "seen": 60734,
-     "full": 61379,
-     "leaving": 62211,
-     "gone": 62711
+     "seen": 61404,
+     "full": 62039,
+     "leaving": 62922,
+     "gone": 63422
     },
     {
      "id": "s5",
-     "seen": 62789,
-     "full": 63443,
+     "seen": 63473,
+     "full": 64126,
      "leaving": null,
      "gone": null
     }
@@ -313,7 +324,7 @@
   }
  },
  "times": {
-  "s1_to_s2_ms": 33177
+  "s1_to_s2_ms": 33118
  },
  "strings_s1": [
   [

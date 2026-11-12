@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "page": "/home/claude/gate0_app/loop/L14/index.html",
+  "seed": 20261112,
+  "sizes": [
+   "390x844"
+  ],
+  "when": "2026-11-12 21:15",
+  "seconds": 4
+ },
+ "failures": [],
+ "issues": [],
+ "states": [
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-1",
+   "size": "390x844",
+   "shot": "shots/s2_greeting-1__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-2",
+   "size": "390x844",
+   "shot": "shots/s2_greeting-2__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-3",
+   "size": "390x844",
+   "shot": "shots/s2_greeting-3__390x844.jpg",
+   "errors": []
+  }
+ ]
+}

@@ -99,3 +99,23 @@ Ride card (s7): make its timed sequence hold while the page is hidden and resume
 
 ## L14 — prompt
 Layout audit, test only: write test/layout/audit.py that drives every screen and state at 320x568, 360x740, 390x844, 414x896 and 844x390 (landscape) and reports any horizontal overflow, clipped or overlapping text, touch target under 44px, text block wider than 85%, or control hidden below the fold with no scroll; fix nothing. Verified by the report listing every screen at every size with screenshots, and by seeding one deliberate fault to prove the audit catches it.
+
+### L12 — results (PASS, counted)
+Core moves focus to each new screen (heading, else section; no scroll, no ring on touch) and one hidden polite region speaks once per change; S1 read line by line. check.py 508/0 (fails against old core); run_core all PASS; entrance exit 0; mail_test, timers_test 281/0. Follow-ups: s5 wish and s6 lose focus on re-render; s7 lead line likely never announced; s9 stage announces a whole step at once.
+
+### L13 — results (PASS, counted)
+s7 timed beats on core pausable timers; CSS animations and rAF flip timeline hold while hidden; repeat taps/keys harmless; keyboard access and reading order fixed. check.py 1082/0 (old s7 fails 390/1034); run_ride 0 failures. Follow-ups: core should expose the away state (s7 sends a fake focus event); border light ends at 1800 ms on CSS path vs 3300 ms on 3D path.
+
+### L14 — results (PASS, counted)
+New test/layout/audit.py + audit.js: 84 states x 5 sizes, seeded fault caught, clean copy clean. 16 real issues (loop/L14/audit/report.txt): s5 wish chip unreachable in landscape; s7 revealed-card text 7.8–11.4px; universe/profile/s6/s9 controls below the fold (scroll only); #debug box over s4 title.
+
+### Batch 4 gate (lead, alone): loop/batch4_quick.txt — copy 118/0, node 17/0, full_flow 2 passes, 0 failures, 0 script errors. Passed so far: 14/50.
+
+## L15 — prompt
+Writing screen (s5): in landscape (844x390) the wish category chip on the writing step must be reachable (scroll or reflow; never off-screen), and after s5 re-renders (category chosen, step change) focus must land on the new step's first meaningful element instead of falling to body. Verified by test/layout/audit.py reporting no s5 "unreachable" issue at any of the 5 sizes, a focus check on each s5 step for all four nights, and test/mind/run.py still passing.
+
+## L16 — prompt
+Ride card (s7): every line of text on the revealed card (tag, en, ko, description, quote) must render at 12px or more at 320, 360, 390 and 414 wide without clipping or overflowing the card, the [탑승하기] button must be fully inside the view in landscape, and her lead line must be announced once to screen readers. Verified by test/layout/audit.py reporting no s7 issue at any size, screenshots of all 6 rides at 320 and 390, and loop/L13/check.py plus test/ride/run_ride.py still passing.
+
+## L17 — prompt
+Arrival (s9): every timed beat (step transitions, the delayed "계속" buttons, tools row, closing reveal, the 8 s mail timeout) must count only while the page is shown, using core pausable timers, and each step must be announced to screen readers line by line rather than all at once. Verified by a test with a paused clock that hides the page for 30 s at each of the 6 steps (nothing advances; shown-time offsets unchanged) and test/arrival/run.py still passing.

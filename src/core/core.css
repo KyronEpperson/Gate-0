@@ -200,6 +200,10 @@ body {
   border-radius: 12px;
 }
 .g0-btn:focus-visible { border-radius: 999px; }
+/* A heading or screen the core focuses on a screen change is not a control: never a ring, on touch or keys. */
+[data-g0-focus]:focus, [data-g0-focus]:focus-visible { outline: none; }
+/* Focus that came without a key press (a screen's own focus() after a tap, a tap on a field) shows no ring. */
+[data-g0-quiet]:focus, [data-g0-quiet]:focus-visible { outline: none; }
 
 /* ---------- cards */
 .g0-card {
@@ -282,8 +286,10 @@ body {
 .g0-sr {
   position: absolute !important;
   width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
   overflow: hidden;
   clip: rect(0 0 0 0);
+  clip-path: inset(50%);
   white-space: nowrap;
 }
 

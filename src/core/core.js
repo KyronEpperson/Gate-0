@@ -519,6 +519,11 @@
         old.classList.add("g0-leaving");
         old.setAttribute("aria-hidden", "true");
         old.inert = true;
+        // Out of the tab order even where inert is not supported (older Safari).
+        if (!("inert" in old)) {
+          Array.prototype.forEach.call(old.querySelectorAll("button, a[href], input, textarea, select, [tabindex]"),
+            function (n) { n.setAttribute("tabindex", "-1"); });
+        }
         var ms = fadeOutMs(old);
         leavingUntil = Math.max(leavingUntil, now() + ms);
         setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, ms + 20);
@@ -526,6 +531,8 @@
     }
     if (prev) disposeScope(scope);
     scope = newScope();
+    if (prev && prev.lineWatch) { try { prev.lineWatch.disconnect(); } catch (e) { /* ignore */ } prev.lineWatch = null; }
+    hush();
 
     // 2. The next screen (or a quiet placeholder when it is not registered yet) is mounted only once
     //    the old one is fully gone, so two screens are never visible together.
@@ -578,6 +585,7 @@
           try { fallBack(entry, ctx); } catch (e2) { report(e2, "mount"); }
         }
       }
+      if (token === navToken) a11yEnter(entry, token, !prev);
       if (prev) {
         // Fade in on the next frame.
         requestAnimationFrame(function () {
@@ -635,6 +643,183 @@
       return section;
     } catch (e) { record(e, "rescue"); return null; }
   }
+
+  /* ---------------------------------------------------------------- accessibility (L12) */
+  // One visually hidden live region in the shell ([data-g0-announce]) replaces aria-live on the screens
+  // container, so a screen change never re-reads a whole screen. Each screen change is spoken once:
+  //  - focus moves (no scroll, no ring: core.css) to the new screen's heading, which speaks it; or, with
+  //    no heading, to the section, and the live region says the screen's first line of her text;
+  //  - a screen that focuses its own control (s5 categories, s6 fields) wins; so does a text field the
+  //    user is typing in. The live region then says the heading or first line, since focus does not.
+  // Lines that a screen reveals one by one (.g0-line: g0-pending -> g0-shown, as in S1) are hidden from
+  // screen readers while pending and said once each as they appear, so S1 is read line by line, never all
+  // at once and never twice. Lines inside a screen's own aria-live region are left to that region.
+  // Every announcement is text already on screen. The app's first screen (boot) gets no focus move.
+  var A11Y_SETTLE_MS = 250;
+  var a11yLog = [];
+  var announcer = null, sayTimer = 0;
+  function announcerNode() {
+    try {
+      if (announcer && announcer.isConnected) return announcer;
+      announcer = doc && doc.querySelector ? doc.querySelector("[data-g0-announce]") : null;
+    } catch (e) { announcer = null; }
+    return announcer;
+  }
+  function say(text, why) {
+    text = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+    if (!text) return;
+    a11yLog.push({ screen: current ? current.id : null, text: text, why: why || "", at: Date.now() });
+    if (a11yLog.length > 80) a11yLog.shift();
+    var n = announcerNode();
+    if (!n) return;
+    if (sayTimer) clearTimeout(sayTimer);
+    n.textContent = "";   // cleared first, so the same words twice in a row are still spoken
+    sayTimer = setTimeout(function () { sayTimer = 0; n.textContent = text; }, 60);
+  }
+  function hush() {
+    if (sayTimer) { clearTimeout(sayTimer); sayTimer = 0; }
+    var n = announcerNode();
+    if (n) n.textContent = "";
+  }
+  // Hidden from screen readers, or inside a region (a screen's own aria-live, a control) that speaks itself.
+  function quietFor(node, section, stopAtLive) {
+    for (var n = node; n && n !== section && n.nodeType === 1; n = n.parentNode) {
+      if (n.getAttribute("aria-hidden") === "true" && !n.__g0hid) return true;
+      if (stopAtLive) {
+        var lv = n.getAttribute("aria-live");
+        if (lv && lv !== "off") return true;
+      }
+    }
+    return false;
+  }
+  function headingOf(section) {
+    var hs = section.querySelectorAll("h1, h2, h3, [role=heading]");
+    for (var i = 0; i < hs.length; i++) if (!quietFor(hs[i], section, false) && hs[i].textContent.trim()) return hs[i];
+    return null;
+  }
+  // The screen's first line of text as it stands: heading, else the first labelled picture, paragraph or
+  // shown line (never a control, a pending line, hidden text or a screen's own live region).
+  function firstLine(section) {
+    var h = headingOf(section);
+    if (h) return h.textContent;
+    var ns = section.querySelectorAll("[role=img][aria-label], p, .g0-line, label");
+    for (var i = 0; i < ns.length; i++) {
+      var n = ns[i];
+      if (n.classList.contains("g0-pending") || quietFor(n, section, true)) continue;
+      if (n.closest && n.closest("button, [role=button], a")) continue;
+      var t = n.getAttribute("role") === "img" ? n.getAttribute("aria-label") : n.textContent;
+      if (t && t.trim()) return t;
+    }
+    return "";
+  }
+  function isTyping(a) {
+    if (!a || a.nodeType !== 1) return false;
+    if (a.isContentEditable || a.tagName === "TEXTAREA" || a.tagName === "SELECT") return true;
+    return a.tagName === "INPUT" && !/^(button|submit|reset|checkbox|radio|range|image|file|color|hidden)$/i.test(a.type || "");
+  }
+  // Pending lines are silent; a line that was seen pending is said once when it is shown.
+  function syncLine(line, section) {
+    if (!line.classList || !line.classList.contains("g0-line") || quietFor(line, section, true)) return;
+    if (line.classList.contains("g0-pending")) {
+      line.__g0pend = true;
+      if (!line.hasAttribute("aria-hidden")) { line.__g0hid = true; line.setAttribute("aria-hidden", "true"); }
+    } else {
+      if (line.__g0hid) { line.__g0hid = false; line.removeAttribute("aria-hidden"); }
+      if (line.__g0pend && !line.__g0said && line.classList.contains("g0-shown")) {
+        line.__g0said = true;
+        say(line.textContent, "line");
+      }
+    }
+  }
+  function watchLines(entry) {
+    var section = entry.section;
+    var scan = function (root) {
+      if (!root || root.nodeType !== 1) return;
+      if (root.classList.contains("g0-line")) syncLine(root, section);
+      var ls = root.querySelectorAll(".g0-line");
+      for (var i = 0; i < ls.length; i++) syncLine(ls[i], section);
+    };
+    scan(section);
+    if (typeof MutationObserver !== "function") return;
+    var mo = new MutationObserver(function (recs) {
+      if (current !== entry) return;
+      recs.forEach(function (r) {
+        if (r.type === "attributes") syncLine(r.target, section);
+        else for (var i = 0; i < r.addedNodes.length; i++) scan(r.addedNodes[i]);
+      });
+    });
+    mo.observe(section, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
+    entry.lineWatch = mo;
+  }
+  // A heading or section the core focuses takes tabindex=-1 only while it holds focus (so a tap on the
+  // page never focuses it), and never shows a ring (core.css [data-g0-focus]).
+  function focusTarget(node) {
+    if (!node.hasAttribute("tabindex")) {
+      node.setAttribute("tabindex", "-1");
+      node.setAttribute("data-g0-focus", "");
+      var drop = function () {
+        if (doc.hasFocus && !doc.hasFocus()) return; // window lost focus: keep it so focus comes back here
+        node.removeEventListener("blur", drop);
+        if (node.getAttribute("data-g0-focus") != null) { node.removeAttribute("tabindex"); node.removeAttribute("data-g0-focus"); }
+      };
+      node.addEventListener("blur", drop);
+    }
+    try { node.focus({ preventScroll: true, focusVisible: false }); } catch (e) {
+      try { node.focus(); } catch (e2) { /* ignore */ }
+    }
+    return doc.activeElement === node;
+  }
+  function a11yEnter(entry, token, isBoot) {
+    if (!doc || !entry.section || !entry.section.querySelector) return;
+    var section = entry.section;
+    try { watchLines(entry); } catch (e) { record(e, "a11y", true); }
+    var focused = null;
+    try {
+      var a = doc.activeElement;
+      var screenOwn = a && a !== section && a !== doc.body && section.contains(a);
+      var typing = isTyping(a) && !section.contains(a) && !(a.closest && a.closest(".g0-leaving"));
+      if (!isBoot && !screenOwn && !typing) {
+        var h = headingOf(section);
+        var target = h || section;
+        if (focusTarget(target)) focused = target;
+      }
+    } catch (e) { record(e, "a11y", true); }
+    entry.a11yFocus = focused;
+    setTimeout(function () {
+      if (token !== navToken || current !== entry) return;
+      try {
+        var a = doc.activeElement;
+        // Focus on the heading has already spoken it; anything else gets the first line, once.
+        if (focused && focused !== section && a === focused) { a11yLog.push({ screen: entry.id, text: "", why: "focus-heading", at: Date.now() }); return; }
+        var line = firstLine(section);
+        if (line && line.trim()) say(line, "enter");
+        else a11yLog.push({ screen: entry.id, text: "", why: "enter-none", at: Date.now() }); // a screen's own live region speaks
+      } catch (e) { record(e, "a11y", true); }
+    }, A11Y_SETTLE_MS);
+  }
+  // A ring only for real keyboard use. Tab / Shift+Tab always keeps the :focus-visible ring. Focus that
+  // arrives any other way (a screen's own focus(), a tap on a field) while the last input was a touch, a
+  // click or nothing yet is marked data-g0-quiet until it leaves, and core.css drops its outline; after a
+  // key press it is left to :focus-visible, so a keyboard user sees where a screen put focus. The core's
+  // own heading/section moves never show a ring ([data-g0-focus] in core.css).
+  var tabbing = false, keyMode = false;
+  on(doc, "keydown", function (ev) {
+    tabbing = !!ev && ev.key === "Tab";
+    if (ev && !/^(Shift|Control|Alt|Meta|CapsLock|Process|Unidentified)$/.test(ev.key || "")) keyMode = true;
+  }, true);
+  on(doc, "keyup", function () { tabbing = false; }, true);
+  ["pointerdown", "mousedown", "touchstart"].forEach(function (t) {
+    on(doc, t, function () { keyMode = false; tabbing = false; }, { capture: true, passive: true });
+  });
+  on(doc, "focusin", function (ev) {
+    var t = ev && ev.target;
+    if (!t || t.nodeType !== 1 || t === doc.body || !t.setAttribute) return;
+    if (tabbing || keyMode) { t.removeAttribute("data-g0-quiet"); return; }
+    t.setAttribute("data-g0-quiet", "");
+    var drop = function () { t.removeEventListener("blur", drop); t.removeAttribute("data-g0-quiet"); };
+    t.addEventListener("blur", drop);
+  }, true);
+  G._a11y = { log: a11yLog, firstLine: firstLine }; // exposed for tests
 
   G.go = function (id, params) {
     try { return goInner(id, params); } catch (e) {

@@ -1,0 +1,9 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L14/index.html  seed 20261112  2026-11-12 21:15
+states measured: 3 (3 states x sizes 390x844)
+issues: 0 (from 0 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== coverage: every state at every size (screenshot, findings)
+  s2 greeting-1                        390x844    0  shots/s2_greeting-1__390x844.jpg
+  s2 greeting-2                        390x844    0  shots/s2_greeting-2__390x844.jpg
+  s2 greeting-3                        390x844    0  shots/s2_greeting-3__390x844.jpg

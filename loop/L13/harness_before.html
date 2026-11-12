@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gate 0 ride harness</title>
+<link rel="stylesheet" href="../../src/core/tokens.css">
+<link rel="stylesheet" href="../../src/core/core.css">
+<link rel="stylesheet" href="s7.before.css">
+<link rel="stylesheet" href="../../src/screens/s8.css">
+</head><body>
+<!-- copy of src/core/shell.html -->
+<div class="g0-stage">
+  <main class="g0-frame" data-g0-frame data-stars="2d" lang="ko">
+    <div class="g0-layer g0-stars2d" aria-hidden="true"><canvas data-g0-stars2d></canvas></div>
+    <div class="g0-layer g0-starsgl" data-g0-starsgl aria-hidden="true"></div>
+    <div class="g0-screens" data-g0-screens aria-live="polite"></div>
+    <div class="g0-layer g0-grain" aria-hidden="true"></div>
+  </main>
+</div>
+<script>
+  // Test parameters: screen=s7|s8, ride=<id>, night=<id>, img=1 (test images in slots), three=mock
+  var Q = new URLSearchParams(location.search);
+  var images = {};
+  if (Q.get("img") === "1") {
+    ["train", "ferry", "comet", "liner", "mist", "elevator"].forEach(function (r) {
+      images["ride-" + r] = "../../test/ride/fixtures/ride-test.jpg";
+    });
+    images["card-back"] = "../../test/ride/fixtures/cardback-test.jpg";
+    images.wormhole = "../../test/ride/fixtures/wormhole-test.jpg";
+  }
+  window.GATE0_MANIFEST = { images: images, audio: { wormhole: null } };
+  if (Q.get("three") === "mock") document.write('<script src="../../test/ride/three_mock.js"><\/script>');
+</script>
+<script id="g0-three" async src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="../../src/core/core.js"></script>
+<script src="../../src/core/copy.js"></script>
+<script src="../../src/core/fx.js"></script>
+<script src="s7.before.js"></script>
+<script src="../../src/screens/s8.js"></script>
+<script>
+  (function () {
+    var calls = window.__audioCalls = [];
+    var play = Gate0.audio.play;
+    Gate0.audio.play = function (id, o) {
+      var h = play(id, o), rec = { id: id, opts: o, stopped: false };
+      calls.push(rec);
+      var stop = h.stop;
+      return { playing: h.playing, stop: function () { rec.stopped = true; stop(); } };
+    };
+    Gate0.session.night = Q.get("night") || "plain";
+    Gate0.fx.stars(true);
+    Gate0.go(Q.get("screen") || "s7", { ride: Q.get("ride") || undefined });
+  })();
+</script>
+</body></html>

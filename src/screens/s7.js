@@ -461,8 +461,10 @@
       mp.setAttribute("fill", "currentColor");
       mark.appendChild(mp);
       words.appendChild(en); words.appendChild(ko); words.appendChild(mark); words.appendChild(desc); words.appendChild(quote);
-      front.appendChild(tag);
+      // Words first, tag last: the reading order is English name, Korean name, description, quote, tag.
+      // The tag is positioned absolutely (top right), so its place in the DOM does not move it on screen.
       front.appendChild(words);
+      front.appendChild(tag);
 
       inner.appendChild(back); inner.appendChild(front);
       card.appendChild(shadow); card.appendChild(inner);
@@ -520,6 +522,72 @@
       var onResize = function () { if (!st.dead && !st.busy) layout(); };
       window.addEventListener("resize", onResize);
       st.listeners.push(["resize", onResize, window]);
+      function listen(target, type, fn, capture) {
+        target.addEventListener(type, fn, !!capture);
+        st.listeners.push([type, fn, target, !!capture]);
+      }
+
+      /* ---- page shown / hidden
+         Every timed beat goes through the core's pausable timers (beat below). Two things the core cannot
+         hold are held here, on the same signals the core uses: the running CSS animations and transitions
+         (paused through the Web Animations API) and the flip timeline that requestAnimationFrame drives
+         (timeline(): its time does not move while away, and the first frame after return is a zero step). */
+      function beat(fn, ms) { return ui.later(fn, ms, { pausable: true }); }
+      st.away = !!document.hidden;
+      var heldAnims = [];
+      function holdAnims() {
+        if (!root.getAnimations) { root.classList.add("s7-held"); return; }
+        root.getAnimations({ subtree: true }).forEach(function (a) {
+          if (a.playState === "running") { try { a.pause(); heldAnims.push(a); } catch (e) { /* ignore */ } }
+        });
+      }
+      function releaseAnims() {
+        root.classList.remove("s7-held");
+        var list = heldAnims;
+        heldAnims = [];
+        list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
+      }
+      function nowMs() { return window.performance ? performance.now() : Date.now(); }
+      function goAway() {
+        if (st.dead) return;
+        if (st.tl && !st.away) st.tl.step(nowMs());   // count the shown time up to the hide
+        st.away = true;
+        holdAnims();
+      }
+      function comeBack() {
+        if (st.dead || !st.away) return;
+        st.away = false;
+        if (st.tl) st.tl.last = nowMs();               // shown time counts again from here
+        releaseAnims();
+      }
+      listen(document, "visibilitychange", function () { if (document.hidden) goAway(); else comeBack(); });
+      listen(document, "freeze", goAway);
+      listen(document, "resume", function () { if (!document.hidden) comeBack(); });
+      listen(window, "pagehide", goAway);
+      listen(window, "pageshow", comeBack);
+      listen(window, "focus", comeBack);
+      // A real touch or key press proves the page is shown even when the browser sent no return signal.
+      // The core's pausable timers re-arm on a window focus event, so that is the signal passed on.
+      function shownProof(ev) {
+        if (st.away && ev.isTrusted) { try { window.dispatchEvent(new Event("focus")); } catch (e) { comeBack(); } }
+      }
+      // Input mode, for the board button's focus: keyboard until the next touch or click, and back.
+      st.keys = false;
+      listen(document, "keydown", function (ev) { st.keys = true; shownProof(ev); }, true);
+      listen(document, "pointerdown", function (ev) { st.keys = false; shownProof(ev); }, true);
+      // Shown-time timeline for a requestAnimationFrame loop (ms since the tap, does not move while away).
+      function timeline() {
+        var tl = { t: 0, last: nowMs() };
+        tl.step = function (now) {
+          if (st.away) return 0;
+          var dt = Math.max(0, now - tl.last);
+          tl.last = Math.max(tl.last, now);
+          tl.t += dt;
+          return dt;
+        };
+        st.tl = tl;
+        return tl;
+      }
 
       // Her files, when the slots have them: this ride's illustration, and the card back.
       function loadSlot(slotId, onLoad) {
@@ -546,10 +614,10 @@
       if (!reduced && G.fx && G.fx.three) G.fx.three().then(function (T) { THREEref = T; });
 
       /* ---- sequence */
-      ui.later(function () { card.classList.add("is-in"); }, 60);
-      ui.later(function () { lead.classList.add("is-on-text"); }, reduced ? 500 : 1100);
+      beat(function () { card.classList.add("is-in"); }, 60);
+      beat(function () { lead.classList.add("is-on-text"); }, reduced ? 500 : 1100);
       var tapReady = false;
-      ui.later(function () { tapReady = true; }, 400);
+      beat(function () { tapReady = true; }, 400);
 
       function fillWords() {
         tag.textContent = ride.tag;
@@ -557,32 +625,40 @@
         ko.textContent = ride.ko;
         desc.textContent = ride.desc;
         quote.textContent = ride.quote;
-        front.removeAttribute("aria-hidden");
       }
       function afterReveal(tWords, tAnn, tBtn) {
-        ui.later(function () { front.classList.add("show-words"); }, tWords);
-        ui.later(function () { lead.classList.remove("is-on-text"); }, Math.max(0, tWords - 600));
-        ui.later(function () { after.classList.add("is-on"); announce.classList.add("is-on-text"); }, tAnn);
-        ui.later(function () { board.disabled = false; board.classList.add("is-on-text"); }, tBtn);
+        beat(function () {
+          front.classList.add("show-words");
+          front.removeAttribute("aria-hidden");   // read as text once the words are on the card
+        }, tWords);
+        beat(function () { lead.classList.remove("is-on-text"); }, Math.max(0, tWords - 600));
+        beat(function () { after.classList.add("is-on"); announce.classList.add("is-on-text"); }, tAnn);
+        beat(function () {
+          board.disabled = false;
+          board.classList.add("is-on-text");
+          // Focus moves to the button only for keyboard users whose focus is still on the card (or nowhere).
+          var a = document.activeElement;
+          if (st.keys && (!a || a === card || a === document.body || a === document.documentElement)) {
+            try { board.focus({ preventScroll: true }); } catch (e) { /* ignore */ }
+          }
+        }, tBtn);
       }
       function cssFlip(withSparkles) {
         card.classList.remove("is-gl");
         card.classList.add("is-flipping");
-        ui.later(function () { card.classList.add("is-flipped"); card.classList.remove("is-flipping"); st.busy = false; }, T_FLIP);
+        beat(function () { card.classList.add("is-flipped"); card.classList.remove("is-flipping"); st.busy = false; }, T_FLIP);
         if (!withSparkles || !G.fx || !G.fx.canvas) return;
         var cv;
         try { cv = G.fx.canvas("2d"); } catch (e) { cv = null; }
         if (!cv || !cv.ctx) return;
         st.cv2d = cv;
         fx.appendChild(cv);
-        var burst = new Burst(), t0 = 0, last = 0, emitted = false;
+        var burst = new Burst(), tl = timeline(), emitted = false;
         var cb = cardBox(cv);
         function tick(now) {
           st.raf = 0;
           if (st.dead) return;
-          if (!t0) t0 = last = now;
-          var t = now - t0, dt = Math.min(0.05, (now - last) / 1000);
-          last = now;
+          var dt = Math.min(0.05, tl.step(now) / 1000), t = tl.t;
           if (!emitted && t >= T_BURST) { emitted = true; burst.emit(cb.cx, cb.cy + 8, cb.h * 0.9, 0); }
           var alive = burst.step(dt, t / 1000);
           draw2dSparkles(cv, burst, t, cb, pal);
@@ -619,7 +695,7 @@
         }
         st.gl = flip;
         card.classList.add("is-gl");
-        var t0 = 0;
+        var tl = timeline();
         function onSwap() {
           card.classList.remove("is-gl");
           card.classList.add("is-flipped");
@@ -628,9 +704,9 @@
         function tick(now) {
           st.raf = 0;
           if (st.dead) return;
-          if (!t0) t0 = now;
+          tl.step(now);
           var more;
-          try { more = flip.frame(now - t0, onSwap); } catch (e) {
+          try { more = flip.frame(tl.t, onSwap); } catch (e) {
             // Any GL trouble mid-flip: finish with the CSS flip instead.
             flip.dispose(); st.gl = null; release(cv); st.glCanvas = null;
             if (!card.classList.contains("is-flipped")) cssFlip(true);
@@ -650,9 +726,10 @@
         if (st.flipped || st.dead || !tapReady) return;
         st.flipped = true;
         st.busy = true;
+        // Not a button any more, but it keeps the focus it has (tabindex -1: out of the tab order).
         card.removeAttribute("role");
-        card.removeAttribute("tabindex");
         card.removeAttribute("aria-labelledby");
+        card.tabIndex = -1;
         card.style.cursor = "default";
         fillWords();
         if (reduced) {
@@ -668,11 +745,17 @@
         if (!used) cssFlip(true);
         afterReveal(T_WORDS, T_ANNOUNCE, T_BUTTON);
       }
+      // A second tap, a double tap or a repeated Enter/Space all land here and change nothing: st.flipped.
       card.addEventListener("click", reveal);
       card.addEventListener("keydown", function (ev) {
-        if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); reveal(); }
+        if (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar") { ev.preventDefault(); reveal(); }
       });
-      // rAF stops by itself while the page is hidden; the flip resumes (or completes) on return.
+      // Enter still held down from the card must not press the button the moment it takes focus.
+      board.addEventListener("keydown", function (ev) {
+        if (ev.repeat && (ev.key === "Enter" || ev.key === " ")) ev.preventDefault();
+      });
+      if (st.away) holdAnims();
+      root.__s7 = st;   // test hook: away, keys, tl (read only)
     },
 
     unmount: function () {
@@ -686,7 +769,7 @@
         if (!cv) return;
         try { if (cv.release) cv.release(); else if (cv.parentNode) cv.parentNode.removeChild(cv); } catch (e) { /* ignore */ }
       });
-      st.listeners.forEach(function (l) { l[2].removeEventListener(l[0], l[1]); });
+      st.listeners.forEach(function (l) { l[2].removeEventListener(l[0], l[1], !!l[3]); });
       st.listeners.length = 0;
       this._st = null;
     }
