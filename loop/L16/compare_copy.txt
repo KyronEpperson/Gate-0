@@ -1,0 +1,17 @@
+compare_copy: 195 strings from 29 page records checked against the handoff
+  12 distinct strings match only across a PDF line wrap (spacing chosen by hand):
+    "모르는 길이 더 멋진 풍경을 보여줄지 몰라요."
+    "보이지 않아도, 길은 이어져 있어요."
+    "지금, 상상하는 그곳이 이미 가까워요."
+    "흐르는 대로, 결국 닿게 될 거예요."
+    가장 완벽한 엔딩을 향해 정렬 중입니다.
+    고요한 물 위를 건너는 페리. 익숙한 경계를 넘어, 새로운 가능성으로.
+    당신의 현실이 재구성되고 있습니다.
+    드리프트 라이너
+    별똥별을 타고, 찰나의 순간에. 당신의 소원이 향하는 곳으로 이동해요.
+    안개 속을 지나, 보이지 않는 반대편으로. 지금은 흐릿해도, 분명히 닿을 수 있어요.
+    오늘 당신을 태울 탈것은 [이름]입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.
+    천천히, 하지만 확실하게. 당신을 새로운 세계로 데려가는 열차예요.
+  board button label (not handoff text): ['탑승하기']
+  OK: every ride string, lead, announce and loading line matches the handoff.
+exit 0

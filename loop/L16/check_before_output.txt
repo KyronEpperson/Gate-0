@@ -1,0 +1,223 @@
+  FAIL 320x568 train tag font >= 12.0px 7.79px
+  FAIL 320x568 train ko font >= 12.0px 10.25px
+  FAIL 320x568 train desc font >= 12.0px 9.635px
+  FAIL 320x568 train quote font >= 12.0px 9.635px
+  FAIL 320x568 train border light still lit at tap+2500 opacity 0
+  FAIL 320x568 train border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 320x568 train lead announced exactly once []
+320x568 train: cw=205px fonts=tag7.8/1l,en16.4/1l,ko10.2/1l,desc9.6/2l,quote9.6/1l board=489.7-537.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 320x568 ferry tag font >= 12.0px 7.79px
+  FAIL 320x568 ferry ko font >= 12.0px 10.25px
+  FAIL 320x568 ferry desc font >= 12.0px 9.635px
+  FAIL 320x568 ferry quote font >= 12.0px 9.635px
+  FAIL 320x568 ferry border light still lit at tap+2500 opacity 0
+  FAIL 320x568 ferry border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 320x568 ferry lead announced exactly once []
+320x568 ferry: cw=205px fonts=tag7.8/1l,en16.4/1l,ko10.2/1l,desc9.6/2l,quote9.6/1l board=489.7-537.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 320x568 comet tag font >= 12.0px 7.79px
+  FAIL 320x568 comet ko font >= 12.0px 10.25px
+  FAIL 320x568 comet desc font >= 12.0px 9.635px
+  FAIL 320x568 comet quote font >= 12.0px 9.635px
+  FAIL 320x568 comet border light still lit at tap+2500 opacity 0
+  FAIL 320x568 comet border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 320x568 comet lead announced exactly once []
+320x568 comet: cw=205px fonts=tag7.8/1l,en16.4/1l,ko10.2/1l,desc9.6/2l,quote9.6/1l board=489.7-537.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 320x568 liner tag font >= 12.0px 7.79px
+  FAIL 320x568 liner ko font >= 12.0px 10.25px
+  FAIL 320x568 liner desc font >= 12.0px 9.635px
+  FAIL 320x568 liner quote font >= 12.0px 9.635px
+  FAIL 320x568 liner border light still lit at tap+2500 opacity 0
+  FAIL 320x568 liner border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 320x568 liner lead announced exactly once []
+320x568 liner: cw=205px fonts=tag7.8/1l,en16.4/1l,ko10.2/1l,desc9.6/2l,quote9.6/2l board=489.7-537.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 320x568 mist tag font >= 12.0px 7.79px
+  FAIL 320x568 mist ko font >= 12.0px 10.25px
+  FAIL 320x568 mist desc font >= 12.0px 9.635px
+  FAIL 320x568 mist quote font >= 12.0px 9.635px
+  FAIL 320x568 mist border light still lit at tap+2500 opacity 0
+  FAIL 320x568 mist border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 320x568 mist lead announced exactly once []
+320x568 mist: cw=205px fonts=tag7.8/1l,en16.4/1l,ko10.2/1l,desc9.6/2l,quote9.6/1l board=489.7-537.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 320x568 elevator tag font >= 12.0px 7.79px
+  FAIL 320x568 elevator ko font >= 12.0px 10.25px
+  FAIL 320x568 elevator desc font >= 12.0px 9.635px
+  FAIL 320x568 elevator quote font >= 12.0px 9.635px
+  FAIL 320x568 elevator border light still lit at tap+2500 opacity 0
+  FAIL 320x568 elevator border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 320x568 elevator lead announced exactly once []
+320x568 elevator: cw=205px fonts=tag7.8/1l,en16.4/1l,ko10.2/1l,desc9.6/2l,quote9.6/1l board=489.7-537.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 320x568 mist +art tag font >= 12.0px 7.79px
+  FAIL 320x568 mist +art ko font >= 12.0px 10.25px
+  FAIL 320x568 mist +art desc font >= 12.0px 9.635px
+  FAIL 320x568 mist +art quote font >= 12.0px 9.635px
+  FAIL 320x568 mist +art lead announced exactly once []
+320x568 mist +art: cw=205px fonts=tag7.8/1l,en16.4/1l,ko10.2/1l,desc9.6/2l,quote9.6/1l board=489.7-537.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 320x568 elevator +art tag font >= 12.0px 7.79px
+  FAIL 320x568 elevator +art ko font >= 12.0px 10.25px
+  FAIL 320x568 elevator +art desc font >= 12.0px 9.635px
+  FAIL 320x568 elevator +art quote font >= 12.0px 9.635px
+  FAIL 320x568 elevator +art lead announced exactly once []
+320x568 elevator +art: cw=205px fonts=tag7.8/2l,en16.4/1l,ko10.2/1l,desc9.6/2l,quote9.6/1l board=489.7-537.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 360x740 train tag font >= 12.0px 10.374px
+  FAIL 360x740 train border light still lit at tap+2500 opacity 0
+  FAIL 360x740 train border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 360x740 train lead announced exactly once []
+360x740 train: cw=273px fonts=tag10.4/1l,en21.8/1l,ko13.7/1l,desc12.8/2l,quote12.8/1l board=611.3-659.3 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 360x740 ferry tag font >= 12.0px 10.374px
+  FAIL 360x740 ferry border light still lit at tap+2500 opacity 0
+  FAIL 360x740 ferry border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 360x740 ferry lead announced exactly once []
+360x740 ferry: cw=273px fonts=tag10.4/1l,en21.8/1l,ko13.7/1l,desc12.8/2l,quote12.8/1l board=626.7-674.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 360x740 comet tag font >= 12.0px 10.374px
+  FAIL 360x740 comet border light still lit at tap+2500 opacity 0
+  FAIL 360x740 comet border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 360x740 comet lead announced exactly once []
+360x740 comet: cw=273px fonts=tag10.4/1l,en21.8/1l,ko13.7/1l,desc12.8/2l,quote12.8/1l board=611.3-659.3 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 360x740 liner tag font >= 12.0px 10.374px
+  FAIL 360x740 liner border light still lit at tap+2500 opacity 0
+  FAIL 360x740 liner border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 360x740 liner lead announced exactly once []
+360x740 liner: cw=273px fonts=tag10.4/1l,en21.8/1l,ko13.7/1l,desc12.8/2l,quote12.8/2l board=626.7-674.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 360x740 mist tag font >= 12.0px 10.374px
+  FAIL 360x740 mist border light still lit at tap+2500 opacity 0
+  FAIL 360x740 mist border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 360x740 mist lead announced exactly once []
+360x740 mist: cw=273px fonts=tag10.4/1l,en21.8/1l,ko13.7/1l,desc12.8/2l,quote12.8/1l board=626.7-674.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 360x740 elevator tag font >= 12.0px 10.374px
+  FAIL 360x740 elevator border light still lit at tap+2500 opacity 0
+  FAIL 360x740 elevator border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 360x740 elevator lead announced exactly once []
+360x740 elevator: cw=273px fonts=tag10.4/1l,en21.8/1l,ko13.7/1l,desc12.8/2l,quote12.8/1l board=626.7-674.8 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 390x844 train tag font >= 12.0px 11.248px
+  FAIL 390x844 train border light still lit at tap+2500 opacity 0
+  FAIL 390x844 train border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 390x844 train lead announced exactly once []
+390x844 train: cw=296px fonts=tag11.2/1l,en23.7/1l,ko14.8/1l,desc13.9/2l,quote13.9/1l board=680.5-728.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 390x844 ferry tag font >= 12.0px 11.248px
+  FAIL 390x844 ferry border light still lit at tap+2500 opacity 0
+  FAIL 390x844 ferry border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 390x844 ferry lead announced exactly once []
+390x844 ferry: cw=296px fonts=tag11.2/1l,en23.7/1l,ko14.8/1l,desc13.9/2l,quote13.9/1l board=680.5-728.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 390x844 comet tag font >= 12.0px 11.248px
+  FAIL 390x844 comet border light still lit at tap+2500 opacity 0
+  FAIL 390x844 comet border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 390x844 comet lead announced exactly once []
+390x844 comet: cw=296px fonts=tag11.2/1l,en23.7/1l,ko14.8/1l,desc13.9/2l,quote13.9/1l board=680.5-728.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 390x844 liner tag font >= 12.0px 11.248px
+  FAIL 390x844 liner border light still lit at tap+2500 opacity 0
+  FAIL 390x844 liner border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 390x844 liner lead announced exactly once []
+390x844 liner: cw=296px fonts=tag11.2/1l,en23.7/1l,ko14.8/1l,desc13.9/2l,quote13.9/2l board=696-744 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 390x844 mist tag font >= 12.0px 11.248px
+  FAIL 390x844 mist border light still lit at tap+2500 opacity 0
+  FAIL 390x844 mist border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 390x844 mist lead announced exactly once []
+390x844 mist: cw=296px fonts=tag11.2/1l,en23.7/1l,ko14.8/1l,desc13.9/2l,quote13.9/1l board=680.5-728.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 390x844 elevator tag font >= 12.0px 11.248px
+  FAIL 390x844 elevator border light still lit at tap+2500 opacity 0
+  FAIL 390x844 elevator border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 390x844 elevator lead announced exactly once []
+390x844 elevator: cw=296px fonts=tag11.2/1l,en23.7/1l,ko14.8/1l,desc13.9/2l,quote13.9/1l board=680.5-728.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 390x844 mist +art tag font >= 12.0px 11.248px
+  FAIL 390x844 mist +art lead announced exactly once []
+390x844 mist +art: cw=296px fonts=tag11.2/1l,en23.7/1l,ko14.8/1l,desc13.9/2l,quote13.9/1l board=680.5-728.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 390x844 elevator +art tag font >= 12.0px 11.248px
+  FAIL 390x844 elevator +art lead announced exactly once []
+390x844 elevator +art: cw=296px fonts=tag11.2/1l,en23.7/1l,ko14.8/1l,desc13.9/2l,quote13.9/1l board=680.5-728.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 414x896 train tag font >= 12.0px 11.4px
+  FAIL 414x896 train border light still lit at tap+2500 opacity 0
+  FAIL 414x896 train border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 414x896 train lead announced exactly once []
+414x896 train: cw=300px fonts=tag11.4/1l,en24.0/1l,ko15.0/1l,desc14.1/2l,quote14.1/1l board=709.5-757.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 414x896 ferry tag font >= 12.0px 11.4px
+  FAIL 414x896 ferry border light still lit at tap+2500 opacity 0
+  FAIL 414x896 ferry border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 414x896 ferry lead announced exactly once []
+414x896 ferry: cw=300px fonts=tag11.4/1l,en24.0/1l,ko15.0/1l,desc14.1/2l,quote14.1/1l board=709.5-757.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 414x896 comet tag font >= 12.0px 11.4px
+  FAIL 414x896 comet border light still lit at tap+2500 opacity 0
+  FAIL 414x896 comet border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 414x896 comet lead announced exactly once []
+414x896 comet: cw=300px fonts=tag11.4/1l,en24.0/1l,ko15.0/1l,desc14.1/2l,quote14.1/1l board=709.5-757.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 414x896 liner tag font >= 12.0px 11.4px
+  FAIL 414x896 liner border light still lit at tap+2500 opacity 0
+  FAIL 414x896 liner border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 414x896 liner lead announced exactly once []
+414x896 liner: cw=300px fonts=tag11.4/1l,en24.0/1l,ko15.0/1l,desc14.1/2l,quote14.1/2l board=709.5-757.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 414x896 mist tag font >= 12.0px 11.4px
+  FAIL 414x896 mist border light still lit at tap+2500 opacity 0
+  FAIL 414x896 mist border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 414x896 mist lead announced exactly once []
+414x896 mist: cw=300px fonts=tag11.4/1l,en24.0/1l,ko15.0/1l,desc14.1/2l,quote14.1/1l board=709.5-757.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 414x896 elevator tag font >= 12.0px 11.4px
+  FAIL 414x896 elevator border light still lit at tap+2500 opacity 0
+  FAIL 414x896 elevator border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 414x896 elevator lead announced exactly once []
+414x896 elevator: cw=300px fonts=tag11.4/1l,en24.0/1l,ko15.0/1l,desc14.1/2l,quote14.1/1l board=709.5-757.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 844x390 train tag font >= 12.0px 7.6px
+  FAIL 844x390 train ko font >= 12.0px 10px
+  FAIL 844x390 train desc font >= 12.0px 9.4px
+  FAIL 844x390 train quote font >= 12.0px 9.4px
+  FAIL 844x390 train card in view {'l': 322, 't': -41, 'r': 522, 'b': 259} view 844x390
+  FAIL 844x390 train border light still lit at tap+2500 opacity 0
+  FAIL 844x390 train border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 844x390 train lead announced exactly once []
+844x390 train: cw=200px fonts=tag7.6/1l,en16.0/1l,ko10.0/1l,desc9.4/2l,quote9.4/1l board=330.5-378.6 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 844x390 ferry tag font >= 12.0px 7.6px
+  FAIL 844x390 ferry ko font >= 12.0px 10px
+  FAIL 844x390 ferry desc font >= 12.0px 9.4px
+  FAIL 844x390 ferry quote font >= 12.0px 9.4px
+  FAIL 844x390 ferry card in view {'l': 322, 't': -41, 'r': 522, 'b': 259} view 844x390
+  FAIL 844x390 ferry board button fully in view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1} view 844x390
+  FAIL 844x390 ferry landscape button box inside the 390px view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1}
+  FAIL 844x390 ferry border light still lit at tap+2500 opacity 0
+  FAIL 844x390 ferry border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 844x390 ferry lead announced exactly once []
+844x390 ferry: cw=200px fonts=tag7.6/1l,en16.0/1l,ko10.0/1l,desc9.4/2l,quote9.4/1l board=356-404.1 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 844x390 comet tag font >= 12.0px 7.6px
+  FAIL 844x390 comet ko font >= 12.0px 10px
+  FAIL 844x390 comet desc font >= 12.0px 9.4px
+  FAIL 844x390 comet quote font >= 12.0px 9.4px
+  FAIL 844x390 comet card in view {'l': 322, 't': -41, 'r': 522, 'b': 259} view 844x390
+  FAIL 844x390 comet board button fully in view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1} view 844x390
+  FAIL 844x390 comet landscape button box inside the 390px view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1}
+  FAIL 844x390 comet border light still lit at tap+2500 opacity 0
+  FAIL 844x390 comet border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 844x390 comet lead announced exactly once []
+844x390 comet: cw=200px fonts=tag7.6/1l,en16.0/1l,ko10.0/1l,desc9.4/2l,quote9.4/1l board=356-404.1 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 844x390 liner tag font >= 12.0px 7.6px
+  FAIL 844x390 liner ko font >= 12.0px 10px
+  FAIL 844x390 liner desc font >= 12.0px 9.4px
+  FAIL 844x390 liner quote font >= 12.0px 9.4px
+  FAIL 844x390 liner card in view {'l': 322, 't': -41, 'r': 522, 'b': 259} view 844x390
+  FAIL 844x390 liner board button fully in view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1} view 844x390
+  FAIL 844x390 liner landscape button box inside the 390px view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1}
+  FAIL 844x390 liner border light still lit at tap+2500 opacity 0
+  FAIL 844x390 liner border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 844x390 liner lead announced exactly once []
+844x390 liner: cw=200px fonts=tag7.6/1l,en16.0/1l,ko10.0/1l,desc9.4/2l,quote9.4/2l board=356-404.1 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 844x390 mist tag font >= 12.0px 7.6px
+  FAIL 844x390 mist ko font >= 12.0px 10px
+  FAIL 844x390 mist desc font >= 12.0px 9.4px
+  FAIL 844x390 mist quote font >= 12.0px 9.4px
+  FAIL 844x390 mist card in view {'l': 322, 't': -41, 'r': 522, 'b': 259} view 844x390
+  FAIL 844x390 mist board button fully in view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1} view 844x390
+  FAIL 844x390 mist landscape button box inside the 390px view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1}
+  FAIL 844x390 mist border light still lit at tap+2500 opacity 0
+  FAIL 844x390 mist border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 844x390 mist lead announced exactly once []
+844x390 mist: cw=200px fonts=tag7.6/1l,en16.0/1l,ko10.0/1l,desc9.4/2l,quote9.4/1l board=356-404.1 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+  FAIL 844x390 elevator tag font >= 12.0px 7.6px
+  FAIL 844x390 elevator ko font >= 12.0px 10px
+  FAIL 844x390 elevator desc font >= 12.0px 9.4px
+  FAIL 844x390 elevator quote font >= 12.0px 9.4px
+  FAIL 844x390 elevator card in view {'l': 322, 't': -41, 'r': 522, 'b': 259} view 844x390
+  FAIL 844x390 elevator board button fully in view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1} view 844x390
+  FAIL 844x390 elevator landscape button box inside the 390px view {'l': 358.8, 't': 356, 'r': 485.2, 'b': 404.1}
+  FAIL 844x390 elevator border light still lit at tap+2500 opacity 0
+  FAIL 844x390 elevator border light animation ends at tap+3300 (as the GL trail) {'op': 0, 'end': None, 'n': 0, 'op2': 0}
+  FAIL 844x390 elevator lead announced exactly once []
+844x390 elevator: cw=200px fonts=tag7.6/1l,en16.0/1l,ko10.0/1l,desc9.4/2l,quote9.4/1l board=356-404.1 live=['오늘 당신을 태울 탈것은 ', '탑승하기']
+
+L16 check (BEFORE: old s7): 1665 checks, 186 failed
+exit 1

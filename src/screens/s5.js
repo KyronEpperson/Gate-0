@@ -709,6 +709,15 @@
     state = { root: root, night: night, effect: null, three: null, done: false, cleanups: [] };
     var s = state;
     s.clock = new ShownClock(s);
+    // L15: was the last input a key press (true) or a touch/click (false)? Decides where focus goes after an
+    // in-screen step change (the text field only by keyboard, so a tap never pops the on-screen keyboard).
+    s.keyed = false;
+    on(s, document, "keydown", function (ev) {
+      if (ev && !/^(Shift|Control|Alt|Meta|CapsLock|Process|Unidentified)$/.test(ev.key || "")) s.keyed = true;
+    }, true);
+    ["pointerdown", "mousedown", "touchstart"].forEach(function (t) {
+      on(s, document, t, function () { s.keyed = false; }, { capture: true, passive: true });
+    });
     root.classList.add("s5", "s5--" + night);
     root.setAttribute("data-night", night);
     try { if (G.fx && G.fx.stars) G.fx.stars(true); } catch (e) {}
@@ -747,6 +756,25 @@
     G.next();
   }
 
+  /* ---- L15: focus after an in-screen step change */
+  // The old step's focused control is gone with it, so focus would fall to <body>. Put it on the new step's
+  // lead: a line takes tabindex=-1 only while it holds focus (a tap elsewhere never focuses it). No scroll.
+  // The ring follows the core rule (none after a tap, :focus-visible after a key press).
+  function focusStep(s, node) {
+    if (!node || state !== s || !node.isConnected) return;
+    if (node.tabIndex < 0 && !node.hasAttribute("tabindex")) {   // a line, not a control
+      node.setAttribute("tabindex", "-1");
+      node.setAttribute("data-s5-focus", "");
+      var drop = function () {
+        if (document.hasFocus && !document.hasFocus()) return; // window lost focus: focus comes back here
+        node.removeEventListener("blur", drop);
+        if (node.hasAttribute("data-s5-focus")) { node.removeAttribute("tabindex"); node.removeAttribute("data-s5-focus"); }
+      };
+      node.addEventListener("blur", drop);
+    }
+    try { node.focus({ preventScroll: true }); } catch (e) { try { node.focus(); } catch (e2) {} }
+  }
+
   /* ---- plain / hopeful: a short quiet beat */
   function buildBeat(s) {
     var wrap = el("div", "s5-beat");
@@ -768,7 +796,7 @@
   }
 
   /* ---- wish: category first */
-  function buildCategories(s) {
+  function buildCategories(s, again) {
     s.root.textContent = "";
     var wrap = el("div", "s5-cats");
     wrap.appendChild(el("p", "s5-cats__night", nightName("wish")));
@@ -782,18 +810,20 @@
       b.addEventListener("click", function () {
         if (state !== s || s.busy) return;
         G.session.wishCategory = c.id;
-        buildWrite(s, c);
+        buildWrite(s, c, true);
       });
       list.appendChild(b);
     });
     wrap.appendChild(list);
     s.root.appendChild(wrap);
     var first = list.querySelector("button");
-    if (first) ui.later(function () { try { first.focus({ preventScroll: true }); } catch (e) {} }, 50);
+    // Back from the writing step (in-screen): focus at once, so it never sits on <body>. On mount: as before.
+    if (first && again) { s.root.scrollTop = 0; focusStep(s, first); }
+    else if (first) ui.later(function () { try { first.focus({ preventScroll: true }); } catch (e) {} }, 50);
   }
 
   /* ---- heavy and wish: the writing step */
-  function buildWrite(s, cat) {
+  function buildWrite(s, cat, again) {
     var wish = s.night === "wish";
     s.root.textContent = "";
     var form = el("div", "s5-write");
@@ -804,7 +834,7 @@
       chip.addEventListener("click", function () {
         if (s.busy || state !== s) return;
         s.draft = s.ta ? s.ta.value : ""; // switching category keeps what she wrote
-        buildCategories(s);
+        buildCategories(s, true);
       });
       form.appendChild(chip);
     }
@@ -840,6 +870,8 @@
     on(s, ta, "compositionend", function () { s.composing = false; });
     on(s, ta, "input", function () { if (nudge.textContent) { nudge.textContent = ""; nudge.classList.remove("is-on"); } });
     on(s, btn, "click", function () { submit(s, cat); });
+    // In-screen change (a category was chosen): the title, or the field when she came by keyboard.
+    if (again) { s.root.scrollTop = 0; focusStep(s, s.keyed ? ta : title); }
   }
 
   // Resolve once any IME composition has been committed (blur commits it on most keyboards).
@@ -903,6 +935,7 @@
     var after = el("div", "s5-after" + (wish ? " s5-after--wish" : ""));
     s.root.appendChild(after);
     var lines = wish ? [str(["s5", "wish", "line"], FB.wishLine)] : arr(["s5", "heavy", "lines"], FB.heavyLines);
+    focusStep(s, after); // the field is gone from use: her lines' box holds focus (no keyboard, no scroll)
 
     var showLines = function () {
       if (state !== s || s.linesShown) return;

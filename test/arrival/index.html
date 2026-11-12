@@ -15,14 +15,15 @@
   <main class="g0-frame" data-g0-frame data-stars="2d" lang="ko">
     <div class="g0-layer g0-stars2d" aria-hidden="true"><canvas data-g0-stars2d></canvas></div>
     <div class="g0-layer g0-starsgl" data-g0-starsgl aria-hidden="true"></div>
-    <div class="g0-screens" data-g0-screens aria-live="polite"></div>
+    <div class="g0-screens" data-g0-screens></div>
+    <div class="g0-layer g0-announce"><p class="g0-sr" data-g0-announce aria-live="polite" aria-atomic="true"></p></div>
     <div class="g0-layer g0-grain" aria-hidden="true"></div>
   </main>
 </div>
 <script>
   /* fixtures from the query string:
      night=plain|hopeful|heavy|wish  cat=love|career|self|other  ride=train..  text=...
-     profile=1  slot=1 (an arrival image)  mail=pending|sent|error  clear=1 (wipe gate0.* storage) */
+     profile=1  slot=1 (an arrival image)  mail=pending|sent|error|manual  clear=1 (wipe gate0.* storage) */
   var Q = new URLSearchParams(location.search);
   if (Q.get("clear") === "1") { try { Object.keys(localStorage).forEach(function (k) { if (k.indexOf("gate0.") === 0) localStorage.removeItem(k); }); } catch (e) {} }
   window.GATE0_MANIFEST = { images: { arrival: Q.get("slot") === "1" ? "fixture-arrival.svg" : null }, audio: {} };
@@ -44,6 +45,8 @@
       G.mailCalls.push({ email: email, merge: merge });
       if (mail === "sent") return Promise.resolve({ status: "sent" });
       if (mail === "error") return Promise.resolve({ status: "error" });
+      // manual: the reply comes only when the test calls Gate0.mailReply({status}) (or never)
+      if (mail === "manual") return new Promise(function (res) { G.mailReply = res; });
       return real(email, merge); // empty settings -> real "pending"
     };
     if (Q.get("profile") === "1") {

@@ -1,6 +1,9 @@
 /* Gate 0 — S5 mind input. Owner: Mind worker. Tokens only (plus black/white alpha). */
+/* L15: no justify-content:center. Each step's block centres itself with margin:auto, which looks the same
+   when it fits and, when it is taller than the view (844x390), starts at the top so the section's own
+   scroll reaches every control (centring would push the top above the scroll origin). */
 .s5 {
-  justify-content: center;
+  justify-content: flex-start;
   align-items: stretch;
 }
 

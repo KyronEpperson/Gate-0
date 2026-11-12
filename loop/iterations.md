@@ -119,3 +119,23 @@ Ride card (s7): every line of text on the revealed card (tag, en, ko, descriptio
 
 ## L17 — prompt
 Arrival (s9): every timed beat (step transitions, the delayed "계속" buttons, tools row, closing reveal, the 8 s mail timeout) must count only while the page is shown, using core pausable timers, and each step must be announced to screen readers line by line rather than all at once. Verified by a test with a paused clock that hides the page for 30 s at each of the 6 steps (nothing advances; shown-time offsets unchanged) and test/arrival/run.py still passing.
+
+### L15 — results (PASS, counted)
+s5: `.s5` justify flex-start (steps centre with margin:auto) so the wish chip is reachable at 844x390; focus placed after every in-screen step change. Audit s5 0 issues (85 measurements); check.py 84/0 (old s5 fails 60); mind runner 126/0; 65/68 portrait shots pixel-identical.
+
+### L16 — results (PASS, counted)
+s7: revealed-card text >= 12px at 320 (tag 12, en 17, ko 13, desc 12, quote 12); landscape puts card left, button at 219–267; lead line announced once; CSS border light 900–3300 ms. Audit s7 0 issues; check.py 1733/0 (old fails 186); L13 check 1082/0; run_ride 0 failures. Lead reviewed screenshots.
+
+### L17 — results (PASS, counted)
+s9: all timed beats pausable; CSS transitions held while hidden; mail reply honoured on return; own announce region, each step once. check.py 223/223 (old fails 125/219); arrival runner 265/265; L11 check 79/79. Requests: mail-config.js 8 s plain timer; core hold helper.
+
+### Batch 5 gate (lead, alone): loop/batch5_quick.txt. Passed so far: 17/50.
+
+## L18 — prompt
+Core: expose the away state and one shared hold helper (`Gate0.ui.away()` and `Gate0.ui.hold(root)` that pauses and resumes running CSS animations/transitions under root on the same signals as pausable timers), treat a trusted tap or key press while "away" as a return, and move the #debug box so it never covers screen text. Verified by test/core unit tests for each signal and helper, timers_test still 281/0, and the L09, L13 and L17 checks still passing unchanged.
+
+## L19 — prompt
+Records screens (s6, universe, profile) and mail: keep focus inside the screen after s6 saves or re-renders and after profile edit/save/cancel; make the mail give-up timer in mail-config.js count only while the page is shown; and make the primary actions on universe and profile easy to reach at 320x568 without changing wording. Verified by a focus check on each re-render, a paused-clock mail test, the layout audit for these three screens showing no new issue, and test/records/run.py plus mail_test.js still passing.
+
+## L20 — prompt
+Tests only: make test/full_flow.py keep its seeded random stream across the mid-run reload so nights 3 and 4 do not repeat rides; bring test/ride/harness.html, test/mind and test/entrance harness shells in line with src/core/shell.html (generated from it, not copied); and add the layout audit as a runner in test/run_all.sh full mode with a known-issues baseline so only new issues fail. Verified by full_flow showing 4 distinct seeded nights, each area runner still passing, and run_all full mode listing the layout runner.

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>s9 test</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Josefin+Sans:wght@300;400&display=swap">
+<link rel="stylesheet" href="../../src/core/tokens.css">
+<link rel="stylesheet" href="../../src/core/core.css">
+<link rel="stylesheet" href="s9.before.css">
+</head>
+<body>
+<!-- markup shell copied from src/core/shell.html -->
+<div class="g0-stage">
+  <main class="g0-frame" data-g0-frame data-stars="2d" lang="ko">
+    <div class="g0-layer g0-stars2d" aria-hidden="true"><canvas data-g0-stars2d></canvas></div>
+    <div class="g0-layer g0-starsgl" data-g0-starsgl aria-hidden="true"></div>
+    <div class="g0-screens" data-g0-screens></div>
+    <div class="g0-layer g0-announce"><p class="g0-sr" data-g0-announce aria-live="polite" aria-atomic="true"></p></div>
+    <div class="g0-layer g0-grain" aria-hidden="true"></div>
+  </main>
+</div>
+<script>
+  /* fixtures from the query string:
+     night=plain|hopeful|heavy|wish  cat=love|career|self|other  ride=train..  text=...
+     profile=1  slot=1 (an arrival image)  mail=pending|sent|error|manual  clear=1 (wipe gate0.* storage) */
+  var Q = new URLSearchParams(location.search);
+  if (Q.get("clear") === "1") { try { Object.keys(localStorage).forEach(function (k) { if (k.indexOf("gate0.") === 0) localStorage.removeItem(k); }); } catch (e) {} }
+  window.GATE0_MANIFEST = { images: { arrival: Q.get("slot") === "1" ? "../../test/arrival/fixture-arrival.svg" : null }, audio: {} };
+</script>
+<script id="g0-three" async src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="../../src/core/core.js"></script>
+<script src="../../src/core/copy.js"></script>
+<script src="../../src/core/fx.js"></script>
+<script src="../../src/core/mail-config.js"></script>
+<script src="../../src/content/affirmations.js"></script>
+<script src="s9.before.js"></script>
+<script>
+  (function () {
+    var G = window.Gate0;
+    G.mailCalls = [];
+    var mail = Q.get("mail") || "pending";
+    var real = G.config.mailSend;
+    G.config.mailSend = function (email, merge) {
+      G.mailCalls.push({ email: email, merge: merge });
+      if (mail === "sent") return Promise.resolve({ status: "sent" });
+      if (mail === "error") return Promise.resolve({ status: "error" });
+      // manual: the reply comes only when the test calls Gate0.mailReply({status}) (or never)
+      if (mail === "manual") return new Promise(function (res) { G.mailReply = res; });
+      return real(email, merge); // empty settings -> real "pending"
+    };
+    if (Q.get("profile") === "1") {
+      G.store.set("profile", { name: "하늘", year: "2030", identity: "자기 리듬대로 사는 사람",
+        answers: ["나는 내 속도를 믿어요.", "창문을 열고 차를 마시며 천천히 시작해요.", "", "  ", "작게라도 한 걸음 내디뎠어요."],
+        createdAt: Date.now() });
+    }
+    var s = G.newNight();
+    s.night = Q.get("night") || "plain";
+    s.wishCategory = s.night === "wish" ? (Q.get("cat") || "love") : null;
+    s.ride = Q.get("ride") || "ferry";
+    s.text = Q.has("text") ? Q.get("text") : "오늘은 회의가 길어서 조금 지쳤지만 저녁은 맛있었다";
+    G.fx.stars(true);
+    G.go("s9");
+  })();
+</script>
+</body>
+</html>

@@ -426,7 +426,13 @@
       var card = ui.el("div", "s7-card");
       card.setAttribute("role", "button");
       card.tabIndex = 0;
+      // The card's name is her line, from a hidden copy (never read in browse mode, only as the name). The
+      // visible line below starts empty and gets its words when it appears, so the screen's own polite live
+      // region announces it once, at that moment (a region created with its text is never announced).
       var leadId = "s7-lead-" + Date.now();
+      var leadName = ui.el("span", null, C.s7.lead);
+      leadName.id = leadId;
+      leadName.hidden = true;
       card.setAttribute("aria-labelledby", leadId);
       var shadow = ui.el("div", "s7-shadow");
       var inner = ui.el("div", "s7-inner");
@@ -467,12 +473,11 @@
       front.appendChild(tag);
 
       inner.appendChild(back); inner.appendChild(front);
-      card.appendChild(shadow); card.appendChild(inner);
+      card.appendChild(shadow); card.appendChild(inner); card.appendChild(leadName);
 
       var below = ui.el("div", "s7-below");
       below.setAttribute("aria-live", "polite");
-      var lead = ui.el("p", "s7-lead", C.s7.lead);
-      lead.id = leadId;
+      var lead = ui.el("p", "s7-lead");
       var after = ui.el("div", "s7-after");
       var announce = ui.el("p", "s7-announce");
       var parts = String(C.s7.announce).split("[이름]");
@@ -503,7 +508,12 @@
       var art = null, backArt = null;
       function layout() {
         var W = root.clientWidth || 390, H = root.clientHeight || 844;
-        var cw = Math.floor(Math.max(200, Math.min(300, W * 0.76, (H - 64 - 26 - 170) / 1.5)));
+        // Landscape phone (wider than tall, short): card on the left, her lines and the button beside it.
+        var wide = W > H * 1.15 && H < 640;
+        root.classList.toggle("s7--wide", wide);
+        var cw = wide
+          ? Math.floor(Math.max(180, Math.min(300, W * 0.4, (H - 52 - 18) / 1.5)))
+          : Math.floor(Math.max(200, Math.min(300, W * 0.76, (H - 64 - 26 - 170) / 1.5)));
         card.style.setProperty("--cw", cw + "px");
         box.w = cw; box.h = Math.round(cw * 1.5);
         var rcss = parseFloat(getComputedStyle(back).borderTopLeftRadius);
@@ -615,7 +625,10 @@
 
       /* ---- sequence */
       beat(function () { card.classList.add("is-in"); }, 60);
-      beat(function () { lead.classList.add("is-on-text"); }, reduced ? 500 : 1100);
+      beat(function () {
+        lead.textContent = C.s7.lead;   // into the existing live region: said once, politely, as it appears
+        lead.classList.add("is-on-text");
+      }, reduced ? 500 : 1100);
       var tapReady = false;
       beat(function () { tapReady = true; }, 400);
 
@@ -631,7 +644,10 @@
           front.classList.add("show-words");
           front.removeAttribute("aria-hidden");   // read as text once the words are on the card
         }, tWords);
-        beat(function () { lead.classList.remove("is-on-text"); }, Math.max(0, tWords - 600));
+        beat(function () {
+          lead.classList.remove("is-on-text");
+          lead.setAttribute("aria-hidden", "true");   // faded out: not read again (its text never changes)
+        }, Math.max(0, tWords - 600));
         beat(function () { after.classList.add("is-on"); announce.classList.add("is-on-text"); }, tAnn);
         beat(function () {
           board.disabled = false;
@@ -646,6 +662,7 @@
       function cssFlip(withSparkles) {
         card.classList.remove("is-gl");
         card.classList.add("is-flipping");
+        card.classList.add("is-lit");   // border light: 900 to 3300 ms, the same span as the GL trail
         beat(function () { card.classList.add("is-flipped"); card.classList.remove("is-flipping"); st.busy = false; }, T_FLIP);
         if (!withSparkles || !G.fx || !G.fx.canvas) return;
         var cv;
@@ -729,6 +746,7 @@
         // Not a button any more, but it keeps the focus it has (tabindex -1: out of the tab order).
         card.removeAttribute("role");
         card.removeAttribute("aria-labelledby");
+        if (leadName.parentNode) leadName.parentNode.removeChild(leadName);
         card.tabIndex = -1;
         card.style.cursor = "default";
         fillWords();

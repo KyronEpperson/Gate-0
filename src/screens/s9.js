@@ -294,8 +294,9 @@
   function mount(root) {
     var ui = G.ui, s = G.session || (G.session = {});
     var P = pool();
-    var st = state = { alive: true, urls: [], root: root, cards: {} };
+    var st = state = { alive: true, urls: [], root: root, cards: {}, away: false, held: [], waiting: [], offs: [] };
     root.classList.add("s9");
+    root.__s9 = st; // read by tests (loop/L17/check.py)
     if (G.fx && G.fx.stars) G.fx.stars(true);
 
     // decide tonight's content once (kept if s9 is mounted again for the same night)
@@ -312,39 +313,120 @@
 
     var reduced = ui.reduced();
     var slow = function (ms) { return reduced ? Math.round(ms * 0.5) : ms; };
+    // Every visible beat counts only while the page is shown (core pausable timers). The card pre-render and
+    // the journal are not beats: they keep the wall clock.
+    var beat = function (fn, ms) { return ui.later(fn, ms, { pausable: true }); };
+
+    // ---------- hold while hidden (L17) ----------
+    // The core holds its pausable timers on these same signals. What it cannot hold is held here: running CSS
+    // transitions (step fades, the arrival line's per-part transition-delay, the backdrop fade, button fades)
+    // are paused and played again on return, and visual changes due while away (a frame callback, a mail reply)
+    // wait for the return.
+    var doc = document;
+    function on(t, type, fn, opt) {
+      if (!t || !t.addEventListener) return;
+      t.addEventListener(type, fn, opt);
+      st.offs.push(function () { t.removeEventListener(type, fn, opt); });
+    }
+    function hold() {
+      if (!st.alive) return;
+      st.away = true;
+      root.classList.add("s9-held");
+      if (!root.getAnimations) return;
+      try {
+        root.getAnimations({ subtree: true }).forEach(function (a) {
+          if (a.playState !== "running") return;
+          a.pause();
+          if (st.held.indexOf(a) < 0) st.held.push(a);
+        });
+      } catch (e) { /* no Web Animations: the s9-held class is all there is */ }
+    }
+    function release() {
+      if (!st.alive) return;
+      st.away = false;
+      root.classList.remove("s9-held");
+      var h = st.held; st.held = [];
+      h.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
+      var w = st.waiting; st.waiting = [];
+      w.forEach(function (fn) { try { fn(); } catch (e) { /* ignore */ } });
+    }
+    function whenShown(fn) { if (st.away) st.waiting.push(fn); else fn(); }
+    on(doc, "visibilitychange", function () { if (doc.hidden) hold(); else release(); });
+    on(doc, "freeze", hold);
+    on(doc, "resume", function () { if (!doc.hidden) release(); });
+    on(window, "pagehide", hold);
+    on(window, "pageshow", release);
+    on(window, "focus", release);
+    // A real touch or key press proves the page is shown even if no return signal came: send the core's own
+    // return signal (window focus), so core timers and this screen resume together.
+    var proveShown = function (e) {
+      if (st.away && e.isTrusted) { try { window.dispatchEvent(new Event("focus")); } catch (x) { release(); } }
+    };
+    on(doc, "pointerdown", proveShown, true);
+    on(doc, "keydown", proveShown, true);
 
     var backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
     if (backdrop) { backdrop.classList.add("s9-backdrop"); root.appendChild(backdrop); }
 
+    // The stage is not a live region (it read each step whole, controls included, as it was appended).
+    // s9 speaks for itself in its own visually hidden region: each step's words once, in reading order, as they
+    // appear (additions only; the region is emptied when the next step comes). Later controls stay silent.
+    // The closing lines are .g0-line reveals, which the core says once each as they appear.
     var stage = ui.el("div", "s9-stage");
-    stage.setAttribute("aria-live", "polite");
     root.appendChild(stage);
+    var sr = ui.el("div", "s9-sr");
+    sr.setAttribute("aria-live", "polite");
+    sr.setAttribute("aria-atomic", "false");
+    sr.setAttribute("aria-relevant", "additions");
+    root.appendChild(sr);
+    function speak(text) {
+      text = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+      if (text && st.alive) sr.appendChild(ui.el("p", null, text));
+    }
+    // not yet shown: out of the reading order and the tab order until it appears
+    function pending(n) { n.setAttribute("aria-hidden", "true"); n.inert = true; }
+    function appear(n) { n.removeAttribute("aria-hidden"); n.inert = false; }
 
     var steps = [stepArrival, stepAffirmation, stepFuture, stepAction, stepEmail, stepClosing];
-    var current = null;
+    var current = null, at = -1;
 
     function show(i) {
-      if (!st.alive) return;
+      if (!st.alive || i <= at || i >= steps.length) return; // each step once, in order (repeat taps land here)
+      at = i;
       var prev = current;
+      var reached = i === 1 ? "affirmation" : i === 3 ? "action" : i === 5 ? "all" : undefined;
       var build = function () {
         if (!st.alive) return;
         if (prev && prev.parentNode) prev.parentNode.removeChild(prev);
         var box = ui.el("div", "s9-step s9-step--" + (i + 1));
         box.setAttribute("data-step", String(i + 1));
+        box.__in = [];
         current = box;
+        sr.textContent = "";
         stage.appendChild(box);
         stage.scrollTop = 0;
         // the night is recorded from the first step; the same entry is updated as she goes on
-        writeJournal(s, i === 1 ? "affirmation" : i === 3 ? "action" : i === 5 ? "all" : undefined);
-        steps[i](box, function () { show(i + 1); });
-        requestAnimationFrame(function () { requestAnimationFrame(function () { box.classList.add("is-in"); }); });
+        if (!prev) writeJournal(s, reached);
+        var done = false;
+        steps[i](box, function () { if (done) return; done = true; show(i + 1); });
+        requestAnimationFrame(function () { requestAnimationFrame(function () {
+          whenShown(function () {
+            if (!st.alive || current !== box) return;
+            box.classList.add("is-in");
+            box.__in.forEach(function (fn) { fn(); });
+          });
+        }); });
       };
       if (prev) {
         prev.classList.remove("is-in"); prev.classList.add("is-out");
         if (i === 1 && backdrop) backdrop.classList.add("is-gone");
-        ui.later(build, slow(700));
+        // the journal keeps the wall clock (same moment as before), the step itself waits for shown time
+        ui.later(function () { if (st.alive) writeJournal(s, reached); }, slow(700));
+        beat(build, slow(700));
       } else build();
     }
+    // run when the step has visibly come in
+    function onIn(box, fn) { box.__in.push(fn); }
 
     // quiet continue, shown after a pause
     function cont(box, onNext, delay, label) {
@@ -354,7 +436,9 @@
       }, "text");
       row.appendChild(b);
       box.appendChild(row);
-      ui.later(function () { row.classList.add("is-in"); }, slow(delay == null ? 1600 : delay));
+      pending(row);
+      beat(function () { whenShown(function () { row.classList.add("is-in"); appear(row); }); },
+        slow(delay == null ? 1600 : delay));
       return row;
     }
     function label(text) { return ui.el("p", "s9-label", text); }
@@ -382,6 +466,15 @@
         p.appendChild(sp);
       });
       box.appendChild(p);
+      // each sentence is said as it appears (same delays as the CSS); the visible line joins the reading
+      // order once it is whole
+      p.setAttribute("aria-hidden", "true");
+      onIn(box, function () {
+        parts.forEach(function (t, k) {
+          var say = function () { speak(t); if (k === parts.length - 1) p.removeAttribute("aria-hidden"); };
+          if (k) beat(say, k * slow(1400)); else say();
+        });
+      });
       cont(box, next, 1400 * parts.length + 1200);
     }
 
@@ -389,7 +482,9 @@
     function stepAffirmation(box, next) {
       box.appendChild(label(copy("affirmationLabel")));
       var card = ui.el("div", "s9-paper s9-paper--affirm");
-      card.appendChild(ui.el("span", "s9-orn", "✦"));
+      var orn = ui.el("span", "s9-orn", "✦");
+      orn.setAttribute("aria-hidden", "true");
+      card.appendChild(orn);
       var t = ui.el("p", "s9-affirm", s.affirmation);
       card.appendChild(t);
       box.appendChild(card);
@@ -397,9 +492,11 @@
       tools.appendChild(ui.button(UI.share, function () { deliver("share"); }, "text"));
       tools.appendChild(ui.button(UI.wallpaper, function () { deliver("wallpaper"); }, "text"));
       box.appendChild(tools);
-      ui.later(function () { tools.classList.add("is-in"); }, slow(2200));
+      pending(tools);
+      beat(function () { whenShown(function () { tools.classList.add("is-in"); appear(tools); }); }, slow(2200));
       cont(box, next, 2600);
-      // pre-render so a tap can open the share sheet straight away (keeps the user gesture)
+      onIn(box, function () { speak(copy("affirmationLabel")); speak(s.affirmation); });
+      // pre-render so a tap can open the share sheet straight away (keeps the user gesture); not a beat
       st.family = getComputedStyle(t).fontFamily || "sans-serif";
       ui.later(function () { prerender("share"); prerender("wallpaper"); }, 400);
     }
@@ -412,6 +509,7 @@
       if (futureSig) card.appendChild(ui.el("p", "s9-sig", "— " + futureSig));
       box.appendChild(card);
       cont(box, next, 2400);
+      onIn(box, function () { speak(copy("futureLabel")); speak(s.futureNote); if (futureSig) speak("— " + futureSig); });
     }
 
     // 4. tomorrow's small move
@@ -430,6 +528,7 @@
       lab.appendChild(ui.el("span", "s9-check-text", copy("actionCheck")));
       box.appendChild(lab);
       cont(box, next, 1800);
+      onIn(box, function () { speak(copy("actionLabel")); speak(s.action); });
     }
 
     // 5. morning arrival report (email): never blocks, skipping is one tap
@@ -463,6 +562,7 @@
       form.addEventListener("submit", function (e) { e.preventDefault(); submit(); });
       box.appendChild(form);
       box.appendChild(note);
+      onIn(box, function () { speak(copy("emailLabel")); speak(UI.consent); });
       var busy = false;
       function submit() {
         if (busy) return;
@@ -475,20 +575,25 @@
         try {
           call = Promise.resolve(G.mail.subscribe(email, { STATE: nightName(s.night), VEHICLE: rideName(s.ride), ACTION: s.action || "" }));
         } catch (e) { call = Promise.resolve({ status: "error" }); }
-        var timeout = new Promise(function (res) { ui.later(function () { res({ status: "pending" }); }, 8000); });
+        // only the waiting is held while hidden: a real reply that comes meanwhile wins and is shown on return
+        var clock = null;
+        var timeout = new Promise(function (res) { clock = beat(function () { res({ status: "pending" }); }, 8000); });
         Promise.race([call, timeout]).catch(function () { return { status: "error" }; }).then(function (r) {
-          if (!st.alive) return;
-          var status = r && r.status;
-          note.innerHTML = "";
-          if (status === "sent") note.textContent = UI.mailSent;
-          else if (status === "pending") {
-            note.appendChild(ui.el("span", "s9-tag", copy("mailPending")));
-            note.appendChild(ui.el("span", null, UI.mailPendingNote));
-          } else note.textContent = UI.mailError;
-          note.className = "s9-note is-in";
-          form.classList.add("is-done");
-          row.style.display = "none";
-          cont(box, next, 900);
+          if (clock) ui.cancel(clock);
+          whenShown(function () {
+            if (!st.alive || at !== 4) return; // she already went on (skip)
+            var status = r && r.status;
+            note.innerHTML = "";
+            if (status === "sent") note.textContent = UI.mailSent;
+            else if (status === "pending") {
+              note.appendChild(ui.el("span", "s9-tag", copy("mailPending")));
+              note.appendChild(ui.el("span", null, UI.mailPendingNote));
+            } else note.textContent = UI.mailError;
+            note.className = "s9-note is-in";
+            form.classList.add("is-done");
+            row.style.display = "none";
+            cont(box, next, 900);
+          });
         });
       }
     }
@@ -498,15 +603,21 @@
       var lines = ui.el("div", "s9-closing");
       box.appendChild(lines);
       var texts = [[copy("closing")], [copy("foreshadow")]]; // two stanzas
+      var home = false;
       var done = function () {
         if (!st.alive) return;
-        cont(box, function () { G.go("home"); }, 1400, UI.home);
+        cont(box, function () { if (home) return; home = true; G.go("home"); }, 1400, UI.home);
       };
       if (ui.reveal) {
+        // core reveal: pausable lines, each said once by the core as it appears
         var revealing = ui.reveal(lines, texts, { gap: slow(2200), stanzaGap: slow(2600) });
         [].forEach.call(lines.querySelectorAll(".g0-line"), sentences); // spans exist synchronously
         revealing.then(done, done);
-      } else { texts.forEach(function (t) { lines.appendChild(sentences(ui.el("p", null, t[0]))); }); done(); }
+      } else {
+        texts.forEach(function (t) { lines.appendChild(sentences(ui.el("p", null, t[0]))); });
+        onIn(box, function () { texts.forEach(function (t) { speak(t[0]); }); });
+        done();
+      }
     }
 
     // ---------- save / share ----------
@@ -576,6 +687,8 @@
   function unmount() {
     if (!state) return;
     state.alive = false;
+    state.offs.forEach(function (off) { try { off(); } catch (e) { /* ignore */ } });
+    state.offs = []; state.waiting = []; state.held = [];
     state.urls.forEach(function (u) { try { URL.revokeObjectURL(u); } catch (e) {} });
     state = null;
   }

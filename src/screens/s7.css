@@ -1,5 +1,7 @@
 /* S7 — ride reveal (handoff section 5). Owner: Ride and jump worker.
-   Card sizes scale with --cw (card width in px, set from JS) so the card reads the same at 360 and 390 wide. */
+   Card sizes scale with --cw (card width in px, set from JS) so the card reads the same at 360 and 390 wide.
+   Every line on the revealed face has a 12px floor (max(px, --cw share)): small cards keep readable words,
+   large cards keep the old proportions. --ix / --iy are the face's inner margins (inside the drawn frame). */
 .g0-screen.s7 {
   position: absolute;
   inset: 0;
@@ -33,6 +35,8 @@
 /* ---------------------------------------------------------------- card */
 .s7-card {
   --cw: 300px;
+  --ix: max(17px, calc(var(--cw) * 0.08));
+  --iy: max(20px, calc(var(--cw) * 0.08));
   position: relative;
   width: var(--cw);
   height: calc(var(--cw) * 1.5);
@@ -132,17 +136,18 @@
   display: none;
   background: linear-gradient(to bottom, transparent 30%, rgba(0, 0, 0, 0.5) 52%, rgba(0, 0, 0, 0.58) 100%);
 }
-.s7-front.has-art .s7-scrim { display: block; }
+/* With her picture on the face, the words sit on their own dark layer (below), sized to the words, so the
+   picture stays clear above them however many lines the words take. The old fixed scrim stays off. */
 .s7-tag {
   position: absolute;
-  top: calc(var(--cw) * 0.065);
-  right: calc(var(--cw) * 0.07);
-  max-width: 62%;
+  top: var(--iy);
+  right: var(--ix);
+  max-width: calc(100% - 2 * var(--ix));
   margin: 0;
   font-family: var(--font-sign);
-  font-size: calc(var(--cw) * 0.038);
-  letter-spacing: 0.16em;
-  line-height: 1.5;
+  font-size: max(12px, calc(var(--cw) * 0.042));
+  letter-spacing: 0.12em;
+  line-height: 1.4;
   text-align: right;
   color: var(--gold);
 }
@@ -153,18 +158,30 @@
 }
 .s7-words {
   position: absolute;
-  left: 8%;
-  right: 8%;
-  bottom: calc(var(--cw) * 0.085);
+  left: var(--ix);
+  right: var(--ix);
+  bottom: var(--iy);
+  isolation: isolate;    /* keeps the words' dark layer (::before) behind the words, above the picture */
   text-align: center;
   word-break: keep-all;
   overflow-wrap: break-word;
   line-height: 1.5;
 }
 .s7-words p { margin: 0; }
+.s7-front.has-art .s7-words::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: calc(-1 * var(--ix));
+  right: calc(-1 * var(--ix));
+  bottom: calc(-1 * var(--iy));
+  top: calc(-1 * max(28px, var(--cw) * 0.14));
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5) max(28px, calc(var(--cw) * 0.14)), rgba(0, 0, 0, 0.58));
+  pointer-events: none;
+}
 .s7-en {
   font-family: var(--font-sign);
-  font-size: calc(var(--cw) * 0.08);
+  font-size: max(17px, calc(var(--cw) * 0.08));
   letter-spacing: 0.04em;
   line-height: 1.2;
   color: var(--cream);
@@ -172,8 +189,8 @@
 .s7-ko {
   margin-top: calc(var(--cw) * 0.012) !important;
   font-family: var(--font-ko);
-  font-size: calc(var(--cw) * 0.05);
-  letter-spacing: 0.1em;
+  font-size: max(13px, calc(var(--cw) * 0.05));
+  letter-spacing: 0.08em;
   color: var(--text2);
 }
 .s7-mark {
@@ -186,13 +203,13 @@
 }
 .s7-desc {
   font-family: var(--font-ko);
-  font-size: calc(var(--cw) * 0.047);
+  font-size: max(12px, calc(var(--cw) * 0.047));
   color: var(--cream);
 }
 .s7-quote {
-  margin-top: calc(var(--cw) * 0.03) !important;
+  margin-top: max(6px, calc(var(--cw) * 0.03)) !important;
   font-family: var(--font-ko);
-  font-size: calc(var(--cw) * 0.047);
+  font-size: max(12px, calc(var(--cw) * 0.047));
   color: var(--gold);
 }
 /* The words arrive after the picture. */
@@ -231,7 +248,8 @@
 .s7-card.is-flipping .s7-inner { animation: s7-flip 1800ms cubic-bezier(0.45, 0.05, 0.25, 1) forwards; }
 .s7-card.is-flipping .s7-light { animation: s7-sheen 1800ms ease-in-out forwards; }
 .s7-card.is-flipping .s7-shadow { animation: s7-shadow 1800ms ease-in-out forwards; }
-.s7-card.is-flipping .s7-run { animation: s7-run 2400ms linear 900ms 1 forwards; }
+/* Border light runs 900 to 3300 ms after the tap, past the end of the turn (1800), as the GL trail does. */
+.s7-card.is-lit .s7-run { animation: s7-run 2400ms linear 900ms 1 forwards; }
 .s7-card.is-flipped .s7-inner { transform: rotateY(180deg); }
 
 @keyframes s7-flip {
@@ -307,6 +325,23 @@
   min-width: 44px;
 }
 .is-on-text { opacity: 1 !important; }
+
+/* Landscape phone (class from s7.js when the screen is wider than tall and short): card and lines side by
+   side, so the board button sits in view. Portrait is unchanged. */
+.g0-screen.s7.s7--wide .s7-stage {
+  flex-direction: row;
+  gap: clamp(24px, 6vw, 64px);
+  padding: 26px max(24px, env(safe-area-inset-right)) 26px max(24px, env(safe-area-inset-left));
+  overflow-y: auto;
+}
+.g0-screen.s7.s7--wide .s7-below {
+  flex: 0 1 380px;
+  width: auto;
+  min-width: 0;
+  margin-top: 0;
+  min-height: 0;
+  align-self: center;
+}
 
 @media (prefers-reduced-motion: reduce) {
   .s7-card { transform: none; transition: opacity 600ms ease; }

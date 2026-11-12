@@ -1,0 +1,13 @@
+waiting for /tmp/gate0.lock ...
+Gate 0 tests (quick mode), logs in /tmp/gate0_run_all.KPLe7O
+  copy_check       ... exit 0
+  node_check       ... exit 0
+  full_flow        ... exit 0
+
+runner         status   secs  counts
+-------------- ------ ------  ----------------------------------------
+copy_check     PASS      0.1  strings 118, mismatches 0
+node_check     PASS      0.4  files 17, failed 0
+full_flow      PASS    328.6  passes 2, passes_ok 2, failures 0, script_errors 0
+
+3/3 runners passed. Summary: /home/claude/gate0_app/test/summary.json

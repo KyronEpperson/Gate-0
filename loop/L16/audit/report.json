@@ -1,0 +1,964 @@
+{
+ "meta": {
+  "page": "/home/claude/gate0_app/loop/L16/index.html",
+  "seed": 20261112,
+  "sizes": [
+   "320x568",
+   "360x740",
+   "390x844",
+   "414x896",
+   "844x390"
+  ],
+  "when": "2026-11-12 22:09",
+  "seconds": 118
+ },
+ "failures": [],
+ "issues": [],
+ "states": [
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 face-down",
+   "size": "320x568",
+   "shot": "shots/s7_face-down__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-train",
+   "size": "320x568",
+   "shot": "shots/s7_revealed-train__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-ferry",
+   "size": "320x568",
+   "shot": "shots/s7_revealed-ferry__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-comet",
+   "size": "320x568",
+   "shot": "shots/s7_revealed-comet__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-liner",
+   "size": "320x568",
+   "shot": "shots/s7_revealed-liner__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-mist",
+   "size": "320x568",
+   "shot": "shots/s7_revealed-mist__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-elevator",
+   "size": "320x568",
+   "shot": "shots/s7_revealed-elevator__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 face-down",
+   "size": "360x740",
+   "shot": "shots/s7_face-down__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-train",
+   "size": "360x740",
+   "shot": "shots/s7_revealed-train__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-ferry",
+   "size": "360x740",
+   "shot": "shots/s7_revealed-ferry__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-comet",
+   "size": "360x740",
+   "shot": "shots/s7_revealed-comet__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-liner",
+   "size": "360x740",
+   "shot": "shots/s7_revealed-liner__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-mist",
+   "size": "360x740",
+   "shot": "shots/s7_revealed-mist__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-elevator",
+   "size": "360x740",
+   "shot": "shots/s7_revealed-elevator__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 face-down",
+   "size": "390x844",
+   "shot": "shots/s7_face-down__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-train",
+   "size": "390x844",
+   "shot": "shots/s7_revealed-train__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-ferry",
+   "size": "390x844",
+   "shot": "shots/s7_revealed-ferry__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-comet",
+   "size": "390x844",
+   "shot": "shots/s7_revealed-comet__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-liner",
+   "size": "390x844",
+   "shot": "shots/s7_revealed-liner__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-mist",
+   "size": "390x844",
+   "shot": "shots/s7_revealed-mist__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-elevator",
+   "size": "390x844",
+   "shot": "shots/s7_revealed-elevator__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 face-down",
+   "size": "414x896",
+   "shot": "shots/s7_face-down__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-train",
+   "size": "414x896",
+   "shot": "shots/s7_revealed-train__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-ferry",
+   "size": "414x896",
+   "shot": "shots/s7_revealed-ferry__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-comet",
+   "size": "414x896",
+   "shot": "shots/s7_revealed-comet__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-liner",
+   "size": "414x896",
+   "shot": "shots/s7_revealed-liner__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-mist",
+   "size": "414x896",
+   "shot": "shots/s7_revealed-mist__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-elevator",
+   "size": "414x896",
+   "shot": "shots/s7_revealed-elevator__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 face-down",
+   "size": "844x390",
+   "shot": "shots/s7_face-down__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-train",
+   "size": "844x390",
+   "shot": "shots/s7_revealed-train__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-ferry",
+   "size": "844x390",
+   "shot": "shots/s7_revealed-ferry__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-comet",
+   "size": "844x390",
+   "shot": "shots/s7_revealed-comet__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-liner",
+   "size": "844x390",
+   "shot": "shots/s7_revealed-liner__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-mist",
+   "size": "844x390",
+   "shot": "shots/s7_revealed-mist__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s7 revealed-elevator",
+   "size": "844x390",
+   "shot": "shots/s7_revealed-elevator__844x390.jpg",
+   "errors": []
+  }
+ ]
+}

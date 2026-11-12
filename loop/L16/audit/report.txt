@@ -1,0 +1,41 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L16/index.html  seed 20261112  2026-11-12 22:09
+states measured: 35 (7 states x sizes 320x568, 360x740, 390x844, 414x896, 844x390)
+issues: 0 (from 0 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== coverage: every state at every size (screenshot, findings)
+  s7 face-down                         320x568    0  shots/s7_face-down__320x568.jpg
+  s7 revealed-train                    320x568    0  shots/s7_revealed-train__320x568.jpg
+  s7 revealed-ferry                    320x568    0  shots/s7_revealed-ferry__320x568.jpg
+  s7 revealed-comet                    320x568    0  shots/s7_revealed-comet__320x568.jpg
+  s7 revealed-liner                    320x568    0  shots/s7_revealed-liner__320x568.jpg
+  s7 revealed-mist                     320x568    0  shots/s7_revealed-mist__320x568.jpg
+  s7 revealed-elevator                 320x568    0  shots/s7_revealed-elevator__320x568.jpg
+  s7 face-down                         360x740    0  shots/s7_face-down__360x740.jpg
+  s7 revealed-train                    360x740    0  shots/s7_revealed-train__360x740.jpg
+  s7 revealed-ferry                    360x740    0  shots/s7_revealed-ferry__360x740.jpg
+  s7 revealed-comet                    360x740    0  shots/s7_revealed-comet__360x740.jpg
+  s7 revealed-liner                    360x740    0  shots/s7_revealed-liner__360x740.jpg
+  s7 revealed-mist                     360x740    0  shots/s7_revealed-mist__360x740.jpg
+  s7 revealed-elevator                 360x740    0  shots/s7_revealed-elevator__360x740.jpg
+  s7 face-down                         390x844    0  shots/s7_face-down__390x844.jpg
+  s7 revealed-train                    390x844    0  shots/s7_revealed-train__390x844.jpg
+  s7 revealed-ferry                    390x844    0  shots/s7_revealed-ferry__390x844.jpg
+  s7 revealed-comet                    390x844    0  shots/s7_revealed-comet__390x844.jpg
+  s7 revealed-liner                    390x844    0  shots/s7_revealed-liner__390x844.jpg
+  s7 revealed-mist                     390x844    0  shots/s7_revealed-mist__390x844.jpg
+  s7 revealed-elevator                 390x844    0  shots/s7_revealed-elevator__390x844.jpg
+  s7 face-down                         414x896    0  shots/s7_face-down__414x896.jpg
+  s7 revealed-train                    414x896    0  shots/s7_revealed-train__414x896.jpg
+  s7 revealed-ferry                    414x896    0  shots/s7_revealed-ferry__414x896.jpg
+  s7 revealed-comet                    414x896    0  shots/s7_revealed-comet__414x896.jpg
+  s7 revealed-liner                    414x896    0  shots/s7_revealed-liner__414x896.jpg
+  s7 revealed-mist                     414x896    0  shots/s7_revealed-mist__414x896.jpg
+  s7 revealed-elevator                 414x896    0  shots/s7_revealed-elevator__414x896.jpg
+  s7 face-down                         844x390    0  shots/s7_face-down__844x390.jpg
+  s7 revealed-train                    844x390    0  shots/s7_revealed-train__844x390.jpg
+  s7 revealed-ferry                    844x390    0  shots/s7_revealed-ferry__844x390.jpg
+  s7 revealed-comet                    844x390    0  shots/s7_revealed-comet__844x390.jpg
+  s7 revealed-liner                    844x390    0  shots/s7_revealed-liner__844x390.jpg
+  s7 revealed-mist                     844x390    0  shots/s7_revealed-mist__844x390.jpg
+  s7 revealed-elevator                 844x390    0  shots/s7_revealed-elevator__844x390.jpg

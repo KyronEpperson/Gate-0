@@ -1,0 +1,1944 @@
+{
+ "results": [
+  {
+   "name": "baseline normal: reached home",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "baseline normal: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "announce normal: step 1 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속', '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.', '계속'] want ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.']"
+  },
+  {
+   "name": "announce normal: step 2 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['오늘의 확언✦오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다.카드 저장·공유배경화면 받기계속', '오늘의 확언', '✦오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다.', '카드 저장·공유배경화면 받기', '계속'] want ['오늘의 확언', '오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다.']"
+  },
+  {
+   "name": "announce normal: step 3 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['미래의 나로부터지금 고민하는 것들이, 나중에 나를 단단하게 만들어 줬어요.계속', '미래의 나로부터', '지금 고민하는 것들이, 나중에 나를 단단하게 만들어 줬어요.', '계속'] want ['미래의 나로부터', '지금 고민하는 것들이, 나중에 나를 단단하게 만들어 줬어요.']"
+  },
+  {
+   "name": "announce normal: step 4 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['내일의 작은 이동내일, 떠오른 생각 하나를 메모에 적어보세요내일 해볼게요계속', '내일의 작은 이동', '내일, 떠오른 생각 하나를 메모에 적어보세요', '내일 해볼게요', '계속'] want ['내일의 작은 이동', '내일, 떠오른 생각 하나를 메모에 적어보세요']"
+  },
+  {
+   "name": "announce normal: step 6 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.', '눈을 감으면, 여행은 계속됩니다.', '이제 편안히 쉬어도 됩니다.', '좋은 밤.', '내일 다시 만나요.', '홈으로'] want ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.']"
+  },
+  {
+   "name": "announce normal: step 5 label then notice, once",
+   "ok": false,
+   "detail": "['아침 도착 리포트 받기이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기', '아침 도착 리포트 받기', '이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기', '계속']"
+  },
+  {
+   "name": "announce normal: step 5 mail note said by its status region once",
+   "ok": true,
+   "detail": "['준비 중', '이메일은 이 기기에 기억해 둘게요.']"
+  },
+  {
+   "name": "announce normal: no control ever announced",
+   "ok": false,
+   "detail": "['도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속', '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속', '계속', '오늘의 확언✦오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다.카드 저장·공유배경화면 받기계속', '계속', '미래의 나로부터지금 고민하는 것들이, 나중에 나를 단단하게 만들어 줬어요.계속', '계속', '내일의 작은 이동내일, 떠오른 생각 하나를 메모에 적어보세요내일 해볼게요계속', '계속', '계속', '홈으로']"
+  },
+  {
+   "name": "announce normal: no text announced twice",
+   "ok": false,
+   "detail": "['계속', '눈을 감으면, 여행은 계속됩니다.', '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.']"
+  },
+  {
+   "name": "announce normal: core says no whole-screen first line on entry (s9 speaks for itself)",
+   "ok": true,
+   "detail": "['enter-none:']"
+  },
+  {
+   "name": "baseline reduced: reached home",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "baseline reduced: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "announce reduced: step 1 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속', '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.', '계속'] want ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.']"
+  },
+  {
+   "name": "announce reduced: step 2 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['오늘의 확언✦오늘 하루를 지나온 것만으로 충분합니다.카드 저장·공유배경화면 받기계속', '오늘의 확언', '✦오늘 하루를 지나온 것만으로 충분합니다.', '카드 저장·공유배경화면 받기', '계속'] want ['오늘의 확언', '오늘 하루를 지나온 것만으로 충분합니다.']"
+  },
+  {
+   "name": "announce reduced: step 3 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['미래의 나로부터걱정하지 마세요. 우리는 천천히, 그래도 분명히 나아가고 있어요.계속', '미래의 나로부터', '걱정하지 마세요. 우리는 천천히, 그래도 분명히 나아가고 있어요.', '계속'] want ['미래의 나로부터', '걱정하지 마세요. 우리는 천천히, 그래도 분명히 나아가고 있어요.']"
+  },
+  {
+   "name": "announce reduced: step 4 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['내일의 작은 이동내일, 집 밖으로 나가 5분만 걸어보세요내일 해볼게요계속', '내일의 작은 이동', '내일, 집 밖으로 나가 5분만 걸어보세요', '내일 해볼게요', '계속'] want ['내일의 작은 이동', '내일, 집 밖으로 나가 5분만 걸어보세요']"
+  },
+  {
+   "name": "announce reduced: step 6 each text once, in reading order",
+   "ok": false,
+   "detail": "said ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.', '눈을 감으면, 여행은 계속됩니다.', '이제 편안히 쉬어도 됩니다.', '좋은 밤.', '내일 다시 만나요.', '홈으로'] want ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.']"
+  },
+  {
+   "name": "announce reduced: step 5 label then notice, once",
+   "ok": false,
+   "detail": "['아침 도착 리포트 받기이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기', '아침 도착 리포트 받기', '이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기', '계속']"
+  },
+  {
+   "name": "announce reduced: step 5 mail note said by its status region once",
+   "ok": true,
+   "detail": "['준비 중', '이메일은 이 기기에 기억해 둘게요.']"
+  },
+  {
+   "name": "announce reduced: no control ever announced",
+   "ok": false,
+   "detail": "['도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속', '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속', '계속', '오늘의 확언✦오늘 하루를 지나온 것만으로 충분합니다.카드 저장·공유배경화면 받기계속', '계속', '미래의 나로부터걱정하지 마세요. 우리는 천천히, 그래도 분명히 나아가고 있어요.계속', '계속', '내일의 작은 이동내일, 집 밖으로 나가 5분만 걸어보세요내일 해볼게요계속', '계속', '계속', '홈으로']"
+  },
+  {
+   "name": "announce reduced: no text announced twice",
+   "ok": false,
+   "detail": "['계속', '눈을 감으면, 여행은 계속됩니다.', '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.']"
+  },
+  {
+   "name": "announce reduced: core says no whole-screen first line on entry (s9 speaks for itself)",
+   "ok": true,
+   "detail": "['enter-none:']"
+  },
+  {
+   "name": "aria: stage is not a live region; 계속 row hidden + inert before it appears; arrival line hidden until whole",
+   "ok": false,
+   "detail": "{'live': 'polite', 'rowHidden': None, 'rowInert': False, 'arrHidden': None}"
+  },
+  {
+   "name": "aria: 계속 row and arrival line in the reading order once shown",
+   "ok": true,
+   "detail": "{'rowHidden': None, 'rowInert': False, 'arrHidden': None}"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 4093, 1, None]]"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,transform@s9-step,opacity@s9-part,opacity@s9-part,opacity@s9-next; opacity@s9-part moved 217->733; opacity@s9-part moved 217->733; opacity@s9-step moved 217->733; transform@s9-step moved 217->733"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: step 1 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 800, 3998)]"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@700, live@700, live@700, live@700, live@700, live@700"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 4100, 1, None]]"
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "gone: opacity@s9-part 2->0; gone: opacity@s9-step 1->0; gone: transform@s9-step 1->0"
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: step 1 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 2000, 3998)]"
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@700, live@700, live@700, live@700, live@700, live@700"
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 4077, 1, None]]"
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "running after hide: transform@s9-step,opacity@s9-part,opacity@s9-part,opacity@s9-next; opacity@s9-part moved 983->1500; opacity@s9-part moved 983->1500; gone: opacity@s9-step 1->0; transform@s9-step moved 983->1500"
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: step 1 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 3300, 3998)]"
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@700, live@700, live@700, live@700, live@700, live@700"
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 5017, 2, None], ['live', 5017, 2, ['s9-stage', '오늘의 확언✦평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.카드 저장·공유배경화면 받기계속']], ['live', 5017, 2, ['s9-stage', '오늘의 확언']], ['live', 5017, 2, ['s9-stage', '✦평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.']], ['live', 5017, 2, ['s9-stage', '카드 저장·공유배경화면 받기']], ['live', 5017, 2, ['s9-stage', '계속']], ['in', 5040, 2, None], ['tools', 7217, 2, None], ['cont', 7617, 2, None]]"
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-part 1->0; gone: opacity@s9-step 1->0"
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: step 2 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('build', 300, 700), ('live', 300, 700), ('live', 300, 700), ('live', 300, 700), ('live', 300, 700), ('live', 300, 700), ('in', 300, 723), ('tools', 300, 2900), ('cont', 300, 3300)]"
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "7 beats, e.g. build@700, live@700, live@700, live@700, live@700, in@727"
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['tools', 7222, 2, None], ['cont', 7622, 2, None]]"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: CSS transitions paused and still (2 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,transform@s9-step,opacity@s9-tools,opacity@s9-next; opacity@s9-step moved 583->1100; transform@s9-step moved 583->1100"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: step 2 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('tools', 1700, 2900), ('cont', 1700, 3300)]"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "7 beats, e.g. build@700, live@700, live@700, live@700, live@700, in@730"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: reached home once",
+   "ok": false,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: no page errors",
+   "ok": false,
+   "detail": "missing .s9-step--6 .s9-next button"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 7636, 2, None]]"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "running after hide: transform@s9-step,opacity@s9-tools,opacity@s9-next; gone: opacity@s9-step 1->0; opacity@s9-tools moved 67->583; transform@s9-step moved 983->1500"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: step 2 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 2950, 3300)]"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "7 beats, e.g. build@700, live@700, live@700, live@700, live@700, in@730"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 3 hide@300 via page: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 8506, 3, None], ['live', 8506, 3, ['s9-stage', '미래의 나로부터지금의 당신 덕분에, 나는 여기까지 올 수 있었어요.계속']], ['live', 8506, 3, ['s9-stage', '미래의 나로부터']], ['live', 8506, 3, ['s9-stage', '지금의 당신 덕분에, 나는 여기까지 올 수 있었어요.']], ['live', 8506, 3, ['s9-stage', '계속']], ['in', 8528, 3, None], ['cont', 10906, 3, None]]"
+  },
+  {
+   "name": "normal step 3 hide@300 via page: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-step 1->0; gone: opacity@s9-tools 1->0"
+  },
+  {
+   "name": "normal step 3 hide@300 via page: step 3 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('build', 300, 700), ('live', 300, 700), ('live', 300, 700), ('live', 300, 700), ('live', 300, 700), ('in', 300, 727), ('cont', 300, 3100)]"
+  },
+  {
+   "name": "normal step 3 hide@300 via page: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@700, live@700, live@700, live@700, live@700, live@700"
+  },
+  {
+   "name": "normal step 3 hide@300 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 3 hide@300 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 10919, 3, None]]"
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: CSS transitions paused and still (2 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,transform@s9-step,opacity@s9-next; opacity@s9-step moved 383->917; transform@s9-step moved 383->917"
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: step 3 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 1900, 3100)]"
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@700, live@700, live@700, live@700, live@700, live@700"
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 11842, 4, None], ['live', 11842, 4, ['s9-stage', '내일의 작은 이동내일, 책상 위 한 곳만 정리해보세요내일 해볼게요계속']], ['live', 11842, 4, ['s9-stage', '내일의 작은 이동']], ['live', 11842, 4, ['s9-stage', '내일, 책상 위 한 곳만 정리해보세요']], ['live', 11842, 4, ['s9-stage', '내일 해볼게요']], ['live', 11842, 4, ['s9-stage', '계속']], ['in', 11872, 4, None], ['cont', 13642, 4, None]]"
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-step 1->0"
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: step 4 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('build', 300, 700), ('live', 300, 700), ('live', 300, 700), ('live', 300, 700), ('live', 300, 700), ('live', 300, 700), ('in', 300, 723), ('cont', 300, 2500)]"
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "10 beats, e.g. build@700, live@700, live@700, live@700, in@718, live@1500"
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 13616, 4, None]]"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: CSS transitions paused and still (2 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,transform@s9-step,opacity@s9-next; opacity@s9-step moved 317->833; transform@s9-step moved 317->833"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: step 4 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 1600, 2500)]"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "10 beats, e.g. build@700, live@700, live@700, live@700, in@724, live@1500"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: reached home once",
+   "ok": false,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: no page errors",
+   "ok": false,
+   "detail": "missing .s9-step--6 .s9-next button"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 14524, 5, None], ['live', 14524, 5, ['s9-stage', '아침 도착 리포트 받기이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기']], ['live', 14524, 5, ['s9-stage', '아침 도착 리포트 받기']], ['live', 14524, 5, ['s9-stage', '이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기']], ['in', 14544, 5, None]]"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,transform@s9-step,opacity@g0-btn; gone: opacity@s9-next 1->0; opacity@s9-step moved 133->100"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: step 5 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('build', 300, 700), ('live', 300, 700), ('live', 300, 700), ('live', 300, 700), ('in', 300, 727)]"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "18 beats, e.g. build@700, live@700, live@700, live@700, live@700, live@700"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "gone: opacity@g0-btn 1->0; gone: opacity@s9-step 1->0; gone: transform@s9-step 1->0"
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "10 beats, e.g. build@700, live@700, live@700, live@700, in@722, live@1500"
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "18 beats, e.g. build@700, live@700, live@700, live@700, live@700, live@700"
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 16207, 5, None]]"
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,transform@s9-step,opacity@s9-note,opacity@s9-next; opacity@s9-note moved 100->617; opacity@s9-step moved 333->850; transform@s9-step moved 333->850"
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: step 5 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 1700, 2400)]"
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "18 beats, e.g. build@700, live@700, live@700, live@700, live@700, live@700"
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 17105, 6, None], ['live', 17105, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.']], ['live', 17105, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.']], ['live', 17105, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.']], ['live', 17105, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.']], ['live', 17105, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.']], ['live', 17105, 6, ['s9-stage', '눈을 감으면, 여행은 계속됩니다.']], ['live', 17105, 6, ['s9-stage', '눈을 감으면, 여행은 계속됩니다.']], ['live', 17105, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다.']], ['live', 17105, 6, ['s9-stage', '좋은 밤.']], ['live', 17105, 6, ['s9-stage', '내일 다시 만나요.']], ['in', 17136, 6, None]]"
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-note 1->0; gone: opacity@s9-step 1->0"
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: step 6 same beats as baseline",
+   "ok": false,
+   "detail": "got [('build', ''), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('in', ''), ('line', ''), ('line', ''), ('line', ''), ('line', ''), ('live', 's9-stage'), ('cont', '')] want [('build', ''), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('line', ''), ('line', ''), ('in', ''), ('line', ''), ('line', ''), ('live', 's9-stage'), ('cont', '')]"
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,transform@s9-step,opacity@g0-line,transform@g0-line; opacity@g0-line moved 350->883; opacity@s9-step moved 333->867; transform@g0-line moved 350->883; transform@s9-step moved 333->867"
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: step 6 same beats as baseline",
+   "ok": false,
+   "detail": "got [('build', ''), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('line', ''), ('line', ''), ('in', '')] want [('build', ''), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('line', ''), ('line', ''), ('in', ''), ('line', ''), ('line', ''), ('live', 's9-stage'), ('cont', '')]"
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: reached home once",
+   "ok": false,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: no page errors",
+   "ok": false,
+   "detail": "missing .s9-step--6 .s9-next button"
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 22021, 6, None]]"
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: CSS transitions paused and still (6 running at hide)",
+   "ok": false,
+   "detail": "running after hide: transform@s9-step,opacity@g0-line,transform@g0-line,opacity@s9-next; gone: opacity@g0-line 2->1; gone: opacity@s9-step 1->0; gone: transform@g0-line 2->1; transform@s9-step moved 1233->1750"
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: step 6 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 4600, 5601)]"
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@800: card pre-render (400 ms) not held by hiding",
+   "ok": false,
+   "detail": "None"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 2089, 1, None]]"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@s9-part,opacity@s9-part,opacity@s9-next; opacity@s9-part moved 50->567; opacity@s9-part moved 50->567; opacity@s9-step moved 50->567"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: step 1 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 600, 1999)]"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@350, live@350, live@350, live@350, live@350, live@350"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 2078, 1, None]]"
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@s9-part,opacity@s9-part,opacity@s9-next; opacity@s9-part moved 50->583; opacity@s9-part moved 50->583; opacity@s9-step moved 50->583"
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: step 1 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 1500, 1999)]"
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@350, live@350, live@350, live@350, live@350, live@350"
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 2681, 2, None], ['live', 2681, 2, ['s9-stage', '오늘의 확언✦당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.카드 저장·공유배경화면 받기계속']], ['live', 2681, 2, ['s9-stage', '오늘의 확언']], ['live', 2681, 2, ['s9-stage', '✦당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.']], ['live', 2681, 2, ['s9-stage', '카드 저장·공유배경화면 받기']], ['live', 2681, 2, ['s9-stage', '계속']], ['in', 2704, 2, None], ['tools', 3781, 2, None], ['cont', 3981, 2, None]]"
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@s9-tools,opacity@s9-next; gone: opacity@g0-btn 1->0; gone: opacity@s9-part 1->0; opacity@s9-step moved 67->150"
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: step 2 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('build', 200, 350), ('live', 200, 350), ('live', 200, 350), ('live', 200, 350), ('live', 200, 350), ('live', 200, 350), ('in', 200, 377), ('tools', 200, 1450), ('cont', 200, 1650)]"
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "7 beats, e.g. build@350, live@350, live@350, live@350, live@350, in@381"
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['tools', 3756, 2, None], ['cont', 3956, 2, None]]"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: CSS transitions paused and still (1 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@s9-tools,opacity@s9-next; opacity@s9-step moved 83->600"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: step 2 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('tools', 1300, 1450), ('cont', 1300, 1650)]"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "7 beats, e.g. build@350, live@350, live@350, live@350, live@350, in@378"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: reached home once",
+   "ok": false,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: no page errors",
+   "ok": false,
+   "detail": "missing .s9-step--6 .s9-next button"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 4512, 3, None], ['live', 4512, 3, ['s9-stage', '미래의 나로부터서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.계속']], ['live', 4512, 3, ['s9-stage', '미래의 나로부터']], ['live', 4512, 3, ['s9-stage', '서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.']], ['live', 4512, 3, ['s9-stage', '계속']], ['in', 4544, 3, None], ['cont', 5712, 3, None]]"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@s9-next; gone: opacity@g0-btn 1->0; opacity@s9-step moved 67->100; gone: opacity@s9-tools 1->0"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: step 3 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('build', 200, 350), ('live', 200, 350), ('live', 200, 350), ('live', 200, 350), ('live', 200, 350), ('in', 200, 367), ('cont', 200, 1550)]"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@350, live@350, live@350, live@350, live@350, live@350"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 5721, 3, None]]"
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: CSS transitions paused and still (1 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@s9-next; opacity@s9-step moved 33->550"
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: step 3 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 1000, 1550)]"
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@350, live@350, live@350, live@350, live@350, live@350"
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 6259, 4, None], ['live', 6259, 4, ['s9-stage', '내일의 작은 이동내일, 창문을 열고 바깥 공기를 천천히 마셔보세요내일 해볼게요계속']], ['live', 6259, 4, ['s9-stage', '내일의 작은 이동']], ['live', 6259, 4, ['s9-stage', '내일, 창문을 열고 바깥 공기를 천천히 마셔보세요']], ['live', 6259, 4, ['s9-stage', '내일 해볼게요']], ['live', 6259, 4, ['s9-stage', '계속']], ['in', 6288, 4, None], ['cont', 7159, 4, None]]"
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@s9-next,opacity@g0-btn; opacity@g0-btn moved 33->83; opacity@s9-next moved 50->83; opacity@s9-step moved 50->83"
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: step 4 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('build', 200, 350), ('live', 200, 350), ('live', 200, 350), ('live', 200, 350), ('live', 200, 350), ('live', 200, 350), ('in', 200, 377), ('cont', 200, 1250)]"
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "10 beats, e.g. build@350, live@350, live@350, live@350, in@371, live@1500"
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 7154, 4, None]]"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: CSS transitions paused and still (1 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@s9-next; opacity@s9-step moved 33->533"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: step 4 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 800, 1250)]"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "10 beats, e.g. build@350, live@350, live@350, live@350, in@368, live@1500"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 7701, 5, None], ['live', 7701, 5, ['s9-stage', '아침 도착 리포트 받기이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기']], ['live', 7701, 5, ['s9-stage', '아침 도착 리포트 받기']], ['live', 7701, 5, ['s9-stage', '이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기']], ['in', 7728, 5, None]]"
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@g0-btn; opacity@g0-btn moved 50->100; gone: opacity@s9-next 1->0"
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: step 5 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('build', 200, 350), ('live', 200, 350), ('live', 200, 350), ('live', 200, 350), ('in', 200, 367)]"
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: step 6 same beats as baseline",
+   "ok": false,
+   "detail": "got [('build', ''), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('in', '')] want [('build', ''), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('line', ''), ('line', ''), ('in', ''), ('line', ''), ('line', ''), ('live', 's9-stage'), ('cont', '')]"
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: reached home once",
+   "ok": false,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: no page errors",
+   "ok": false,
+   "detail": "missing .s9-step--6 .s9-next button"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 9308, 5, None]]"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: CSS transitions paused and still (2 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@s9-note,opacity@s9-next; opacity@s9-note moved 50->583; opacity@s9-step moved 67->600"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: step 5 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 1600, 1950)]"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "18 beats, e.g. build@350, live@350, live@350, live@350, live@350, live@350"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['build', 9869, 6, None], ['live', 9869, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.']], ['live', 9869, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.']], ['live', 9869, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다.']], ['live', 9869, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.']], ['live', 9869, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.']], ['live', 9869, 6, ['s9-stage', '눈을 감으면, 여행은 계속됩니다.']], ['live', 9869, 6, ['s9-stage', '눈을 감으면, 여행은 계속됩니다.']], ['live', 9869, 6, ['s9-stage', '이제 편안히 쉬어도 됩니다.']], ['live', 9869, 6, ['s9-stage', '좋은 밤.']], ['live', 9869, 6, ['s9-stage', '내일 다시 만나요.']], ['in', 9888, 6, None]]"
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: CSS transitions paused and still (4 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step; gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-note 1->0; opacity@s9-step moved 50->100"
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: step 6 same beats as baseline",
+   "ok": false,
+   "detail": "got [('build', ''), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('in', ''), ('line', ''), ('line', ''), ('line', ''), ('line', ''), ('live', 's9-stage'), ('cont', '')] want [('build', ''), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('live', 's9-stage'), ('line', ''), ('line', ''), ('in', ''), ('line', ''), ('line', ''), ('live', 's9-stage'), ('cont', '')]"
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: nothing new appears or is announced while hidden",
+   "ok": false,
+   "detail": "[['cont', 12748, 6, None]]"
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: CSS transitions paused and still (3 running at hide)",
+   "ok": false,
+   "detail": "running after hide: opacity@s9-step,opacity@g0-line,opacity@g0-line,opacity@s9-next; opacity@g0-line moved 33->550; opacity@g0-line moved 33->550; opacity@s9-step moved 33->550"
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: step 6 shown-time offsets = baseline",
+   "ok": false,
+   "detail": "off: [('cont', 2700, 3251)]"
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mail reply at 1000 (no hide): note at 1000 says sent, 계속 900 later",
+   "ok": true,
+   "detail": "[(1000, '내일 아침, 이메일로 찾아갈게요.')] cont 1900"
+  },
+  {
+   "name": "mail no reply via vis: nothing while hidden",
+   "ok": false,
+   "detail": "[['live', 23334, 5, ['status', '준비 중']], ['live', 23334, 5, ['status', '이메일은 이 기기에 기억해 둘게요.']], ['note', 23334, 5, '준비 중이메일은 이 기기에 기억해 둘게요.'], ['live', 23334, 5, ['s9-stage', '계속']], ['cont', 24234, 5, None]]"
+  },
+  {
+   "name": "mail no reply via vis: timeout note at 8000 shown ms (준비 중), 계속 at 8900",
+   "ok": false,
+   "detail": "[(3000, '준비 중이메일은 이 기기에 기억해 둘게요.')] cont 3000"
+  },
+  {
+   "name": "mail no reply via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mail no reply via freeze: nothing while hidden",
+   "ok": false,
+   "detail": "[['live', 23334, 5, ['status', '준비 중']], ['live', 23334, 5, ['status', '이메일은 이 기기에 기억해 둘게요.']], ['note', 23334, 5, '준비 중이메일은 이 기기에 기억해 둘게요.'], ['live', 23334, 5, ['s9-stage', '계속']], ['cont', 24234, 5, None]]"
+  },
+  {
+   "name": "mail no reply via freeze: timeout note at 8000 shown ms (준비 중), 계속 at 8900",
+   "ok": false,
+   "detail": "[(3000, '준비 중이메일은 이 기기에 기억해 둘게요.')] cont 3000"
+  },
+  {
+   "name": "mail no reply via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mail no reply via blur: nothing while hidden",
+   "ok": false,
+   "detail": "[['live', 23308, 5, ['status', '준비 중']], ['live', 23308, 5, ['status', '이메일은 이 기기에 기억해 둘게요.']], ['note', 23308, 5, '준비 중이메일은 이 기기에 기억해 둘게요.'], ['live', 23308, 5, ['s9-stage', '계속']], ['cont', 24208, 5, None]]"
+  },
+  {
+   "name": "mail no reply via blur: timeout note at 8000 shown ms (준비 중), 계속 at 8900",
+   "ok": false,
+   "detail": "[(3000, '준비 중이메일은 이 기기에 기억해 둘게요.')] cont 3000"
+  },
+  {
+   "name": "mail no reply via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mail reply while hidden (sent) via vis: nothing shown while hidden",
+   "ok": false,
+   "detail": "[['live', 23309, 5, ['status', '준비 중']], ['live', 23309, 5, ['status', '이메일은 이 기기에 기억해 둘게요.']], ['note', 23309, 5, '준비 중이메일은 이 기기에 기억해 둘게요.'], ['live', 23309, 5, ['s9-stage', '계속']], ['cont', 24209, 5, None]]"
+  },
+  {
+   "name": "mail reply while hidden (sent) via vis: honoured on return (its words, not the timeout's)",
+   "ok": false,
+   "detail": "[(2000, -34000, '준비 중이메일은 이 기기에 기억해 둘게요.')]"
+  },
+  {
+   "name": "mail reply while hidden (sent) via vis: 계속 900 shown ms after return",
+   "ok": false,
+   "detail": "-33100"
+  },
+  {
+   "name": "mail reply while hidden (error) via page: nothing shown while hidden",
+   "ok": false,
+   "detail": "[['live', 23304, 5, ['status', '준비 중']], ['live', 23304, 5, ['status', '이메일은 이 기기에 기억해 둘게요.']], ['note', 23304, 5, '준비 중이메일은 이 기기에 기억해 둘게요.'], ['live', 23304, 5, ['s9-stage', '계속']], ['cont', 24204, 5, None]]"
+  },
+  {
+   "name": "mail reply while hidden (error) via page: honoured on return (its words, not the timeout's)",
+   "ok": false,
+   "detail": "[(2000, -34000, '준비 중이메일은 이 기기에 기억해 둘게요.')]"
+  },
+  {
+   "name": "mail reply while hidden (error) via page: 계속 900 shown ms after return",
+   "ok": false,
+   "detail": "-33100"
+  },
+  {
+   "name": "mail reply while hidden (sent) via touch: nothing shown while hidden",
+   "ok": false,
+   "detail": "[['live', 23322, 5, ['status', '준비 중']], ['live', 23322, 5, ['status', '이메일은 이 기기에 기억해 둘게요.']], ['note', 23322, 5, '준비 중이메일은 이 기기에 기억해 둘게요.'], ['live', 23322, 5, ['s9-stage', '계속']], ['cont', 24222, 5, None]]"
+  },
+  {
+   "name": "mail reply while hidden (sent) via touch: honoured on return (its words, not the timeout's)",
+   "ok": false,
+   "detail": "[(2000, -34000, '준비 중이메일은 이 기기에 기억해 둘게요.')]"
+  },
+  {
+   "name": "mail reply while hidden (sent) via touch: 계속 900 shown ms after return",
+   "ok": false,
+   "detail": "-33100"
+  },
+  {
+   "name": "repeat: double click on 계속 (steps 1-4) moves one step each",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5]"
+  },
+  {
+   "name": "repeat: double click on 받기 + two more submits send one mail",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "repeat: double click on step 5 계속 moves one step",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5, 6]"
+  },
+  {
+   "name": "repeat: double click on 홈으로 goes home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "repeat: journal has one entry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "repeat: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "repeat: Enter, Enter, Space on 계속 / double click on 건너뛰기: one step each, no mail",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5, 6]"
+  },
+  {
+   "name": "repeat: Enter twice on 홈으로 goes home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "repeat (keyboard): no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "repeat: skip during a pending mail reply, then the reply: one step 6, no extra 계속",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5, 6]"
+  }
+ ],
+ "summary": {
+  "hide_cases": 28,
+  "baseline": {
+   "normal": {
+    "1": [
+     [
+      "live",
+      -27
+     ],
+     [
+      "live",
+      -27
+     ],
+     [
+      "live",
+      -27
+     ],
+     [
+      "in",
+      0
+     ],
+     [
+      "cont",
+      3998
+     ]
+    ],
+    "2": [
+     [
+      "build",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "in",
+      723
+     ],
+     [
+      "tools",
+      2900
+     ],
+     [
+      "cont",
+      3300
+     ]
+    ],
+    "3": [
+     [
+      "build",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "in",
+      727
+     ],
+     [
+      "cont",
+      3100
+     ]
+    ],
+    "4": [
+     [
+      "build",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "in",
+      723
+     ],
+     [
+      "cont",
+      2500
+     ]
+    ],
+    "5": [
+     [
+      "build",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "in",
+      727
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "note",
+      1500
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "cont",
+      2400
+     ]
+    ],
+    "6": [
+     [
+      "build",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "live",
+      700
+     ],
+     [
+      "line",
+      701
+     ],
+     [
+      "line",
+      701
+     ],
+     [
+      "in",
+      719
+     ],
+     [
+      "line",
+      3301
+     ],
+     [
+      "line",
+      3301
+     ],
+     [
+      "live",
+      4201
+     ],
+     [
+      "cont",
+      5601
+     ]
+    ]
+   },
+   "reduced": {
+    "1": [
+     [
+      "live",
+      -30
+     ],
+     [
+      "live",
+      -30
+     ],
+     [
+      "live",
+      -30
+     ],
+     [
+      "in",
+      0
+     ],
+     [
+      "cont",
+      1999
+     ]
+    ],
+    "2": [
+     [
+      "build",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "in",
+      377
+     ],
+     [
+      "tools",
+      1450
+     ],
+     [
+      "cont",
+      1650
+     ]
+    ],
+    "3": [
+     [
+      "build",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "in",
+      367
+     ],
+     [
+      "cont",
+      1550
+     ]
+    ],
+    "4": [
+     [
+      "build",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "in",
+      377
+     ],
+     [
+      "cont",
+      1250
+     ]
+    ],
+    "5": [
+     [
+      "build",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "in",
+      367
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "note",
+      1500
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "cont",
+      1950
+     ]
+    ],
+    "6": [
+     [
+      "build",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "live",
+      350
+     ],
+     [
+      "line",
+      351
+     ],
+     [
+      "line",
+      351
+     ],
+     [
+      "in",
+      377
+     ],
+     [
+      "line",
+      1651
+     ],
+     [
+      "line",
+      1651
+     ],
+     [
+      "live",
+      2551
+     ],
+     [
+      "cont",
+      3251
+     ]
+    ]
+   }
+  },
+  "announce": {
+   "normal": [
+    [
+     0,
+     "s9-stage",
+     "도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속"
+    ],
+    [
+     1,
+     "s9-stage",
+     "도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속"
+    ],
+    [
+     1,
+     "s9-stage",
+     "도착했습니다. 당신은 새로운 Verse에 착륙했습니다."
+    ],
+    [
+     1,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     2,
+     "s9-stage",
+     "오늘의 확언✦오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다.카드 저장·공유배경화면 받기계속"
+    ],
+    [
+     2,
+     "s9-stage",
+     "오늘의 확언"
+    ],
+    [
+     2,
+     "s9-stage",
+     "✦오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다."
+    ],
+    [
+     2,
+     "s9-stage",
+     "카드 저장·공유배경화면 받기"
+    ],
+    [
+     2,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     3,
+     "s9-stage",
+     "미래의 나로부터지금 고민하는 것들이, 나중에 나를 단단하게 만들어 줬어요.계속"
+    ],
+    [
+     3,
+     "s9-stage",
+     "미래의 나로부터"
+    ],
+    [
+     3,
+     "s9-stage",
+     "지금 고민하는 것들이, 나중에 나를 단단하게 만들어 줬어요."
+    ],
+    [
+     3,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     4,
+     "s9-stage",
+     "내일의 작은 이동내일, 떠오른 생각 하나를 메모에 적어보세요내일 해볼게요계속"
+    ],
+    [
+     4,
+     "s9-stage",
+     "내일의 작은 이동"
+    ],
+    [
+     4,
+     "s9-stage",
+     "내일, 떠오른 생각 하나를 메모에 적어보세요"
+    ],
+    [
+     4,
+     "s9-stage",
+     "내일 해볼게요"
+    ],
+    [
+     4,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     5,
+     "s9-stage",
+     "아침 도착 리포트 받기이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기"
+    ],
+    [
+     5,
+     "s9-stage",
+     "아침 도착 리포트 받기"
+    ],
+    [
+     5,
+     "s9-stage",
+     "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기"
+    ],
+    [
+     5,
+     "status",
+     "준비 중"
+    ],
+    [
+     5,
+     "status",
+     "이메일은 이 기기에 기억해 둘게요."
+    ],
+    [
+     5,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요."
+    ],
+    [
+     6,
+     "s9-stage",
+     "눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "좋은 밤."
+    ],
+    [
+     6,
+     "s9-stage",
+     "내일 다시 만나요."
+    ],
+    [
+     6,
+     "s9-stage",
+     "홈으로"
+    ]
+   ],
+   "reduced": [
+    [
+     0,
+     "s9-stage",
+     "도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속"
+    ],
+    [
+     1,
+     "s9-stage",
+     "도착했습니다. 당신은 새로운 Verse에 착륙했습니다.계속"
+    ],
+    [
+     1,
+     "s9-stage",
+     "도착했습니다. 당신은 새로운 Verse에 착륙했습니다."
+    ],
+    [
+     1,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     2,
+     "s9-stage",
+     "오늘의 확언✦오늘 하루를 지나온 것만으로 충분합니다.카드 저장·공유배경화면 받기계속"
+    ],
+    [
+     2,
+     "s9-stage",
+     "오늘의 확언"
+    ],
+    [
+     2,
+     "s9-stage",
+     "✦오늘 하루를 지나온 것만으로 충분합니다."
+    ],
+    [
+     2,
+     "s9-stage",
+     "카드 저장·공유배경화면 받기"
+    ],
+    [
+     2,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     3,
+     "s9-stage",
+     "미래의 나로부터걱정하지 마세요. 우리는 천천히, 그래도 분명히 나아가고 있어요.계속"
+    ],
+    [
+     3,
+     "s9-stage",
+     "미래의 나로부터"
+    ],
+    [
+     3,
+     "s9-stage",
+     "걱정하지 마세요. 우리는 천천히, 그래도 분명히 나아가고 있어요."
+    ],
+    [
+     3,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     4,
+     "s9-stage",
+     "내일의 작은 이동내일, 집 밖으로 나가 5분만 걸어보세요내일 해볼게요계속"
+    ],
+    [
+     4,
+     "s9-stage",
+     "내일의 작은 이동"
+    ],
+    [
+     4,
+     "s9-stage",
+     "내일, 집 밖으로 나가 5분만 걸어보세요"
+    ],
+    [
+     4,
+     "s9-stage",
+     "내일 해볼게요"
+    ],
+    [
+     4,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     5,
+     "s9-stage",
+     "아침 도착 리포트 받기이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기"
+    ],
+    [
+     5,
+     "s9-stage",
+     "아침 도착 리포트 받기"
+    ],
+    [
+     5,
+     "s9-stage",
+     "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.받기건너뛰기"
+    ],
+    [
+     5,
+     "status",
+     "준비 중"
+    ],
+    [
+     5,
+     "status",
+     "이메일은 이 기기에 기억해 둘게요."
+    ],
+    [
+     5,
+     "s9-stage",
+     "계속"
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요."
+    ],
+    [
+     6,
+     "s9-stage",
+     "눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "눈을 감으면, 여행은 계속됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "이제 편안히 쉬어도 됩니다."
+    ],
+    [
+     6,
+     "s9-stage",
+     "좋은 밤."
+    ],
+    [
+     6,
+     "s9-stage",
+     "내일 다시 만나요."
+    ],
+    [
+     6,
+     "s9-stage",
+     "홈으로"
+    ]
+   ]
+  }
+ }
+}

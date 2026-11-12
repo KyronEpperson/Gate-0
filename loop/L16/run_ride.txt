@@ -1,0 +1,62 @@
+== blocked
+  blocked/plain u=0.085 renderer=2d lines=[1, 0, 0, 0] black=0
+  blocked/plain u=0.305 renderer=2d lines=[0, 1, 0, 0] black=0
+  blocked/plain u=0.505 renderer=2d lines=[0, 0, 1, 0] black=0
+  blocked/plain u=0.665 renderer=2d lines=[0, 0, 0, 1] black=0
+  blocked/plain u=0.850 renderer=2d lines=[0, 0, 0, 0] black=1
+  blocked/plain u=0.956 renderer=2d lines=[0, 0, 0, 0] black=0
+  blocked/plain: D=22000 ms
+  blocked/heavy u=0.080 renderer=2d lines=[1, 0, 0, 0] black=0
+  blocked/heavy u=0.300 renderer=2d lines=[0, 1, 0, 0] black=0
+  blocked/heavy u=0.500 renderer=2d lines=[0, 0, 1, 0] black=0
+  blocked/heavy u=0.660 renderer=2d lines=[0, 0, 0, 1] black=0
+  blocked/heavy u=0.845 renderer=2d lines=[0, 0, 0, 0] black=1
+  blocked/heavy u=0.950 renderer=2d lines=[0, 0, 0, 0] black=0
+  blocked/heavy: D=34000 ms
+  blocked: lines fully visible (ms): 1500-4000, 5750-8000, 10000-12250, 14250-16500
+== blocked @360x740
+== reduced
+  reduced/plain u=0.083 renderer=still lines=[1, 0, 0, 0] black=0
+  reduced/plain u=0.303 renderer=still lines=[0, 1, 0, 0] black=0
+  reduced/plain u=0.503 renderer=still lines=[0, 0, 1, 0] black=0
+  reduced/plain u=0.663 renderer=still lines=[0, 0, 0, 1] black=0
+  reduced/plain u=0.848 renderer=still lines=[0, 0, 0, 0] black=1
+  reduced/plain u=0.954 renderer=still lines=[0, 0, 0, 0] black=0
+  reduced/plain: D=18000 ms
+  reduced/heavy u=0.081 renderer=still lines=[1, 0, 0, 0] black=0
+  reduced/heavy u=0.300 renderer=still lines=[0, 1, 0, 0] black=0
+  reduced/heavy u=0.500 renderer=still lines=[0, 0, 1, 0] black=0
+  reduced/heavy u=0.660 renderer=still lines=[0, 0, 0, 1] black=0
+  reduced/heavy u=0.845 renderer=still lines=[0, 0, 0, 0] black=1
+  reduced/heavy u=0.951 renderer=still lines=[0, 0, 0, 0] black=0
+  reduced/heavy: D=24000 ms
+  reduced: lines fully visible (ms): 1250-3250, 4750-6500, 8250-10000, 11500-13500
+== mock
+  mock three after s7 unmount: {'created': 14, 'disposed': 12, 'renders': 904, 'kinds': {'BufferGeometry': 3, 'ShaderMaterial': 3, 'Points': 3, 'Scene': 2, 'CanvasTexture': 2, 'PlaneGeometry': 1, 'MeshLambertMaterial': 3, 'Mesh': 3, 'ExtrudeGeometry': 1, 'MeshBasicMaterial': 1, 'Group': 1}}
+  mock/plain u=0.084 renderer=gl lines=[1, 0, 0, 0] black=0
+  mock/plain u=0.304 renderer=gl lines=[0, 1, 0, 0] black=0
+  mock/plain u=0.504 renderer=gl lines=[0, 0, 1, 0] black=0
+  mock/plain u=0.664 renderer=gl lines=[0, 0, 0, 1] black=0
+  mock/plain u=0.849 renderer=gl lines=[0, 0, 0, 0] black=1
+  mock/plain u=0.953 renderer=gl lines=[0, 0, 0, 0] black=0
+  mock three after s8 unmount: {'created': 12, 'disposed': 10, 'renders': 1420, 'kinds': {'BufferGeometry': 5, 'ShaderMaterial': 5, 'Points': 3, 'Scene': 2, 'LineSegments': 2, 'CanvasTexture': 1, 'SpriteMaterial': 1, 'Sprite': 1}}
+  mock/plain: D=22000 ms
+  mock/heavy u=0.080 renderer=gl lines=[1, 0, 0, 0] black=0
+  mock/heavy u=0.300 renderer=gl lines=[0, 1, 0, 0] black=0
+  mock/heavy u=0.500 renderer=gl lines=[0, 0, 1, 0] black=0
+  mock/heavy u=0.660 renderer=gl lines=[0, 0, 0, 1] black=0
+  mock/heavy u=0.845 renderer=gl lines=[0, 0, 0, 0] black=1
+  mock/heavy u=0.950 renderer=gl lines=[0, 0, 0, 0] black=0
+  mock three after s8 unmount: {'created': 12, 'disposed': 10, 'renders': 2167, 'kinds': {'BufferGeometry': 5, 'ShaderMaterial': 5, 'Points': 3, 'Scene': 2, 'LineSegments': 2, 'CanvasTexture': 1, 'SpriteMaterial': 1, 'Sprite': 1}}
+  mock/heavy: D=34000 ms
+== img
+  img/plain u=0.085 renderer=2d lines=[1, 0, 0, 0] black=0
+  img/plain u=0.304 renderer=2d lines=[0, 1, 0, 0] black=0
+  img/plain u=0.504 renderer=2d lines=[0, 0, 1, 0] black=0
+  img/plain u=0.664 renderer=2d lines=[0, 0, 0, 1] black=0
+  img/plain u=0.850 renderer=2d lines=[0, 0, 0, 0] black=1
+  img/plain u=0.955 renderer=2d lines=[0, 0, 0, 0] black=0
+  img/plain: D=22000 ms
+
+0 failure(s)
+exit 0

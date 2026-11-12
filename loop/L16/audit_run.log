@@ -1,0 +1,43 @@
+[320x568]
+  320x568  s7 face-down                       s7        findings 0
+  320x568  s7 revealed-train                  s7        findings 0
+  320x568  s7 revealed-ferry                  s7        findings 0
+  320x568  s7 revealed-comet                  s7        findings 0
+  320x568  s7 revealed-liner                  s7        findings 0
+  320x568  s7 revealed-mist                   s7        findings 0
+  320x568  s7 revealed-elevator               s7        findings 0
+[360x740]
+  360x740  s7 face-down                       s7        findings 0
+  360x740  s7 revealed-train                  s7        findings 0
+  360x740  s7 revealed-ferry                  s7        findings 0
+  360x740  s7 revealed-comet                  s7        findings 0
+  360x740  s7 revealed-liner                  s7        findings 0
+  360x740  s7 revealed-mist                   s7        findings 0
+  360x740  s7 revealed-elevator               s7        findings 0
+[390x844]
+  390x844  s7 face-down                       s7        findings 0
+  390x844  s7 revealed-train                  s7        findings 0
+  390x844  s7 revealed-ferry                  s7        findings 0
+  390x844  s7 revealed-comet                  s7        findings 0
+  390x844  s7 revealed-liner                  s7        findings 0
+  390x844  s7 revealed-mist                   s7        findings 0
+  390x844  s7 revealed-elevator               s7        findings 0
+[414x896]
+  414x896  s7 face-down                       s7        findings 0
+  414x896  s7 revealed-train                  s7        findings 0
+  414x896  s7 revealed-ferry                  s7        findings 0
+  414x896  s7 revealed-comet                  s7        findings 0
+  414x896  s7 revealed-liner                  s7        findings 0
+  414x896  s7 revealed-mist                   s7        findings 0
+  414x896  s7 revealed-elevator               s7        findings 0
+[844x390]
+  844x390  s7 face-down                       s7        findings 0
+  844x390  s7 revealed-train                  s7        findings 0
+  844x390  s7 revealed-ferry                  s7        findings 0
+  844x390  s7 revealed-comet                  s7        findings 0
+  844x390  s7 revealed-liner                  s7        findings 0
+  844x390  s7 revealed-mist                   s7        findings 0
+  844x390  s7 revealed-elevator               s7        findings 0
+
+35 state measurements, 0 issues, 0 scenario(s) not driven, 118 s -> /home/claude/gate0_app/loop/L16/audit/report.txt
+exit 0
