@@ -1,0 +1,49 @@
+/* Gate 0: screen s6, making the Future Self. Shared pieces (fields, card, paper) live in profile.css. */
+
+.g0r-s6 .g0r-step { gap: 20px; }
+
+.g0r-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.g0r-count {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: .12em;
+  color: var(--text2);
+  font-variant-numeric: tabular-nums;
+}
+
+.g0r-body {
+  display: flex;
+  flex-direction: column;
+  margin-top: 6vh;
+  margin-top: 6svh;
+}
+.g0r-question {
+  display: block;
+  max-width: 85%;
+  margin: 0 0 18px;
+  font-family: var(--g0r-serif);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--cream);
+  text-wrap: balance;
+}
+
+.g0r-s6 .g0r-card { margin: 8px 4px 0; }
+
+/* "건너뛰기": quiet, always at the bottom, never in the way. */
+.g0r-skip.g0-btn {
+  align-self: center;
+  min-height: 44px;
+  min-width: 44px;
+  margin-top: auto;
+  opacity: .62;
+  font-size: 14px;
+}
+.g0r-skip.g0-btn:hover,
+.g0r-skip.g0-btn:focus-visible { opacity: 1; }
