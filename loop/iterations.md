@@ -50,3 +50,32 @@ test/run_all.sh with --quick and full modes, test/README.md, test/summary.json; 
 
 ### Batch 1 gate (lead, run alone, no worker active)
 `test/run_all.sh --quick`: see loop/batch1_quick2.txt. Passed so far: L01, L02, L03, L04, L05 = 5/50.
+
+## L06 — prompt
+On the heavy-night writing screen (s5), make the gold-dust effect survive a 3D failure: when the shared renderer is unavailable or `render()` returns false mid-effect, switch to the 2D dust at the same moment in the animation instead of stopping, and never build a private WebGLRenderer. Verified by a test that fails the 3D path before and during the scatter and shows dust pixels continuing and the two closing lines appearing.
+
+## L07 — prompt
+Make the night choice (s4) robust to the page being hidden or the phone locking during the 380 ms hold: the choice must still advance when the page returns, exactly once. Verified by a test that fires real visibility changes (CDP page lifecycle or emulated visibilitychange with timers frozen) at 0, 100 and 300 ms into the hold and after 30 s hidden, for all four nights.
+
+## L08 — prompt
+Test infrastructure: give `test/full_flow.py` a `--page <path>` option and a fixed random seed so two runs produce identical journals, and make `build.py --min` keep each script's `/* name */` label so error reports name the file. Verified by two seeded runs with identical journals, a run against the min build via `--page`, and the labels present in the min output.
+
+### L06 — results (PASS, counted)
+s5 gold dust switches to 2D in the same frame on any 3D failure; no private renderer. check.py 103/0; old s5 fails 7/44 on the same check; test/mind/run.py 126/0.
+
+### L07 — results (PASS, counted)
+s4 hold counts only while the page is shown; advances once on return. s4_choice.py 96/96 (before the fix 4/36); entrance run_all clean. Real phone lock and real bfcache not exercised.
+
+### L08 — results (PASS, counted)
+full_flow.py --page/--seed/--shots; --min keeps file labels; two seeded runs identical.
+
+### Batch 2 gate (lead, alone): see loop/batch2_quick.txt. Passed so far: 8/50.
+
+## L09 — prompt
+Writing screen (s5): every timed beat (the plain/hopeful night-name beat, the pauses before and after her closing lines, the auto-advance) must count only while the page is shown, so leaving and returning never skips her lines or jumps ahead. Verified by a test with a paused clock and visibility signals at several moments for all four nights, showing each line was on screen for its full time and next() ran once.
+
+## L10 — prompt
+Core: make `ui.later(..., {pausable:true})` also resume on pageshow, focus and resume (not only visibilitychange), and make `ui.reveal` use pausable timing so revealed lines never advance while hidden. Verified by unit tests in test/core with a controllable clock and each return signal, plus the entrance runner.
+
+## L11 — prompt
+Arrival (s9): a night must be recorded even if the app is closed before the closing step. Write the journal entry as soon as arrival begins and update the same entry as the affirmation, action and tick are chosen; never create two entries for one night. Verified by tests that abandon the night at each of the six steps and check exactly one entry with the fields known so far, and by the existing arrival runner.

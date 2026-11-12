@@ -12,35 +12,35 @@
     "strings": 118,
     "mismatches": 0
    },
-   "log": "/tmp/gate0_run_all.rEXJB2/copy_check.log"
+   "log": "/tmp/gate0_run_all.0epgy5/copy_check.log"
   },
   {
    "name": "node_check",
    "command": "bash -c node_check",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "counts": {
     "files": 17,
     "failed": 0
    },
-   "log": "/tmp/gate0_run_all.rEXJB2/node_check.log"
+   "log": "/tmp/gate0_run_all.0epgy5/node_check.log"
   },
   {
    "name": "full_flow",
    "command": "python3 test/full_flow.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 328.1,
+   "seconds": 328.7,
    "counts": {
     "passes": 2,
     "passes_ok": 2,
     "failures": 0,
     "script_errors": 0
    },
-   "log": "/tmp/gate0_run_all.rEXJB2/full_flow.log"
+   "log": "/tmp/gate0_run_all.0epgy5/full_flow.log"
   }
  ],
  "failed": [],
- "logs": "/tmp/gate0_run_all.rEXJB2"
+ "logs": "/tmp/gate0_run_all.0epgy5"
 }

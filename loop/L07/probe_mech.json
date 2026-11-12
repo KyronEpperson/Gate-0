@@ -1,0 +1,66 @@
+{
+ "default_frozen": {
+  "firedAfterArm": 200,
+  "wallSinceArm": 1107,
+  "ev": []
+ },
+ "default_otherTab": {
+  "firedAfterArm": 200,
+  "wallSinceArm": 1145,
+  "ev": [],
+  "stateWhileBehind": "visible"
+ },
+ "default_virtualPause": {
+  "fired": null,
+  "nowSinceArm": 2,
+  "after": {
+   "firedAfterArm": 200,
+   "wallSinceArm": 144460687,
+   "ev": []
+  }
+ },
+ "default_bfcache": {
+  "firedAfterArm": null,
+  "wallSinceArm": NaN,
+  "ev": [
+   [
+    "pageshow",
+    20,
+    "visible",
+    false
+   ]
+  ]
+ },
+ "bfcache_frozen": {
+  "firedAfterArm": 200,
+  "wallSinceArm": 1105,
+  "ev": []
+ },
+ "bfcache_otherTab": {
+  "firedAfterArm": 200,
+  "wallSinceArm": 1157,
+  "ev": [],
+  "stateWhileBehind": "visible"
+ },
+ "bfcache_virtualPause": {
+  "fired": null,
+  "nowSinceArm": 1,
+  "after": {
+   "firedAfterArm": 200,
+   "wallSinceArm": 891960682,
+   "ev": []
+  }
+ },
+ "bfcache_bfcache": {
+  "firedAfterArm": null,
+  "wallSinceArm": NaN,
+  "ev": [
+   [
+    "pageshow",
+    18,
+    "visible",
+    false
+   ]
+  ]
+ }
+}

@@ -3,6 +3,8 @@
 #
 #   bash test/run_all.sh            full mode: every runner listed below
 #   bash test/run_all.sh --quick    copy check, node --check on every src JS file, full flow
+#   add --min to either             also build with build.py --min (into the log folder) and run the
+#                                   full flow on that page (runner full_flow_min, after full_flow)
 #
 # The shared lock (/tmp/gate0.lock) is taken ONCE for the whole run (the script re-runs itself under
 # flock), so do not wrap this command in flock yourself. One failing or hanging runner never stops the
@@ -17,12 +19,14 @@ APP="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SELF="$APP/test/run_all.sh"
 
 MODE=full
+WITH_MIN=0
 for a in "$@"; do
   case "$a" in
     --quick) MODE=quick ;;
     --full) MODE=full ;;
-    -h|--help) sed -n '2,14p' "$SELF"; exit 0 ;;
-    *) echo "unknown option: $a (use --quick or nothing)" >&2; exit 2 ;;
+    --min) WITH_MIN=1 ;;
+    -h|--help) sed -n '2,16p' "$SELF"; exit 0 ;;
+    *) echo "unknown option: $a (use --quick, --min or nothing)" >&2; exit 2 ;;
   esac
 done
 
@@ -41,7 +45,7 @@ cleanup() { if [ -n "$SERVER_PID" ]; then kill "$SERVER_PID" 2>/dev/null; wait "
 trap cleanup EXIT INT TERM
 
 cd "$APP" || exit 2
-echo "Gate 0 tests ($MODE mode), logs in $LOGS"
+echo "Gate 0 tests ($MODE mode$([ "$WITH_MIN" = 1 ] && echo ', with --min flow')), logs in $LOGS"
 
 # run NAME COMMAND...   runs one runner, logs its output, records exit code and seconds
 run() {
@@ -89,6 +93,11 @@ arrival_server() {
 run copy_check   python3 test/copy_check.py
 run node_check   bash -c 'node_check'
 run full_flow    python3 test/full_flow.py
+if [ "$WITH_MIN" = 1 ]; then
+  # The --min build goes to the log folder (dist/ is left alone); screenshots there too.
+  # (one line: run() stores the command in a one-line-per-runner TSV)
+  run full_flow_min bash -c 'python3 build.py --min --out "$1/index.min.html" && python3 test/full_flow.py --page "$1/index.min.html" --shots "$1/full_flow_min_shots"' _ "$LOGS"
+fi
 
 if [ "$MODE" = full ]; then
   run probe_built    python3 test/ride/probe_built.py runall   # uses test/full_flow_page.html from full_flow
@@ -128,7 +137,7 @@ def counts(name, text):
         return c
     if name == "node_check":
         return ints(re.search(r"node_check: (?P<files>\d+) files, (?P<failed>\d+) failed", text))
-    if name == "full_flow":
+    if name in ("full_flow", "full_flow_min"):
         rows = re.findall(r"^\[(\w+)\] (PASS|FAIL): (\d+) failure\(s\), (\d+) script error\(s\)", text, re.M)
         if not rows:
             return {}

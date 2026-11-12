@@ -18,8 +18,9 @@ Usage: python3 build.py [--standalone] [--screens id,id,...] [--out path] [--min
   --min         publishing build: comments, blank lines and indentation removed from the CSS, JS and
                 markup shell by a tokenizer (strings, template literals, regexes, url(...) and data URIs
                 are copied unchanged; one statement per line, no lines joined, nothing renamed, so ASI and
-                line-based error reports are unaffected). Combines with --out and --standalone. Without
-                --min the output is byte-for-byte what it always was.
+                line-based error reports are unaffected). Each script and each CSS file keeps its one-line
+                /* name */ label at the top. Combines with --out and --standalone. Without --min the
+                output is byte-for-byte what it always was.
 """
 import json
 import re
@@ -388,8 +389,8 @@ MINIFY = False  # set by --min
 def script(code, name):
     if "</script" in code.lower():
         die(f"{name} contains a literal </script> and would break the page")
-    if MINIFY:
-        return f"<script>\n{strip_js(code, name)}\n</script>"
+    if MINIFY:  # the one-line label stays, so error reports and readers can name the file
+        return f"<script>/* {name} */\n{strip_js(code, name)}\n</script>"
     return f"<script>/* {name} */\n{code}\n</script>"
 
 
@@ -455,7 +456,10 @@ def main():
     style = "<style>\n" + "\n".join(css) + "\n</style>"
     shell = read(CORE / "shell.html").strip()
     if MINIFY:
-        style = "<style>\n" + strip_css("\n".join(css)) + "\n</style>"
+        # Each CSS file is stripped on its own and keeps a one-line /* name */ label at its top.
+        named = [("core/tokens.css", css[0]), ("core/core.css", css[1])]
+        named += [("screens/" + p.name, read(p)) for p in screen_css]
+        style = "<style>\n" + "\n".join(f"/* {n} */\n" + strip_css(c) for n, c in named) + "\n</style>"
         shell = strip_html(shell)
 
     parts = [

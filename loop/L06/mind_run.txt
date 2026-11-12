@@ -1,0 +1,128 @@
+PASS plain: no writing step
+PASS plain: shows her night name only :: ['평범한 밤']
+PASS plain: moves on by itself
+PASS plain: session.text empty
+PASS plain: no errors
+PASS hopeful: no writing step
+PASS hopeful: shows her night name only :: ['기대되는 밤']
+PASS hopeful: moves on by itself
+PASS hopeful: session.text empty
+PASS hopeful: no errors
+PASS heavy input: handoff text verbatim: 오늘 밤, 마음에 있는 걸 적어보세요
+PASS heavy input: handoff text verbatim: 내려놓기
+PASS heavy input: shows 오늘 밤, 마음에 있는 걸 적어보세요
+PASS heavy input: shows 내려놓기
+PASS heavy input: no '비우기' anywhere
+PASS heavy empty: inline nudge shown
+PASS heavy empty: no popup
+PASS heavy empty: safety not called
+PASS heavy: nudge clears on typing
+PASS heavy: waits for safety.check (letters still in field, button disabled)
+PASS heavy: dust visible on the canvas mid-flight :: 4703 lit pixels
+PASS heavy: one fx canvas (2D) with Three blocked
+PASS heavy: her two lines in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS heavy after: handoff text verbatim: 오늘 밤, 해결하지 않아도 되는 것들을 잠시
+PASS heavy after: handoff text verbatim: 이제 가벼워졌습니다.
+PASS heavy after: no '비우기' anywhere
+PASS heavy: lines are on screen
+PASS heavy: session.text is the first 20 characters :: 오늘 회의에서 했던 말이 계속 마음에
+PASS heavy: full text no longer in the field
+PASS heavy: continues to next screen
+PASS heavy: no errors
+PASS 360: no horizontal scroll
+PASS wish categories: handoff text verbatim: 간절한 밤
+PASS wish categories: handoff text verbatim: 사랑
+PASS wish categories: handoff text verbatim: 커리어
+PASS wish categories: handoff text verbatim: 나 자신
+PASS wish categories: handoff text verbatim: 기타
+PASS wish categories: shows 사랑
+PASS wish categories: shows 커리어
+PASS wish categories: shows 나 자신
+PASS wish categories: shows 기타
+PASS wish categories: no '비우기' anywhere
+PASS wish love input: handoff text verbatim: 사랑
+PASS wish love input: handoff text verbatim: 오늘 밤, 마음속에 품고 있는 것을 이곳에 
+PASS wish love input: handoff text verbatim: 지금 마음에 품고 있는 사람이나 관계에 대해
+PASS wish love input: handoff text verbatim: 여기에 맡겨두기
+PASS wish love input: shows 오늘 밤, 마음속에 품고 있는 것을 이곳에 맡겨주세
+PASS wish love input: shows 지금 마음에 품고 있는 사람이나 관계에 대해 적어보
+PASS wish love input: shows 여기에 맡겨두기
+PASS wish love input: no '비우기' anywhere
+PASS wish empty: inline nudge
+PASS wish: changing category keeps the draft
+PASS wish love: star kept (settled)
+PASS wish love: star visible at the top (canvas alpha at 20% height) :: max alpha 221
+PASS wish love: her line :: ['당신의 바람을 잠시 이곳에 맡겨두었습니다. 오늘 밤에는 결과를 쫓지 않아도 괜찮아요.']
+PASS wish love: line is on screen, below the star
+PASS wish love: session.wishCategory
+PASS wish love: session.text summary
+PASS wish: continues to next screen
+PASS wish: star still drawn right before leaving
+PASS wish love: no errors
+PASS wish career input: handoff text verbatim: 커리어
+PASS wish career input: handoff text verbatim: 오늘 밤, 마음속에 품고 있는 것을 이곳에 
+PASS wish career input: handoff text verbatim: 이루고 싶은 일이나 목표를 적어보세요
+PASS wish career input: handoff text verbatim: 여기에 맡겨두기
+PASS wish career input: shows 오늘 밤, 마음속에 품고 있는 것을 이곳에 맡겨주세
+PASS wish career input: shows 이루고 싶은 일이나 목표를 적어보세요
+PASS wish career input: shows 여기에 맡겨두기
+PASS wish career input: no '비우기' anywhere
+PASS wish career: star kept (settled)
+PASS wish career: star visible at the top (canvas alpha at 20% height) :: max alpha 254
+PASS wish career: her line :: ['당신의 바람을 잠시 이곳에 맡겨두었습니다. 오늘 밤에는 결과를 쫓지 않아도 괜찮아요.']
+PASS wish career: line is on screen, below the star
+PASS wish career: session.wishCategory
+PASS wish career: session.text summary
+PASS wish career: no errors
+PASS wish self input: handoff text verbatim: 나 자신
+PASS wish self input: handoff text verbatim: 오늘 밤, 마음속에 품고 있는 것을 이곳에 
+PASS wish self input: handoff text verbatim: 되고 싶은 나의 모습을 적어보세요
+PASS wish self input: handoff text verbatim: 여기에 맡겨두기
+PASS wish self input: shows 오늘 밤, 마음속에 품고 있는 것을 이곳에 맡겨주세
+PASS wish self input: shows 되고 싶은 나의 모습을 적어보세요
+PASS wish self input: shows 여기에 맡겨두기
+PASS wish self input: no '비우기' anywhere
+PASS wish self: star kept (settled)
+PASS wish self: star visible at the top (canvas alpha at 20% height) :: max alpha 255
+PASS wish self: her line :: ['당신의 바람을 잠시 이곳에 맡겨두었습니다. 오늘 밤에는 결과를 쫓지 않아도 괜찮아요.']
+PASS wish self: line is on screen, below the star
+PASS wish self: session.wishCategory
+PASS wish self: session.text summary
+PASS wish self: no errors
+PASS wish other input: handoff text verbatim: 기타
+PASS wish other input: handoff text verbatim: 오늘 밤, 마음속에 품고 있는 것을 이곳에 
+PASS wish other input: handoff text verbatim: 지금 가장 이루고 싶은 걸 적어보세요
+PASS wish other input: handoff text verbatim: 여기에 맡겨두기
+PASS wish other input: shows 오늘 밤, 마음속에 품고 있는 것을 이곳에 맡겨주세
+PASS wish other input: shows 지금 가장 이루고 싶은 걸 적어보세요
+PASS wish other input: shows 여기에 맡겨두기
+PASS wish other input: no '비우기' anywhere
+PASS wish other: star kept (settled)
+PASS wish other: star visible at the top (canvas alpha at 20% height) :: max alpha 255
+PASS wish other: her line :: ['당신의 바람을 잠시 이곳에 맡겨두었습니다. 오늘 밤에는 결과를 쫓지 않아도 괜찮아요.']
+PASS wish other: line is on screen, below the star
+PASS wish other: session.wishCategory
+PASS wish other: session.text summary
+PASS wish other: no errors
+PASS reduced heavy: no effect canvas
+PASS reduced heavy: both lines
+PASS reduced heavy: no errors
+PASS reduced wish: single star element shown
+PASS reduced wish: no effect canvas
+PASS reduced wish: line shown
+PASS reduced wish: no errors
+PASS IME: tapping during composition commits and keeps the composed text :: value during composition='오늘은 피곤'; summary='오늘은 피곤'
+PASS IME: no errors
+PASS mock THREE loaded, core fx upgraded :: gl
+PASS GL path: two fx canvases (2D glyphs/star + GL dust)
+PASS GL path: points rendered through the shared renderer each frame :: 362
+PASS GL path: unmount mid-flight disposes geometry and material :: 2
+PASS GL path: fx canvases removed after unmount
+PASS GL path: no errors
+PASS GLSL: WebGL context in headless Chrome :: WebKit WebGL
+PASS GLSL: vertex shader compiles
+PASS GLSL: fragment shader compiles
+PASS unmount mid-scatter: canvas gone, no next() from s5
+PASS unmount mid-scatter: no errors
+
+126 checks, 0 failed

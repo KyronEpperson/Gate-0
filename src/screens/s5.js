@@ -3,7 +3,9 @@
      plain / hopeful : no writing step; a short quiet beat, then on.
      heavy           : write -> 내려놓기 -> letters split into jamo and scatter as gold dust -> two lines -> on.
      wish            : category -> write -> 여기에 맡겨두기 -> letters gather into one star that rises and stays -> line -> on.
-   Effects: 2D canvas by default; Three.js points (soft depth) for the dust when THREE is already loaded;
+   Effects: 2D canvas by default; Three.js points (soft depth) for the dust when THREE is already loaded,
+   drawn only through the core's shared renderer (fx canvas("gl").render). If that is unavailable, lent, or
+   fails at any frame (render() false or an exception), the same particles carry on in 2D from that frame;
    simple fades with reduced motion. All handoff wording comes from Gate0.copy. */
 (function () {
   "use strict";
@@ -181,6 +183,7 @@
     this.sprite = makeStarSprite(this.dpr, this.gold, this.cream);
     this.speck = makeSpeck(this.dpr, this.gold);
     if (this.three && canvasGl && canvasGl !== canvas2d) this.setupGl(canvasGl);
+    if (!this.dbg) this.note("2d", this.mode === "gather" ? "wish star (always 2D)" : "3D not available");
     this.last = 0;
     this.raf = requestAnimationFrame(this.loop);
   };
@@ -271,6 +274,7 @@
     if (dt > 0.05) dt = 0.05;  // tab hidden / slow frame: no jumps
     this.t += dt;
     if (this.mode === "scatter") this.stepScatter(dt); else this.stepGather(dt);
+    if (this.dbg) this.dbg.t = this.t;
     this.draw();
     this.raf = requestAnimationFrame(this.loop);
   };
@@ -367,9 +371,9 @@
       if (ga > 0) this.drawGlyphs(c, ga, clamp01(t / GA.glow));
     }
 
-    // Dust.
+    // Dust: 3D while the shared renderer draws it; from the first frame it cannot, the same particles in 2D.
     if (this.gl) this.drawGl();
-    else this.drawDust2d(c);
+    if (!this.gl) this.drawDust2d(c);
 
     // The kept star.
     if (this.mode === "gather" && this.star.a > 0.01) {
@@ -392,7 +396,8 @@
   };
 
   Effect.prototype.drawDust2d = function (c) {
-    var cx = this.w / 2, cy = this.h / 2, D = 700, i;
+    // D: the GL camera distance after a switch from 3D (same projection, so nothing jumps), else 700.
+    var cx = this.w / 2, cy = this.h / 2, D = this.D || 700, i;
     c.fillStyle = this.gold;
     for (i = 0; i < this.n; i++) {
       var a = this.alpha[i];
@@ -405,21 +410,20 @@
     }
   };
 
-  /* ---- Three.js points (soft depth) */
+  /* ---- Three.js points (soft depth), only through the core's shared renderer */
+  function fxLent() {
+    try { return !!(G.fx && typeof G.fx.lent === "function" && G.fx.lent()); } catch (e) { return false; }
+  }
+
   Effect.prototype.setupGl = function (canvas) {
     var THREE = this.three;
+    this.glCanvas = canvas;
+    // Never a renderer of our own: one shared WebGL renderer for the whole app.
+    if (typeof canvas.render !== "function" || !canvas.gl) { this.to2d("no shared renderer"); return; }
+    if (fxLent()) { this.to2d("shared renderer lent"); return; }
     try {
       var rect = canvas.getBoundingClientRect();
       var w = rect.width || this.w, h = rect.height || this.h;
-      // Preferred: the core's overlay, which draws with the one shared renderer (canvas.render).
-      // Fallback (only outside the core): a renderer of our own on this canvas.
-      var viaCore = typeof canvas.render === "function" && canvas.gl;
-      var renderer = null;
-      if (!viaCore) {
-        renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: false, premultipliedAlpha: true });
-        renderer.setPixelRatio(this.dpr); renderer.setSize(w, h, false);
-        renderer.setClearColor(0x000000, 0);
-      }
       var fov = 50, d = (h / 2) / Math.tan((fov / 2) * Math.PI / 180);
       var camera = new THREE.PerspectiveCamera(fov, w / h, 1, d * 4);
       camera.position.set(0, 0, d);
@@ -450,27 +454,64 @@
       pts.frustumCulled = false;
       var scene = new THREE.Scene();
       scene.add(pts);
-      this.gl = { renderer: renderer, viaCore: !!viaCore, scene: scene, camera: camera, geo: geo, mat: mat, aPos: aPos, aA: aA, aS: aS, w: w, h: h };
-      this.glCanvas = canvas;
+      this.gl = { scene: scene, camera: camera, geo: geo, mat: mat, aPos: aPos, aA: aA, aS: aS, w: w, h: h, d: d };
+      this.note("gl", "");
     } catch (e) {
-      this.gl = null; // fall back to 2D quietly
-      if (window.console) console.warn("[s5] WebGL unavailable, using 2D", e);
+      this.gl = { geo: geo, mat: mat }; // whatever was built, so to2d disposes it
+      this.to2d("exception while building: " + (e && e.message ? e.message : e));
     }
   };
 
+  // Returns false when the frame could not be drawn in 3D; the effect is then 2D for good.
   Effect.prototype.drawGl = function () {
-    var g = this.gl, n = this.n, hw = this.w / 2, hh = this.h / 2, i;
-    for (i = 0; i < n; i++) {
-      this.glPos[i * 3] = this.px[i] - hw;
-      this.glPos[i * 3 + 1] = hh - this.py[i];
-      this.glPos[i * 3 + 2] = this.pz[i];
-      this.glA[i] = this.alpha[i];
-      this.glS[i] = this.size[i] * 2.4; // soft disc: a larger, feathered sprite
+    var g = this.gl, n = this.n, hw = this.w / 2, hh = this.h / 2, i, ok;
+    try {
+      if (fxLent()) { this.to2d("shared renderer lent"); return false; }
+      for (i = 0; i < n; i++) {
+        this.glPos[i * 3] = this.px[i] - hw;
+        this.glPos[i * 3 + 1] = hh - this.py[i];
+        this.glPos[i * 3 + 2] = this.pz[i];
+        this.glA[i] = this.alpha[i];
+        this.glS[i] = this.size[i] * 2.4; // soft disc: a larger, feathered sprite
+      }
+      g.geo.setDrawRange(0, n);
+      g.aPos.needsUpdate = true; g.aA.needsUpdate = true; g.aS.needsUpdate = true;
+      ok = this.glCanvas.render(g.scene, g.camera);
+    } catch (e) {
+      this.to2d("exception while rendering: " + (e && e.message ? e.message : e));
+      return false;
     }
-    g.geo.setDrawRange(0, n);
-    g.aPos.needsUpdate = true; g.aA.needsUpdate = true; g.aS.needsUpdate = true;
-    if (g.viaCore) this.glCanvas.render(g.scene, g.camera);
-    else g.renderer.render(g.scene, g.camera);
+    if (ok === false) { this.to2d("render() returned false"); return false; }
+    return true;
+  };
+
+  // One-way switch to the 2D dust in the same frame: the simulation (positions, velocities, fade) is shared,
+  // so the particles simply carry on; the GL overlay (holding the last 3D frame) goes away at once.
+  Effect.prototype.to2d = function (why) {
+    var g = this.gl;
+    this.gl = null;
+    if (g) {
+      if (g.d) this.D = g.d;
+      try { if (g.scene) g.scene.remove(g.scene.children[0]); } catch (e) {}
+      try { if (g.geo) g.geo.dispose(); } catch (e) {}
+      try { if (g.mat) g.mat.dispose(); } catch (e) {}
+    }
+    var cv = this.glCanvas;
+    this.glCanvas = null;
+    if (cv) {
+      try { if (cv.release) cv.release(); else if (cv.parentNode) cv.parentNode.removeChild(cv); } catch (e) {}
+    }
+    this.note("2d", why);
+    if (window.console && console.warn) console.warn("[s5] gold dust continues in 2D: " + why);
+  };
+
+  // Gate0.debug.s5dust = { dust: "gl" | "2d", reason, at (effect seconds when it changed), t (now) }.
+  Effect.prototype.note = function (mode, why) {
+    try {
+      var d = G.debug;
+      if (!d || (typeof d !== "object" && typeof d !== "function")) return;
+      this.dbg = d.s5dust = { dust: mode, reason: why || "", at: Math.round(this.t * 1000) / 1000, t: this.t };
+    } catch (e) {}
   };
 
   Effect.prototype.destroy = function () {
@@ -481,7 +522,6 @@
       try {
         this.gl.scene.remove(this.gl.scene.children[0]);
         this.gl.geo.dispose(); this.gl.mat.dispose();
-        if (this.gl.renderer) { this.gl.renderer.clear(); this.gl.renderer.dispose(); }
       } catch (e) {}
       this.gl = null;
     }
@@ -759,7 +799,8 @@
     }
     s.ta.classList.add("s5-field--taken"); // the canvas now draws the letters
     s.form.classList.add("s5-write--leave");
-    var gl = s.three && !wish ? makeCanvas(s, "gl") : null;
+    // The wish star is always 2D. The dust asks for 3D only when the shared renderer is free right now.
+    var gl = s.three && !wish && !fxLent() ? makeCanvas(s, "gl") : null;
     var fx = new Effect({
       mode: wish ? "gather" : "scatter",
       three: gl ? s.three : null,

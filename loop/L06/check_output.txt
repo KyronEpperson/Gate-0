@@ -1,0 +1,145 @@
+
+== healthy-3d
+PASS healthy-3d: dust drawn in 3D mid-flight :: {"gl": 3455, "c2": 0, "n": 2}
+PASS healthy-3d: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS healthy-3d: moved on (next() once) :: 1
+PASS healthy-3d: no private WebGLRenderer (constructions = 1) :: 1
+PASS healthy-3d: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 120
+PASS healthy-3d: no script errors
+   scatter (visible dust) spans t=1.05 .. 5.299 s
+
+== blocked
+PASS blocked: dust drawn in 2D from the start :: {"gl": 0, "c2": 4052, "n": 1} {"dust": "2d", "reason": "3D not available", "at": 0, "t": 2.382599999999999}
+PASS blocked: s5 never rendered through 3D :: 0
+PASS blocked: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS blocked: moved on (next() once) :: 1
+PASS blocked: no private WebGLRenderer (constructions = 0) :: 0
+PASS blocked: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 137
+PASS blocked: no script errors
+
+== nowebgl
+PASS nowebgl: dust drawn in 2D from the start :: {"gl": 0, "c2": 4935, "n": 1} {"dust": "2d", "reason": "3D not available", "at": 0, "t": 2.3658999999999994}
+PASS nowebgl: s5 never rendered through 3D :: 0
+PASS nowebgl: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS nowebgl: moved on (next() once) :: 1
+PASS nowebgl: no private WebGLRenderer (constructions = 1) :: 1
+PASS nowebgl: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 138
+PASS nowebgl: no script errors
+
+== dead-before-submit
+PASS dead-before-submit: dust drawn in 2D from the start :: {"gl": 0, "c2": 4856, "n": 1} {"dust": "2d", "reason": "3D not available", "at": 0, "t": 2.4159}
+PASS dead-before-submit: s5 never rendered through 3D :: 0
+PASS dead-before-submit: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS dead-before-submit: moved on (next() once) :: 1
+PASS dead-before-submit: no private WebGLRenderer (constructions = 1) :: 1
+PASS dead-before-submit: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 141
+PASS dead-before-submit: no script errors
+
+== lent
+PASS lent: direct lease held (Gate0.fx.lent())
+PASS lent: dust drawn in 2D from the start :: {"gl": 0, "c2": 4677, "n": 1} {"dust": "2d", "reason": "3D not available", "at": 0, "t": 2.3659}
+PASS lent: s5 never rendered through 3D :: 0
+PASS lent: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS lent: moved on (next() once) :: 1
+PASS lent: no private WebGLRenderer (constructions = 1) :: 1
+PASS lent: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 132
+PASS lent: no script errors
+
+== false-10
+PASS false-10: 3D dust was drawing before the failure :: {"t": 1.4825999999999997, "dust": "gl", "gl": 4516, "c2": 0, "gl_faint": 5286, "c2_faint": 0, "canvases": 2}
+PASS false-10: switched to 2D in place (reason recorded) :: render() returned false
+PASS false-10: GL overlay removed at the switch :: {"t": 1.5492000000000001, "dust": "2d", "reason": "render() returned false", "at": 1.499, "gl": 0, "glConnected": false, "c2": 5960, "c2_faint": 7373, "canvases": 1}
+PASS false-10: animation time carried on (no restart) :: before t=1.483 after t=1.549
+PASS false-10: dust continues in 2D (lit after >= 0.6 x lit before) :: before 4516 lit (3D overlay), after 5960 lit (2D canvas), ratio 1.32
+PASS false-10: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS false-10: moved on (next() once) :: 1
+PASS false-10: no private WebGLRenderer (constructions = 1) :: 1
+PASS false-10: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 124
+PASS false-10: no script errors
+
+== false-50
+PASS false-50: 3D dust was drawing before the failure :: {"t": 3.1824999999999966, "dust": "gl", "gl": 2782, "c2": 0, "gl_faint": 4985, "c2_faint": 0, "canvases": 2}
+PASS false-50: switched to 2D in place (reason recorded) :: render() returned false
+PASS false-50: GL overlay removed at the switch :: {"t": 3.249199999999997, "dust": "2d", "reason": "render() returned false", "at": 3.199, "gl": 0, "glConnected": false, "c2": 2792, "c2_faint": 6467, "canvases": 1}
+PASS false-50: animation time carried on (no restart) :: before t=3.182 after t=3.249
+PASS false-50: dust continues in 2D (lit after >= 0.6 x lit before) :: before 2782 lit (3D overlay), after 2792 lit (2D canvas), ratio 1.00
+PASS false-50: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS false-50: moved on (next() once) :: 1
+PASS false-50: no private WebGLRenderer (constructions = 1) :: 1
+PASS false-50: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 119
+PASS false-50: no script errors
+
+== false-90
+PASS false-90: 3D dust was drawing before the failure :: {"t": 4.882200000000003, "dust": "gl", "gl": 0, "c2": 0, "gl_faint": 575, "c2_faint": 0, "canvases": 2}
+PASS false-90: switched to 2D in place (reason recorded) :: render() returned false
+PASS false-90: GL overlay removed at the switch :: {"t": 4.932300000000002, "dust": "2d", "reason": "render() returned false", "at": 4.899, "gl": 0, "glConnected": false, "c2": 0, "c2_faint": 517, "canvases": 1}
+PASS false-90: animation time carried on (no restart) :: before t=4.882 after t=4.932
+PASS false-90: dust continues in 2D (lit after >= 0.6 x lit before, alpha > 0) :: before 575 lit (3D overlay), after 517 lit (2D canvas), ratio 0.90
+PASS false-90: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS false-90: moved on (next() once) :: 1
+PASS false-90: no private WebGLRenderer (constructions = 1) :: 1
+PASS false-90: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 140
+PASS false-90: no script errors
+
+== lost-50
+PASS lost-50: 3D dust was drawing before the failure :: {"t": 3.1825999999999985, "dust": "gl", "gl": 2939, "c2": 0, "gl_faint": 5111, "c2_faint": 0, "canvases": 2}
+PASS lost-50: switched to 2D in place (reason recorded) :: render() returned false
+PASS lost-50: GL overlay removed at the switch :: {"t": 3.265999999999999, "dust": "2d", "reason": "render() returned false", "at": 3.216, "gl": 0, "glConnected": false, "c2": 2637, "c2_faint": 6846, "canvases": 1}
+PASS lost-50: animation time carried on (no restart) :: before t=3.183 after t=3.266
+PASS lost-50: dust continues in 2D (lit after >= 0.6 x lit before) :: before 2939 lit (3D overlay), after 2637 lit (2D canvas), ratio 0.90
+PASS lost-50: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS lost-50: moved on (next() once) :: 1
+PASS lost-50: no private WebGLRenderer (constructions = 1) :: 1
+PASS lost-50: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 131
+PASS lost-50: no script errors
+
+== throw-render-50
+PASS throw-render-50: 3D dust was drawing before the failure :: {"t": 3.215699999999999, "dust": "gl", "gl": 2602, "c2": 0, "gl_faint": 4889, "c2_faint": 0, "canvases": 2}
+PASS throw-render-50: switched to 2D in place (reason recorded) :: exception while rendering: test: thrown inside the 3D path
+PASS throw-render-50: GL overlay removed at the switch :: {"t": 3.2990999999999984, "dust": "2d", "reason": "exception while rendering: test: thrown inside the 3D path", "at": 3.249, "gl": 0, "glConnected": false, "c2": 2370, "c2_faint": 6157, "canvases": 1}
+PASS throw-render-50: animation time carried on (no restart) :: before t=3.216 after t=3.299
+PASS throw-render-50: dust continues in 2D (lit after >= 0.6 x lit before) :: before 2602 lit (3D overlay), after 2370 lit (2D canvas), ratio 0.91
+PASS throw-render-50: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS throw-render-50: moved on (next() once) :: 1
+PASS throw-render-50: no private WebGLRenderer (constructions = 1) :: 1
+PASS throw-render-50: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 116
+PASS throw-render-50: no script errors
+
+== throw-build
+PASS throw-build: dust drawn in 2D from the start :: {"gl": 0, "c2": 4359, "n": 1} {"dust": "2d", "reason": "exception while building: raster stub: simulated exception while building the dust", "at": 0, "t": 2.4158999999999984}
+PASS throw-build: s5 never rendered through 3D :: 0
+PASS throw-build: her two lines, in order :: ['오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.', '이제 가벼워졌습니다.']
+PASS throw-build: moved on (next() once) :: 1
+PASS throw-build: no private WebGLRenderer (constructions = 1) :: 1
+PASS throw-build: no frame without dust between 1.35 s and 3.8 s :: 0 empty of 138
+PASS throw-build: no script errors
+
+== wish-3d
+PASS wish-3d: one 2D canvas, no gl overlay
+PASS wish-3d: dust note says the star is 2D :: {"dust": "2d", "reason": "wish star (always 2D)", "at": 0, "t": 9.265600000000026}
+PASS wish-3d: star kept at the top :: max alpha 252
+PASS wish-3d: her line
+PASS wish-3d: moved on
+PASS wish-3d: no s5 3D renders
+PASS wish-3d: no script errors
+
+== reduced-3d
+PASS reduced-3d: no effect canvas
+PASS reduced-3d: both lines
+PASS reduced-3d: no s5 3D renders
+PASS reduced-3d: no script errors
+
+Lit pixels (alpha > 20, full resolution):
+  {"case": "healthy-3d", "mid_gl": 3455, "mid_2d": 0, "dust": "gl", "reason": "", "frames": 120, "empty_frames": 0, "min_lit_1.35-3.8": 178, "warnings": 0, "dust_visible_until": 5.299}
+  {"case": "blocked", "mid_gl": 0, "mid_2d": 4052, "dust": "2d", "reason": "3D not available", "frames": 137, "empty_frames": 0, "min_lit_1.35-3.8": 173, "warnings": 0}
+  {"case": "nowebgl", "mid_gl": 0, "mid_2d": 4935, "dust": "2d", "reason": "3D not available", "frames": 138, "empty_frames": 0, "min_lit_1.35-3.8": 191, "warnings": 0}
+  {"case": "dead-before-submit", "mid_gl": 0, "mid_2d": 4856, "dust": "2d", "reason": "3D not available", "frames": 141, "empty_frames": 0, "min_lit_1.35-3.8": 218, "warnings": 0}
+  {"case": "lent", "mid_gl": 0, "mid_2d": 4677, "dust": "2d", "reason": "3D not available", "frames": 132, "empty_frames": 0, "min_lit_1.35-3.8": 202, "warnings": 0}
+  {"case": "false-10", "inject_t": 1.475, "t_switch": 1.499, "before_gl": 4516, "before_2d": 0, "after_2d": 5960, "after_gl": 0, "before_gl_faint": 5286, "after_2d_faint": 7373, "ratio": 1.32, "frames": 124, "empty_frames": 0, "min_lit_1.35-3.8": 248, "warnings": 1}
+  {"case": "false-50", "inject_t": 3.175, "t_switch": 3.199, "before_gl": 2782, "before_2d": 0, "after_2d": 2792, "after_gl": 0, "before_gl_faint": 4985, "after_2d_faint": 6467, "ratio": 1.0, "frames": 119, "empty_frames": 0, "min_lit_1.35-3.8": 247, "warnings": 1}
+  {"case": "false-90", "inject_t": 4.874, "t_switch": 4.899, "before_gl": 0, "before_2d": 0, "after_2d": 0, "after_gl": 0, "before_gl_faint": 575, "after_2d_faint": 517, "ratio": 0.9, "frames": 140, "empty_frames": 0, "min_lit_1.35-3.8": 203, "warnings": 1}
+  {"case": "lost-50", "inject_t": 3.175, "t_switch": 3.216, "before_gl": 2939, "before_2d": 0, "after_2d": 2637, "after_gl": 0, "before_gl_faint": 5111, "after_2d_faint": 6846, "ratio": 0.9, "frames": 131, "empty_frames": 0, "min_lit_1.35-3.8": 247, "warnings": 1}
+  {"case": "throw-render-50", "inject_t": 3.175, "t_switch": 3.249, "before_gl": 2602, "before_2d": 0, "after_2d": 2370, "after_gl": 0, "before_gl_faint": 4889, "after_2d_faint": 6157, "ratio": 0.91, "frames": 116, "empty_frames": 0, "min_lit_1.35-3.8": 229, "warnings": 1}
+  {"case": "throw-build", "mid_gl": 0, "mid_2d": 4359, "dust": "2d", "reason": "exception while building: raster stub: simulated exception while building the dust", "frames": 138, "empty_frames": 0, "min_lit_1.35-3.8": 192, "warnings": 1}
+
+103 checks, 0 failed

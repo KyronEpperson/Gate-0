@@ -1,0 +1,260 @@
+{
+ "a": {
+  "blocked": [
+   {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "ferry",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 다정한 사랑이 머무는 타임라인에 존재합니다."
+   }
+  ],
+  "reduced": [
+   {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "ferry",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 다정한 사랑이 머무는 타임라인에 존재합니다."
+   }
+  ]
+ },
+ "b": {
+  "blocked": [
+   {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "ferry",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 다정한 사랑이 머무는 타임라인에 존재합니다."
+   }
+  ],
+  "reduced": [
+   {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "ferry",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 다정한 사랑이 머무는 타임라인에 존재합니다."
+   }
+  ]
+ },
+ "c": {
+  "blocked": [
+   {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "liner",
+    "summary": "",
+    "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+    "actionDone": false,
+    "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 책상 위 한 곳만 정리해보세요",
+    "actionDone": false,
+    "affirmation": "당신에게 올 좋은 소식은 서두르지 않아도 제때 도착합니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "liner",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+    "actionDone": false,
+    "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "ferry",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+    "actionDone": false,
+    "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+   }
+  ],
+  "reduced": [
+   {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "liner",
+    "summary": "",
+    "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+    "actionDone": false,
+    "affirmation": "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 책상 위 한 곳만 정리해보세요",
+    "actionDone": false,
+    "affirmation": "당신에게 올 좋은 소식은 서두르지 않아도 제때 도착합니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "liner",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+    "actionDone": false,
+    "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."
+   },
+   {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "ferry",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+    "actionDone": false,
+    "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+   }
+  ]
+ }
+}

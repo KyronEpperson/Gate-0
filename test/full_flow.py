@@ -12,7 +12,20 @@ Asserts: S1 is the first screen and shows only stars, the monologue and 건너�
 horizontal scroll on any screen; a skipped S6 does not come back that night; the journal gains exactly
 one entry per night with the documented schema. A screen that is not registered (core placeholder)
 is reported as a gap, not a failure.
-Usage: python3 test/full_flow.py            Screenshots: test/full_flow_shots/
+Math.random is replaced, before any app script runs, by a seeded generator with one stream per call
+site (the caller's line:column, found from the stack). Ride, greeting, affirmation and action picks then
+repeat run to run for the same build and seed, however many frames the animated effects draw from their
+own call sites. Line positions differ between the normal and the --min build, so the same seed draws
+differently in the two builds.
+
+Usage: python3 test/full_flow.py [--page PATH] [--seed N] [--shots DIR]
+  (no --page)   build dist/index.html with build.py and drive it, as always
+  --page PATH   drive an already-built page instead of building: a fragment (as build.py writes it; it is
+                wrapped exactly like dist/index.html) or a standalone page (starts with <!doctype or
+                <html; served as it is). Served from memory beside PATH, so relative files resolve from
+                PATH's folder; test/full_flow_page.html is not written.
+  --seed N      seed for Math.random (default 20261112)
+  --shots DIR   screenshot folder (default test/full_flow_shots/; its PNGs are deleted first)
 """
 import functools
 import http.server
@@ -35,6 +48,34 @@ SCHEMA = {"date", "night", "wishCategory", "ride", "summary", "action", "actionD
 RIDES = {"train", "ferry", "comet", "liner", "mist", "elevator"}
 HEAVY_TEXT = "오늘 회의에서 했던 말이 계속 마음에 걸려요. 그래도 괜찮아요."
 WISH_TEXT = "그 사람과 다시 편하게 웃으며 이야기하고 싶어요."
+DEFAULT_SEED = 20261112
+SEED = DEFAULT_SEED  # read by Driver; main() sets it from --seed
+PAGE_URL = "/test/full_flow_page.html"  # path of the page on the test server; main() sets it for --page
+
+# Harness only: seeded Math.random, one mulberry32 stream per call site. The stream for a site starts
+# from hash(seed, "line:col") and advances only when that site draws, so particle and flap effects
+# (their own sites, a frame-dependent number of draws) cannot shift the ride or affirmation picks.
+SEED_JS = r"""(seed => {
+  const streams = new Map();
+  const hash = (str, h) => { for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619);
+    return h >>> 0; };
+  Math.random = function random() {
+    const lim = Error.stackTraceLimit;
+    Error.stackTraceLimit = 2;
+    const line = (new Error().stack || '').split('\n')[2] || '';
+    Error.stackTraceLimit = lim;
+    const m = /:(\d+):(\d+)\)?\s*$/.exec(line);
+    const key = m ? m[1] + ':' + m[2] : line.trim();
+    let s = streams.get(key);
+    if (s === undefined) s = hash(key, hash(String(seed), 2166136261));
+    s = (s + 0x6D2B79F5) >>> 0;
+    streams.set(key, s);
+    let t = s;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+})"""
 NAV_SKIP = {"카드 저장·공유", "배경화면 받기", "받기", "닫기", "파일로 저장", "이전"}
 
 # Mark one element in the live screen to click; returns a description or null.
@@ -112,10 +153,21 @@ S1_CHECK = r"""() => {
 }"""
 
 
-def serve(root):
+def serve(root, page=None):
+    """Serve root; with page=(url_path, bytes), that path answers with the bytes (nothing written)."""
     class Quiet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a):
             pass
+
+        def do_GET(self):
+            if page and self.path.split("?")[0] == page[0]:
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(page[1])))
+                self.end_headers()
+                self.wfile.write(page[1])
+                return
+            super().do_GET()
     httpd = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(root)))
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
     return httpd
@@ -137,6 +189,7 @@ class Driver:
         self.page.route("https://fonts.gstatic.com/**", lambda r: r.abort())
         self.page.route("https://**.list-manage.com/**", lambda r: r.abort())
         self.page.clock.install(time=FROZEN)
+        self.page.add_init_script(f"{SEED_JS}({int(SEED)})")
         # Samples every animation frame: how many screens are visible at once (must never exceed 1),
         # and whether the glow / grain ever show while S1 is up.
         self.page.add_init_script("""(() => {
@@ -203,7 +256,7 @@ class Driver:
         return self.page.evaluate("Gate0.store.get('journal', [])")
 
     def goto_first(self):
-        self.page.goto(self.base + "/test/full_flow_page.html")
+        self.page.goto(self.base + PAGE_URL)
         self.page.wait_for_function("window.Gate0 && Gate0.current()")
         self.tick(300)
         s1 = self.page.evaluate(S1_CHECK)
@@ -379,20 +432,54 @@ def run(p, base, label, reduced):
     return d, j
 
 
+def wrap(frag):
+    """A fragment as build.py writes it, wrapped into a page (the same wrapper as always)."""
+    return ('<!doctype html>\n<html lang="ko"><head><meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+            + frag + "</head><body></body></html>\n")
+
+
+def page_for(path):
+    """--page: (folder to serve, url path, page bytes). A standalone page is served as it is."""
+    path = Path(path).resolve()
+    text = path.read_text(encoding="utf-8")
+    head = text.lstrip("\ufeff \t\r\n")[:20].lower()
+    standalone = head.startswith("<!doctype") or head.startswith("<html")
+    return path.parent, "/__full_flow_" + path.name, (text if standalone else wrap(text)).encode("utf-8"), standalone
+
+
 def main():
+    import argparse
+    global SEED, PAGE_URL, SHOTS
+    ap = argparse.ArgumentParser(description="Gate 0 full-flow check")
+    ap.add_argument("--page", default=None, help="drive this built fragment or standalone page; do not build")
+    ap.add_argument("--seed", type=int, default=DEFAULT_SEED, help=f"Math.random seed (default {DEFAULT_SEED})")
+    ap.add_argument("--shots", default=None, help="screenshot folder (default test/full_flow_shots/)")
+    args = ap.parse_args()
+    SEED = args.seed
+    if args.shots:
+        SHOTS = Path(args.shots).resolve()
     SHOTS.mkdir(parents=True, exist_ok=True)
     for f in SHOTS.glob("*.png"):
         f.unlink()
-    r = subprocess.run([sys.executable, str(APP / "build.py")], capture_output=True, text=True)
-    print(r.stdout.strip(), flush=True)
-    if r.returncode:
-        print(r.stderr)
-        sys.exit(1)
-    frag = (APP / "dist" / "index.html").read_text(encoding="utf-8")
-    PREVIEW.write_text('<!doctype html>\n<html lang="ko"><head><meta charset="utf-8">\n'
-                       '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-                       + frag + "</head><body></body></html>\n", encoding="utf-8")
-    httpd = serve(APP)
+    if args.page:
+        if not Path(args.page).is_file():
+            print(f"--page: no such file: {args.page}")
+            sys.exit(1)
+        root, PAGE_URL, data, standalone = page_for(args.page)
+        print(f"page {Path(args.page).resolve()} ({'standalone' if standalone else 'fragment'}, "
+              f"{len(data):,} bytes served), seed {SEED}", flush=True)
+        httpd = serve(root, (PAGE_URL, data))
+    else:
+        r = subprocess.run([sys.executable, str(APP / "build.py")], capture_output=True, text=True)
+        print(r.stdout.strip(), flush=True)
+        if r.returncode:
+            print(r.stderr)
+            sys.exit(1)
+        frag = (APP / "dist" / "index.html").read_text(encoding="utf-8")
+        PREVIEW.write_text(wrap(frag), encoding="utf-8")
+        print(f"seed {SEED}", flush=True)
+        httpd = serve(APP)
     base = f"http://127.0.0.1:{httpd.server_address[1]}"
     results = []
     with sync_playwright() as p:

@@ -5,6 +5,7 @@
 ```
 bash test/run_all.sh            # everything (about 35 minutes here; several runners play in real time)
 bash test/run_all.sh --quick    # copy check, node --check on every src JS file, full flow (1 to 11 minutes, depending on load)
+bash test/run_all.sh --quick --min   # the same, plus the full flow on a build.py --min page (runner full_flow_min)
 ```
 
 - Takes the shared lock `/tmp/gate0.lock` once for the whole run. Do not wrap it in `flock` yourself.
@@ -31,6 +32,7 @@ never load, so they test the 2D / fallback paths with system fonts.
 | copy_check | `python3 test/copy_check.py` | Every string in `src/core/copy.js` appears word for word in her handoff. | exit code |
 | node_check | `node --check` on every `src/**/*.js` | Every JS file parses (no syntax errors). | exit code |
 | full_flow | `python3 test/full_flow.py` | Builds the app and plays the whole thing at 390x844: first visit, four nights, reload, My Universe, profile. Twice (normal and reduced motion). No script errors, no sideways scroll, one journal entry per night. | exit code |
+| full_flow_min | `python3 build.py --min --out LOGS/index.min.html`, then `python3 test/full_flow.py --page LOGS/index.min.html` | Only with `--min`: the same full flow on the publishing (`--min`) build. The min page and its screenshots stay in the log folder. | exit code |
 | probe_built | `python3 test/ride/probe_built.py runall` | In the built page from full_flow: S7 and S8 never stick out sideways at 390 and 360 wide, and the wormhole pauses while the tab is hidden. | exit code |
 | core | `python3 test/core/run_core.py` | The core shell on its own (placeholder screens to home): Three.js blocked, reduced motion, desktop frame, and a Three.js stand-in for the GL hand-over code. | exit code |
 | entrance | `python3 test/entrance/run_all.py` | S1 to S4 in real time at 390 and 360 wide, three motion modes: the monologue timing, the skip button, one screen at a time, her copy, no off-palette colours. | its `results/summary.json` (the runner itself always exits 0) |
@@ -42,6 +44,22 @@ never load, so they test the 2D / fallback paths with system fonts.
 | arrival | `python3 test/arrival/run.py` | S9 arrival, all six steps: copy, card and wallpaper image making, email notes, 360 wide, reduced motion. Needs the 8765 server. | exit code |
 | s8direct | `python3 test/core/s8direct/run.py` | Scratch check that S8 can borrow the shared GL canvas and hand it back (on the stand-in). Prints only. | exit code, and fails if it prints page errors |
 | layout_probe | `python3 test/core/layout_probe.py OUT.json` | Records where every element of S5, S7, S8 sits, for before/after comparison of a `core.css` change (`--diff A.json B.json`). It has no pass/fail of its own; here it only proves it still runs. | exit code |
+
+## full_flow options
+
+```
+python3 test/full_flow.py                          # build dist/index.html and drive it (as always)
+python3 test/full_flow.py --page loop/X/index.html # drive a page that is already built; nothing is built
+python3 test/full_flow.py --seed 7                 # another Math.random seed (default 20261112)
+python3 test/full_flow.py --shots DIR              # screenshots somewhere other than test/full_flow_shots/
+```
+
+- `--page` takes a fragment (what `build.py --out` writes) or a standalone page (`site/index.html`, starts
+  with `<!doctype`). It is served from memory beside the file, so `test/full_flow_page.html` is not written.
+- Math.random is seeded in the page before any app script runs, with one stream per call site. The same
+  build and seed give the same rides, greetings, affirmations and actions every run, so journals can be
+  compared run to run. The normal and `--min` builds put code on different lines, so the same seed draws
+  differently in the two. The printed summary and the exit code are as before.
 
 ## What none of them can cover here
 

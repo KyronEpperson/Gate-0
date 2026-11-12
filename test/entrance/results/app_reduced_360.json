@@ -3,7 +3,7 @@
  "errors": [],
  "checks": {
   "first_frame": {
-   "dtMs": 3.199999999254942,
+   "dtMs": 3.399999998509884,
    "skipText": "건너뛰기",
    "skipEffectiveOpacity": 0.8,
    "skipRect": [
@@ -95,8 +95,8 @@
    {
     "t": 3,
     "readAtMs": 3005,
-    "shotStartMs": 3008,
-    "shotEndMs": 3085,
+    "shotStartMs": 3011,
+    "shotEndMs": 3080,
     "lines": 1,
     "skip": {
      "ok": true,
@@ -115,7 +115,7 @@
     "t": 8,
     "readAtMs": 8003,
     "shotStartMs": 8006,
-    "shotEndMs": 8100,
+    "shotEndMs": 8084,
     "lines": 3,
     "skip": {
      "ok": true,
@@ -132,9 +132,9 @@
    },
    {
     "t": 14,
-    "readAtMs": 14006,
-    "shotStartMs": 14012,
-    "shotEndMs": 14086,
+    "readAtMs": 14011,
+    "shotStartMs": 14014,
+    "shotEndMs": 14093,
     "lines": 5,
     "skip": {
      "ok": true,
@@ -151,9 +151,9 @@
    },
    {
     "t": 22,
-    "readAtMs": 22010,
-    "shotStartMs": 22013,
-    "shotEndMs": 22073,
+    "readAtMs": 22009,
+    "shotStartMs": 22012,
+    "shotEndMs": 22082,
     "lines": 8,
     "skip": {
      "ok": true,
@@ -170,9 +170,9 @@
    },
    {
     "t": 31,
-    "readAtMs": 31013,
+    "readAtMs": 31012,
     "shotStartMs": 31016,
-    "shotEndMs": 31107,
+    "shotEndMs": 31112,
     "lines": 10,
     "skip": {
      "ok": true,
@@ -209,7 +209,7 @@
    {
     "night": "plain",
     "screen": "s5",
-    "ms": 172
+    "ms": 184
    },
    {
     "night": "hopeful",
@@ -219,93 +219,93 @@
    {
     "night": "heavy",
     "screen": "s5",
-    "ms": 186
+    "ms": 168
    },
    {
     "night": "wish",
     "screen": "s5",
-    "ms": 175
+    "ms": 179
    }
   ],
   "screens_lifecycle": {
    "maxVisible": 1,
    "overlaps": [],
-   "frames": 3610,
+   "frames": 3620,
    "secs": [
     {
      "id": "s1",
-     "seen": 230,
-     "full": 230,
-     "leaving": 33333,
-     "gone": 33566
+     "seen": 140,
+     "full": 140,
+     "leaving": 33241,
+     "gone": 33479
     },
     {
      "id": "s2",
-     "seen": 33583,
-     "full": 33853,
-     "leaving": 35366,
-     "gone": 35612
+     "seen": 33491,
+     "full": 33741,
+     "leaving": 35196,
+     "gone": 35425
     },
     {
      "id": "s3",
-     "seen": 35612,
-     "full": 35937,
-     "leaving": 46266,
-     "gone": 46503
+     "seen": 35458,
+     "full": 35729,
+     "leaving": 46091,
+     "gone": 46324
     },
     {
      "id": "s4",
-     "seen": 46522,
-     "full": 46832,
-     "leaving": 48749,
-     "gone": 48987
+     "seen": 46341,
+     "full": 46598,
+     "leaving": 48526,
+     "gone": 48760
     },
     {
      "id": "s5",
-     "seen": 49004,
-     "full": 49249,
-     "leaving": 50403,
-     "gone": 50633
+     "seen": 48781,
+     "full": 49029,
+     "leaving": 50240,
+     "gone": 50474
     },
     {
      "id": "s4",
-     "seen": 50666,
-     "full": 50928,
-     "leaving": 52217,
-     "gone": 52449
+     "seen": 50490,
+     "full": 50757,
+     "leaving": 52041,
+     "gone": 52274
     },
     {
      "id": "s5",
-     "seen": 52469,
-     "full": 52726,
-     "leaving": 53918,
-     "gone": 54149
+     "seen": 52290,
+     "full": 52541,
+     "leaving": 53741,
+     "gone": 53974
     },
     {
      "id": "s4",
-     "seen": 54185,
-     "full": 54433,
-     "leaving": 55749,
-     "gone": 55999
+     "seen": 53991,
+     "full": 54247,
+     "leaving": 55524,
+     "gone": 55761
     },
     {
      "id": "s5",
-     "seen": 55999,
-     "full": 56249,
-     "leaving": 57466,
-     "gone": 57699
+     "seen": 55774,
+     "full": 56023,
+     "leaving": 57205,
+     "gone": 57440
     },
     {
      "id": "s4",
-     "seen": 57715,
-     "full": 57969,
-     "leaving": 59265,
-     "gone": 59499
+     "seen": 57440,
+     "full": 57690,
+     "leaving": 59007,
+     "gone": 59240
     },
     {
      "id": "s5",
-     "seen": 59516,
-     "full": 59766,
+     "seen": 59257,
+     "full": 59507,
      "leaving": null,
      "gone": null
     }
@@ -368,7 +368,7 @@
  "strings_s2": [
   [
    "greet",
-   "여행자님, 오늘 밤도 무사히 도착하셨네요."
+   "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
   ],
   [
    "button",

@@ -19,7 +19,9 @@ Verify (all must pass, or the iteration is FAIL)
 1. `node --check` on every JS file you touched.
 2. Your prompt's own check, as a script under `loop/<ID>/` that exits non-zero on failure.
 3. `python3 test/copy_check.py`.
-4. `flock /tmp/gate0.lock python3 test/full_flow.py` (both passes, 0 failures, 0 script errors).
+4. Do NOT run `test/full_flow.py` or `test/run_all.sh`: the lead runs the full flow once per batch, alone.
+   Run only your own script and the runner for the area you touched (for example `test/mind/run.py`), under
+   `flock /tmp/gate0.lock`. Never kill processes you did not start. Never publish anything.
 5. A screenshot under `loop/<ID>/` when the change is visible.
 
 Write `loop/<ID>/result.md`: status PASS or FAIL, what changed (files), evidence (numbers, test output lines),
