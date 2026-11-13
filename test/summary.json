@@ -1,6 +1,6 @@
 {
- "mode": "quick",
- "ok": true,
+ "mode": "full",
+ "ok": false,
  "runners": [
   {
    "name": "copy_check",
@@ -12,35 +12,182 @@
     "strings": 118,
     "mismatches": 0
    },
-   "log": "/tmp/gate0_run_all.KPLe7O/copy_check.log"
+   "log": "/tmp/gate0_run_all.d5yo0Z/copy_check.log"
   },
   {
    "name": "node_check",
    "command": "bash -c node_check",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "counts": {
     "files": 17,
     "failed": 0
    },
-   "log": "/tmp/gate0_run_all.KPLe7O/node_check.log"
+   "log": "/tmp/gate0_run_all.d5yo0Z/node_check.log"
   },
   {
    "name": "full_flow",
    "command": "python3 test/full_flow.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 328.6,
+   "seconds": 324.3,
    "counts": {
     "passes": 2,
     "passes_ok": 2,
     "failures": 0,
     "script_errors": 0
    },
-   "log": "/tmp/gate0_run_all.KPLe7O/full_flow.log"
+   "log": "/tmp/gate0_run_all.d5yo0Z/full_flow.log"
+  },
+  {
+   "name": "probe_built",
+   "command": "python3 test/ride/probe_built.py runall",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 38.2,
+   "counts": {
+    "failures": 0
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/probe_built.log"
+  },
+  {
+   "name": "core",
+   "command": "python3 test/core/run_core.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 97.8,
+   "counts": {
+    "runs": 5,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/core.log"
+  },
+  {
+   "name": "entrance",
+   "command": "python3 test/entrance/run_all.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 176.4,
+   "counts": {
+    "cases": 11,
+    "copy_strings": 159,
+    "problems": 0
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/entrance.log"
+  },
+  {
+   "name": "mind",
+   "command": "python3 test/mind/run.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 104.2,
+   "counts": {
+    "checks": 126,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/mind.log"
+  },
+  {
+   "name": "ride",
+   "command": "python3 test/ride/run_ride.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 254.3,
+   "counts": {
+    "failures": 0
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/ride.log"
+  },
+  {
+   "name": "ride_copy",
+   "command": "python3 test/ride/compare_copy.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 0.0,
+   "counts": {
+    "strings": 195,
+    "records": 29
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/ride_copy.log"
+  },
+  {
+   "name": "records",
+   "command": "python3 test/records/run.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 46.1,
+   "counts": {
+    "checks": 74,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/records.log"
+  },
+  {
+   "name": "records_mail",
+   "command": "node test/records/mail_test.js",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 8.1,
+   "counts": {
+    "checks": 32,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/records_mail.log"
+  },
+  {
+   "name": "arrival",
+   "command": "python3 test/arrival/run.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 380.8,
+   "counts": {
+    "checks": 265,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/arrival.log"
+  },
+  {
+   "name": "s8direct",
+   "command": "python3 test/core/s8direct/run.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 25.4,
+   "counts": {
+    "nights": 2
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/s8direct.log"
+  },
+  {
+   "name": "layout_probe",
+   "command": "python3 test/core/layout_probe.py /tmp/gate0_run_all.d5yo0Z/layout_probe.json",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 15.5,
+   "counts": {},
+   "log": "/tmp/gate0_run_all.d5yo0Z/layout_probe.log"
+  },
+  {
+   "name": "layout",
+   "command": "python3 test/layout/run_layout.py --out /tmp/gate0_run_all.d5yo0Z/layout",
+   "status": "fail",
+   "exit_code": 1,
+   "seconds": 523.8,
+   "counts": {
+    "measurements": 420,
+    "findings": 485,
+    "new": 43,
+    "worse": 3,
+    "gone": 17
+   },
+   "log": "/tmp/gate0_run_all.d5yo0Z/layout.log",
+   "first_error_lines": [
+    "layout: FAIL"
+   ]
   }
  ],
- "failed": [],
- "logs": "/tmp/gate0_run_all.KPLe7O"
+ "failed": [
+  "layout"
+ ],
+ "logs": "/tmp/gate0_run_all.d5yo0Z"
 }

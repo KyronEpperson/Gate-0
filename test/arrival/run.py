@@ -186,6 +186,9 @@ def static_colors():
         check(f"colours: {f} uses tokens only", hexes <= allowed and not bad_rgb, str((hexes - allowed, bad_rgb)))
 
 def main():
+    sys.path.insert(0, str(HERE.parent))
+    import make_harness
+    make_harness.ensure("arrival")  # shell part of index.html from src/core/shell.html
     static_colors()
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])

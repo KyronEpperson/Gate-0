@@ -1,0 +1,53 @@
+s4       320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+         line: screen s4 1.9s · stars 2d · THREE no · 320×568@2 · reduced off · errors none
+s1       320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+s2       320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+s3       320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+s5       320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+s6       320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+s7       320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+s8       320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+s9       320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+home     320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+universe 320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+profile  320x568: box top 555.0 bottom gap 0.0 h 13 overlaps 0
+s4       360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+         line: screen s4 1.9s · stars 2d · THREE no · 360×740@2 · reduced off · errors none
+s1       360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+s2       360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+s3       360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+s5       360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+s6       360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+s7       360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+s8       360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+s9       360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+home     360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+universe 360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+profile  360x740: box top 727.0 bottom gap 0.0 h 13 overlaps 0
+s4       390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+         line: screen s4 1.9s · stars 2d · THREE no · 390×844@2 · reduced off · errors none
+s1       390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+s2       390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+s3       390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+s5       390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+s6       390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+s7       390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+s8       390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+s9       390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+home     390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+universe 390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+profile  390x844: box top 831.0 bottom gap 0.0 h 13 overlaps 0
+s4       414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+         line: screen s4 1.9s · stars 2d · THREE no · 414×896@2 · reduced off · errors none
+s1       414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+s2       414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+s3       414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+s5       414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+s6       414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+s7       414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+s8       414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+s9       414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+home     414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+universe 414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+profile  414x896: box top 883.0 bottom gap 0.0 h 13 overlaps 0
+s4 states measured: 4, failures: 0

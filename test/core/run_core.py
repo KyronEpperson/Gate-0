@@ -208,6 +208,10 @@ def main():
         results.append(run(p, base, "three_mock", False, APP / "test" / "ride" / "three_mock.js"))
         if args.three:
             results.append(run(p, base, "three", False, Path(args.three)))
+        # L18: ui.away / ui.hold / ui.onAway / return by trusted input, on a paused clock (hold_test.py).
+        sys.path.insert(0, str(HERE))
+        from hold_test import run_hold
+        results.append(run_hold(p, base + "/test/core/preview.html", label="hold"))
     httpd.shutdown()
     sys.exit(0 if all(results) else 1)
 

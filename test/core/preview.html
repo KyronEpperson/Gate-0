@@ -331,32 +331,36 @@ body {
   white-space: nowrap;
 }
 
-/* ---------- #debug field diagnostic (only with location.hash "#debug"). Top-left, small, and it lets
-   every tap through except on its own "copy" control, so it never takes a tap from a screen. */
+/* ---------- #debug field diagnostic (only with location.hash "#debug"). A one-line strip on the bottom
+   edge, inside the band below every screen's text (screen bottom padding), so it covers no screen text
+   at 320-414 wide. It lets every tap through except on its own small "copy" control. */
 .g0-debug {
   position: absolute;
-  top: max(6px, env(safe-area-inset-top));
-  left: 6px;
+  left: 4px;
+  right: 4px;
+  bottom: env(safe-area-inset-bottom, 0px);
   z-index: 10;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 4px;
-  max-width: min(72%, 280px);
-  padding: 4px 4px 4px 8px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: rgba(0, 0, 0, 0.55);
+  height: 13px;
+  padding: 0 0 0 5px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.5);
   color: var(--text2);
   pointer-events: none;
 }
 .g0-debug__text {
+  flex: 1 1 auto;
+  min-width: 0;
   margin: 0;
-  padding: 2px 0;
-  font-family: var(--font-sign);
-  font-size: var(--fs-xs);
-  line-height: 1.35;
-  white-space: pre-wrap;
-  word-break: break-all;
+  padding: 0;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 9px;
+  line-height: 13px;
+  white-space: pre;
+  overflow: hidden;
+  text-overflow: ellipsis;
   user-select: text;
   -webkit-user-select: text;
 }
@@ -364,19 +368,20 @@ body {
   appearance: none;
   -webkit-appearance: none;
   flex: none;
-  min-width: var(--tap);
-  min-height: var(--tap);
+  height: 13px;
   padding: 0 6px;
-  font: inherit;
-  font-family: var(--font-sign);
-  font-size: var(--fs-xs);
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 9px;
+  line-height: 11px;
   color: var(--gold);
   background: none;
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: 4px;
   cursor: pointer;
   pointer-events: auto;
 }
+/* Gate0.ui.hold(root) fallback where getAnimations is missing: CSS animations under a held root wait. */
+.g0-held, .g0-held * { animation-play-state: paused !important; }
 /* The way-on control added to a screen that failed and offers nothing else. */
 .g0-wayout {
   margin: auto auto 0;
@@ -671,17 +676,118 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   // the core keeps its own "away" state: every return signal re-arms all paused timers, and a timer made
   // after a return starts at once even if document.hidden is stale. Listeners are attached once, guarded
   // for a bare window.
+  // A trusted pointerdown, touchstart or keydown while away is also a return (some browsers send no
+  // visibility event after a lock screen); a synthetic (untrusted) one is not.
+  // The same away state drives ui.away(), ui.hold(root) and ui.onAway(fn).
   var win = typeof window !== "undefined" ? window : null;
   var pageAway = !!(doc && doc.hidden);
-  var live = [];   // active pausable timers: { away(), back() }
-  function pageHide() { pageAway = true; live.slice().forEach(function (x) { x.away(); }); }
-  function pageBack() { pageAway = false; live.slice().forEach(function (x) { x.back(); }); }
+  var live = [];     // active pausable timers: { away(), back() }
+  var holds = [];    // active holds: { away(), back() }
+  var awayFns = [];  // onAway callbacks
+  function each(list, name) { list.slice().forEach(function (x) { try { x[name](); } catch (e) { report(e, "away"); } }); }
+  function tell(list, v) { list.slice().forEach(function (fn) { try { fn(v); } catch (e) { report(e, "away"); } }); }
+  function pageHide() {
+    var was = pageAway;
+    pageAway = true;
+    each(live, "away");
+    each(holds, "away");
+    if (!was) tell(awayFns, true);
+  }
+  function pageBack() {
+    var was = pageAway;
+    pageAway = false;
+    each(live, "back");
+    each(holds, "back");
+    if (was) tell(awayFns, false);
+  }
   on(doc, "visibilitychange", function () { if (doc.hidden) pageHide(); else pageBack(); });
   on(doc, "freeze", pageHide);
   on(doc, "resume", function () { if (!doc.hidden) pageBack(); });
   on(win, "pagehide", pageHide);
   on(win, "pageshow", pageBack);
   on(win, "focus", pageBack);
+  ["pointerdown", "touchstart", "keydown"].forEach(function (t) {
+    on(doc, t, function (ev) { if (pageAway && ev && ev.isTrusted === true) pageBack(); }, { capture: true, passive: true });
+  });
+
+  // Remove fn from a list and from a scope's cleanups; returned as the "release" of a registration.
+  function register(s, list, item, stop) {
+    var gone = false;
+    var release = function () {
+      if (gone) return;
+      gone = true;
+      var i = list.indexOf(item);
+      if (i >= 0) list.splice(i, 1);
+      var k = s.cleanups.indexOf(release);
+      if (k >= 0) s.cleanups.splice(k, 1);
+      if (stop) { try { stop(); } catch (e) { report(e, "away"); } }
+    };
+    list.push(item);
+    s.cleanups.push(release);
+    return release;
+  }
+
+  ui.away = function () { return pageAway; };
+
+  ui.onAway = function (fn) {
+    if (typeof fn !== "function") return function () {};
+    return register(scope, awayFns, fn, null);
+  };
+
+  // While away, every running CSS animation and transition under root is paused (Web Animations API),
+  // including ones that start while away; on return the ones it paused play on from the same point.
+  // Without getAnimations, root gets the class g0-held (core.css pauses CSS animations under it).
+  ui.hold = function (root) {
+    var noop = function () {};
+    try {
+      if (!root || typeof root !== "object" || !root.classList) return noop;
+      var useApi = typeof root.getAnimations === "function";
+      var paused = [], held = false, mo = null;
+      var sweep = function () {
+        if (!held || !useApi) return;
+        var list;
+        try { list = root.getAnimations({ subtree: true }); } catch (e) { return; }
+        list.forEach(function (a) {
+          if (a.playState === "running" && paused.indexOf(a) < 0) {
+            try { a.pause(); paused.push(a); } catch (e) { /* ignore */ }
+          }
+        });
+      };
+      var onStart = function () { sweep(); };
+      var EVTS = ["transitionrun", "transitionstart", "animationstart"];
+      var item = {
+        away: function () {
+          if (!held) {
+            held = true;
+            if (!useApi) { try { root.classList.add("g0-held"); } catch (e) { /* ignore */ } return; }
+            EVTS.forEach(function (t) { on(root, t, onStart, true); });
+            try {
+              if (typeof MutationObserver === "function") {
+                // A change under root while away (a class, a style, a new node) can start an animation:
+                // getAnimations() in the observer's microtask sees it before it moves.
+                mo = new MutationObserver(sweep);
+                mo.observe(root, { subtree: true, childList: true, attributes: true });
+              }
+            } catch (e) { mo = null; }
+          }
+          sweep();
+        },
+        back: function () {
+          if (!held) return;
+          held = false;
+          try { root.classList.remove("g0-held"); } catch (e) { /* ignore */ }
+          EVTS.forEach(function (t) { off(root, t, onStart, true); });
+          if (mo) { try { mo.disconnect(); } catch (e) { /* ignore */ } mo = null; }
+          var list = paused;
+          paused = [];
+          list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
+        }
+      };
+      var release = register(scope, holds, item, item.back);
+      if (pageAway) item.away();
+      return release;
+    } catch (e) { report(e, "hold"); return noop; }
+  };
 
   function pausable(s, fn, ms) {
     var left = ms, startedAt = 0, t = null, done = false;
@@ -1307,6 +1413,15 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     s.errors.forEach(function (x) { lines.push("! " + (x.message.length > 80 ? x.message.slice(0, 79) + "…" : x.message) + " (" + (x.screen || "-") + ")"); });
     return lines.join("\n");
   }
+  // The overlay's one visible line (errors first, after the screen); copy gives the full snapshotText.
+  function snapshotLine(s) {
+    var parts = ["screen " + (s.screen || "-") + " " + (s.sinceMountMs == null ? "-" : (s.sinceMountMs / 1000).toFixed(1) + "s")];
+    s.errors.slice().reverse().forEach(function (x) { parts.push("! " + x.message + " (" + (x.screen || "-") + ")"); });
+    parts.push("stars " + (s.starfield || "-"), "THREE " + (s.three ? "yes" : "no"),
+      s.viewport.width + "×" + s.viewport.height + "@" + s.dpr, "reduced " + (s.reducedMotion ? "on" : "off"));
+    if (!s.errors.length) parts.push("errors none");
+    return parts.join(" · ").replace(/\s+/g, " ");
+  }
 
   var debugView = null;
   function makeDebugView() {
@@ -1320,6 +1435,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     copyBtn.addEventListener("click", function (ev) {
       ev.stopPropagation();
       view.render();
+      var full = snapshotText(snapshot());
       try {
         var range = document.createRange();
         range.selectNodeContents(pre);
@@ -1329,7 +1445,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       } catch (e) { /* selection unavailable */ }
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(pre.textContent).then(null, function () { /* selected only */ });
+          navigator.clipboard.writeText(full).then(null, function () { /* selected only */ });
         }
       } catch (e) { /* selected only */ }
     });
@@ -1339,7 +1455,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     var view = {
       node: box,
       render: function () {
-        var t = snapshotText(snapshot());
+        var t = snapshotLine(snapshot());
         // Keep a user's selection intact between refreshes.
         if (pre.textContent !== t && !(window.getSelection && String(window.getSelection()).length &&
             box.contains(window.getSelection().anchorNode))) pre.textContent = t;
@@ -2315,7 +2431,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
    Gate0.config.mailSend(email, merge) -> Promise<{status:"sent"|"pending"|"error", ...}>
      - empty settings: resolves {status:"pending"} at once, without touching the network
-     - never throws, never rejects, gives up after 8 seconds
+     - never throws, never rejects, gives up after 8 seconds of time the page is shown (the clock
+       stops while the phone is locked or the tab is hidden; a reply that arrives meanwhile still wins)
      - an address already on the list resolves {status:"sent", already:true}; Mailchimp's form does
        NOT update that person's STATE / VEHICLE / ACTION (see docs/mailchimp_setup.md, "한계") */
 (function () {
@@ -2360,6 +2477,44 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     return { url: url, u: u, id: id };
   }
 
+  // The give-up clock. It counts only while the page is shown: Gate0.ui.later(..., {pausable:true})
+  // when the core has it, else a plain timer. The core clears a screen's timers when that screen
+  // leaves; if that happens mid-request (nobody is waiting on this screen any more), a plain timer
+  // with the full time takes over so the request still ends. Returns stop().
+  function giveUpClock(fn, ms) {
+    var ui = G.ui, h = null, watch = null, stopped = false, scope = null, screen = null;
+    function plain() { h = setTimeout(fn, ms); }
+    if (ui && typeof ui.later === "function") {
+      try {
+        scope = typeof G._scope === "function" ? G._scope() : null;
+        screen = typeof G.current === "function" ? G.current() : null;
+        h = ui.later(fn, ms, { pausable: true });
+      } catch (e) { h = null; }
+    }
+    if (h == null) plain();
+    else {
+      var gone = function () {
+        if (scope && typeof scope === "object" && "dead" in scope) return !!scope.dead;
+        return typeof G.current === "function" && G.current() !== screen;
+      };
+      var check = function () {
+        watch = null;
+        if (stopped) return;
+        if (gone()) { h = null; plain(); return; }
+        watch = setTimeout(check, 1000);
+      };
+      watch = setTimeout(check, 1000);
+    }
+    return function stop() {
+      stopped = true;
+      if (watch) { clearTimeout(watch); watch = null; }
+      if (h == null) return;
+      if (typeof h === "object") { try { if (ui && ui.cancel) ui.cancel(h); else if (h.cancel) h.cancel(); } catch (e) {} }
+      else clearTimeout(h);
+      h = null;
+    };
+  }
+
   function cleanMsg(m) {
     return str(m).replace(/<[^>]*>/g, "").replace(/^\d+\s*-\s*/, "").slice(0, 200);
   }
@@ -2370,7 +2525,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       function finish(res) {
         if (done) return;
         done = true;
-        if (timer) clearTimeout(timer);
+        if (timer) { timer(); timer = null; }
         if (cb) { try { delete window[cb]; } catch (e) { window[cb] = undefined; } }
         if (script && script.parentNode) { try { script.parentNode.removeChild(script); } catch (e) {} }
         resolve(res);
@@ -2405,7 +2560,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         };
         url.searchParams.set("c", cb);
 
-        timer = setTimeout(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
+        timer = giveUpClock(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
         script = document.createElement("script");
         script.async = true;
         script.onerror = function () { finish({ status: "error", reason: "network" }); };

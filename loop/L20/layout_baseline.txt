@@ -1,0 +1,6 @@
+audit: /home/claude/gate0_app/test/layout/audit.py --page /home/claude/gate0_app/loop/L20/index.html --out /home/claude/gate0_app/loop/L20/layout_base --no-crops --jobs 2 --sizes 320x568,360x740,390x844,414x896,844x390
+  [414x896] done: 84 measurements, 0 not driven
+  [844x390] done: 84 measurements, 0 not driven
+  420 state measurements, 16 issues, 0 scenario(s) not driven, 529 s -> /home/claude/gate0_app/loop/L20/layout_base/report.txt
+layout: baseline written: /home/claude/gate0_app/test/layout/known_issues.json (459 issues from 420 measurements)
+exit 0

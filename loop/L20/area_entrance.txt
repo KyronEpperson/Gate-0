@@ -1,0 +1,1655 @@
+built /home/claude/gate0_app/loop/L20/head/dist/index.html: 325,126 bytes (317.5 KB)
+  screens css: s1.css, s2.css, s3.css, s4.css, s5.css, s6.css, s7.css, s8.css, s9.css, home.css, universe.css, profile.css
+  screens js:  s1.js, s2.js, s3.js, s4.js, s5.js, s6.js, s7.js, s8.js, s9.js, home.js, universe.js, profile.js
+  content js:  affirmations.js
+make_harness: preview.html: shell present (from the build)
+runner exit codes: {'app_default_360x740': 0, 'app_blocked_360x740': 0, 'app_default_390x844': 0, 'app_blocked_390x844': 0, 'proto_blocked_390x844': 0, 'proto_blocked_360x740': 0, 'app_reduced_390x844': 0, 'app_reduced_360x740': 0, 'app_reduced_360x740_extras': 0, 'proto_reduced_390x844': 0, 'app_blocked_390x844_extras': 0}
+/home/claude/gate0_app/loop/L20/head/test/entrance/compare.py:69: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(img.getdata())
+{
+ "app_blocked_360": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "only_s1_mounted": true,
+  "foreign_visible_elements_over_s1": [],
+  "stars": [
+   "2d",
+   "2d"
+  ],
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_frame_pixels": {
+   "exact_1B1A3A_pct": 99.52,
+   "near_but_not_bg_pct": 0.045,
+   "corners_and_top": [
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ]
+   ]
+  },
+  "never_two_screens": true,
+  "max_visible_screens": 1,
+  "overlaps": [],
+  "transitions": [
+   {
+    "from": "s1",
+    "to": "s2",
+    "old_gone_after_ms": 519,
+    "new_mounted_after_ms": 546,
+    "new_fully_in_after_ms": 1208
+   },
+   {
+    "from": "s2",
+    "to": "s3",
+    "old_gone_after_ms": 605,
+    "new_mounted_after_ms": 605,
+    "new_fully_in_after_ms": 1338
+   },
+   {
+    "from": "s3",
+    "to": "s4",
+    "old_gone_after_ms": 627,
+    "new_mounted_after_ms": 585,
+    "new_fully_in_after_ms": 1269
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 528,
+    "new_mounted_after_ms": 544,
+    "new_fully_in_after_ms": 1200
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 511,
+    "new_mounted_after_ms": 565,
+    "new_fully_in_after_ms": 1202
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 497,
+    "new_mounted_after_ms": 551,
+    "new_fully_in_after_ms": 1197
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 471,
+    "new_mounted_after_ms": 588,
+    "new_fully_in_after_ms": 1233
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 539,
+    "new_mounted_after_ms": 559,
+    "new_fully_in_after_ms": 1226
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 513,
+    "new_mounted_after_ms": 552,
+    "new_fully_in_after_ms": 1234
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 567,
+    "new_mounted_after_ms": 555,
+    "new_fully_in_after_ms": 1220
+   }
+  ],
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3004,
+    "lines": 1,
+    "expected": [
+     1,
+     1
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     3006,
+     3160
+    ]
+   },
+   {
+    "t": 8,
+    "readAtMs": 8003,
+    "lines": 3,
+    "expected": [
+     3,
+     3
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     8006,
+     8148
+    ]
+   },
+   {
+    "t": 14,
+    "readAtMs": 14004,
+    "lines": 5,
+    "expected": [
+     5,
+     5
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     14017,
+     14086
+    ]
+   },
+   {
+    "t": 22,
+    "readAtMs": 22019,
+    "lines": 8,
+    "expected": [
+     8,
+     8
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     22021,
+     22160
+    ]
+   },
+   {
+    "t": 31,
+    "readAtMs": 31015,
+    "lines": 10,
+    "expected": [
+     10,
+     10
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     31017,
+     31098
+    ]
+   }
+  ],
+  "monologue_pacing_ok": true,
+  "skip_visible_all_checkpoints": true,
+  "s1_to_s2_ms": [
+   33132,
+   33100
+  ],
+  "text_rules_s1": "ok",
+  "text_rules_s2": "ok",
+  "text_rules_s3": "ok",
+  "text_rules_s4": "ok",
+  "s3_ready": "ready",
+  "handoff_ok": true
+ },
+ "app_blocked_390": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "only_s1_mounted": true,
+  "foreign_visible_elements_over_s1": [],
+  "stars": [
+   "2d",
+   "2d"
+  ],
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_frame_pixels": {
+   "exact_1B1A3A_pct": 99.54,
+   "near_but_not_bg_pct": 0.042,
+   "corners_and_top": [
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ]
+   ]
+  },
+  "never_two_screens": true,
+  "max_visible_screens": 1,
+  "overlaps": [],
+  "transitions": [
+   {
+    "from": "s1",
+    "to": "s2",
+    "old_gone_after_ms": 507,
+    "new_mounted_after_ms": 545,
+    "new_fully_in_after_ms": 1209
+   },
+   {
+    "from": "s2",
+    "to": "s3",
+    "old_gone_after_ms": 506,
+    "new_mounted_after_ms": 589,
+    "new_fully_in_after_ms": 1303
+   },
+   {
+    "from": "s3",
+    "to": "s4",
+    "old_gone_after_ms": 606,
+    "new_mounted_after_ms": 592,
+    "new_fully_in_after_ms": 1277
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 553,
+    "new_mounted_after_ms": 553,
+    "new_fully_in_after_ms": 1201
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 499,
+    "new_mounted_after_ms": 564,
+    "new_fully_in_after_ms": 1216
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 526,
+    "new_mounted_after_ms": 561,
+    "new_fully_in_after_ms": 1250
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 510,
+    "new_mounted_after_ms": 598,
+    "new_fully_in_after_ms": 1297
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 496,
+    "new_mounted_after_ms": 564,
+    "new_fully_in_after_ms": 1212
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 494,
+    "new_mounted_after_ms": 570,
+    "new_fully_in_after_ms": 1250
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 500,
+    "new_mounted_after_ms": 554,
+    "new_fully_in_after_ms": 1200
+   }
+  ],
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3011,
+    "lines": 1,
+    "expected": [
+     1,
+     1
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     3029,
+     3186
+    ]
+   },
+   {
+    "t": 8,
+    "readAtMs": 8010,
+    "lines": 3,
+    "expected": [
+     3,
+     3
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     8013,
+     8123
+    ]
+   },
+   {
+    "t": 14,
+    "readAtMs": 14010,
+    "lines": 5,
+    "expected": [
+     5,
+     5
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     14013,
+     14208
+    ]
+   },
+   {
+    "t": 22,
+    "readAtMs": 22012,
+    "lines": 8,
+    "expected": [
+     8,
+     8
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     22024,
+     22181
+    ]
+   },
+   {
+    "t": 31,
+    "readAtMs": 31024,
+    "lines": 10,
+    "expected": [
+     10,
+     10
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     31027,
+     31211
+    ]
+   }
+  ],
+  "monologue_pacing_ok": true,
+  "skip_visible_all_checkpoints": true,
+  "s1_to_s2_ms": [
+   33126,
+   33100
+  ],
+  "text_rules_s1": "ok",
+  "text_rules_s2": "ok",
+  "text_rules_s3": "ok",
+  "text_rules_s4": "ok",
+  "s3_ready": "ready",
+  "handoff_ok": true
+ },
+ "app_blocked_390_extras": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "only_s1_mounted": true,
+  "foreign_visible_elements_over_s1": [],
+  "stars": [
+   "2d",
+   "2d"
+  ],
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_frame_pixels": {
+   "exact_1B1A3A_pct": 99.54,
+   "near_but_not_bg_pct": 0.042,
+   "corners_and_top": [
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ]
+   ]
+  }
+ },
+ "app_default_360": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "only_s1_mounted": true,
+  "foreign_visible_elements_over_s1": [],
+  "stars": [
+   "2d",
+   "2d"
+  ],
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_frame_pixels": {
+   "exact_1B1A3A_pct": 99.53,
+   "near_but_not_bg_pct": 0.044,
+   "corners_and_top": [
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ]
+   ]
+  },
+  "never_two_screens": true,
+  "max_visible_screens": 1,
+  "overlaps": [],
+  "transitions": [
+   {
+    "from": "s1",
+    "to": "s2",
+    "old_gone_after_ms": 500,
+    "new_mounted_after_ms": 552,
+    "new_fully_in_after_ms": 1200
+   },
+   {
+    "from": "s2",
+    "to": "s3",
+    "old_gone_after_ms": 509,
+    "new_mounted_after_ms": 566,
+    "new_fully_in_after_ms": 1208
+   },
+   {
+    "from": "s3",
+    "to": "s4",
+    "old_gone_after_ms": 502,
+    "new_mounted_after_ms": 558,
+    "new_fully_in_after_ms": 1202
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 504,
+    "new_mounted_after_ms": 560,
+    "new_fully_in_after_ms": 1196
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 501,
+    "new_mounted_after_ms": 560,
+    "new_fully_in_after_ms": 1200
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 525,
+    "new_mounted_after_ms": 544,
+    "new_fully_in_after_ms": 1213
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 504,
+    "new_mounted_after_ms": 553,
+    "new_fully_in_after_ms": 1207
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 500,
+    "new_mounted_after_ms": 550,
+    "new_fully_in_after_ms": 1200
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 478,
+    "new_mounted_after_ms": 584,
+    "new_fully_in_after_ms": 1241
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 560,
+    "new_mounted_after_ms": 584,
+    "new_fully_in_after_ms": 1240
+   }
+  ],
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3012,
+    "lines": 1,
+    "expected": [
+     1,
+     1
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     3018,
+     3172
+    ]
+   },
+   {
+    "t": 8,
+    "readAtMs": 8015,
+    "lines": 3,
+    "expected": [
+     3,
+     3
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     8018,
+     8180
+    ]
+   },
+   {
+    "t": 14,
+    "readAtMs": 14017,
+    "lines": 5,
+    "expected": [
+     5,
+     5
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     14031,
+     14135
+    ]
+   },
+   {
+    "t": 22,
+    "readAtMs": 22015,
+    "lines": 8,
+    "expected": [
+     8,
+     8
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     22024,
+     22195
+    ]
+   },
+   {
+    "t": 31,
+    "readAtMs": 31027,
+    "lines": 10,
+    "expected": [
+     10,
+     10
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     31033,
+     31144
+    ]
+   }
+  ],
+  "monologue_pacing_ok": true,
+  "skip_visible_all_checkpoints": true,
+  "s1_to_s2_ms": [
+   33134,
+   33100
+  ],
+  "text_rules_s1": "ok",
+  "text_rules_s2": "ok",
+  "text_rules_s3": "ok",
+  "text_rules_s4": "ok",
+  "s3_ready": "ready",
+  "handoff_ok": true
+ },
+ "app_default_390": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "only_s1_mounted": true,
+  "foreign_visible_elements_over_s1": [],
+  "stars": [
+   "2d",
+   "2d"
+  ],
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_frame_pixels": {
+   "exact_1B1A3A_pct": 99.54,
+   "near_but_not_bg_pct": 0.042,
+   "corners_and_top": [
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ]
+   ]
+  },
+  "never_two_screens": true,
+  "max_visible_screens": 1,
+  "overlaps": [],
+  "transitions": [
+   {
+    "from": "s1",
+    "to": "s2",
+    "old_gone_after_ms": 505,
+    "new_mounted_after_ms": 551,
+    "new_fully_in_after_ms": 1211
+   },
+   {
+    "from": "s2",
+    "to": "s3",
+    "old_gone_after_ms": 540,
+    "new_mounted_after_ms": 596,
+    "new_fully_in_after_ms": 1309
+   },
+   {
+    "from": "s3",
+    "to": "s4",
+    "old_gone_after_ms": 501,
+    "new_mounted_after_ms": 566,
+    "new_fully_in_after_ms": 1235
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 529,
+    "new_mounted_after_ms": 613,
+    "new_fully_in_after_ms": 1264
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 520,
+    "new_mounted_after_ms": 542,
+    "new_fully_in_after_ms": 1221
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 512,
+    "new_mounted_after_ms": 547,
+    "new_fully_in_after_ms": 1211
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 499,
+    "new_mounted_after_ms": 556,
+    "new_fully_in_after_ms": 1219
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 508,
+    "new_mounted_after_ms": 583,
+    "new_fully_in_after_ms": 1246
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 513,
+    "new_mounted_after_ms": 513,
+    "new_fully_in_after_ms": 1162
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 492,
+    "new_mounted_after_ms": 566,
+    "new_fully_in_after_ms": 1214
+   }
+  ],
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3010,
+    "lines": 1,
+    "expected": [
+     1,
+     1
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     3023,
+     3159
+    ]
+   },
+   {
+    "t": 8,
+    "readAtMs": 8006,
+    "lines": 3,
+    "expected": [
+     3,
+     3
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     8009,
+     8175
+    ]
+   },
+   {
+    "t": 14,
+    "readAtMs": 14006,
+    "lines": 5,
+    "expected": [
+     5,
+     5
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     14009,
+     14124
+    ]
+   },
+   {
+    "t": 22,
+    "readAtMs": 22010,
+    "lines": 8,
+    "expected": [
+     8,
+     8
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     22026,
+     22126
+    ]
+   },
+   {
+    "t": 31,
+    "readAtMs": 31022,
+    "lines": 10,
+    "expected": [
+     10,
+     10
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     31040,
+     31276
+    ]
+   }
+  ],
+  "monologue_pacing_ok": true,
+  "skip_visible_all_checkpoints": true,
+  "s1_to_s2_ms": [
+   33123,
+   33100
+  ],
+  "text_rules_s1": "ok",
+  "text_rules_s2": "ok",
+  "text_rules_s3": "ok",
+  "text_rules_s4": "ok",
+  "s3_ready": "ready",
+  "handoff_ok": true
+ },
+ "app_reduced_360": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "only_s1_mounted": true,
+  "foreign_visible_elements_over_s1": [],
+  "stars": [
+   "2d",
+   "2d"
+  ],
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_frame_pixels": {
+   "exact_1B1A3A_pct": 99.49,
+   "near_but_not_bg_pct": 0.036,
+   "corners_and_top": [
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ]
+   ]
+  },
+  "never_two_screens": true,
+  "max_visible_screens": 1,
+  "overlaps": [],
+  "transitions": [
+   {
+    "from": "s1",
+    "to": "s2",
+    "old_gone_after_ms": 230,
+    "new_mounted_after_ms": 265,
+    "new_fully_in_after_ms": 512
+   },
+   {
+    "from": "s2",
+    "to": "s3",
+    "old_gone_after_ms": 234,
+    "new_mounted_after_ms": 263,
+    "new_fully_in_after_ms": 500
+   },
+   {
+    "from": "s3",
+    "to": "s4",
+    "old_gone_after_ms": 234,
+    "new_mounted_after_ms": 256,
+    "new_fully_in_after_ms": 500
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 234,
+    "new_mounted_after_ms": 254,
+    "new_fully_in_after_ms": 500
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 234,
+    "new_mounted_after_ms": 253,
+    "new_fully_in_after_ms": 504
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 233,
+    "new_mounted_after_ms": 250,
+    "new_fully_in_after_ms": 502
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 230,
+    "new_mounted_after_ms": 248,
+    "new_fully_in_after_ms": 505
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 234,
+    "new_mounted_after_ms": 251,
+    "new_fully_in_after_ms": 500
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 224,
+    "new_mounted_after_ms": 242,
+    "new_fully_in_after_ms": 491
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 233,
+    "new_mounted_after_ms": 250,
+    "new_fully_in_after_ms": 499
+   }
+  ],
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3039,
+    "lines": 1,
+    "expected": [
+     1,
+     1
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     3043,
+     3106
+    ]
+   },
+   {
+    "t": 8,
+    "readAtMs": 8004,
+    "lines": 3,
+    "expected": [
+     3,
+     3
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     8006,
+     8071
+    ]
+   },
+   {
+    "t": 14,
+    "readAtMs": 14006,
+    "lines": 5,
+    "expected": [
+     5,
+     5
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     14009,
+     14076
+    ]
+   },
+   {
+    "t": 22,
+    "readAtMs": 22007,
+    "lines": 8,
+    "expected": [
+     8,
+     8
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     22010,
+     22082
+    ]
+   },
+   {
+    "t": 31,
+    "readAtMs": 31009,
+    "lines": 10,
+    "expected": [
+     10,
+     10
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     31011,
+     31106
+    ]
+   }
+  ],
+  "monologue_pacing_ok": true,
+  "skip_visible_all_checkpoints": true,
+  "s1_to_s2_ms": [
+   33108,
+   33100
+  ],
+  "text_rules_s1": "ok",
+  "text_rules_s2": "ok",
+  "text_rules_s3": "ok",
+  "text_rules_s4": "ok",
+  "s3_ready": "ready",
+  "handoff_ok": true
+ },
+ "app_reduced_360_extras": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "only_s1_mounted": true,
+  "foreign_visible_elements_over_s1": [],
+  "stars": [
+   "2d",
+   "2d"
+  ],
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_frame_pixels": {
+   "exact_1B1A3A_pct": 99.49,
+   "near_but_not_bg_pct": 0.036,
+   "corners_and_top": [
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ]
+   ]
+  }
+ },
+ "app_reduced_390": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "only_s1_mounted": true,
+  "foreign_visible_elements_over_s1": [],
+  "stars": [
+   "2d",
+   "2d"
+  ],
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_frame_pixels": {
+   "exact_1B1A3A_pct": 99.51,
+   "near_but_not_bg_pct": 0.031,
+   "corners_and_top": [
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ],
+    [
+     27,
+     26,
+     58
+    ]
+   ]
+  },
+  "never_two_screens": true,
+  "max_visible_screens": 1,
+  "overlaps": [],
+  "transitions": [
+   {
+    "from": "s1",
+    "to": "s2",
+    "old_gone_after_ms": 231,
+    "new_mounted_after_ms": 248,
+    "new_fully_in_after_ms": 500
+   },
+   {
+    "from": "s2",
+    "to": "s3",
+    "old_gone_after_ms": 229,
+    "new_mounted_after_ms": 261,
+    "new_fully_in_after_ms": 512
+   },
+   {
+    "from": "s3",
+    "to": "s4",
+    "old_gone_after_ms": 230,
+    "new_mounted_after_ms": 251,
+    "new_fully_in_after_ms": 499
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 233,
+    "new_mounted_after_ms": 252,
+    "new_fully_in_after_ms": 499
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 224,
+    "new_mounted_after_ms": 263,
+    "new_fully_in_after_ms": 508
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 231,
+    "new_mounted_after_ms": 249,
+    "new_fully_in_after_ms": 498
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 247,
+    "new_mounted_after_ms": 278,
+    "new_fully_in_after_ms": 543
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 233,
+    "new_mounted_after_ms": 249,
+    "new_fully_in_after_ms": 499
+   },
+   {
+    "from": "s5",
+    "to": "s4",
+    "old_gone_after_ms": 234,
+    "new_mounted_after_ms": 251,
+    "new_fully_in_after_ms": 500
+   },
+   {
+    "from": "s4",
+    "to": "s5",
+    "old_gone_after_ms": 233,
+    "new_mounted_after_ms": 251,
+    "new_fully_in_after_ms": 500
+   }
+  ],
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3012,
+    "lines": 1,
+    "expected": [
+     1,
+     1
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     3015,
+     3095
+    ]
+   },
+   {
+    "t": 8,
+    "readAtMs": 8003,
+    "lines": 3,
+    "expected": [
+     3,
+     3
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     8006,
+     8097
+    ]
+   },
+   {
+    "t": 14,
+    "readAtMs": 14007,
+    "lines": 5,
+    "expected": [
+     5,
+     5
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     14010,
+     14110
+    ]
+   },
+   {
+    "t": 22,
+    "readAtMs": 22004,
+    "lines": 8,
+    "expected": [
+     8,
+     8
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     22006,
+     22101
+    ]
+   },
+   {
+    "t": 31,
+    "readAtMs": 31008,
+    "lines": 10,
+    "expected": [
+     10,
+     10
+    ],
+    "skipOk": true,
+    "skipOpacity": 0.8,
+    "shotMs": [
+     31011,
+     31103
+    ]
+   }
+  ],
+  "monologue_pacing_ok": true,
+  "skip_visible_all_checkpoints": true,
+  "s1_to_s2_ms": [
+   33119,
+   33100
+  ],
+  "text_rules_s1": "ok",
+  "text_rules_s2": "ok",
+  "text_rules_s3": "ok",
+  "text_rules_s4": "ok",
+  "s3_ready": "ready",
+  "handoff_ok": true
+ },
+ "proto_blocked_360": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3006,
+    "lines": 1,
+    "expected": [
+     1,
+     1
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     3008,
+     3075
+    ]
+   },
+   {
+    "t": 8,
+    "readAtMs": 8008,
+    "lines": 3,
+    "expected": [
+     3,
+     3
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     8020,
+     8090
+    ]
+   },
+   {
+    "t": 14,
+    "readAtMs": 14009,
+    "lines": 5,
+    "expected": [
+     5,
+     5
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     14017,
+     14089
+    ]
+   },
+   {
+    "t": 22,
+    "readAtMs": 22008,
+    "lines": 8,
+    "expected": [
+     8,
+     8
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     22015,
+     22075
+    ]
+   },
+   {
+    "t": 31,
+    "readAtMs": 31005,
+    "lines": 10,
+    "expected": [
+     10,
+     10
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     31025,
+     31093
+    ]
+   }
+  ],
+  "monologue_pacing_ok": true,
+  "skip_visible_all_checkpoints": true,
+  "s1_to_s2_ms": [
+   33772,
+   33100
+  ]
+ },
+ "proto_blocked_390": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3013,
+    "lines": 1,
+    "expected": [
+     1,
+     1
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     3016,
+     3102
+    ]
+   },
+   {
+    "t": 8,
+    "readAtMs": 8009,
+    "lines": 3,
+    "expected": [
+     3,
+     3
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     8012,
+     8079
+    ]
+   },
+   {
+    "t": 14,
+    "readAtMs": 14010,
+    "lines": 5,
+    "expected": [
+     5,
+     5
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     14012,
+     14092
+    ]
+   },
+   {
+    "t": 22,
+    "readAtMs": 22009,
+    "lines": 8,
+    "expected": [
+     8,
+     8
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     22012,
+     22087
+    ]
+   },
+   {
+    "t": 31,
+    "readAtMs": 31008,
+    "lines": 10,
+    "expected": [
+     10,
+     10
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     31010,
+     31096
+    ]
+   }
+  ],
+  "monologue_pacing_ok": true,
+  "skip_visible_all_checkpoints": true,
+  "s1_to_s2_ms": [
+   33778,
+   33100
+  ]
+ },
+ "proto_reduced_390": {
+  "errors": [],
+  "first_screen_is_s1": true,
+  "skip_visible_first_frame": true,
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3051,
+    "lines": 1,
+    "expected": [
+     1,
+     1
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     3055,
+     3157
+    ]
+   },
+   {
+    "t": 8,
+    "readAtMs": 8006,
+    "lines": 3,
+    "expected": [
+     3,
+     3
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     8016,
+     8090
+    ]
+   },
+   {
+    "t": 14,
+    "readAtMs": 14005,
+    "lines": 5,
+    "expected": [
+     5,
+     5
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     14010,
+     14074
+    ]
+   },
+   {
+    "t": 22,
+    "readAtMs": 22004,
+    "lines": 8,
+    "expected": [
+     8,
+     8
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     22006,
+     22080
+    ]
+   },
+   {
+    "t": 31,
+    "readAtMs": 31009,
+    "lines": 10,
+    "expected": [
+     10,
+     10
+    ],
+    "skipOk": true,
+    "skipOpacity": 1,
+    "shotMs": [
+     31013,
+     31084
+    ]
+   }
+  ],
+  "monologue_pacing_ok": true,
+  "skip_visible_all_checkpoints": true,
+  "s1_to_s2_ms": [
+   33480,
+   33100
+  ]
+ }
+}
+copy: {"strings_checked": 159, "all_three_greetings_seen": true, "mismatches": [], "ok": true}
+colours: {'s1.css': {'outside_tokens': []}, 's1.js': {'outside_tokens': []}, 's2.css': {'outside_tokens': []}, 's2.js': {'outside_tokens': []}, 's3.css': {'outside_tokens': []}, 's3.js': {'outside_tokens': []}, 's4.css': {'outside_tokens': []}, 's4.js': {'outside_tokens': []}}
+retyped Hangul in code (outside comments): {'s1.css': [], 's1.js': [], 's2.css': [], 's2.js': [], 's3.css': [], 's3.js': [], 's4.css': [], 's4.js': []}
+sheets: ['side_390_s1.png', 'side_390_s2-s4.png', 'side_360_s1.png', 'side_360_s2-s4.png', 'side_390_reduced_s1.png', 'side_390_reduced_s2-s4.png']
+exit 0

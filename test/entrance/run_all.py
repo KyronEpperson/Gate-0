@@ -44,6 +44,11 @@ def main():
         sys.exit(1)
     frag = (APP / "dist" / "index.html").read_text(encoding="utf-8")
     (HERE / "preview.html").write_text(SHELL.format(frag=frag), encoding="utf-8")
+    # preview.html is the build itself, so its markup shell is shell.html as build.py inlines it (no hand copy).
+    sys.path.insert(0, str(HERE.parent))
+    import make_harness
+    if not make_harness.check_built(HERE / "preview.html"):
+        sys.exit("preview.html lacks src/core/shell.html")
     # The prototype is a fragment too: same temporary shell (charset + viewport), nothing else changed.
     (HERE / "proto.html").write_text(SHELL.format(frag=PROTO.read_text(encoding="utf-8")), encoding="utf-8")
     for d in ("shots", "results"):

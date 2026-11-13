@@ -248,6 +248,10 @@ body {
   border-radius: 12px;
 }
 .g0-btn:focus-visible { border-radius: 999px; }
+/* A heading or screen the core focuses on a screen change is not a control: never a ring, on touch or keys. */
+[data-g0-focus]:focus, [data-g0-focus]:focus-visible { outline: none; }
+/* Focus that came without a key press (a screen's own focus() after a tap, a tap on a field) shows no ring. */
+[data-g0-quiet]:focus, [data-g0-quiet]:focus-visible { outline: none; }
 
 /* ---------- cards */
 .g0-card {
@@ -330,37 +334,43 @@ body {
 .g0-sr {
   position: absolute !important;
   width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
   overflow: hidden;
   clip: rect(0 0 0 0);
+  clip-path: inset(50%);
   white-space: nowrap;
 }
 
-/* ---------- #debug field diagnostic (only with location.hash "#debug"). Top-left, small, and it lets
-   every tap through except on its own "copy" control, so it never takes a tap from a screen. */
+/* ---------- #debug field diagnostic (only with location.hash "#debug"). A one-line strip on the bottom
+   edge, inside the band below every screen's text (screen bottom padding), so it covers no screen text
+   at 320-414 wide. It lets every tap through except on its own small "copy" control. */
 .g0-debug {
   position: absolute;
-  top: max(6px, env(safe-area-inset-top));
-  left: 6px;
+  left: 4px;
+  right: 4px;
+  bottom: env(safe-area-inset-bottom, 0px);
   z-index: 10;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 4px;
-  max-width: min(72%, 280px);
-  padding: 4px 4px 4px 8px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: rgba(0, 0, 0, 0.55);
+  height: 13px;
+  padding: 0 0 0 5px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.5);
   color: var(--text2);
   pointer-events: none;
 }
 .g0-debug__text {
+  flex: 1 1 auto;
+  min-width: 0;
   margin: 0;
-  padding: 2px 0;
-  font-family: var(--font-sign);
-  font-size: var(--fs-xs);
-  line-height: 1.35;
-  white-space: pre-wrap;
-  word-break: break-all;
+  padding: 0;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 9px;
+  line-height: 13px;
+  white-space: pre;
+  overflow: hidden;
+  text-overflow: ellipsis;
   user-select: text;
   -webkit-user-select: text;
 }
@@ -368,19 +378,20 @@ body {
   appearance: none;
   -webkit-appearance: none;
   flex: none;
-  min-width: var(--tap);
-  min-height: var(--tap);
+  height: 13px;
   padding: 0 6px;
-  font: inherit;
-  font-family: var(--font-sign);
-  font-size: var(--fs-xs);
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 9px;
+  line-height: 11px;
   color: var(--gold);
   background: none;
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: 4px;
   cursor: pointer;
   pointer-events: auto;
 }
+/* Gate0.ui.hold(root) fallback where getAnimations is missing: CSS animations under a held root wait. */
+.g0-held, .g0-held * { animation-play-state: paused !important; }
 /* The way-on control added to a screen that failed and offers nothing else. */
 .g0-wayout {
   margin: auto auto 0;
@@ -437,6 +448,13 @@ body {
 }
 .g0r-skip.g0-btn:hover,
 .g0r-skip.g0-btn:focus-visible { opacity: 1; }
+
+/* 320-wide phones (L19): a little less air so "건너뛰기" stays in view under the three fields. */
+@media (max-width: 359px) {
+  .g0r-s6 .g0r-step { gap: 14px; }
+  .g0r-s6 .g0r-wrap { padding-top: 12px; padding-bottom: 20px; }
+  .g0r-s6 .g0r-body { margin-top: 3vh; margin-top: 3svh; }
+}
 
 /* screens/home.css */
 /* Gate 0 — home */
@@ -626,6 +644,19 @@ body {
 .g0r-universe .g0r-wrap > * { animation: g0r-in .6s ease-out both; }
 .g0r-universe .g0r-wrap > :nth-child(2) { animation-delay: .08s; }
 .g0r-universe .g0r-wrap > :nth-child(3) { animation-delay: .16s; }
+
+/* 320-wide phones (L19): the empty state fits one view with [홈으로] (390 and up unchanged). */
+@media (max-width: 359px) {
+  .g0r-universe .g0r-wrap { padding-top: 4px; gap: 18px; }
+  .g0r-universe .g0r-head { gap: 0; }
+  .g0r-universe .g0r-summary { padding: 16px 16px 12px; }
+  .g0r-universe .g0r-summary::before { inset: 6px; }
+  .g0r-universe .g0r-summary__head { padding-bottom: 6px; }
+  .g0r-universe .g0r-stat { padding: 8px 0; }
+  .g0r-universe .g0r-empty-text { margin: 0; }
+  .g0r-universe .g0r-closing { margin-top: 6px; }
+  .g0r-universe .g0r-actions { margin-top: 0; }
+}
 
 /* screens/profile.css */
 /* Gate 0: Records screens, shared pieces (s6, profile, universe) + the profile screen.
@@ -836,12 +867,45 @@ body {
   .g0r-universe .g0r-wrap > * { animation: g0r-fade .3s linear both !important; }
 }
 
+/* ---------------------------------------------------------------- scrolling (L19) */
+/* More content below the visible edge: the screen's bottom edge fades out softly, so it reads as
+   "keep scrolling". A mask (alpha only, no colour of its own), never a bar over the text; it goes
+   away once the end is in view. Toggled by watchMore() in profile.js. */
+.g0r.g0r-more {
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) calc(100% - 56px), rgba(0, 0, 0, .12) 100%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) calc(100% - 56px), rgba(0, 0, 0, .12) 100%);
+}
+/* A heading or card that only holds focus after a re-render never shows a ring. */
+.g0r [data-g0r-focus]:focus,
+.g0r [data-g0r-focus]:focus-visible { outline: none; }
+
+/* 320-wide phones: the saved Future Self fits one view with its actions (390 and up unchanged). */
+@media (max-width: 359px) {
+  .g0r-profile .g0r-wrap { padding-top: 4px; gap: 14px; }
+  .g0r-profile .g0r-actions { flex-direction: row; gap: 8px; margin-top: 0; }
+  .g0r-profile .g0r-actions .g0-btn { flex: 1 1 0; min-height: 44px; }
+  .g0r-profile .g0r-sheet { padding-bottom: 8px; }
+  .g0r-profile .g0r-card { padding: 16px 16px 14px; }
+  .g0r-profile .g0r-card::before { inset: 6px; }
+  .g0r-profile .g0r-card__kicker { margin-bottom: 4px; padding-top: 0; }
+  .g0r-profile .g0r-card__name { font-size: 24px; }
+  .g0r-profile .g0r-card__year { margin-top: 0; }
+  .g0r-profile .g0r-card__rule { margin: 8px auto; }
+  .g0r-profile .g0r-card__identity { font-size: 16px; }
+  .g0r-profile .g0r-qa { padding: 0 16px; }
+  .g0r-profile .g0r-qa__q { margin: 6px 0 0; }
+  .g0r-profile .g0r-qa__a { padding-bottom: 6px; font-size: 15px; }
+  .g0r-profile .g0r-sheet--edit { padding: 18px 16px 18px; }
+  .g0r-profile .g0r-empty { margin-top: 56px; }
+}
+
 </style>
 <div class="g0-stage">
   <main class="g0-frame" data-g0-frame data-stars="2d" data-plain data-current="s1" lang="ko">
     <div class="g0-layer g0-stars2d" aria-hidden="true"><canvas data-g0-stars2d></canvas></div>
     <div class="g0-layer g0-starsgl" data-g0-starsgl aria-hidden="true"></div>
-    <div class="g0-screens" data-g0-screens aria-live="polite"></div>
+    <div class="g0-screens" data-g0-screens></div>
+    <div class="g0-layer g0-announce"><p class="g0-sr" data-g0-announce aria-live="polite" aria-atomic="true"></p></div>
     <div class="g0-layer g0-grain" aria-hidden="true"></div>
   </main>
 </div>
@@ -1005,8 +1069,10 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     },
 
     // Lines appear one by one inside container. "" or a stanza boundary adds stanzaGap.
+    // Pausable by default (lines never advance while the page is hidden); opts.pausable === false opts out.
     reveal: function (container, lines, opts) {
       opts = opts || {};
+      var timing = opts.pausable === false ? null : { pausable: true };
       var gap = opts.gap != null ? opts.gap : 1400;
       var stanzaGap = opts.stanzaGap != null ? opts.stanzaGap : 2200;
       var stanzas = toStanzas(lines);
@@ -1025,13 +1091,13 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       return new Promise(function (resolve) {
         var i = 0;
         (function step() {
-          if (i >= queue.length) { ui.later(resolve, 900); return; }
+          if (i >= queue.length) { ui.later(resolve, 900, timing); return; }
           var item = queue[i++];
           ui.later(function () {
             item.node.classList.remove("g0-pending");
             item.node.classList.add("g0-shown");
             step();
-          }, item.wait);
+          }, item.wait, timing);
         })();
       });
     },
@@ -1078,12 +1144,133 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   G.ui = ui;
 
   function nowMs() { return window.performance ? performance.now() : Date.now(); }
+  // Page lifecycle for pausable timers. Hide signals: visibilitychange (hidden), pagehide, freeze. Return
+  // signals: visibilitychange (visible), pageshow, focus, resume (resume only once the document is not
+  // hidden). A browser may send any one of them without the others (bfcache, phone lock, tab freeze), so
+  // the core keeps its own "away" state: every return signal re-arms all paused timers, and a timer made
+  // after a return starts at once even if document.hidden is stale. Listeners are attached once, guarded
+  // for a bare window.
+  // A trusted pointerdown, touchstart or keydown while away is also a return (some browsers send no
+  // visibility event after a lock screen); a synthetic (untrusted) one is not.
+  // The same away state drives ui.away(), ui.hold(root) and ui.onAway(fn).
+  var win = typeof window !== "undefined" ? window : null;
+  var pageAway = !!(doc && doc.hidden);
+  var live = [];     // active pausable timers: { away(), back() }
+  var holds = [];    // active holds: { away(), back() }
+  var awayFns = [];  // onAway callbacks
+  function each(list, name) { list.slice().forEach(function (x) { try { x[name](); } catch (e) { report(e, "away"); } }); }
+  function tell(list, v) { list.slice().forEach(function (fn) { try { fn(v); } catch (e) { report(e, "away"); } }); }
+  function pageHide() {
+    var was = pageAway;
+    pageAway = true;
+    each(live, "away");
+    each(holds, "away");
+    if (!was) tell(awayFns, true);
+  }
+  function pageBack() {
+    var was = pageAway;
+    pageAway = false;
+    each(live, "back");
+    each(holds, "back");
+    if (was) tell(awayFns, false);
+  }
+  on(doc, "visibilitychange", function () { if (doc.hidden) pageHide(); else pageBack(); });
+  on(doc, "freeze", pageHide);
+  on(doc, "resume", function () { if (!doc.hidden) pageBack(); });
+  on(win, "pagehide", pageHide);
+  on(win, "pageshow", pageBack);
+  on(win, "focus", pageBack);
+  ["pointerdown", "touchstart", "keydown"].forEach(function (t) {
+    on(doc, t, function (ev) { if (pageAway && ev && ev.isTrusted === true) pageBack(); }, { capture: true, passive: true });
+  });
+
+  // Remove fn from a list and from a scope's cleanups; returned as the "release" of a registration.
+  function register(s, list, item, stop) {
+    var gone = false;
+    var release = function () {
+      if (gone) return;
+      gone = true;
+      var i = list.indexOf(item);
+      if (i >= 0) list.splice(i, 1);
+      var k = s.cleanups.indexOf(release);
+      if (k >= 0) s.cleanups.splice(k, 1);
+      if (stop) { try { stop(); } catch (e) { report(e, "away"); } }
+    };
+    list.push(item);
+    s.cleanups.push(release);
+    return release;
+  }
+
+  ui.away = function () { return pageAway; };
+
+  ui.onAway = function (fn) {
+    if (typeof fn !== "function") return function () {};
+    return register(scope, awayFns, fn, null);
+  };
+
+  // While away, every running CSS animation and transition under root is paused (Web Animations API),
+  // including ones that start while away; on return the ones it paused play on from the same point.
+  // Without getAnimations, root gets the class g0-held (core.css pauses CSS animations under it).
+  ui.hold = function (root) {
+    var noop = function () {};
+    try {
+      if (!root || typeof root !== "object" || !root.classList) return noop;
+      var useApi = typeof root.getAnimations === "function";
+      var paused = [], held = false, mo = null;
+      var sweep = function () {
+        if (!held || !useApi) return;
+        var list;
+        try { list = root.getAnimations({ subtree: true }); } catch (e) { return; }
+        list.forEach(function (a) {
+          if (a.playState === "running" && paused.indexOf(a) < 0) {
+            try { a.pause(); paused.push(a); } catch (e) { /* ignore */ }
+          }
+        });
+      };
+      var onStart = function () { sweep(); };
+      var EVTS = ["transitionrun", "transitionstart", "animationstart"];
+      var item = {
+        away: function () {
+          if (!held) {
+            held = true;
+            if (!useApi) { try { root.classList.add("g0-held"); } catch (e) { /* ignore */ } return; }
+            EVTS.forEach(function (t) { on(root, t, onStart, true); });
+            try {
+              if (typeof MutationObserver === "function") {
+                // A change under root while away (a class, a style, a new node) can start an animation:
+                // getAnimations() in the observer's microtask sees it before it moves.
+                mo = new MutationObserver(sweep);
+                mo.observe(root, { subtree: true, childList: true, attributes: true });
+              }
+            } catch (e) { mo = null; }
+          }
+          sweep();
+        },
+        back: function () {
+          if (!held) return;
+          held = false;
+          try { root.classList.remove("g0-held"); } catch (e) { /* ignore */ }
+          EVTS.forEach(function (t) { off(root, t, onStart, true); });
+          if (mo) { try { mo.disconnect(); } catch (e) { /* ignore */ } mo = null; }
+          var list = paused;
+          paused = [];
+          list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
+        }
+      };
+      var release = register(scope, holds, item, item.back);
+      if (pageAway) item.away();
+      return release;
+    } catch (e) { report(e, "hold"); return noop; }
+  };
+
   function pausable(s, fn, ms) {
     var left = ms, startedAt = 0, t = null, done = false;
+    var me = { away: away, back: back };
     var h = { cancel: function () { stopIt(); finish(); } };
     function finish() {
       done = true;
-      off(doc, "visibilitychange", onVis);
+      var i = live.indexOf(me);
+      if (i >= 0) live.splice(i, 1);
       var k = s.cleanups.indexOf(h.cancel);
       if (k >= 0) s.cleanups.splice(k, 1);
     }
@@ -1092,19 +1279,20 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       startedAt = nowMs();
       t = setTimeout(function () {
         t = null;
+        if (done) return;
         finish();
         if (!s.dead) { try { fn(); } catch (e) { report(e); } }
       }, Math.max(0, left));
     }
-    function onVis() {
-      if (done) return;
-      if (doc && doc.hidden) {
-        if (t != null) { stopIt(); left -= nowMs() - startedAt; }
-      } else if (t == null) run();
+    function away() {
+      if (done || t == null) return;
+      stopIt();
+      left = Math.max(0, left - (nowMs() - startedAt));
     }
-    on(doc, "visibilitychange", onVis);
+    function back() { if (!done && t == null) run(); }
+    live.push(me);
     s.cleanups.push(h.cancel);
-    if (!(doc && doc.hidden)) run();
+    if (!pageAway) run();
     return h;
   }
 
@@ -1348,6 +1536,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         old.classList.add("g0-leaving");
         old.setAttribute("aria-hidden", "true");
         old.inert = true;
+        // Out of the tab order even where inert is not supported (older Safari).
+        if (!("inert" in old)) {
+          Array.prototype.forEach.call(old.querySelectorAll("button, a[href], input, textarea, select, [tabindex]"),
+            function (n) { n.setAttribute("tabindex", "-1"); });
+        }
         var ms = fadeOutMs(old);
         leavingUntil = Math.max(leavingUntil, now() + ms);
         setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, ms + 20);
@@ -1355,6 +1548,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     }
     if (prev) disposeScope(scope);
     scope = newScope();
+    if (prev && prev.lineWatch) { try { prev.lineWatch.disconnect(); } catch (e) { /* ignore */ } prev.lineWatch = null; }
+    hush();
 
     // 2. The next screen (or a quiet placeholder when it is not registered yet) is mounted only once
     //    the old one is fully gone, so two screens are never visible together.
@@ -1407,6 +1602,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
           try { fallBack(entry, ctx); } catch (e2) { report(e2, "mount"); }
         }
       }
+      if (token === navToken) a11yEnter(entry, token, !prev);
       if (prev) {
         // Fade in on the next frame.
         requestAnimationFrame(function () {
@@ -1465,6 +1661,183 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     } catch (e) { record(e, "rescue"); return null; }
   }
 
+  /* ---------------------------------------------------------------- accessibility (L12) */
+  // One visually hidden live region in the shell ([data-g0-announce]) replaces aria-live on the screens
+  // container, so a screen change never re-reads a whole screen. Each screen change is spoken once:
+  //  - focus moves (no scroll, no ring: core.css) to the new screen's heading, which speaks it; or, with
+  //    no heading, to the section, and the live region says the screen's first line of her text;
+  //  - a screen that focuses its own control (s5 categories, s6 fields) wins; so does a text field the
+  //    user is typing in. The live region then says the heading or first line, since focus does not.
+  // Lines that a screen reveals one by one (.g0-line: g0-pending -> g0-shown, as in S1) are hidden from
+  // screen readers while pending and said once each as they appear, so S1 is read line by line, never all
+  // at once and never twice. Lines inside a screen's own aria-live region are left to that region.
+  // Every announcement is text already on screen. The app's first screen (boot) gets no focus move.
+  var A11Y_SETTLE_MS = 250;
+  var a11yLog = [];
+  var announcer = null, sayTimer = 0;
+  function announcerNode() {
+    try {
+      if (announcer && announcer.isConnected) return announcer;
+      announcer = doc && doc.querySelector ? doc.querySelector("[data-g0-announce]") : null;
+    } catch (e) { announcer = null; }
+    return announcer;
+  }
+  function say(text, why) {
+    text = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+    if (!text) return;
+    a11yLog.push({ screen: current ? current.id : null, text: text, why: why || "", at: Date.now() });
+    if (a11yLog.length > 80) a11yLog.shift();
+    var n = announcerNode();
+    if (!n) return;
+    if (sayTimer) clearTimeout(sayTimer);
+    n.textContent = "";   // cleared first, so the same words twice in a row are still spoken
+    sayTimer = setTimeout(function () { sayTimer = 0; n.textContent = text; }, 60);
+  }
+  function hush() {
+    if (sayTimer) { clearTimeout(sayTimer); sayTimer = 0; }
+    var n = announcerNode();
+    if (n) n.textContent = "";
+  }
+  // Hidden from screen readers, or inside a region (a screen's own aria-live, a control) that speaks itself.
+  function quietFor(node, section, stopAtLive) {
+    for (var n = node; n && n !== section && n.nodeType === 1; n = n.parentNode) {
+      if (n.getAttribute("aria-hidden") === "true" && !n.__g0hid) return true;
+      if (stopAtLive) {
+        var lv = n.getAttribute("aria-live");
+        if (lv && lv !== "off") return true;
+      }
+    }
+    return false;
+  }
+  function headingOf(section) {
+    var hs = section.querySelectorAll("h1, h2, h3, [role=heading]");
+    for (var i = 0; i < hs.length; i++) if (!quietFor(hs[i], section, false) && hs[i].textContent.trim()) return hs[i];
+    return null;
+  }
+  // The screen's first line of text as it stands: heading, else the first labelled picture, paragraph or
+  // shown line (never a control, a pending line, hidden text or a screen's own live region).
+  function firstLine(section) {
+    var h = headingOf(section);
+    if (h) return h.textContent;
+    var ns = section.querySelectorAll("[role=img][aria-label], p, .g0-line, label");
+    for (var i = 0; i < ns.length; i++) {
+      var n = ns[i];
+      if (n.classList.contains("g0-pending") || quietFor(n, section, true)) continue;
+      if (n.closest && n.closest("button, [role=button], a")) continue;
+      var t = n.getAttribute("role") === "img" ? n.getAttribute("aria-label") : n.textContent;
+      if (t && t.trim()) return t;
+    }
+    return "";
+  }
+  function isTyping(a) {
+    if (!a || a.nodeType !== 1) return false;
+    if (a.isContentEditable || a.tagName === "TEXTAREA" || a.tagName === "SELECT") return true;
+    return a.tagName === "INPUT" && !/^(button|submit|reset|checkbox|radio|range|image|file|color|hidden)$/i.test(a.type || "");
+  }
+  // Pending lines are silent; a line that was seen pending is said once when it is shown.
+  function syncLine(line, section) {
+    if (!line.classList || !line.classList.contains("g0-line") || quietFor(line, section, true)) return;
+    if (line.classList.contains("g0-pending")) {
+      line.__g0pend = true;
+      if (!line.hasAttribute("aria-hidden")) { line.__g0hid = true; line.setAttribute("aria-hidden", "true"); }
+    } else {
+      if (line.__g0hid) { line.__g0hid = false; line.removeAttribute("aria-hidden"); }
+      if (line.__g0pend && !line.__g0said && line.classList.contains("g0-shown")) {
+        line.__g0said = true;
+        say(line.textContent, "line");
+      }
+    }
+  }
+  function watchLines(entry) {
+    var section = entry.section;
+    var scan = function (root) {
+      if (!root || root.nodeType !== 1) return;
+      if (root.classList.contains("g0-line")) syncLine(root, section);
+      var ls = root.querySelectorAll(".g0-line");
+      for (var i = 0; i < ls.length; i++) syncLine(ls[i], section);
+    };
+    scan(section);
+    if (typeof MutationObserver !== "function") return;
+    var mo = new MutationObserver(function (recs) {
+      if (current !== entry) return;
+      recs.forEach(function (r) {
+        if (r.type === "attributes") syncLine(r.target, section);
+        else for (var i = 0; i < r.addedNodes.length; i++) scan(r.addedNodes[i]);
+      });
+    });
+    mo.observe(section, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
+    entry.lineWatch = mo;
+  }
+  // A heading or section the core focuses takes tabindex=-1 only while it holds focus (so a tap on the
+  // page never focuses it), and never shows a ring (core.css [data-g0-focus]).
+  function focusTarget(node) {
+    if (!node.hasAttribute("tabindex")) {
+      node.setAttribute("tabindex", "-1");
+      node.setAttribute("data-g0-focus", "");
+      var drop = function () {
+        if (doc.hasFocus && !doc.hasFocus()) return; // window lost focus: keep it so focus comes back here
+        node.removeEventListener("blur", drop);
+        if (node.getAttribute("data-g0-focus") != null) { node.removeAttribute("tabindex"); node.removeAttribute("data-g0-focus"); }
+      };
+      node.addEventListener("blur", drop);
+    }
+    try { node.focus({ preventScroll: true, focusVisible: false }); } catch (e) {
+      try { node.focus(); } catch (e2) { /* ignore */ }
+    }
+    return doc.activeElement === node;
+  }
+  function a11yEnter(entry, token, isBoot) {
+    if (!doc || !entry.section || !entry.section.querySelector) return;
+    var section = entry.section;
+    try { watchLines(entry); } catch (e) { record(e, "a11y", true); }
+    var focused = null;
+    try {
+      var a = doc.activeElement;
+      var screenOwn = a && a !== section && a !== doc.body && section.contains(a);
+      var typing = isTyping(a) && !section.contains(a) && !(a.closest && a.closest(".g0-leaving"));
+      if (!isBoot && !screenOwn && !typing) {
+        var h = headingOf(section);
+        var target = h || section;
+        if (focusTarget(target)) focused = target;
+      }
+    } catch (e) { record(e, "a11y", true); }
+    entry.a11yFocus = focused;
+    setTimeout(function () {
+      if (token !== navToken || current !== entry) return;
+      try {
+        var a = doc.activeElement;
+        // Focus on the heading has already spoken it; anything else gets the first line, once.
+        if (focused && focused !== section && a === focused) { a11yLog.push({ screen: entry.id, text: "", why: "focus-heading", at: Date.now() }); return; }
+        var line = firstLine(section);
+        if (line && line.trim()) say(line, "enter");
+        else a11yLog.push({ screen: entry.id, text: "", why: "enter-none", at: Date.now() }); // a screen's own live region speaks
+      } catch (e) { record(e, "a11y", true); }
+    }, A11Y_SETTLE_MS);
+  }
+  // A ring only for real keyboard use. Tab / Shift+Tab always keeps the :focus-visible ring. Focus that
+  // arrives any other way (a screen's own focus(), a tap on a field) while the last input was a touch, a
+  // click or nothing yet is marked data-g0-quiet until it leaves, and core.css drops its outline; after a
+  // key press it is left to :focus-visible, so a keyboard user sees where a screen put focus. The core's
+  // own heading/section moves never show a ring ([data-g0-focus] in core.css).
+  var tabbing = false, keyMode = false;
+  on(doc, "keydown", function (ev) {
+    tabbing = !!ev && ev.key === "Tab";
+    if (ev && !/^(Shift|Control|Alt|Meta|CapsLock|Process|Unidentified)$/.test(ev.key || "")) keyMode = true;
+  }, true);
+  on(doc, "keyup", function () { tabbing = false; }, true);
+  ["pointerdown", "mousedown", "touchstart"].forEach(function (t) {
+    on(doc, t, function () { keyMode = false; tabbing = false; }, { capture: true, passive: true });
+  });
+  on(doc, "focusin", function (ev) {
+    var t = ev && ev.target;
+    if (!t || t.nodeType !== 1 || t === doc.body || !t.setAttribute) return;
+    if (tabbing || keyMode) { t.removeAttribute("data-g0-quiet"); return; }
+    t.setAttribute("data-g0-quiet", "");
+    var drop = function () { t.removeEventListener("blur", drop); t.removeAttribute("data-g0-quiet"); };
+    t.addEventListener("blur", drop);
+  }, true);
+  G._a11y = { log: a11yLog, firstLine: firstLine }; // exposed for tests
+
   G.go = function (id, params) {
     try { return goInner(id, params); } catch (e) {
       report(e, "go");
@@ -1514,6 +1887,15 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     s.errors.forEach(function (x) { lines.push("! " + (x.message.length > 80 ? x.message.slice(0, 79) + "…" : x.message) + " (" + (x.screen || "-") + ")"); });
     return lines.join("\n");
   }
+  // The overlay's one visible line (errors first, after the screen); copy gives the full snapshotText.
+  function snapshotLine(s) {
+    var parts = ["screen " + (s.screen || "-") + " " + (s.sinceMountMs == null ? "-" : (s.sinceMountMs / 1000).toFixed(1) + "s")];
+    s.errors.slice().reverse().forEach(function (x) { parts.push("! " + x.message + " (" + (x.screen || "-") + ")"); });
+    parts.push("stars " + (s.starfield || "-"), "THREE " + (s.three ? "yes" : "no"),
+      s.viewport.width + "×" + s.viewport.height + "@" + s.dpr, "reduced " + (s.reducedMotion ? "on" : "off"));
+    if (!s.errors.length) parts.push("errors none");
+    return parts.join(" · ").replace(/\s+/g, " ");
+  }
 
   var debugView = null;
   function makeDebugView() {
@@ -1527,6 +1909,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     copyBtn.addEventListener("click", function (ev) {
       ev.stopPropagation();
       view.render();
+      var full = snapshotText(snapshot());
       try {
         var range = document.createRange();
         range.selectNodeContents(pre);
@@ -1536,7 +1919,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       } catch (e) { /* selection unavailable */ }
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(pre.textContent).then(null, function () { /* selected only */ });
+          navigator.clipboard.writeText(full).then(null, function () { /* selected only */ });
         }
       } catch (e) { /* selected only */ }
     });
@@ -1546,7 +1929,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     var view = {
       node: box,
       render: function () {
-        var t = snapshotText(snapshot());
+        var t = snapshotLine(snapshot());
         // Keep a user's selection intact between refreshes.
         if (pre.textContent !== t && !(window.getSelection && String(window.getSelection()).length &&
             box.contains(window.getSelection().anchorNode))) pre.textContent = t;
@@ -2522,7 +2905,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
    Gate0.config.mailSend(email, merge) -> Promise<{status:"sent"|"pending"|"error", ...}>
      - empty settings: resolves {status:"pending"} at once, without touching the network
-     - never throws, never rejects, gives up after 8 seconds
+     - never throws, never rejects, gives up after 8 seconds of time the page is shown (the clock
+       stops while the phone is locked or the tab is hidden; a reply that arrives meanwhile still wins)
      - an address already on the list resolves {status:"sent", already:true}; Mailchimp's form does
        NOT update that person's STATE / VEHICLE / ACTION (see docs/mailchimp_setup.md, "한계") */
 (function () {
@@ -2567,6 +2951,44 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     return { url: url, u: u, id: id };
   }
 
+  // The give-up clock. It counts only while the page is shown: Gate0.ui.later(..., {pausable:true})
+  // when the core has it, else a plain timer. The core clears a screen's timers when that screen
+  // leaves; if that happens mid-request (nobody is waiting on this screen any more), a plain timer
+  // with the full time takes over so the request still ends. Returns stop().
+  function giveUpClock(fn, ms) {
+    var ui = G.ui, h = null, watch = null, stopped = false, scope = null, screen = null;
+    function plain() { h = setTimeout(fn, ms); }
+    if (ui && typeof ui.later === "function") {
+      try {
+        scope = typeof G._scope === "function" ? G._scope() : null;
+        screen = typeof G.current === "function" ? G.current() : null;
+        h = ui.later(fn, ms, { pausable: true });
+      } catch (e) { h = null; }
+    }
+    if (h == null) plain();
+    else {
+      var gone = function () {
+        if (scope && typeof scope === "object" && "dead" in scope) return !!scope.dead;
+        return typeof G.current === "function" && G.current() !== screen;
+      };
+      var check = function () {
+        watch = null;
+        if (stopped) return;
+        if (gone()) { h = null; plain(); return; }
+        watch = setTimeout(check, 1000);
+      };
+      watch = setTimeout(check, 1000);
+    }
+    return function stop() {
+      stopped = true;
+      if (watch) { clearTimeout(watch); watch = null; }
+      if (h == null) return;
+      if (typeof h === "object") { try { if (ui && ui.cancel) ui.cancel(h); else if (h.cancel) h.cancel(); } catch (e) {} }
+      else clearTimeout(h);
+      h = null;
+    };
+  }
+
   function cleanMsg(m) {
     return str(m).replace(/<[^>]*>/g, "").replace(/^\d+\s*-\s*/, "").slice(0, 200);
   }
@@ -2577,7 +2999,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       function finish(res) {
         if (done) return;
         done = true;
-        if (timer) clearTimeout(timer);
+        if (timer) { timer(); timer = null; }
         if (cb) { try { delete window[cb]; } catch (e) { window[cb] = undefined; } }
         if (script && script.parentNode) { try { script.parentNode.removeChild(script); } catch (e) {} }
         resolve(res);
@@ -2612,7 +3034,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         };
         url.searchParams.set("c", cb);
 
-        timer = setTimeout(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
+        timer = giveUpClock(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
         script = document.createElement("script");
         script.async = true;
         script.onerror = function () { finish({ status: "error", reason: "network" }); };
@@ -2786,9 +3208,13 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         createdAt: existing ? existing.createdAt : null,
         returnTo: ctx && ctx.params && ctx.params.returnTo
       };
+      st.more = G._records.watchMore ? G._records.watchMore(root) : null; // bottom fade when more is below (L19)
       render(true);
     },
-    unmount: function () { st = null; }
+    unmount: function () {
+      if (st && st.more) st.more.stop();
+      st = null;
+    }
   });
 
   function leave() {
@@ -2837,7 +3263,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       collect = function () { if (st) st.answers[i] = t.value; };
       actions.appendChild(G.ui.button(UI.next, function () { go(i + 1); }, "primary"));
       if (i > 0) actions.appendChild(G.ui.button(UI.back, function () { go(i - 1); }, "text"));
-      focusLater(t);
+      place(first, t, q);
     } else if (st.step === 5) {
       var inputs = {};
       var order = [["name", 20, null], ["year", 12, "numeric"], ["identity", 60, null]];
@@ -2861,11 +3287,14 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       };
       actions.appendChild(G.ui.button(UI.save, save, "primary"));
       actions.appendChild(G.ui.button(UI.back, function () { go(4); }, "text"));
-      focusLater(inputs.name);
+      place(first, inputs.name, top.firstChild);
     } else {
       var p = R.loadProfile();
-      if (p) body.appendChild(R.card(p));
-      actions.appendChild(G.ui.button(UI.go, leave, "primary"));
+      var cardNode = p ? R.card(p) : null;
+      if (cardNode) body.appendChild(cardNode);
+      var goBtn = G.ui.button(UI.go, leave, "primary");
+      actions.appendChild(goBtn);
+      if (!first) st.focusAfter = cardNode || goBtn;
     }
     wrap.appendChild(actions);
 
@@ -2875,6 +3304,21 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       skip.classList.add("g0r-skip");
       wrap.appendChild(skip);
     }
+    if (!first) {
+      // A re-render removed the button that held focus: put it back inside the screen at once.
+      root.scrollTop = 0;
+      var target = st.focusAfter;
+      st.focusAfter = null;
+      if (target) R.focusQuiet(target);
+    }
+  }
+
+  // Where focus goes on a step. First mount: the field after 60 ms on a fine pointer (the core has
+  // just moved focus to the screen), nothing on touch. A re-render (step change): at once, the field
+  // for a keyboard or mouse user; on touch the step's text (no on-screen keyboard over the question).
+  function place(first, fieldNode, textNode) {
+    if (first) { focusLater(fieldNode); return; }
+    st.focusAfter = G._records.inputMode() === "touch" ? textNode : fieldNode;
   }
 
   function save() {
@@ -2972,9 +3416,14 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     mount: function (root) {
       root.classList.add("g0r", "g0r-universe");
       st = { root: root };
+      // Soft fade at the bottom edge while more of the list is below (profile.js helper; L19).
+      if (G._records && G._records.watchMore) st.more = G._records.watchMore(root);
       render();
     },
-    unmount: function () { st = null; }
+    unmount: function () {
+      if (st && st.more) st.more.stop();
+      st = null;
+    }
   });
 
   function readJournal() {
@@ -3138,6 +3587,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         x.e.actionDone = box.checked;
         // Update the count on the summary card in place (no re-render, no jump).
         if (st && st.doneNode) st.doneNode.textContent = String(summarize(readJournal(), new Date()).done);
+        // Focus stays on the box (a tap on its label does not move focus there in every browser).
+        if (document.activeElement !== box) {
+          if (G._records && G._records.focusQuiet) G._records.focusQuiet(box);
+          else { try { box.focus({ preventScroll: true }); } catch (e) {} }
+        }
       });
       row.appendChild(box);
       row.appendChild(lab);
@@ -3242,9 +3696,117 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     return box;
   }
 
+  /* ---- focus after an in-screen re-render (L19) ----
+     The last kind of input: "key", "touch" or "mouse" (null before any). A re-render removes the button
+     that held focus, so each screen puts focus back on something inside itself, never on <body>. */
+  var lastInput = null;
+  (function () {
+    var d = typeof document !== "undefined" ? document : null;
+    if (!d || !d.addEventListener) return;
+    try {
+      d.addEventListener("keydown", function (ev) {
+        if (ev && !/^(Shift|Control|Alt|Meta|CapsLock)$/.test(ev.key || "")) lastInput = "key";
+      }, true);
+      d.addEventListener("pointerdown", function (ev) {
+        lastInput = ev && (ev.pointerType === "touch" || ev.pointerType === "pen") ? "touch" : "mouse";
+      }, { capture: true, passive: true });
+      d.addEventListener("touchstart", function () { lastInput = "touch"; }, { capture: true, passive: true });
+    } catch (e) {}
+  })();
+
+  function coarse() {
+    try { return !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches); } catch (e) { return false; }
+  }
+
+  // How the user is moving: "key" (keyboard), "touch" (a tap, or a touch screen) or "mouse".
+  function inputMode() {
+    if (lastInput === "key") return "key";
+    if (lastInput === "touch" || coarse()) return "touch";
+    return "mouse";
+  }
+
+  // Focus a node without scrolling and without a ring. A node that is not focusable by itself gets
+  // tabindex=-1 only while it holds focus, so a later tap never lands on it.
+  function focusQuiet(node) {
+    if (!node || !node.focus) return false;
+    var added = false;
+    if (!node.hasAttribute("tabindex") && !/^(BUTTON|INPUT|TEXTAREA|SELECT|A)$/.test(node.tagName)) {
+      node.setAttribute("tabindex", "-1");
+      node.setAttribute("data-g0r-focus", "");
+      added = true;
+    }
+    if (added) {
+      var drop = function () {
+        node.removeEventListener("blur", drop);
+        if (node.getAttribute("data-g0r-focus") != null) { node.removeAttribute("tabindex"); node.removeAttribute("data-g0r-focus"); }
+      };
+      node.addEventListener("blur", drop);
+    }
+    try { node.focus({ preventScroll: true, focusVisible: false }); } catch (e) { try { node.focus(); } catch (e2) {} }
+    return document.activeElement === node;
+  }
+
+  /* ---- "more below" fade (L19) ----
+     A scrolling Records screen gets .g0r-more while some of its content sits below the visible edge;
+     profile.css turns that into a soft fade at the bottom edge (a mask: no colour of its own). */
+  function watchMore(root) {
+    var ro = null, mo = null, raf = 0, dead = false;
+    function measure() {
+      raf = 0;
+      if (dead) return;
+      var wrap = root.firstElementChild;
+      var more = false;
+      if (wrap && root.scrollHeight > root.clientHeight + 1) {
+        var edge = root.getBoundingClientRect().bottom;
+        var kids = wrap.children, low = -Infinity;
+        for (var i = 0; i < kids.length; i++) {
+          var r = kids[i].getBoundingClientRect();
+          if (r.height > 0 && r.bottom > low) low = r.bottom;
+        }
+        more = low > edge + 1;
+      }
+      root.classList.toggle("g0r-more", more);
+    }
+    function update() {
+      if (dead) return;
+      if (raf) return;
+      raf = window.requestAnimationFrame ? requestAnimationFrame(measure) : (setTimeout(measure, 16), 1);
+    }
+    function observe() {
+      if (!ro) return;
+      ro.disconnect();
+      ro.observe(root);
+      if (root.firstElementChild) ro.observe(root.firstElementChild);
+    }
+    root.addEventListener("scroll", update, { passive: true });
+    root.addEventListener("animationend", update);
+    window.addEventListener("resize", update);
+    if (window.ResizeObserver) ro = new ResizeObserver(update);
+    if (window.MutationObserver) {
+      mo = new MutationObserver(function () { observe(); update(); });
+      mo.observe(root, { childList: true });
+    }
+    observe();
+    update();
+    return {
+      update: update,
+      stop: function () {
+        dead = true;
+        root.removeEventListener("scroll", update);
+        root.removeEventListener("animationend", update);
+        window.removeEventListener("resize", update);
+        if (ro) ro.disconnect();
+        if (mo) mo.disconnect();
+        if (raf && window.cancelAnimationFrame) cancelAnimationFrame(raf);
+        root.classList.remove("g0r-more");
+      }
+    };
+  }
+
   G._records = {
     UI: UI, el: el, str: str, field: field, card: card,
-    loadProfile: loadProfile, saveProfile: saveProfile, isEmptyProfile: isEmptyProfile
+    loadProfile: loadProfile, saveProfile: saveProfile, isEmptyProfile: isEmptyProfile,
+    inputMode: inputMode, focusQuiet: focusQuiet, watchMore: watchMore
   };
 
   /* ------------------------------------------------------------ the screen */
@@ -3253,11 +3815,31 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   G.screen("profile", {
     mount: function (root, ctx) {
       root.classList.add("g0r", "g0r-profile");
-      state = { root: root, editing: false };
+      state = { root: root, editing: false, more: watchMore(root) };
       render();
     },
-    unmount: function () { state = null; }
+    unmount: function () {
+      if (state && state.more) state.more.stop();
+      state = null;
+    }
   });
+
+  // After an in-screen re-render, where focus goes. how: "edit" (just opened the form) or "card".
+  function refocus(how, ev) {
+    if (!state) return;
+    var root = state.root;
+    root.scrollTop = 0; // a new view starts at its top, where the focused heading/card/field is
+    if (how === "edit") {
+      // The first field only for a keyboard user; a tap (or click) gets the heading, so no on-screen
+      // keyboard pops up over the form.
+      var byKey = inputMode() === "key" && !(ev && ev.detail > 0);
+      var first = root.querySelector("#g0r-p-name");
+      if (byKey && first && focusQuiet(first)) return;
+      focusQuiet(root.querySelector(".g0r-sheet--edit .g0r-title"));
+      return;
+    }
+    if (!focusQuiet(root.querySelector(".g0r-card"))) focusQuiet(root.querySelector(".g0r-title") || root);
+  }
 
   function render() {
     if (!state) return;
@@ -3293,7 +3875,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       sheet.appendChild(qa);
       wrap.appendChild(sheet);
       var actions = el("div", "g0r-actions");
-      actions.appendChild(G.ui.button(UI.edit, function () { state.editing = true; render(); }, "primary"));
+      actions.appendChild(G.ui.button(UI.edit, function (ev) { state.editing = true; render(); refocus("edit", ev); }, "primary"));
       actions.appendChild(G.ui.button(UI.home, function () { G.go("home"); }, "text"));
       wrap.appendChild(actions);
       return;
@@ -3329,8 +3911,9 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       });
       state.editing = false;
       render();
+      refocus("card");
     }, "primary"));
-    row2.appendChild(G.ui.button(UI.cancel, function () { state.editing = false; render(); }, "text"));
+    row2.appendChild(G.ui.button(UI.cancel, function () { state.editing = false; render(); refocus("card"); }, "text"));
     wrap.appendChild(row2);
   }
 })();

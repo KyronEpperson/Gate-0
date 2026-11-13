@@ -1,0 +1,39 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L14/fault/index.html  seed 20261112  2026-11-13 16:19
+states measured: 15 (3 states x sizes 320x568, 360x740, 390x844, 414x896, 844x390)
+issues: 4 (from 47 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== src/screens/s2.css  (4 issues, top score 98.0)
+   1. [offscreen] score 98.0  section.g0-screen.s2 > div.s2-box > p.s2-greet
+      text: "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+      worst: s2 greeting-1 @ 320x568: {"textLeft": 324, "textRight": 743.6, "frameLeft": 0, "frameRight": 320, "pastBy": 423.6}
+      where (3 states, sizes 320x568, 360x740, 390x844, 414x896): s2 greeting-1 @ 320x568,360x740,390x844,414x896; s2 greeting-2 @ 320x568,360x740,390x844,414x896; s2 greeting-3 @ 320x568,360x740,390x844,414x896
+   2. [clipped] score 88.0  section.g0-screen.s2 > div.s2-box > p.s2-greet
+      text: "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+      worst: s2 greeting-1 @ 320x568: {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 324, "t": 232, "r": 743.6, "b": 261}, "box": {"l": 0, "t": 0, "r": 320, "b": 568}}
+      where (3 states, sizes 320x568, 360x740, 390x844, 414x896): s2 greeting-1 @ 320x568,360x740,390x844,414x896; s2 greeting-2 @ 320x568,360x740,390x844,414x896; s2 greeting-3 @ 320x568,360x740,390x844,414x896
+   3. [target] score 66.0  section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter
+      text: "입장하기"
+      worst: s2 greeting-1 @ 320x568: {"width": 180, "height": 30, "min": 44, "disabled": false}
+      where (3 states, sizes 320x568, 360x740, 390x844, 414x896): s2 greeting-1 @ 320x568,360x740,390x844,414x896; s2 greeting-2 @ 320x568,360x740,390x844,414x896; s2 greeting-3 @ 320x568,360x740,390x844,414x896
+   4. [measure] score 33.0  section.g0-screen.s2 > div.s2-box > p.s2-greet
+      text: "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+      worst: s2 greeting-1 @ 320x568: {"inkWidth": 419.6, "boxWidth": 300, "frameWidth": 320, "pct": 131.1, "maxPct": 85}
+      where (3 states, sizes 320x568, 360x740, 390x844, 414x896): s2 greeting-1 @ 320x568,360x740,390x844,414x896; s2 greeting-2 @ 320x568,360x740,390x844; s2 greeting-3 @ 320x568,360x740,390x844,414x896
+
+== coverage: every state at every size (screenshot, findings)
+  s2 greeting-1                        320x568    4  shots/s2_greeting-1__320x568.jpg
+  s2 greeting-2                        320x568    4  shots/s2_greeting-2__320x568.jpg
+  s2 greeting-3                        320x568    4  shots/s2_greeting-3__320x568.jpg
+  s2 greeting-1                        360x740    4  shots/s2_greeting-1__360x740.jpg
+  s2 greeting-2                        360x740    4  shots/s2_greeting-2__360x740.jpg
+  s2 greeting-3                        360x740    4  shots/s2_greeting-3__360x740.jpg
+  s2 greeting-1                        390x844    4  shots/s2_greeting-1__390x844.jpg
+  s2 greeting-2                        390x844    4  shots/s2_greeting-2__390x844.jpg
+  s2 greeting-3                        390x844    4  shots/s2_greeting-3__390x844.jpg
+  s2 greeting-1                        414x896    4  shots/s2_greeting-1__414x896.jpg
+  s2 greeting-2                        414x896    3  shots/s2_greeting-2__414x896.jpg
+  s2 greeting-3                        414x896    4  shots/s2_greeting-3__414x896.jpg
+  s2 greeting-1                        844x390    0  shots/s2_greeting-1__844x390.jpg
+  s2 greeting-2                        844x390    0  shots/s2_greeting-2__844x390.jpg
+  s2 greeting-3                        844x390    0  shots/s2_greeting-3__844x390.jpg

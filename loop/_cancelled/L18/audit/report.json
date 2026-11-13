@@ -1,0 +1,1559 @@
+{
+ "meta": {
+  "page": "/home/claude/gate0_app/loop/L18/index.html",
+  "seed": 20261112,
+  "sizes": [
+   "320x568",
+   "360x740",
+   "390x844",
+   "414x896",
+   "844x390"
+  ],
+  "when": "2026-11-12 23:06",
+  "seconds": 9
+ },
+ "failures": [],
+ "issues": [
+  {
+   "owner": "src/core/core.css",
+   "check": "target",
+   "kind": "",
+   "selector": "div.g0-debug > button.g0-debug__copy",
+   "text": "copy",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ],
+    [
+     "debug overlay-on-s4",
+     "360x740"
+    ],
+    [
+     "debug overlay-on-s4",
+     "390x844"
+    ],
+    [
+     "debug overlay-on-s4",
+     "414x896"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__target__37e5925445.png",
+    "crops/debug_overlay-on-s4__360x740__target__a122c9c6aa.png",
+    "crops/debug_overlay-on-s4__390x844__target__5785f2def9.png",
+    "crops/debug_overlay-on-s4__414x896__target__d63692df94.png"
+   ],
+   "worst": {
+    "check": "target",
+    "selector": "div.g0-debug > button.g0-debug__copy",
+    "text": "copy",
+    "classes": [
+     [
+      "g0-debug__copy"
+     ],
+     [
+      "g0-debug"
+     ]
+    ],
+    "numbers": {
+     "width": 40,
+     "height": 12,
+     "min": 44,
+     "disabled": false
+    },
+    "rect": {
+     "x": 264,
+     "y": 556,
+     "w": 40,
+     "h": 12
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__target__37e5925445.png"
+   },
+   "score": 18.8,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568",
+    "360x740",
+    "390x844",
+    "414x896"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "clipped",
+   "kind": "",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ],
+    [
+     "debug overlay-on-s4",
+     "360x740"
+    ],
+    [
+     "debug overlay-on-s4",
+     "390x844"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__clipped__7afcaaf579.png",
+    "crops/debug_overlay-on-s4__360x740__clipped__2182543976.png",
+    "crops/debug_overlay-on-s4__390x844__clipped__b872f86af4.png"
+   ],
+   "worst": {
+    "check": "clipped",
+    "selector": "div.g0-debug > pre.g0-debug__text",
+    "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+    "classes": [
+     [
+      "g0-debug__text"
+     ],
+     [
+      "g0-debug"
+     ]
+    ],
+    "numbers": {
+     "by": "div.g0-debug",
+     "axis": "x",
+     "text": {
+      "l": 20,
+      "t": 555,
+      "r": 333.1,
+      "b": 568
+     },
+     "box": {
+      "l": 16,
+      "t": 556,
+      "r": 304,
+      "b": 568
+     }
+    },
+    "rect": {
+     "x": 20,
+     "y": 555,
+     "w": 313.1,
+     "h": 13
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__clipped__7afcaaf579.png"
+   },
+   "score": 18.0,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568",
+    "360x740",
+    "390x844"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "small",
+   "kind": "",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ],
+    [
+     "debug overlay-on-s4",
+     "360x740"
+    ],
+    [
+     "debug overlay-on-s4",
+     "390x844"
+    ],
+    [
+     "debug overlay-on-s4",
+     "414x896"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__small__fb9ccba2f5.png",
+    "crops/debug_overlay-on-s4__360x740__small__91ce73cf71.png",
+    "crops/debug_overlay-on-s4__390x844__small__0b4f0bcd3c.png",
+    "crops/debug_overlay-on-s4__414x896__small__b527663e20.png"
+   ],
+   "worst": {
+    "check": "small",
+    "selector": "div.g0-debug > pre.g0-debug__text",
+    "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+    "classes": [
+     [
+      "g0-debug__text"
+     ],
+     [
+      "g0-debug"
+     ]
+    ],
+    "numbers": {
+     "fontPx": 9,
+     "cssPx": 9,
+     "scale": 1,
+     "min": 12
+    },
+    "rect": {
+     "x": 20,
+     "y": 555,
+     "w": 313.1,
+     "h": 13
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__small__fb9ccba2f5.png"
+   },
+   "score": 16.0,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568",
+    "360x740",
+    "390x844",
+    "414x896"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "small",
+   "kind": "",
+   "selector": "div.g0-debug > button.g0-debug__copy",
+   "text": "copy",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ],
+    [
+     "debug overlay-on-s4",
+     "360x740"
+    ],
+    [
+     "debug overlay-on-s4",
+     "390x844"
+    ],
+    [
+     "debug overlay-on-s4",
+     "414x896"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__small__a23c9779ce.png",
+    "crops/debug_overlay-on-s4__360x740__small__5cd1548594.png",
+    "crops/debug_overlay-on-s4__390x844__small__193cc011a7.png",
+    "crops/debug_overlay-on-s4__414x896__small__be2e0fd447.png"
+   ],
+   "worst": {
+    "check": "small",
+    "selector": "div.g0-debug > button.g0-debug__copy",
+    "text": "copy",
+    "classes": [
+     [
+      "g0-debug__copy"
+     ],
+     [
+      "g0-debug"
+     ]
+    ],
+    "numbers": {
+     "fontPx": 9,
+     "cssPx": 9,
+     "scale": 1,
+     "min": 12
+    },
+    "rect": {
+     "x": 274.5,
+     "y": 555,
+     "w": 20.1,
+     "h": 13
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__small__a23c9779ce.png"
+   },
+   "score": 16.0,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568",
+    "360x740",
+    "390x844",
+    "414x896"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "overlap",
+   "kind": "text-text",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ],
+    [
+     "debug overlay-on-s4",
+     "360x740"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__overlap__6679f4a70a.png",
+    "crops/debug_overlay-on-s4__360x740__overlap__11af338c62.png"
+   ],
+   "worst": {
+    "check": "overlap",
+    "selector": "div.g0-debug > pre.g0-debug__text",
+    "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+    "classes": [
+     [
+      "g0-debug__text"
+     ],
+     [
+      "g0-debug"
+     ]
+    ],
+    "numbers": {
+     "kind": "text-text",
+     "with": "div.g0-debug > button.g0-debug__copy",
+     "withText": "copy",
+     "overlapW": 20.1,
+     "overlapH": 13
+    },
+    "rect": {
+     "x": 20,
+     "y": 555,
+     "w": 313.1,
+     "h": 13
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__overlap__6679f4a70a.png"
+   },
+   "score": 14.0,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568",
+    "360x740"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "offscreen",
+   "kind": "",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__offscreen__48fd35fc3a.png"
+   ],
+   "worst": {
+    "check": "offscreen",
+    "selector": "div.g0-debug > pre.g0-debug__text",
+    "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+    "classes": [
+     [
+      "g0-debug__text"
+     ],
+     [
+      "g0-debug"
+     ]
+    ],
+    "numbers": {
+     "textLeft": 20,
+     "textRight": 333.1,
+     "frameLeft": 0,
+     "frameRight": 320,
+     "pastBy": 13.1
+    },
+    "rect": {
+     "x": 20,
+     "y": 555,
+     "w": 313.1,
+     "h": 13
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__offscreen__48fd35fc3a.png"
+   },
+   "score": 9.8,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "measure",
+   "kind": "",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ],
+    [
+     "debug overlay-on-s4",
+     "360x740"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__measure__1745bc0353.png",
+    "crops/debug_overlay-on-s4__360x740__measure__8008de2f52.png"
+   ],
+   "worst": {
+    "check": "measure",
+    "selector": "div.g0-debug > pre.g0-debug__text",
+    "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+    "classes": [
+     [
+      "g0-debug__text"
+     ],
+     [
+      "g0-debug"
+     ]
+    ],
+    "numbers": {
+     "inkWidth": 313.1,
+     "boxWidth": 240,
+     "frameWidth": 320,
+     "pct": 97.9,
+     "maxPct": 85
+    },
+    "rect": {
+     "x": 20,
+     "y": 555,
+     "w": 313.1,
+     "h": 13
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__measure__1745bc0353.png"
+   },
+   "score": 9.5,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568",
+    "360x740"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "overlap",
+   "kind": "text-control",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__overlap__664daae396.png"
+   ],
+   "worst": {
+    "check": "overlap",
+    "selector": "div.g0-debug > pre.g0-debug__text",
+    "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+    "classes": [
+     [
+      "g0-debug__text"
+     ],
+     [
+      "g0-debug"
+     ]
+    ],
+    "numbers": {
+     "kind": "text-control",
+     "with": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+     "withText": "간절한 밤 정말 이루고 싶은 것이 있어요",
+     "overlapW": 272,
+     "overlapH": 13
+    },
+    "rect": {
+     "x": 20,
+     "y": 488,
+     "w": 313.1,
+     "h": 83
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__overlap__664daae396.png"
+   },
+   "score": 8.3,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "overlap",
+   "kind": "text-control",
+   "selector": "div.g0-debug > button.g0-debug__copy",
+   "text": "copy",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__overlap__b6b1175e59.png"
+   ],
+   "worst": {
+    "check": "overlap",
+    "selector": "div.g0-debug > button.g0-debug__copy",
+    "text": "copy",
+    "classes": [
+     [
+      "g0-debug__copy"
+     ],
+     [
+      "g0-debug"
+     ]
+    ],
+    "numbers": {
+     "kind": "text-control",
+     "with": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+     "withText": "간절한 밤 정말 이루고 싶은 것이 있어요",
+     "overlapW": 20.1,
+     "overlapH": 13
+    },
+    "rect": {
+     "x": 24,
+     "y": 488,
+     "w": 272,
+     "h": 83
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__overlap__b6b1175e59.png"
+   },
+   "score": 8.3,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "overlap",
+   "kind": "control-control",
+   "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+   "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__overlap__d39b1bbcd8.png"
+   ],
+   "worst": {
+    "check": "overlap",
+    "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+    "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+    "classes": [
+     [
+      "g0-card",
+      "g0-card--choice",
+      "s4-choice"
+     ],
+     [
+      "s4-choices"
+     ],
+     [
+      "s4-box"
+     ],
+     [
+      "g0-screen",
+      "s4"
+     ],
+     [
+      "g0-screens"
+     ]
+    ],
+    "numbers": {
+     "kind": "control-control",
+     "with": "div.g0-debug > button.g0-debug__copy",
+     "withText": "copy",
+     "overlapW": 32,
+     "overlapH": 12
+    },
+    "rect": {
+     "x": 24,
+     "y": 488,
+     "w": 280,
+     "h": 83
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__overlap__d39b1bbcd8.png"
+   },
+   "score": 8.0,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568"
+   ]
+  },
+  {
+   "owner": "src/screens/s4.css",
+   "check": "fold",
+   "kind": "",
+   "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+   "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ]
+   ],
+   "crops": [
+    "crops/debug_overlay-on-s4__320x568__fold__3e0b4a2c00.png"
+   ],
+   "worst": {
+    "check": "fold",
+    "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+    "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+    "classes": [
+     [
+      "g0-card",
+      "g0-card--choice",
+      "s4-choice"
+     ],
+     [
+      "s4-choices"
+     ],
+     [
+      "s4-box"
+     ],
+     [
+      "g0-screen",
+      "s4"
+     ],
+     [
+      "g0-screens"
+     ]
+    ],
+    "numbers": {
+     "top": 488,
+     "bottom": 571,
+     "viewportBottom": 568
+    },
+    "rect": {
+     "x": 24,
+     "y": 488,
+     "w": 272,
+     "h": 83
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568",
+    "crop": "crops/debug_overlay-on-s4__320x568__fold__3e0b4a2c00.png"
+   },
+   "score": 5.7,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 591,
+    "clientHeight": 568
+   },
+   "needScroll": [
+    "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice"
+   ],
+   "modal": false,
+   "counts": {
+    "elements": 19,
+    "texts": 11,
+    "controls": 5
+   },
+   "findings": [
+    {
+     "check": "offscreen",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "textLeft": 20,
+      "textRight": 333.1,
+      "frameLeft": 0,
+      "frameRight": 320,
+      "pastBy": 13.1
+     },
+     "rect": {
+      "x": 20,
+      "y": 555,
+      "w": 313.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__offscreen__48fd35fc3a.png"
+    },
+    {
+     "check": "clipped",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "by": "div.g0-debug",
+      "axis": "x",
+      "text": {
+       "l": 20,
+       "t": 555,
+       "r": 333.1,
+       "b": 568
+      },
+      "box": {
+       "l": 16,
+       "t": 556,
+       "r": 304,
+       "b": 568
+      }
+     },
+     "rect": {
+      "x": 20,
+      "y": 555,
+      "w": 313.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__clipped__7afcaaf579.png"
+    },
+    {
+     "check": "overlap",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "kind": "text-text",
+      "with": "div.g0-debug > button.g0-debug__copy",
+      "withText": "copy",
+      "overlapW": 20.1,
+      "overlapH": 13
+     },
+     "rect": {
+      "x": 20,
+      "y": 555,
+      "w": 313.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__overlap__6679f4a70a.png"
+    },
+    {
+     "check": "overlap",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "kind": "text-control",
+      "with": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+      "withText": "간절한 밤 정말 이루고 싶은 것이 있어요",
+      "overlapW": 272,
+      "overlapH": 13
+     },
+     "rect": {
+      "x": 20,
+      "y": 488,
+      "w": 313.1,
+      "h": 83
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__overlap__664daae396.png"
+    },
+    {
+     "check": "overlap",
+     "selector": "div.g0-debug > button.g0-debug__copy",
+     "text": "copy",
+     "classes": [
+      [
+       "g0-debug__copy"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "kind": "text-control",
+      "with": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+      "withText": "간절한 밤 정말 이루고 싶은 것이 있어요",
+      "overlapW": 20.1,
+      "overlapH": 13
+     },
+     "rect": {
+      "x": 24,
+      "y": 488,
+      "w": 272,
+      "h": 83
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__overlap__b6b1175e59.png"
+    },
+    {
+     "check": "overlap",
+     "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+     "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+     "classes": [
+      [
+       "g0-card",
+       "g0-card--choice",
+       "s4-choice"
+      ],
+      [
+       "s4-choices"
+      ],
+      [
+       "s4-box"
+      ],
+      [
+       "g0-screen",
+       "s4"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "control-control",
+      "with": "div.g0-debug > button.g0-debug__copy",
+      "withText": "copy",
+      "overlapW": 32,
+      "overlapH": 12
+     },
+     "rect": {
+      "x": 24,
+      "y": 488,
+      "w": 280,
+      "h": 83
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__overlap__d39b1bbcd8.png"
+    },
+    {
+     "check": "target",
+     "selector": "div.g0-debug > button.g0-debug__copy",
+     "text": "copy",
+     "classes": [
+      [
+       "g0-debug__copy"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "width": 40,
+      "height": 12,
+      "min": 44,
+      "disabled": false
+     },
+     "rect": {
+      "x": 264,
+      "y": 556,
+      "w": 40,
+      "h": 12
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__target__37e5925445.png"
+    },
+    {
+     "check": "measure",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "inkWidth": 313.1,
+      "boxWidth": 240,
+      "frameWidth": 320,
+      "pct": 97.9,
+      "maxPct": 85
+     },
+     "rect": {
+      "x": 20,
+      "y": 555,
+      "w": 313.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__measure__1745bc0353.png"
+    },
+    {
+     "check": "small",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "fontPx": 9,
+      "cssPx": 9,
+      "scale": 1,
+      "min": 12
+     },
+     "rect": {
+      "x": 20,
+      "y": 555,
+      "w": 313.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__small__fb9ccba2f5.png"
+    },
+    {
+     "check": "small",
+     "selector": "div.g0-debug > button.g0-debug__copy",
+     "text": "copy",
+     "classes": [
+      [
+       "g0-debug__copy"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "fontPx": 9,
+      "cssPx": 9,
+      "scale": 1,
+      "min": 12
+     },
+     "rect": {
+      "x": 274.5,
+      "y": 555,
+      "w": 20.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__small__a23c9779ce.png"
+    },
+    {
+     "check": "fold",
+     "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+     "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+     "classes": [
+      [
+       "g0-card",
+       "g0-card--choice",
+       "s4-choice"
+      ],
+      [
+       "s4-choices"
+      ],
+      [
+       "s4-box"
+      ],
+      [
+       "g0-screen",
+       "s4"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "top": 488,
+      "bottom": 571,
+      "viewportBottom": 568
+     },
+     "rect": {
+      "x": 24,
+      "y": 488,
+      "w": 272,
+      "h": 83
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568",
+     "crop": "crops/debug_overlay-on-s4__320x568__fold__3e0b4a2c00.png"
+    }
+   ],
+   "state": "debug overlay-on-s4",
+   "size": "320x568",
+   "shot": "shots/debug_overlay-on-s4__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 19,
+    "texts": 11,
+    "controls": 5
+   },
+   "findings": [
+    {
+     "check": "clipped",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 360×740 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "by": "own box",
+      "scrollWidth": 313,
+      "clientWidth": 280,
+      "scrollHeight": 12,
+      "clientHeight": 12,
+      "ellipsis": true
+     },
+     "rect": {
+      "x": 20,
+      "y": 728,
+      "w": 280,
+      "h": 12
+     },
+     "state": "debug overlay-on-s4",
+     "size": "360x740",
+     "crop": "crops/debug_overlay-on-s4__360x740__clipped__2182543976.png"
+    },
+    {
+     "check": "overlap",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 360×740 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "kind": "text-text",
+      "with": "div.g0-debug > button.g0-debug__copy",
+      "withText": "copy",
+      "overlapW": 18.7,
+      "overlapH": 13
+     },
+     "rect": {
+      "x": 20,
+      "y": 727,
+      "w": 314.5,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "360x740",
+     "crop": "crops/debug_overlay-on-s4__360x740__overlap__11af338c62.png"
+    },
+    {
+     "check": "target",
+     "selector": "div.g0-debug > button.g0-debug__copy",
+     "text": "copy",
+     "classes": [
+      [
+       "g0-debug__copy"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "width": 40,
+      "height": 12,
+      "min": 44,
+      "disabled": false
+     },
+     "rect": {
+      "x": 304,
+      "y": 728,
+      "w": 40,
+      "h": 12
+     },
+     "state": "debug overlay-on-s4",
+     "size": "360x740",
+     "crop": "crops/debug_overlay-on-s4__360x740__target__a122c9c6aa.png"
+    },
+    {
+     "check": "measure",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 360×740 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "inkWidth": 313.1,
+      "boxWidth": 280,
+      "frameWidth": 360,
+      "pct": 87,
+      "maxPct": 85
+     },
+     "rect": {
+      "x": 20,
+      "y": 727,
+      "w": 313.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "360x740",
+     "crop": "crops/debug_overlay-on-s4__360x740__measure__8008de2f52.png"
+    },
+    {
+     "check": "small",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 360×740 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "fontPx": 9,
+      "cssPx": 9,
+      "scale": 1,
+      "min": 12
+     },
+     "rect": {
+      "x": 20,
+      "y": 727,
+      "w": 313.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "360x740",
+     "crop": "crops/debug_overlay-on-s4__360x740__small__91ce73cf71.png"
+    },
+    {
+     "check": "small",
+     "selector": "div.g0-debug > button.g0-debug__copy",
+     "text": "copy",
+     "classes": [
+      [
+       "g0-debug__copy"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "fontPx": 9,
+      "cssPx": 9,
+      "scale": 1,
+      "min": 12
+     },
+     "rect": {
+      "x": 314.5,
+      "y": 727,
+      "w": 20.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "360x740",
+     "crop": "crops/debug_overlay-on-s4__360x740__small__5cd1548594.png"
+    }
+   ],
+   "state": "debug overlay-on-s4",
+   "size": "360x740",
+   "shot": "shots/debug_overlay-on-s4__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 19,
+    "texts": 11,
+    "controls": 5
+   },
+   "findings": [
+    {
+     "check": "clipped",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 390×844 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "by": "own box",
+      "scrollWidth": 313,
+      "clientWidth": 310,
+      "scrollHeight": 12,
+      "clientHeight": 12,
+      "ellipsis": true
+     },
+     "rect": {
+      "x": 20,
+      "y": 832,
+      "w": 310,
+      "h": 12
+     },
+     "state": "debug overlay-on-s4",
+     "size": "390x844",
+     "crop": "crops/debug_overlay-on-s4__390x844__clipped__b872f86af4.png"
+    },
+    {
+     "check": "target",
+     "selector": "div.g0-debug > button.g0-debug__copy",
+     "text": "copy",
+     "classes": [
+      [
+       "g0-debug__copy"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "width": 40,
+      "height": 12,
+      "min": 44,
+      "disabled": false
+     },
+     "rect": {
+      "x": 334,
+      "y": 832,
+      "w": 40,
+      "h": 12
+     },
+     "state": "debug overlay-on-s4",
+     "size": "390x844",
+     "crop": "crops/debug_overlay-on-s4__390x844__target__5785f2def9.png"
+    },
+    {
+     "check": "small",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 390×844 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "fontPx": 9,
+      "cssPx": 9,
+      "scale": 1,
+      "min": 12
+     },
+     "rect": {
+      "x": 20,
+      "y": 831,
+      "w": 313.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "390x844",
+     "crop": "crops/debug_overlay-on-s4__390x844__small__0b4f0bcd3c.png"
+    },
+    {
+     "check": "small",
+     "selector": "div.g0-debug > button.g0-debug__copy",
+     "text": "copy",
+     "classes": [
+      [
+       "g0-debug__copy"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "fontPx": 9,
+      "cssPx": 9,
+      "scale": 1,
+      "min": 12
+     },
+     "rect": {
+      "x": 344.5,
+      "y": 831,
+      "w": 20.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "390x844",
+     "crop": "crops/debug_overlay-on-s4__390x844__small__193cc011a7.png"
+    }
+   ],
+   "state": "debug overlay-on-s4",
+   "size": "390x844",
+   "shot": "shots/debug_overlay-on-s4__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 19,
+    "texts": 11,
+    "controls": 5
+   },
+   "findings": [
+    {
+     "check": "target",
+     "selector": "div.g0-debug > button.g0-debug__copy",
+     "text": "copy",
+     "classes": [
+      [
+       "g0-debug__copy"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "width": 40,
+      "height": 12,
+      "min": 44,
+      "disabled": false
+     },
+     "rect": {
+      "x": 358,
+      "y": 884,
+      "w": 40,
+      "h": 12
+     },
+     "state": "debug overlay-on-s4",
+     "size": "414x896",
+     "crop": "crops/debug_overlay-on-s4__414x896__target__d63692df94.png"
+    },
+    {
+     "check": "small",
+     "selector": "div.g0-debug > pre.g0-debug__text",
+     "text": "screen s4 · 1.3s stars 2d · THREE no 414×896 @1 · reduced off errors n",
+     "classes": [
+      [
+       "g0-debug__text"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "fontPx": 9,
+      "cssPx": 9,
+      "scale": 1,
+      "min": 12
+     },
+     "rect": {
+      "x": 20,
+      "y": 883,
+      "w": 313.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "414x896",
+     "crop": "crops/debug_overlay-on-s4__414x896__small__b527663e20.png"
+    },
+    {
+     "check": "small",
+     "selector": "div.g0-debug > button.g0-debug__copy",
+     "text": "copy",
+     "classes": [
+      [
+       "g0-debug__copy"
+      ],
+      [
+       "g0-debug"
+      ]
+     ],
+     "numbers": {
+      "fontPx": 9,
+      "cssPx": 9,
+      "scale": 1,
+      "min": 12
+     },
+     "rect": {
+      "x": 368.5,
+      "y": 883,
+      "w": 20.1,
+      "h": 13
+     },
+     "state": "debug overlay-on-s4",
+     "size": "414x896",
+     "crop": "crops/debug_overlay-on-s4__414x896__small__be2e0fd447.png"
+    }
+   ],
+   "state": "debug overlay-on-s4",
+   "size": "414x896",
+   "shot": "shots/debug_overlay-on-s4__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 510,
+    "clientHeight": 390
+   },
+   "needScroll": [
+    "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+    "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice"
+   ],
+   "modal": false,
+   "counts": {
+    "elements": 19,
+    "texts": 11,
+    "controls": 5
+   },
+   "findings": [],
+   "state": "debug overlay-on-s4",
+   "size": "844x390",
+   "shot": "shots/debug_overlay-on-s4__844x390.jpg",
+   "errors": []
+  }
+ ]
+}

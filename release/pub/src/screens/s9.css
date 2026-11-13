@@ -1,0 +1,163 @@
+/* Gate 0 — S9 arrival sequence. Tokens only (--bg --card --text2 --gold --cream) plus black/white alpha. */
+.s9 { overflow: hidden; color: var(--cream); }   /* .g0-screen gives position, padding, safe areas */
+
+.s9-backdrop { transition: opacity 1.2s ease; }
+.s9-backdrop.is-gone { opacity: 0; }
+
+.s9-stage {
+  flex: 1 1 auto; min-height: 0; width: 100%;
+  display: flex; flex-direction: column; align-items: center;
+  overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch;
+  padding: 12px 0;
+}
+.s9-step {
+  margin: auto 0; width: 100%; max-width: 420px;
+  display: flex; flex-direction: column; align-items: center; gap: 22px;
+  text-align: center;
+  opacity: 0; transform: translateY(10px);
+  transition: opacity 1.4s ease, transform 1.8s cubic-bezier(.2,.7,.2,1);
+}
+.s9-step.is-in { opacity: 1; transform: none; }
+.s9-step.is-out { opacity: 0; transform: none; transition: opacity .7s ease; }
+
+.s9 p { margin: 0; }
+.s9-step p, .s9-note, .s9-hint {
+  max-width: 85%; line-height: 1.5; word-break: keep-all; overflow-wrap: break-word;
+}
+
+/* 1 arrival */
+.s9-arrival { font-size: 22px; letter-spacing: -0.01em; }
+.s9-part { display: block; opacity: 0; transition: opacity 1.6s ease; }
+.s9-step.is-in .s9-part { opacity: 1; }
+.s9-part + .s9-part { margin-top: .5em; }
+.s9-backdrop ~ .s9-stage .s9-arrival { text-shadow: 0 1px 12px rgba(0,0,0,.6); }
+
+/* labels */
+.s9-label { font-size: 14px; letter-spacing: .14em; color: var(--text2); }
+
+/* keepsake paper (vintage) */
+.s9-paper {
+  position: relative; box-sizing: border-box;
+  width: 85%; max-width: 330px;
+  padding: 40px 28px 34px;
+  color: var(--bg); background-color: var(--cream);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.12) 100%);
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.45), 0 1px 0 rgba(0,0,0,.25);
+  transform: rotate(-0.6deg);
+}
+.s9-paper::before, .s9-paper::after {
+  content: ""; position: absolute; pointer-events: none; border-radius: 3px;
+}
+.s9-paper::before { inset: 10px; border: 1px solid rgba(0,0,0,.22); }
+.s9-paper::after  { inset: 14px; border: 1px solid rgba(0,0,0,.09); }
+.s9-paper p { max-width: none; }
+.s9-orn {
+  display: block; margin: -8px auto 14px; font-size: 18px; line-height: 1;
+  color: var(--gold); -webkit-text-stroke: .6px rgba(0,0,0,.35);
+}
+.s9-affirm { font-size: 20px; font-weight: 500; }
+.s9-affirm, .s9-action, .s9-closing { text-wrap: balance; }
+.s9-sent { display: inline-block; }   /* a sentence never splits across a line if it fits on one */
+.s9-paper--letter { transform: rotate(0.5deg); text-align: left; padding: 34px 30px 30px; }
+.s9-letter { font-size: 18px; }
+.s9-sig { margin-top: 18px !important; font-size: 14px; text-align: right; color: rgba(0,0,0,.6); }
+
+/* tools under the card, the quiet continue */
+.s9-tools, .s9-next { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px;
+  opacity: 0; transition: opacity 1.2s ease; }
+.s9-tools.is-in, .s9-next.is-in { opacity: 1; }
+.s9-tools:not(.is-in), .s9-next:not(.is-in) { pointer-events: none; }
+.s9-next { margin-top: 6px; }
+.s9 .g-btn, .s9 button { min-height: 44px; }
+
+/* 4 small move */
+.s9-action { font-size: 20px; }
+.s9-check {
+  display: inline-flex; align-items: center; gap: 12px;
+  min-height: 44px; padding: 0 14px; cursor: pointer; color: var(--cream); font-size: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+.s9-check input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.s9-box {
+  position: relative; flex: none; width: 24px; height: 24px; box-sizing: border-box;
+  border: 1.5px solid var(--gold); border-radius: 5px; transition: background-color .3s ease;
+}
+.s9-box::after {
+  content: ""; position: absolute; left: 7px; top: 2px; width: 6px; height: 12px;
+  border: solid var(--bg); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg) scale(.4);
+  opacity: 0; transition: opacity .25s ease, transform .3s ease;
+}
+.s9-check input:checked + .s9-box { background-color: var(--gold); }
+.s9-check input:checked + .s9-box::after { opacity: 1; transform: rotate(45deg) scale(1); }
+.s9-check input:focus-visible + .s9-box { outline: 2px solid var(--text2); outline-offset: 3px; }
+
+/* 5 email */
+.s9-form { width: 85%; max-width: 330px; display: flex; flex-direction: column; align-items: stretch; gap: 14px; }
+.s9-email {
+  box-sizing: border-box; width: 100%; height: 50px; padding: 0 16px;
+  font: inherit; font-size: 16px; color: var(--cream);
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.22); border-radius: 10px;
+  outline: none; transition: border-color .3s ease;
+}
+.s9-email::placeholder { color: var(--text2); opacity: .7; }
+.s9-email:focus { border-color: var(--gold); }
+.s9-form.is-done .s9-email { opacity: .7; }
+.s9-form .s9-consent { max-width: none; margin: -4px 2px 2px; font-size: 12.5px; line-height: 1.5;
+  color: var(--text2); opacity: .75; text-align: left; word-break: keep-all; }
+.s9-form-row { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.s9-form-row .g-btn--primary { align-self: stretch; }
+.s9-note {
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  min-height: 1.5em; font-size: 15px; color: var(--text2); opacity: 0; transition: opacity .8s ease;
+}
+.s9-note.is-in { opacity: 1; }
+.s9-tag {
+  display: inline-block; padding: 1px 12px; font-size: 13px;
+  color: var(--gold); border: 1px solid var(--gold); border-radius: 999px;
+}
+
+/* 6 closing */
+.s9-closing { width: 100%; font-size: 20px; }
+.s9-closing .g0-stanza + .g0-stanza { margin-top: 2em; }
+.s9-closing .g0-stanza + .g0-stanza .g0-line,
+.s9-closing > p + p { font-size: 16px; color: var(--text2); }
+.s9-closing > p + p { margin-top: 2em; }
+
+/* rendered image preview (press and hold to save) */
+.g0-screen.s9 > .s9-preview, .s9 > .s9-preview {
+  position: absolute; inset: 0; z-index: 5;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  padding: 24px 16px calc(24px + env(safe-area-inset-bottom, 0px));
+  background: rgba(0,0,0,.86); opacity: 0; transition: opacity .5s ease;
+}
+.g0-screen.s9 > .s9-preview.is-in, .s9 > .s9-preview.is-in { opacity: 1; }
+.s9-preview-img {
+  display: block; max-width: 85%; max-height: 64%; border-radius: 8px;
+  box-shadow: 0 12px 36px rgba(0,0,0,.5);
+  -webkit-touch-callout: default; -webkit-user-select: auto; user-select: auto;
+}
+.s9-hint { font-size: 15px; color: var(--cream); text-align: center; }
+.s9-preview-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 16px; }
+.s9-download {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px;
+  color: var(--gold); font-size: 15px; text-decoration: underline; text-underline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .s9-step, .s9-step.is-in, .s9-step.is-out { transform: none; transition: opacity .6s ease; }
+  .s9-paper, .s9-paper--letter { transform: none; }
+  .s9-part { transition: opacity .6s ease; }
+  .s9-box, .s9-box::after { transition: none; }
+}
+
+/* s9's own live region: visually hidden, read by screen readers (L17) */
+.s9-sr {
+  position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+/* page hidden: s9 pauses its running transitions through getAnimations (s9.js); this covers CSS animations
+   where that API is missing */
+.s9-held, .s9-held * { animation-play-state: paused !important; }

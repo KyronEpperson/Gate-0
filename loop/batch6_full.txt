@@ -1,0 +1,39 @@
+waiting for /tmp/gate0.lock ...
+Gate 0 tests (full mode), logs in /tmp/gate0_run_all.d5yo0Z
+  copy_check       ... exit 0
+  node_check       ... exit 0
+  full_flow        ... exit 0
+  probe_built      ... exit 0
+  core             ... exit 0
+  entrance         ... exit 0
+  mind             ... exit 0
+  ride             ... exit 0
+  ride_copy        ... exit 0
+  records          ... exit 0
+  records_mail     ... exit 0
+  arrival          ... exit 0
+  s8direct         ... exit 0
+  layout_probe     ... exit 0
+  layout           ... exit 1
+
+runner         status   secs  counts
+-------------- ------ ------  ----------------------------------------
+copy_check     PASS      0.1  strings 118, mismatches 0
+node_check     PASS      0.5  files 17, failed 0
+full_flow      PASS    324.3  passes 2, passes_ok 2, failures 0, script_errors 0
+probe_built    PASS     38.2  failures 0
+core           PASS     97.8  runs 5, failed 0
+entrance       PASS    176.4  cases 11, copy_strings 159, problems 0
+mind           PASS    104.2  checks 126, failed 0
+ride           PASS    254.3  failures 0
+ride_copy      PASS      0.0  strings 195, records 29
+records        PASS     46.1  checks 74, failed 0
+records_mail   PASS      8.1  checks 32, failed 0
+arrival        PASS    380.8  checks 265, failed 0
+s8direct       PASS     25.4  nights 2
+layout_probe   PASS     15.5  -
+layout         FAIL    523.8  measurements 420, findings 485, new 43, worse 3, gone 17
+
+FAIL layout (/tmp/gate0_run_all.d5yo0Z/layout.log):
+    layout: FAIL
+14/15 runners passed. Summary: /home/claude/gate0_app/test/summary.json

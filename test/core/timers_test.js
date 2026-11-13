@@ -37,6 +37,7 @@ function target() {
     addEventListener(t, f) { (L[t] = L[t] || []).push(f); },
     removeEventListener(t, f) { if (L[t]) L[t] = L[t].filter((x) => x !== f); },
     fire(t) { (L[t] || []).slice().forEach((f) => f({ type: t, persisted: true })); },
+    emit(t, ev) { (L[t] || []).slice().forEach((f) => f(Object.assign({ type: t }, ev))); },
     count(t) { return (L[t] || []).length; }
   };
 }
@@ -212,6 +213,198 @@ for (const ss of ["pageshow", "focus"]) {
   ok(listeners() === base && G._scope().cleanups.length === cl, "a throwing callback still cleans up");
 })();
 
+/* 9. (L18) ui.away(), return by trusted input, ui.onAway(fn), ui.hold(root), release on unmount.
+   Fake Web Animations objects run on the fake clock; a fake screens container lets Gate0.go unmount. */
+function fakeAnim(tag) {
+  return {
+    tag, playState: "running", t: 0, last: NOW,
+    pause() { if (this.playState === "running") { this.t += NOW - this.last; this.playState = "paused"; } },
+    play() { if (this.playState !== "running") { this.last = NOW; this.playState = "running"; } },
+    get currentTime() { return this.playState === "running" ? this.t + NOW - this.last : this.t; }
+  };
+}
+function fakeRoot(withApi) {
+  const r = Object.assign(target(), { anims: [] });
+  const cls = new Set();
+  r.classList = { add: (c) => cls.add(c), remove: (c) => cls.delete(c), contains: (c) => cls.has(c) };
+  if (withApi) r.getAnimations = (o) => (o && o.subtree ? r.anims.slice() : []);
+  return r;
+}
+function input(type, trusted) {
+  const ev = trusted === undefined ? {} : { isTrusted: trusted };
+  D.emit(type, ev);
+}
+function awayHoldTests() {
+  const has = typeof ui.away === "function" && typeof ui.hold === "function" && typeof ui.onAway === "function";
+  ok(has, "L18: ui.away, ui.hold and ui.onAway exist");
+  if (!has) {
+    // Old core: stand-ins (away = document.hidden, hold/onAway do nothing) so each check below reports.
+    ui.away = () => !!D.hidden; ui.hold = () => () => {}; ui.onAway = () => () => {};
+  }
+  const away = () => ui.away();
+
+  // away() across each signal
+  for (const hs of HIDES) for (const ss of SHOWS) {
+    reset();
+    const before = away();
+    hide(hs);
+    const during = away();
+    show(ss);
+    ok(before === false && during === true && away() === false, `away(): ${hs} -> ${ss} gives false/true/false (${before}/${during}/${away()})`);
+  }
+  reset(); hide("visibilitychange"); D.fire("resume");
+  ok(away() === true, "away(): resume while document still hidden stays away");
+  reset();
+
+  // return by trusted input; untrusted input does not count
+  for (const t of ["pointerdown", "touchstart", "keydown"]) for (const hs of HIDES) {
+    reset();
+    let n = 0, firedAt = -1; const t0 = NOW;
+    ui.later(() => { n++; firedAt = NOW - t0; }, 1000, { pausable: true });
+    advance(400);
+    hide(hs);
+    advance(30000);
+    input(t, false); input(t); D.emit(t, { isTrusted: "true" });
+    advance(5000);
+    const stillAway = away() === true && n === 0;
+    ok(stillAway, `untrusted ${t} after ${hs}: still away, timer held (away=${away()}, n=${n})`);
+    const back = NOW;
+    input(t, true);
+    const returned = away() === false;
+    advance(5000);
+    ok(returned && n === 1 && firedAt - (back - t0) === 600, `trusted ${t} after ${hs}: returns, timer fires with 600 left (${firedAt - (back - t0)})`);
+    HIDDEN = false;
+  }
+  // a trusted input while shown changes nothing; s7's synthetic window focus still returns
+  reset();
+  let calls = [];
+  let rel = ui.onAway((v) => calls.push(v));
+  input("pointerdown", true); input("keydown", true);
+  ok(calls.length === 0 && away() === false, "trusted input while shown: no onAway call");
+  hide("pagehide"); W.fire("focus");
+  ok(away() === false && JSON.stringify(calls) === "[true,false]", "s7 compat: synthetic window focus still returns (" + calls + ")");
+  rel();
+
+  // onAway: once per transition, release stops it
+  reset();
+  calls = [];
+  rel = ui.onAway((v) => calls.push(v));
+  const cl0 = G._scope().cleanups.length;
+  hide("visibilitychange"); hide("pagehide"); hide("freeze");
+  show("pageshow"); show("focus"); show("visibilitychange");
+  ok(JSON.stringify(calls) === "[true,false]", "onAway: fn(true) once on hide, fn(false) once on return (" + calls + ")");
+  hide("freeze"); input("touchstart", true);
+  ok(JSON.stringify(calls) === "[true,false,true,false]", "onAway: freeze then trusted touch (" + calls + ")");
+  rel(); rel();
+  hide("pagehide"); show("pageshow");
+  ok(calls.length === 4 && G._scope().cleanups.length === cl0 - 1, "onAway: release removes it and its scope cleanup");
+  const origErr = console.error; console.error = () => {};
+  const r2 = ui.onAway(() => { throw new Error("cb"); });
+  let after = 0; const r3 = ui.onAway(() => after++);
+  hide("pagehide"); show("pageshow");
+  console.error = origErr;
+  ok(after === 2, "onAway: a throwing callback does not stop the others");
+  r2(); r3();
+
+  // hold: running animations pause for 30 s at the same progress, resume from it
+  reset();
+  const root = fakeRoot(true);
+  const css = fakeAnim("css"), tr = fakeAnim("transition"), mine = fakeAnim("screen-paused");
+  root.anims.push(css, tr, mine);
+  advance(250);
+  mine.pause();                         // a screen's own paused animation is left alone
+  const release = ui.hold(root);
+  ok(typeof release === "function", "hold returns a release function");
+  advance(250);
+  ok(css.playState === "running" && css.currentTime === 500, "hold: nothing paused while shown");
+  hide("visibilitychange");
+  const atHide = [css.currentTime, tr.currentTime];
+  const late = fakeAnim("started-away"); root.anims.push(late);   // starts while away
+  root.emit("transitionrun", {});
+  advance(30000);
+  ok(css.playState === "paused" && tr.playState === "paused" && css.currentTime === atHide[0] && tr.currentTime === atHide[1],
+    "hold: CSS animation and transition paused 30 s at the same progress (" + css.currentTime + "/" + tr.currentTime + ")");
+  ok(late.playState === "paused" && late.currentTime === 0, "hold: an animation that starts while away is paused too");
+  show("visibilitychange");
+  ok(css.playState === "running" && tr.playState === "running" && late.playState === "running", "hold: resumed on return");
+  ok(mine.playState === "paused", "hold: an animation the screen paused itself is not played on return");
+  advance(100);
+  ok(css.currentTime === atHide[0] + 100 && tr.currentTime === atHide[1] + 100, "hold: progress continues from the held point (" + css.currentTime + ")");
+  // each return signal, including trusted input, releases
+  for (const ss of SHOWS.concat(["input"])) {
+    hide("freeze");
+    const c0 = css.currentTime;
+    advance(30000);
+    const heldOk = css.playState === "paused" && css.currentTime === c0;
+    if (ss === "input") input("pointerdown", true); else show(ss);
+    advance(10);
+    ok(heldOk && css.playState === "running" && css.currentTime === c0 + 10, "hold: freeze -> " + ss + " held and resumed");
+  }
+  release();
+  hide("pagehide"); advance(1000);
+  ok(css.playState === "running", "hold: released hold no longer pauses");
+  show("pageshow");
+
+  // hold registered while away pauses at once; release while away plays them
+  reset();
+  const root2 = fakeRoot(true); const a2 = fakeAnim("a2"); root2.anims.push(a2);
+  hide("pagehide");
+  const rel2 = ui.hold(root2);
+  ok(a2.playState === "paused", "hold made while away: pauses at once");
+  rel2();
+  ok(a2.playState === "running", "hold released while away: plays again");
+  show("pageshow");
+
+  // fallback without getAnimations: class g0-held while away
+  reset();
+  const root3 = fakeRoot(false);
+  const rel3 = ui.hold(root3);
+  ok(!root3.classList.contains("g0-held"), "fallback: no class while shown");
+  hide("visibilitychange");
+  const cAway = root3.classList.contains("g0-held");
+  show("focus");
+  ok(cAway && !root3.classList.contains("g0-held"), "fallback: g0-held while away, removed on return");
+  rel3();
+
+  // bare environment: never throws
+  let threw = false;
+  try {
+    const f = [ui.hold(null), ui.hold(undefined), ui.hold({}), ui.hold(el("div")), ui.onAway(null), ui.onAway("x")];
+    hide("pagehide"); show("pageshow");
+    f.forEach((x) => x());
+    threw = !f.every((x) => typeof x === "function");
+  } catch (e) { threw = true; }
+  ok(!threw, "bare: hold/onAway with no real element never throw and return functions");
+
+  // released automatically on unmount (Gate0.go to another screen)
+  reset();
+  const frame = el("main"); frame.removeAttribute = () => {};
+  const box = el("div"); frame.appendChild(box);
+  box.querySelectorAll = () => []; box.removeChild = (c) => { box.children = box.children.filter((x) => x !== c); c.parentNode = null; };
+  const origQ = D.querySelector;
+  D.querySelector = (sel) => (sel === "[data-g0-screens]" ? box : null);
+  global.requestAnimationFrame = (f) => fakeSet(f, 16);
+  global.getComputedStyle = () => ({ transitionProperty: "opacity", transitionDuration: "0s", transitionDelay: "0s" });
+  const rootU = fakeRoot(true); const aU = fakeAnim("u"); rootU.anims.push(aU);
+  let uCalls = [];
+  G.screen("l18a", { mount(r) { r.textContent = "a"; ui.hold(rootU); ui.onAway((v) => uCalls.push(v)); } });
+  G.screen("l18b", { mount(r) { r.textContent = "b"; } });
+  const origE = console.error; const errs = []; console.error = (...a) => errs.push(a.join(" "));
+  const mk = (n) => { n.querySelector = () => null; n.querySelectorAll = () => []; n.removeChild = () => {}; n.inert = false; n.contains = () => false; n.hasAttribute = () => true; n.focus = () => {}; return n; };
+  const origCreate = D.createElement; D.createElement = (t) => mk(origCreate(t));
+  G.go("l18a"); advance(50);
+  hide("visibilitychange");
+  const mountedHeld = aU.playState === "paused" && JSON.stringify(uCalls) === "[true]";
+  show("visibilitychange");
+  G.go("l18b"); advance(1000);
+  hide("visibilitychange"); advance(1000);
+  ok(mountedHeld, "unmount test: hold and onAway work while mounted");
+  ok(aU.playState === "running" && JSON.stringify(uCalls) === "[true,false]", "unmount: hold and onAway released automatically (" + aU.playState + ", " + uCalls + ")");
+  show("visibilitychange"); advance(5000);
+  console.error = origE; D.createElement = origCreate; D.querySelector = origQ;
+  ok(errs.length === 0, "unmount test: no core errors (" + errs.slice(0, 2).join(" | ") + JSON.stringify(G.debug.snapshot().errors) + ")");
+}
+
 /* 8. ui.reveal: same gaps as before, pausable by default, opt-out with pausable:false */
 function revealRun(lines, opts, during) {
   reset();
@@ -267,6 +460,7 @@ function revealRun(lines, opts, during) {
     ok(res === 10900 || res === 10910, "reveal resolve: 900 ms of shown time after the last line (" + res + ")");
   }
 
+  awayHoldTests();
   console.log(`timers_test: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);
 })();

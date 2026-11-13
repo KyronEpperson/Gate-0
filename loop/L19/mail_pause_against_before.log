@@ -1,0 +1,23 @@
+mail give-up clock (shown time only) — loop/L19/mail-config.js.before
+  ok   core loaded: Gate0.ui.later present
+  FAIL A: hidden 30 s (31 s since send, 1 s shown): not given up
+  FAIL A: reply while hidden -> sent (got {"status":"error","reason":"timeout"})
+  FAIL A: still sent after showing again (no late timeout)
+  FAIL B: 3 s shown + 30 s hidden: still waiting
+  FAIL B: reply after return -> sent
+  FAIL C: 3 s shown + 60 s hidden: not given up
+  FAIL C: 7.9 s shown: not given up
+  ok   C: 8.1 s shown -> error timeout
+  FAIL C: gave up at 8 s shown (63 s hidden excluded), at +8000 ms
+  ok   C: callback cleaned up
+  FAIL D: pagehide 40 s: not given up
+  FAIL D: timeout after 8 s shown (+8000 ms)
+  ok   E: late reply after give-up does not change the answer
+  ok   F: empty settings -> pending at once, no timer
+  ok   H: screen left mid-request -> still resolves (timeout at +8000 ms)
+  ok   G: bare: no Gate0.ui
+  ok   G: bare: waiting at 7.9 s
+  ok   G: bare: plain timer gives up at 8 s
+  ok   G: bare: reply -> sent
+FAILED: 10
+exit 1

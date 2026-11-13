@@ -1,0 +1,600 @@
+  .    touch s6 first page: focus section.g0-screen g0r g0r-s6 coarse=True
+[after]   ok   touch s6 다음 -> q2: 30 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 다음 -> q2: 300 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 다음 -> q2: focus on the question (got label#.g0r-question '당신은 아침을 어떻게 보내나요')
+[after]   ok   touch s6 다음 -> q2: no ring after a tap (outline none)
+[after]   ok   touch s6 다음 -> q2: no text field focused (no on-screen keyboard)
+[after]   ok   touch s6 다음 -> q3: 30 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 다음 -> q3: 300 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 다음 -> q3: focus on the question (got label#.g0r-question '당신은 더 이상 견디지 않는 ')
+[after]   ok   touch s6 다음 -> q3: no ring after a tap (outline none)
+[after]   ok   touch s6 다음 -> q3: no text field focused (no on-screen keyboard)
+[after]   ok   touch s6 다음 -> q4: 30 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 다음 -> q4: 300 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 다음 -> q4: focus on the question (got label#.g0r-question '무서웠을 때 당신은 무엇을 했')
+[after]   ok   touch s6 다음 -> q4: no ring after a tap (outline none)
+[after]   ok   touch s6 다음 -> q4: no text field focused (no on-screen keyboard)
+[after]   ok   touch s6 다음 -> q5: 30 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 다음 -> q5: 300 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 다음 -> q5: focus on the question (got label#.g0r-question '당신은 더 이상 기다리지 않기')
+[after]   ok   touch s6 다음 -> q5: no ring after a tap (outline none)
+[after]   ok   touch s6 다음 -> q5: no text field focused (no on-screen keyboard)
+[after]   ok   touch s6 이전 -> q4: 30 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 이전 -> q4: 300 ms after, focus inside the screen (got label.g0r-question)
+[after]   ok   touch s6 이전 -> q4: focus on the question (got label#.g0r-question '무서웠을 때 당신은 무엇을 했')
+[after]   ok   touch s6 이전 -> q4: no ring after a tap (outline none)
+[after]   ok   touch s6 이전 -> q4: no text field focused (no on-screen keyboard)
+[after]   ok   touch s6 다음 -> 이름/연도/정체성: 30 ms after, focus inside the screen (got label.g0r-label)
+[after]   ok   touch s6 다음 -> 이름/연도/정체성: 300 ms after, focus inside the screen (got label.g0r-label)
+[after]   ok   touch s6 다음 -> 이름/연도/정체성: focus on the first label (got label#.g0r-label '이름')
+[after]   ok   touch s6 다음 -> 이름/연도/정체성: no ring after a tap (outline none)
+[after]   ok   touch s6 다음 -> 이름/연도/정체성: no text field focused (no on-screen keyboard)
+[after]   ok   touch s6 저장하기 -> card: 30 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   touch s6 저장하기 -> card: 300 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   touch s6 저장하기 -> card: focus on the saved card (got article#.g0r-card '미래의 나하늘')
+[after]   ok   touch s6 저장하기 -> card: no ring after a tap (outline none)
+[after]   ok   touch s6 저장하기 -> card: no text field focused (no on-screen keyboard)
+[after]   ok   touch s6: profile saved
+[after]   ok   touch s6_flow: no page errors []
+[after]   ok   touch profile 고치기: 30 ms after, focus inside the screen (got h1.g0r-title g0r-title--ink)
+[after]   ok   touch profile 고치기: 300 ms after, focus inside the screen (got h1.g0r-title g0r-title--ink)
+[after]   ok   touch profile 고치기: focus on the form heading (got h1#.g0r-title g0r-title--ink '미래의 나')
+[after]   ok   touch profile 고치기: no ring after a tap (outline none)
+[after]   ok   touch profile 고치기: no text field focused (no on-screen keyboard)
+[after]   ok   touch profile 취소: 30 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   touch profile 취소: 300 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   touch profile 취소: focus on the card (got article#.g0r-card '미래의 나하늘2031별을 세는')
+[after]   ok   touch profile 취소: no ring after a tap (outline none)
+[after]   ok   touch profile 취소: no text field focused (no on-screen keyboard)
+[after]   ok   touch profile 저장하기: 30 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   touch profile 저장하기: 300 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   touch profile 저장하기: focus on the card (got article#.g0r-card '미래의 나하늘2031별을 세는')
+[after]   ok   touch profile 저장하기: no ring after a tap (outline none)
+[after]   ok   touch profile 저장하기: no text field focused (no on-screen keyboard)
+[after]   ok   touch profile: saved
+[after]   ok   touch profile_flow: no page errors []
+[after]   ok   touch universe tick #1: 30 ms after, focus inside the screen (got input.g0r-move__box)
+[after]   ok   touch universe tick #1: 300 ms after, focus inside the screen (got input.g0r-move__box)
+[after]   ok   touch universe tick #1: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+[after]   ok   touch universe tick #1: no ring after a tap (outline none)
+[after]   ok   touch universe tick #1: no text field focused (no on-screen keyboard)
+[after]   ok   touch universe tick #1: checked=True
+[after]   ok   touch universe tick #1: no ring on the box (mark shadow none)
+[after]   ok   touch universe tick #2: 30 ms after, focus inside the screen (got input.g0r-move__box)
+[after]   ok   touch universe tick #2: 300 ms after, focus inside the screen (got input.g0r-move__box)
+[after]   ok   touch universe tick #2: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+[after]   ok   touch universe tick #2: no ring after a tap (outline none)
+[after]   ok   touch universe tick #2: no text field focused (no on-screen keyboard)
+[after]   ok   touch universe tick #2: checked=False
+[after]   ok   touch universe tick #2: no ring on the box (mark shadow none)
+[after]   ok   touch universe_flow: no page errors []
+  .    keyboard s6 first page: focus textarea.g0r-field g0r-field--area coarse=False
+[after]   ok   keyboard s6 다음 -> q2: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 다음 -> q2: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 다음 -> q2: focus on the answer field (got textarea#g0r-s6-q1.g0r-field g0r-field--area '')
+[after]   ok   keyboard s6 다음 -> q3: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 다음 -> q3: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 다음 -> q3: focus on the answer field (got textarea#g0r-s6-q2.g0r-field g0r-field--area '')
+[after]   ok   keyboard s6 다음 -> q4: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 다음 -> q4: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 다음 -> q4: focus on the answer field (got textarea#g0r-s6-q3.g0r-field g0r-field--area '')
+[after]   ok   keyboard s6 다음 -> q5: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 다음 -> q5: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 다음 -> q5: focus on the answer field (got textarea#g0r-s6-q4.g0r-field g0r-field--area '')
+[after]   ok   keyboard s6 이전 -> q4: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 이전 -> q4: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[after]   ok   keyboard s6 이전 -> q4: focus on the answer field (got textarea#g0r-s6-q3.g0r-field g0r-field--area '')
+[after]   ok   keyboard s6 다음 -> 이름/연도/정체성: 30 ms after, focus inside the screen (got input.g0r-field)
+[after]   ok   keyboard s6 다음 -> 이름/연도/정체성: 300 ms after, focus inside the screen (got input.g0r-field)
+[after]   ok   keyboard s6 다음 -> 이름/연도/정체성: focus on the name field (got input#g0r-s6-name.g0r-field '')
+[after]   ok   keyboard s6 저장하기 -> card: 30 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   keyboard s6 저장하기 -> card: 300 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   keyboard s6 저장하기 -> card: focus on the saved card (got article#.g0r-card '미래의 나하늘')
+[after]   ok   keyboard s6: profile saved
+[after]   ok   keyboard s6_flow: no page errors []
+[after]   ok   keyboard profile 고치기: 30 ms after, focus inside the screen (got input.g0r-field)
+[after]   ok   keyboard profile 고치기: 300 ms after, focus inside the screen (got input.g0r-field)
+[after]   ok   keyboard profile 고치기: focus on the first field (이름) (got input#g0r-p-name.g0r-field '')
+[after]   ok   keyboard profile 취소: 30 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   keyboard profile 취소: 300 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   keyboard profile 취소: focus on the card (got article#.g0r-card '미래의 나하늘2031별을 세는')
+[after]   ok   keyboard profile 저장하기: 30 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   keyboard profile 저장하기: 300 ms after, focus inside the screen (got article.g0r-card)
+[after]   ok   keyboard profile 저장하기: focus on the card (got article#.g0r-card '미래의 나하늘2031별을 세는')
+[after]   ok   keyboard profile: saved
+[after]   ok   keyboard profile_flow: no page errors []
+[after]   ok   keyboard universe tick #1: 30 ms after, focus inside the screen (got input.g0r-move__box)
+[after]   ok   keyboard universe tick #1: 300 ms after, focus inside the screen (got input.g0r-move__box)
+[after]   ok   keyboard universe tick #1: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+[after]   ok   keyboard universe tick #1: checked=True
+[after]   ok   keyboard universe tick #2: 30 ms after, focus inside the screen (got input.g0r-move__box)
+[after]   ok   keyboard universe tick #2: 300 ms after, focus inside the screen (got input.g0r-move__box)
+[after]   ok   keyboard universe tick #2: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+[after]   ok   keyboard universe tick #2: checked=False
+[after]   ok   keyboard universe_flow: no page errors []
+  .    touch s6 first page: focus section.g0-screen g0r g0r-s6 coarse=True
+[before]   FAIL touch s6 다음 -> q2: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> q2: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> q2: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch s6 다음 -> q2: no ring after a tap (outline none)
+[before]   ok   touch s6 다음 -> q2: no text field focused (no on-screen keyboard)
+[before]   FAIL touch s6 다음 -> q3: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> q3: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> q3: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch s6 다음 -> q3: no ring after a tap (outline none)
+[before]   ok   touch s6 다음 -> q3: no text field focused (no on-screen keyboard)
+[before]   FAIL touch s6 다음 -> q4: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> q4: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> q4: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch s6 다음 -> q4: no ring after a tap (outline none)
+[before]   ok   touch s6 다음 -> q4: no text field focused (no on-screen keyboard)
+[before]   FAIL touch s6 다음 -> q5: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> q5: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> q5: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch s6 다음 -> q5: no ring after a tap (outline none)
+[before]   ok   touch s6 다음 -> q5: no text field focused (no on-screen keyboard)
+[before]   FAIL touch s6 이전 -> q4: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 이전 -> q4: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 이전 -> q4: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch s6 이전 -> q4: no ring after a tap (outline none)
+[before]   ok   touch s6 이전 -> q4: no text field focused (no on-screen keyboard)
+[before]   FAIL touch s6 다음 -> 이름/연도/정체성: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> 이름/연도/정체성: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 다음 -> 이름/연도/정체성: focus on the first label (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch s6 다음 -> 이름/연도/정체성: no ring after a tap (outline none)
+[before]   ok   touch s6 다음 -> 이름/연도/정체성: no text field focused (no on-screen keyboard)
+[before]   FAIL touch s6 저장하기 -> card: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 저장하기 -> card: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch s6 저장하기 -> card: focus on the saved card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch s6 저장하기 -> card: no ring after a tap (outline none)
+[before]   ok   touch s6 저장하기 -> card: no text field focused (no on-screen keyboard)
+[before]   ok   touch s6: profile saved
+[before]   ok   touch s6_flow: no page errors []
+[before]   FAIL touch profile 고치기: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch profile 고치기: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch profile 고치기: focus on the form heading (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch profile 고치기: no ring after a tap (outline none)
+[before]   ok   touch profile 고치기: no text field focused (no on-screen keyboard)
+[before]   FAIL touch profile 취소: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch profile 취소: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch profile 취소: focus on the card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch profile 취소: no ring after a tap (outline none)
+[before]   ok   touch profile 취소: no text field focused (no on-screen keyboard)
+[before]   FAIL touch profile 저장하기: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL touch profile 저장하기: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL touch profile 저장하기: focus on the card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   touch profile 저장하기: no ring after a tap (outline none)
+[before]   ok   touch profile 저장하기: no text field focused (no on-screen keyboard)
+[before]   ok   touch profile: saved
+[before]   ok   touch profile_flow: no page errors []
+[before]   ok   touch universe tick #1: 30 ms after, focus inside the screen (got input.g0r-move__box)
+[before]   ok   touch universe tick #1: 300 ms after, focus inside the screen (got input.g0r-move__box)
+[before]   ok   touch universe tick #1: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+[before]   ok   touch universe tick #1: no ring after a tap (outline none)
+[before]   ok   touch universe tick #1: no text field focused (no on-screen keyboard)
+[before]   ok   touch universe tick #1: checked=True
+[before]   ok   touch universe tick #1: no ring on the box (mark shadow none)
+[before]   ok   touch universe tick #2: 30 ms after, focus inside the screen (got input.g0r-move__box)
+[before]   ok   touch universe tick #2: 300 ms after, focus inside the screen (got input.g0r-move__box)
+[before]   ok   touch universe tick #2: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+[before]   ok   touch universe tick #2: no ring after a tap (outline none)
+[before]   ok   touch universe tick #2: no text field focused (no on-screen keyboard)
+[before]   ok   touch universe tick #2: checked=False
+[before]   ok   touch universe tick #2: no ring on the box (mark shadow none)
+[before]   ok   touch universe_flow: no page errors []
+  .    keyboard s6 first page: focus textarea.g0r-field g0r-field--area coarse=False
+[before]   FAIL keyboard s6 다음 -> q2: 30 ms after, focus inside the screen (got body.)
+[before]   ok   keyboard s6 다음 -> q2: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[before]   ok   keyboard s6 다음 -> q2: focus on the answer field (got textarea#g0r-s6-q1.g0r-field g0r-field--area '')
+[before]   FAIL keyboard s6 다음 -> q3: 30 ms after, focus inside the screen (got body.)
+[before]   ok   keyboard s6 다음 -> q3: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[before]   ok   keyboard s6 다음 -> q3: focus on the answer field (got textarea#g0r-s6-q2.g0r-field g0r-field--area '')
+[before]   FAIL keyboard s6 다음 -> q4: 30 ms after, focus inside the screen (got body.)
+[before]   ok   keyboard s6 다음 -> q4: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[before]   ok   keyboard s6 다음 -> q4: focus on the answer field (got textarea#g0r-s6-q3.g0r-field g0r-field--area '')
+[before]   FAIL keyboard s6 다음 -> q5: 30 ms after, focus inside the screen (got body.)
+[before]   ok   keyboard s6 다음 -> q5: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[before]   ok   keyboard s6 다음 -> q5: focus on the answer field (got textarea#g0r-s6-q4.g0r-field g0r-field--area '')
+[before]   FAIL keyboard s6 이전 -> q4: 30 ms after, focus inside the screen (got body.)
+[before]   ok   keyboard s6 이전 -> q4: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+[before]   ok   keyboard s6 이전 -> q4: focus on the answer field (got textarea#g0r-s6-q3.g0r-field g0r-field--area '')
+[before]   FAIL keyboard s6 다음 -> 이름/연도/정체성: 30 ms after, focus inside the screen (got body.)
+[before]   ok   keyboard s6 다음 -> 이름/연도/정체성: 300 ms after, focus inside the screen (got input.g0r-field)
+[before]   ok   keyboard s6 다음 -> 이름/연도/정체성: focus on the name field (got input#g0r-s6-name.g0r-field '')
+[before]   FAIL keyboard s6 저장하기 -> card: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL keyboard s6 저장하기 -> card: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL keyboard s6 저장하기 -> card: focus on the saved card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   keyboard s6: profile saved
+[before]   ok   keyboard s6_flow: no page errors []
+[before]   FAIL keyboard profile 고치기: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL keyboard profile 고치기: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL keyboard profile 고치기: focus on the first field (이름) (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   FAIL keyboard profile 취소: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL keyboard profile 취소: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL keyboard profile 취소: focus on the card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   FAIL keyboard profile 저장하기: 30 ms after, focus inside the screen (got body.)
+[before]   FAIL keyboard profile 저장하기: 300 ms after, focus inside the screen (got body.)
+[before]   FAIL keyboard profile 저장하기: focus on the card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+[before]   ok   keyboard profile: saved
+[before]   ok   keyboard profile_flow: no page errors []
+[before]   ok   keyboard universe tick #1: 30 ms after, focus inside the screen (got input.g0r-move__box)
+[before]   ok   keyboard universe tick #1: 300 ms after, focus inside the screen (got input.g0r-move__box)
+[before]   ok   keyboard universe tick #1: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+[before]   ok   keyboard universe tick #1: checked=True
+[before]   ok   keyboard universe tick #2: 30 ms after, focus inside the screen (got input.g0r-move__box)
+[before]   ok   keyboard universe tick #2: 300 ms after, focus inside the screen (got input.g0r-move__box)
+[before]   ok   keyboard universe tick #2: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+[before]   ok   keyboard universe tick #2: checked=False
+[before]   ok   keyboard universe_flow: no page errors []
+== after: 112 passed, 0 failed
+  .    touch s6 first page: focus section.g0-screen g0r g0r-s6 coarse=True
+  ok   touch s6 다음 -> q2: 30 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 다음 -> q2: 300 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 다음 -> q2: focus on the question (got label#.g0r-question '당신은 아침을 어떻게 보내나요')
+  ok   touch s6 다음 -> q2: no ring after a tap (outline none)
+  ok   touch s6 다음 -> q2: no text field focused (no on-screen keyboard)
+  ok   touch s6 다음 -> q3: 30 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 다음 -> q3: 300 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 다음 -> q3: focus on the question (got label#.g0r-question '당신은 더 이상 견디지 않는 ')
+  ok   touch s6 다음 -> q3: no ring after a tap (outline none)
+  ok   touch s6 다음 -> q3: no text field focused (no on-screen keyboard)
+  ok   touch s6 다음 -> q4: 30 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 다음 -> q4: 300 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 다음 -> q4: focus on the question (got label#.g0r-question '무서웠을 때 당신은 무엇을 했')
+  ok   touch s6 다음 -> q4: no ring after a tap (outline none)
+  ok   touch s6 다음 -> q4: no text field focused (no on-screen keyboard)
+  ok   touch s6 다음 -> q5: 30 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 다음 -> q5: 300 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 다음 -> q5: focus on the question (got label#.g0r-question '당신은 더 이상 기다리지 않기')
+  ok   touch s6 다음 -> q5: no ring after a tap (outline none)
+  ok   touch s6 다음 -> q5: no text field focused (no on-screen keyboard)
+  ok   touch s6 이전 -> q4: 30 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 이전 -> q4: 300 ms after, focus inside the screen (got label.g0r-question)
+  ok   touch s6 이전 -> q4: focus on the question (got label#.g0r-question '무서웠을 때 당신은 무엇을 했')
+  ok   touch s6 이전 -> q4: no ring after a tap (outline none)
+  ok   touch s6 이전 -> q4: no text field focused (no on-screen keyboard)
+  ok   touch s6 다음 -> 이름/연도/정체성: 30 ms after, focus inside the screen (got label.g0r-label)
+  ok   touch s6 다음 -> 이름/연도/정체성: 300 ms after, focus inside the screen (got label.g0r-label)
+  ok   touch s6 다음 -> 이름/연도/정체성: focus on the first label (got label#.g0r-label '이름')
+  ok   touch s6 다음 -> 이름/연도/정체성: no ring after a tap (outline none)
+  ok   touch s6 다음 -> 이름/연도/정체성: no text field focused (no on-screen keyboard)
+  ok   touch s6 저장하기 -> card: 30 ms after, focus inside the screen (got article.g0r-card)
+  ok   touch s6 저장하기 -> card: 300 ms after, focus inside the screen (got article.g0r-card)
+  ok   touch s6 저장하기 -> card: focus on the saved card (got article#.g0r-card '미래의 나하늘')
+  ok   touch s6 저장하기 -> card: no ring after a tap (outline none)
+  ok   touch s6 저장하기 -> card: no text field focused (no on-screen keyboard)
+  ok   touch s6: profile saved
+  ok   touch s6_flow: no page errors []
+  ok   touch profile 고치기: 30 ms after, focus inside the screen (got h1.g0r-title g0r-title--ink)
+  ok   touch profile 고치기: 300 ms after, focus inside the screen (got h1.g0r-title g0r-title--ink)
+  ok   touch profile 고치기: focus on the form heading (got h1#.g0r-title g0r-title--ink '미래의 나')
+  ok   touch profile 고치기: no ring after a tap (outline none)
+  ok   touch profile 고치기: no text field focused (no on-screen keyboard)
+  ok   touch profile 취소: 30 ms after, focus inside the screen (got article.g0r-card)
+  ok   touch profile 취소: 300 ms after, focus inside the screen (got article.g0r-card)
+  ok   touch profile 취소: focus on the card (got article#.g0r-card '미래의 나하늘2031별을 세는')
+  ok   touch profile 취소: no ring after a tap (outline none)
+  ok   touch profile 취소: no text field focused (no on-screen keyboard)
+  ok   touch profile 저장하기: 30 ms after, focus inside the screen (got article.g0r-card)
+  ok   touch profile 저장하기: 300 ms after, focus inside the screen (got article.g0r-card)
+  ok   touch profile 저장하기: focus on the card (got article#.g0r-card '미래의 나하늘2031별을 세는')
+  ok   touch profile 저장하기: no ring after a tap (outline none)
+  ok   touch profile 저장하기: no text field focused (no on-screen keyboard)
+  ok   touch profile: saved
+  ok   touch profile_flow: no page errors []
+  ok   touch universe tick #1: 30 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   touch universe tick #1: 300 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   touch universe tick #1: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+  ok   touch universe tick #1: no ring after a tap (outline none)
+  ok   touch universe tick #1: no text field focused (no on-screen keyboard)
+  ok   touch universe tick #1: checked=True
+  ok   touch universe tick #1: no ring on the box (mark shadow none)
+  ok   touch universe tick #2: 30 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   touch universe tick #2: 300 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   touch universe tick #2: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+  ok   touch universe tick #2: no ring after a tap (outline none)
+  ok   touch universe tick #2: no text field focused (no on-screen keyboard)
+  ok   touch universe tick #2: checked=False
+  ok   touch universe tick #2: no ring on the box (mark shadow none)
+  ok   touch universe_flow: no page errors []
+  .    keyboard s6 first page: focus textarea.g0r-field g0r-field--area coarse=False
+  ok   keyboard s6 다음 -> q2: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q2: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q2: focus on the answer field (got textarea#g0r-s6-q1.g0r-field g0r-field--area '')
+  ok   keyboard s6 다음 -> q3: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q3: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q3: focus on the answer field (got textarea#g0r-s6-q2.g0r-field g0r-field--area '')
+  ok   keyboard s6 다음 -> q4: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q4: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q4: focus on the answer field (got textarea#g0r-s6-q3.g0r-field g0r-field--area '')
+  ok   keyboard s6 다음 -> q5: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q5: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q5: focus on the answer field (got textarea#g0r-s6-q4.g0r-field g0r-field--area '')
+  ok   keyboard s6 이전 -> q4: 30 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 이전 -> q4: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 이전 -> q4: focus on the answer field (got textarea#g0r-s6-q3.g0r-field g0r-field--area '')
+  ok   keyboard s6 다음 -> 이름/연도/정체성: 30 ms after, focus inside the screen (got input.g0r-field)
+  ok   keyboard s6 다음 -> 이름/연도/정체성: 300 ms after, focus inside the screen (got input.g0r-field)
+  ok   keyboard s6 다음 -> 이름/연도/정체성: focus on the name field (got input#g0r-s6-name.g0r-field '')
+  ok   keyboard s6 저장하기 -> card: 30 ms after, focus inside the screen (got article.g0r-card)
+  ok   keyboard s6 저장하기 -> card: 300 ms after, focus inside the screen (got article.g0r-card)
+  ok   keyboard s6 저장하기 -> card: focus on the saved card (got article#.g0r-card '미래의 나하늘')
+  ok   keyboard s6: profile saved
+  ok   keyboard s6_flow: no page errors []
+  ok   keyboard profile 고치기: 30 ms after, focus inside the screen (got input.g0r-field)
+  ok   keyboard profile 고치기: 300 ms after, focus inside the screen (got input.g0r-field)
+  ok   keyboard profile 고치기: focus on the first field (이름) (got input#g0r-p-name.g0r-field '')
+  ok   keyboard profile 취소: 30 ms after, focus inside the screen (got article.g0r-card)
+  ok   keyboard profile 취소: 300 ms after, focus inside the screen (got article.g0r-card)
+  ok   keyboard profile 취소: focus on the card (got article#.g0r-card '미래의 나하늘2031별을 세는')
+  ok   keyboard profile 저장하기: 30 ms after, focus inside the screen (got article.g0r-card)
+  ok   keyboard profile 저장하기: 300 ms after, focus inside the screen (got article.g0r-card)
+  ok   keyboard profile 저장하기: focus on the card (got article#.g0r-card '미래의 나하늘2031별을 세는')
+  ok   keyboard profile: saved
+  ok   keyboard profile_flow: no page errors []
+  ok   keyboard universe tick #1: 30 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   keyboard universe tick #1: 300 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   keyboard universe tick #1: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+  ok   keyboard universe tick #1: checked=True
+  ok   keyboard universe tick #2: 30 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   keyboard universe tick #2: 300 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   keyboard universe tick #2: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+  ok   keyboard universe tick #2: checked=False
+  ok   keyboard universe_flow: no page errors []
+== before: 64 passed, 48 failed
+  .    touch s6 first page: focus section.g0-screen g0r g0r-s6 coarse=True
+  FAIL touch s6 다음 -> q2: 30 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> q2: 300 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> q2: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch s6 다음 -> q2: no ring after a tap (outline none)
+  ok   touch s6 다음 -> q2: no text field focused (no on-screen keyboard)
+  FAIL touch s6 다음 -> q3: 30 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> q3: 300 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> q3: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch s6 다음 -> q3: no ring after a tap (outline none)
+  ok   touch s6 다음 -> q3: no text field focused (no on-screen keyboard)
+  FAIL touch s6 다음 -> q4: 30 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> q4: 300 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> q4: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch s6 다음 -> q4: no ring after a tap (outline none)
+  ok   touch s6 다음 -> q4: no text field focused (no on-screen keyboard)
+  FAIL touch s6 다음 -> q5: 30 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> q5: 300 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> q5: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch s6 다음 -> q5: no ring after a tap (outline none)
+  ok   touch s6 다음 -> q5: no text field focused (no on-screen keyboard)
+  FAIL touch s6 이전 -> q4: 30 ms after, focus inside the screen (got body.)
+  FAIL touch s6 이전 -> q4: 300 ms after, focus inside the screen (got body.)
+  FAIL touch s6 이전 -> q4: focus on the question (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch s6 이전 -> q4: no ring after a tap (outline none)
+  ok   touch s6 이전 -> q4: no text field focused (no on-screen keyboard)
+  FAIL touch s6 다음 -> 이름/연도/정체성: 30 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> 이름/연도/정체성: 300 ms after, focus inside the screen (got body.)
+  FAIL touch s6 다음 -> 이름/연도/정체성: focus on the first label (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch s6 다음 -> 이름/연도/정체성: no ring after a tap (outline none)
+  ok   touch s6 다음 -> 이름/연도/정체성: no text field focused (no on-screen keyboard)
+  FAIL touch s6 저장하기 -> card: 30 ms after, focus inside the screen (got body.)
+  FAIL touch s6 저장하기 -> card: 300 ms after, focus inside the screen (got body.)
+  FAIL touch s6 저장하기 -> card: focus on the saved card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch s6 저장하기 -> card: no ring after a tap (outline none)
+  ok   touch s6 저장하기 -> card: no text field focused (no on-screen keyboard)
+  ok   touch s6: profile saved
+  ok   touch s6_flow: no page errors []
+  FAIL touch profile 고치기: 30 ms after, focus inside the screen (got body.)
+  FAIL touch profile 고치기: 300 ms after, focus inside the screen (got body.)
+  FAIL touch profile 고치기: focus on the form heading (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch profile 고치기: no ring after a tap (outline none)
+  ok   touch profile 고치기: no text field focused (no on-screen keyboard)
+  FAIL touch profile 취소: 30 ms after, focus inside the screen (got body.)
+  FAIL touch profile 취소: 300 ms after, focus inside the screen (got body.)
+  FAIL touch profile 취소: focus on the card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch profile 취소: no ring after a tap (outline none)
+  ok   touch profile 취소: no text field focused (no on-screen keyboard)
+  FAIL touch profile 저장하기: 30 ms after, focus inside the screen (got body.)
+  FAIL touch profile 저장하기: 300 ms after, focus inside the screen (got body.)
+  FAIL touch profile 저장하기: focus on the card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   touch profile 저장하기: no ring after a tap (outline none)
+  ok   touch profile 저장하기: no text field focused (no on-screen keyboard)
+  ok   touch profile: saved
+  ok   touch profile_flow: no page errors []
+  ok   touch universe tick #1: 30 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   touch universe tick #1: 300 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   touch universe tick #1: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+  ok   touch universe tick #1: no ring after a tap (outline none)
+  ok   touch universe tick #1: no text field focused (no on-screen keyboard)
+  ok   touch universe tick #1: checked=True
+  ok   touch universe tick #1: no ring on the box (mark shadow none)
+  ok   touch universe tick #2: 30 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   touch universe tick #2: 300 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   touch universe tick #2: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+  ok   touch universe tick #2: no ring after a tap (outline none)
+  ok   touch universe tick #2: no text field focused (no on-screen keyboard)
+  ok   touch universe tick #2: checked=False
+  ok   touch universe tick #2: no ring on the box (mark shadow none)
+  ok   touch universe_flow: no page errors []
+  .    keyboard s6 first page: focus textarea.g0r-field g0r-field--area coarse=False
+  FAIL keyboard s6 다음 -> q2: 30 ms after, focus inside the screen (got body.)
+  ok   keyboard s6 다음 -> q2: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q2: focus on the answer field (got textarea#g0r-s6-q1.g0r-field g0r-field--area '')
+  FAIL keyboard s6 다음 -> q3: 30 ms after, focus inside the screen (got body.)
+  ok   keyboard s6 다음 -> q3: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q3: focus on the answer field (got textarea#g0r-s6-q2.g0r-field g0r-field--area '')
+  FAIL keyboard s6 다음 -> q4: 30 ms after, focus inside the screen (got body.)
+  ok   keyboard s6 다음 -> q4: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q4: focus on the answer field (got textarea#g0r-s6-q3.g0r-field g0r-field--area '')
+  FAIL keyboard s6 다음 -> q5: 30 ms after, focus inside the screen (got body.)
+  ok   keyboard s6 다음 -> q5: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 다음 -> q5: focus on the answer field (got textarea#g0r-s6-q4.g0r-field g0r-field--area '')
+  FAIL keyboard s6 이전 -> q4: 30 ms after, focus inside the screen (got body.)
+  ok   keyboard s6 이전 -> q4: 300 ms after, focus inside the screen (got textarea.g0r-field g0r-field--area)
+  ok   keyboard s6 이전 -> q4: focus on the answer field (got textarea#g0r-s6-q3.g0r-field g0r-field--area '')
+  FAIL keyboard s6 다음 -> 이름/연도/정체성: 30 ms after, focus inside the screen (got body.)
+  ok   keyboard s6 다음 -> 이름/연도/정체성: 300 ms after, focus inside the screen (got input.g0r-field)
+  ok   keyboard s6 다음 -> 이름/연도/정체성: focus on the name field (got input#g0r-s6-name.g0r-field '')
+  FAIL keyboard s6 저장하기 -> card: 30 ms after, focus inside the screen (got body.)
+  FAIL keyboard s6 저장하기 -> card: 300 ms after, focus inside the screen (got body.)
+  FAIL keyboard s6 저장하기 -> card: focus on the saved card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   keyboard s6: profile saved
+  ok   keyboard s6_flow: no page errors []
+  FAIL keyboard profile 고치기: 30 ms after, focus inside the screen (got body.)
+  FAIL keyboard profile 고치기: 300 ms after, focus inside the screen (got body.)
+  FAIL keyboard profile 고치기: focus on the first field (이름) (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  FAIL keyboard profile 취소: 30 ms after, focus inside the screen (got body.)
+  FAIL keyboard profile 취소: 300 ms after, focus inside the screen (got body.)
+  FAIL keyboard profile 취소: focus on the card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  FAIL keyboard profile 저장하기: 30 ms after, focus inside the screen (got body.)
+  FAIL keyboard profile 저장하기: 300 ms after, focus inside the screen (got body.)
+  FAIL keyboard profile 저장하기: focus on the card (got body#. 'Gate 0
+
+
+
+
+/* Ga')
+  ok   keyboard profile: saved
+  ok   keyboard profile_flow: no page errors []
+  ok   keyboard universe tick #1: 30 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   keyboard universe tick #1: 300 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   keyboard universe tick #1: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+  ok   keyboard universe tick #1: checked=True
+  ok   keyboard universe tick #2: 30 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   keyboard universe tick #2: 300 ms after, focus inside the screen (got input.g0r-move__box)
+  ok   keyboard universe tick #2: focus on the checkbox (got input#g0r-done-0.g0r-move__box '')
+  ok   keyboard universe tick #2: checked=False
+  ok   keyboard universe_flow: no page errors []
+RESULT after 112/0 (passed/failed), before 64/48: PASS
+EXIT 0

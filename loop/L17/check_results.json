@@ -18,17 +18,17 @@
   {
    "name": "announce normal: step 2 each text once, in reading order",
    "ok": true,
-   "detail": "said ['오늘의 확언', '당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.'] want ['오늘의 확언', '당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.']"
+   "detail": "said ['오늘의 확언', '오늘 하루를 지나온 것만으로 충분합니다.'] want ['오늘의 확언', '오늘 하루를 지나온 것만으로 충분합니다.']"
   },
   {
    "name": "announce normal: step 3 each text once, in reading order",
    "ok": true,
-   "detail": "said ['미래의 나로부터', '지금의 당신 덕분에, 나는 여기까지 올 수 있었어요.'] want ['미래의 나로부터', '지금의 당신 덕분에, 나는 여기까지 올 수 있었어요.']"
+   "detail": "said ['미래의 나로부터', '서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.'] want ['미래의 나로부터', '서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.']"
   },
   {
    "name": "announce normal: step 4 each text once, in reading order",
    "ok": true,
-   "detail": "said ['내일의 작은 이동', '내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요'] want ['내일의 작은 이동', '내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요']"
+   "detail": "said ['내일의 작은 이동', '내일, 떠오른 생각 하나를 메모에 적어보세요'] want ['내일의 작은 이동', '내일, 떠오른 생각 하나를 메모에 적어보세요']"
   },
   {
    "name": "announce normal: step 6 each text once, in reading order",
@@ -78,7 +78,7 @@
   {
    "name": "announce reduced: step 2 each text once, in reading order",
    "ok": true,
-   "detail": "said ['오늘의 확언', '평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.'] want ['오늘의 확언', '평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.']"
+   "detail": "said ['오늘의 확언', '당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.'] want ['오늘의 확언', '당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.']"
   },
   {
    "name": "announce reduced: step 3 each text once, in reading order",
@@ -88,7 +88,7 @@
   {
    "name": "announce reduced: step 4 each text once, in reading order",
    "ok": true,
-   "detail": "said ['내일의 작은 이동', '내일, 하고 싶었던 일 하나를 5분만 시작해보세요'] want ['내일의 작은 이동', '내일, 하고 싶었던 일 하나를 5분만 시작해보세요']"
+   "detail": "said ['내일의 작은 이동', '내일, 책상 위 한 곳만 정리해보세요'] want ['내일의 작은 이동', '내일, 책상 위 한 곳만 정리해보세요']"
   },
   {
    "name": "announce reduced: step 6 each text once, in reading order",
@@ -143,12 +143,12 @@
   {
    "name": "normal step 1 hide@800 via vis: step 1 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. in@0, live@0, live@1400, whole@1400, cont@4000"
+   "detail": "5 beats, e.g. in@0, live@0, live@1400, whole@1400, cont@3999"
   },
   {
    "name": "normal step 1 hide@800 via vis: step 2 shown-time offsets = baseline",
    "ok": true,
-   "detail": "6 beats, e.g. build@700, in@719, live@719, live@719, tools@2900, cont@3300"
+   "detail": "6 beats, e.g. build@700, in@725, live@725, live@725, tools@2900, cont@3300"
   },
   {
    "name": "normal step 1 hide@800 via vis: reached home once",
@@ -178,7 +178,7 @@
   {
    "name": "normal step 1 hide@2000 via page: step 2 shown-time offsets = baseline",
    "ok": true,
-   "detail": "6 beats, e.g. build@700, in@731, live@731, live@731, tools@2900, cont@3300"
+   "detail": "6 beats, e.g. build@700, in@724, live@724, live@724, tools@2900, cont@3300"
   },
   {
    "name": "normal step 1 hide@2000 via page: reached home once",
@@ -203,12 +203,12 @@
   {
    "name": "normal step 1 hide@3300 via blur: step 1 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. in@0, live@0, live@1400, whole@1400, cont@4000"
+   "detail": "5 beats, e.g. in@0, live@1, live@1400, whole@1400, cont@3997"
   },
   {
    "name": "normal step 1 hide@3300 via blur: step 2 shown-time offsets = baseline",
    "ok": true,
-   "detail": "6 beats, e.g. build@700, in@725, live@725, live@725, tools@2900, cont@3300"
+   "detail": "6 beats, e.g. build@700, in@721, live@721, live@721, tools@2900, cont@3300"
   },
   {
    "name": "normal step 1 hide@3300 via blur: reached home once",
@@ -253,7 +253,7 @@
   {
    "name": "normal step 2 hide@300 via freeze: journal updated on the wall clock while hidden (affirmation)",
    "ok": true,
-   "detail": "{'date': '2026-11-12', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '', 'actionDone': False, 'affirmation': '오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다.'}"
+   "detail": "{'date': '2026-11-13', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '', 'actionDone': False, 'affirmation': '평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.'}"
   },
   {
    "name": "normal step 2 hide@1700 via touch: nothing new appears or is announced while hidden",
@@ -268,12 +268,12 @@
   {
    "name": "normal step 2 hide@1700 via touch: step 2 shown-time offsets = baseline",
    "ok": true,
-   "detail": "6 beats, e.g. build@700, in@731, live@731, live@731, tools@2900, cont@3300"
+   "detail": "6 beats, e.g. build@700, in@729, live@729, live@729, tools@2900, cont@3300"
   },
   {
    "name": "normal step 2 hide@1700 via touch: step 3 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@700, in@727, live@727, live@727, cont@3100"
+   "detail": "5 beats, e.g. build@700, in@725, live@725, live@725, cont@3100"
   },
   {
    "name": "normal step 2 hide@1700 via touch: reached home once",
@@ -298,12 +298,12 @@
   {
    "name": "normal step 2 hide@2950 via vis: step 2 shown-time offsets = baseline",
    "ok": true,
-   "detail": "6 beats, e.g. build@700, in@729, live@729, live@729, tools@2900, cont@3300"
+   "detail": "6 beats, e.g. build@700, in@718, live@718, live@718, tools@2900, cont@3300"
   },
   {
    "name": "normal step 2 hide@2950 via vis: step 3 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@700, in@725, live@725, live@725, cont@3100"
+   "detail": "5 beats, e.g. build@700, in@730, live@730, live@730, cont@3100"
   },
   {
    "name": "normal step 2 hide@2950 via vis: reached home once",
@@ -328,12 +328,12 @@
   {
    "name": "normal step 3 hide@300 via page: step 3 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@700, in@728, live@728, live@728, cont@3100"
+   "detail": "5 beats, e.g. build@700, in@729, live@729, live@729, cont@3100"
   },
   {
    "name": "normal step 3 hide@300 via page: step 4 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@700, in@724, live@724, live@724, cont@2500"
+   "detail": "5 beats, e.g. build@700, in@725, live@725, live@725, cont@2500"
   },
   {
    "name": "normal step 3 hide@300 via page: reached home once",
@@ -358,12 +358,12 @@
   {
    "name": "normal step 3 hide@1900 via blur: step 3 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@700, in@727, live@727, live@727, cont@3100"
+   "detail": "5 beats, e.g. build@700, in@719, live@719, live@719, cont@3100"
   },
   {
    "name": "normal step 3 hide@1900 via blur: step 4 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@700, in@731, live@731, live@731, cont@2500"
+   "detail": "5 beats, e.g. build@700, in@723, live@723, live@723, cont@2500"
   },
   {
    "name": "normal step 3 hide@1900 via blur: reached home once",
@@ -388,12 +388,12 @@
   {
    "name": "normal step 4 hide@300 via freeze: step 4 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@700, in@724, live@724, live@724, cont@2500"
+   "detail": "5 beats, e.g. build@700, in@731, live@731, live@731, cont@2500"
   },
   {
    "name": "normal step 4 hide@300 via freeze: step 5 shown-time offsets = baseline",
    "ok": true,
-   "detail": "8 beats, e.g. build@700, in@728, live@728, live@728, live@1500, live@1500"
+   "detail": "8 beats, e.g. build@700, in@719, live@719, live@719, live@1500, live@1500"
   },
   {
    "name": "normal step 4 hide@300 via freeze: reached home once",
@@ -408,7 +408,7 @@
   {
    "name": "normal step 4 hide@300 via freeze: journal updated on the wall clock while hidden (action)",
    "ok": true,
-   "detail": "{'date': '2026-11-12', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '내일, 집 밖으로 나가 5분만 걸어보세요', 'actionDone': False, 'affirmation': '오늘 하루를 지나온 것만으로 충분합니다.'}"
+   "detail": "{'date': '2026-11-13', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요', 'actionDone': False, 'affirmation': '오늘 하루를 지나온 것만으로 충분합니다.'}"
   },
   {
    "name": "normal step 4 hide@1600 via touch: nothing new appears or is announced while hidden",
@@ -423,12 +423,12 @@
   {
    "name": "normal step 4 hide@1600 via touch: step 4 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@700, in@717, live@717, live@717, cont@2500"
+   "detail": "5 beats, e.g. build@700, in@728, live@728, live@728, cont@2500"
   },
   {
    "name": "normal step 4 hide@1600 via touch: step 5 shown-time offsets = baseline",
    "ok": true,
-   "detail": "8 beats, e.g. build@700, in@729, live@729, live@729, live@1500, live@1500"
+   "detail": "8 beats, e.g. build@700, in@724, live@724, live@724, live@1500, live@1500"
   },
   {
    "name": "normal step 4 hide@1600 via touch: reached home once",
@@ -453,12 +453,12 @@
   {
    "name": "normal step 5 hide@300 via vis: step 5 shown-time offsets = baseline",
    "ok": true,
-   "detail": "8 beats, e.g. build@700, in@727, live@727, live@727, live@1500, live@1500"
+   "detail": "8 beats, e.g. build@700, in@720, live@720, live@720, live@1500, live@1500"
   },
   {
    "name": "normal step 5 hide@300 via vis: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@700, line@701, line@701, in@719, live@761, line@3301"
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@728, live@761, line@3301"
   },
   {
    "name": "normal step 5 hide@300 via vis: reached home once",
@@ -483,12 +483,12 @@
   {
    "name": "normal step 5 hide@1000 via page: step 5 shown-time offsets = baseline",
    "ok": true,
-   "detail": "8 beats, e.g. build@700, in@727, live@727, live@727, live@1500, live@1500"
+   "detail": "8 beats, e.g. build@700, in@719, live@719, live@719, live@1500, live@1500"
   },
   {
    "name": "normal step 5 hide@1000 via page: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@700, line@701, line@701, in@727, live@761, line@3301"
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@719, live@761, line@3301"
   },
   {
    "name": "normal step 5 hide@1000 via page: reached home once",
@@ -513,12 +513,12 @@
   {
    "name": "normal step 5 hide@1700 via blur: step 5 shown-time offsets = baseline",
    "ok": true,
-   "detail": "8 beats, e.g. build@700, in@719, live@719, live@719, live@1500, live@1500"
+   "detail": "8 beats, e.g. build@700, in@728, live@728, live@728, live@1500, live@1500"
   },
   {
    "name": "normal step 5 hide@1700 via blur: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@700, line@701, line@701, in@719, live@761, line@3301"
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@728, live@761, line@3301"
   },
   {
    "name": "normal step 5 hide@1700 via blur: reached home once",
@@ -543,7 +543,7 @@
   {
    "name": "normal step 6 hide@300 via freeze: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@700, line@701, line@701, in@720, live@761, line@3301"
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@718, live@761, line@3301"
   },
   {
    "name": "normal step 6 hide@300 via freeze: reached home once",
@@ -568,7 +568,7 @@
   {
    "name": "normal step 6 hide@1700 via touch: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@700, line@701, line@701, in@722, live@761, line@3301"
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@719, live@761, line@3301"
   },
   {
    "name": "normal step 6 hide@1700 via touch: reached home once",
@@ -593,7 +593,7 @@
   {
    "name": "normal step 6 hide@4600 via vis: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@700, line@701, line@701, in@726, live@761, line@3301"
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@731, live@761, line@3301"
   },
   {
    "name": "normal step 6 hide@4600 via vis: reached home once",
@@ -628,7 +628,7 @@
   {
    "name": "reduced step 1 hide@600 via page: step 2 shown-time offsets = baseline",
    "ok": true,
-   "detail": "6 beats, e.g. build@350, in@377, live@377, live@377, tools@1450, cont@1650"
+   "detail": "6 beats, e.g. build@350, in@380, live@380, live@380, tools@1450, cont@1650"
   },
   {
    "name": "reduced step 1 hide@600 via page: reached home once",
@@ -653,12 +653,12 @@
   {
    "name": "reduced step 1 hide@1500 via blur: step 1 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. in@0, live@0, live@700, whole@700, cont@2000"
+   "detail": "5 beats, e.g. in@0, live@0, live@700, whole@700, cont@1999"
   },
   {
    "name": "reduced step 1 hide@1500 via blur: step 2 shown-time offsets = baseline",
    "ok": true,
-   "detail": "6 beats, e.g. build@350, in@369, live@369, live@369, tools@1450, cont@1650"
+   "detail": "6 beats, e.g. build@350, in@382, live@382, live@382, tools@1450, cont@1650"
   },
   {
    "name": "reduced step 1 hide@1500 via blur: reached home once",
@@ -703,7 +703,7 @@
   {
    "name": "reduced step 2 hide@200 via freeze: journal updated on the wall clock while hidden (affirmation)",
    "ok": true,
-   "detail": "{'date': '2026-11-12', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '', 'actionDone': False, 'affirmation': '오늘 하루를 지나온 것만으로 충분합니다.'}"
+   "detail": "{'date': '2026-11-13', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '', 'actionDone': False, 'affirmation': '평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.'}"
   },
   {
    "name": "reduced step 2 hide@1300 via touch: nothing new appears or is announced while hidden",
@@ -718,12 +718,12 @@
   {
    "name": "reduced step 2 hide@1300 via touch: step 2 shown-time offsets = baseline",
    "ok": true,
-   "detail": "6 beats, e.g. build@350, in@379, live@379, live@379, tools@1450, cont@1650"
+   "detail": "6 beats, e.g. build@350, in@381, live@381, live@381, tools@1450, cont@1650"
   },
   {
    "name": "reduced step 2 hide@1300 via touch: step 3 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@350, in@377, live@377, live@377, cont@1550"
+   "detail": "5 beats, e.g. build@350, in@379, live@379, live@379, cont@1550"
   },
   {
    "name": "reduced step 2 hide@1300 via touch: reached home once",
@@ -748,12 +748,12 @@
   {
    "name": "reduced step 3 hide@200 via vis: step 3 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@350, in@380, live@380, live@380, cont@1550"
+   "detail": "5 beats, e.g. build@350, in@369, live@369, live@369, cont@1550"
   },
   {
    "name": "reduced step 3 hide@200 via vis: step 4 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@350, in@374, live@374, live@374, cont@1250"
+   "detail": "5 beats, e.g. build@350, in@379, live@379, live@379, cont@1250"
   },
   {
    "name": "reduced step 3 hide@200 via vis: reached home once",
@@ -778,12 +778,12 @@
   {
    "name": "reduced step 3 hide@1000 via page: step 3 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@350, in@367, live@367, live@367, cont@1550"
+   "detail": "5 beats, e.g. build@350, in@372, live@372, live@372, cont@1550"
   },
   {
    "name": "reduced step 3 hide@1000 via page: step 4 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@350, in@369, live@369, live@369, cont@1250"
+   "detail": "5 beats, e.g. build@350, in@374, live@374, live@374, cont@1250"
   },
   {
    "name": "reduced step 3 hide@1000 via page: reached home once",
@@ -808,12 +808,12 @@
   {
    "name": "reduced step 4 hide@200 via blur: step 4 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@350, in@373, live@373, live@373, cont@1250"
+   "detail": "5 beats, e.g. build@350, in@367, live@367, live@367, cont@1250"
   },
   {
    "name": "reduced step 4 hide@200 via blur: step 5 shown-time offsets = baseline",
    "ok": true,
-   "detail": "8 beats, e.g. build@350, in@379, live@379, live@379, live@1500, live@1500"
+   "detail": "8 beats, e.g. build@350, in@373, live@373, live@373, live@1500, live@1500"
   },
   {
    "name": "reduced step 4 hide@200 via blur: reached home once",
@@ -828,7 +828,7 @@
   {
    "name": "reduced step 4 hide@200 via blur: journal updated on the wall clock while hidden (action)",
    "ok": true,
-   "detail": "{'date': '2026-11-12', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '내일, 하고 싶었던 일 하나를 5분만 시작해보세요', 'actionDone': False, 'affirmation': '당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.'}"
+   "detail": "{'date': '2026-11-13', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '내일, 책상 위 한 곳만 정리해보세요', 'actionDone': False, 'affirmation': '당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다.'}"
   },
   {
    "name": "reduced step 4 hide@800 via freeze: nothing new appears or is announced while hidden",
@@ -843,12 +843,12 @@
   {
    "name": "reduced step 4 hide@800 via freeze: step 4 shown-time offsets = baseline",
    "ok": true,
-   "detail": "5 beats, e.g. build@350, in@381, live@381, live@381, cont@1250"
+   "detail": "5 beats, e.g. build@350, in@367, live@367, live@367, cont@1250"
   },
   {
    "name": "reduced step 4 hide@800 via freeze: step 5 shown-time offsets = baseline",
    "ok": true,
-   "detail": "8 beats, e.g. build@350, in@379, live@379, live@379, live@1500, live@1500"
+   "detail": "8 beats, e.g. build@350, in@381, live@381, live@381, live@1500, live@1500"
   },
   {
    "name": "reduced step 4 hide@800 via freeze: reached home once",
@@ -873,12 +873,12 @@
   {
    "name": "reduced step 5 hide@200 via touch: step 5 shown-time offsets = baseline",
    "ok": true,
-   "detail": "8 beats, e.g. build@350, in@374, live@374, live@374, live@1500, live@1500"
+   "detail": "8 beats, e.g. build@350, in@376, live@376, live@376, live@1500, live@1500"
   },
   {
    "name": "reduced step 5 hide@200 via touch: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@350, line@351, line@351, in@368, live@411, line@1651"
+   "detail": "9 beats, e.g. build@350, line@351, line@351, in@370, live@411, line@1651"
   },
   {
    "name": "reduced step 5 hide@200 via touch: reached home once",
@@ -903,12 +903,12 @@
   {
    "name": "reduced step 5 hide@1600 via vis: step 5 shown-time offsets = baseline",
    "ok": true,
-   "detail": "8 beats, e.g. build@350, in@382, live@382, live@382, live@1500, live@1500"
+   "detail": "8 beats, e.g. build@350, in@367, live@367, live@367, live@1500, live@1500"
   },
   {
    "name": "reduced step 5 hide@1600 via vis: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@350, line@351, line@351, in@368, live@411, line@1651"
+   "detail": "9 beats, e.g. build@350, line@351, line@351, in@369, live@411, line@1651"
   },
   {
    "name": "reduced step 5 hide@1600 via vis: reached home once",
@@ -933,7 +933,7 @@
   {
    "name": "reduced step 6 hide@200 via page: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@350, line@351, line@351, in@381, live@411, line@1651"
+   "detail": "9 beats, e.g. build@350, line@351, line@351, in@368, live@411, line@1651"
   },
   {
    "name": "reduced step 6 hide@200 via page: reached home once",
@@ -958,7 +958,7 @@
   {
    "name": "reduced step 6 hide@2700 via blur: step 6 shown-time offsets = baseline",
    "ok": true,
-   "detail": "9 beats, e.g. build@350, line@351, line@351, in@367, live@411, line@1651"
+   "detail": "9 beats, e.g. build@350, line@351, line@351, in@379, live@411, line@1651"
   },
   {
    "name": "reduced step 6 hide@2700 via blur: reached home once",
@@ -1149,15 +1149,15 @@
      ],
      [
       "in",
-      724
+      720
      ],
      [
       "live",
-      724
+      720
      ],
      [
       "live",
-      724
+      720
      ],
      [
       "tools",
@@ -1175,15 +1175,15 @@
      ],
      [
       "in",
-      728
+      724
      ],
      [
       "live",
-      728
+      724
      ],
      [
       "live",
-      728
+      724
      ],
      [
       "cont",
@@ -1197,15 +1197,15 @@
      ],
      [
       "in",
-      724
+      720
      ],
      [
       "live",
-      724
+      720
      ],
      [
       "live",
-      724
+      720
      ],
      [
       "cont",
@@ -1219,15 +1219,15 @@
      ],
      [
       "in",
-      728
+      724
      ],
      [
       "live",
-      728
+      724
      ],
      [
       "live",
-      728
+      724
      ],
      [
       "live",
@@ -1261,7 +1261,7 @@
      ],
      [
       "in",
-      720
+      732
      ],
      [
       "live",
@@ -1305,7 +1305,7 @@
      ],
      [
       "cont",
-      2000
+      1999
      ]
     ],
     "2": [
@@ -1315,15 +1315,15 @@
      ],
      [
       "in",
-      369
+      378
      ],
      [
       "live",
-      369
+      378
      ],
      [
       "live",
-      369
+      378
      ],
      [
       "tools",
@@ -1341,15 +1341,15 @@
      ],
      [
       "in",
-      375
+      368
      ],
      [
       "live",
-      375
+      368
      ],
      [
       "live",
-      375
+      368
      ],
      [
       "cont",
@@ -1363,15 +1363,15 @@
      ],
      [
       "in",
-      369
+      378
      ],
      [
       "live",
-      369
+      378
      ],
      [
       "live",
-      369
+      378
      ],
      [
       "cont",
@@ -1385,15 +1385,15 @@
      ],
      [
       "in",
-      375
+      368
      ],
      [
       "live",
-      375
+      368
      ],
      [
       "live",
-      375
+      368
      ],
      [
       "live",
@@ -1427,7 +1427,7 @@
      ],
      [
       "in",
-      369
+      378
      ],
      [
       "live",
@@ -1472,7 +1472,7 @@
     [
      2,
      "s9",
-     "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+     "오늘 하루를 지나온 것만으로 충분합니다."
     ],
     [
      3,
@@ -1482,7 +1482,7 @@
     [
      3,
      "s9",
-     "지금의 당신 덕분에, 나는 여기까지 올 수 있었어요."
+     "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요."
     ],
     [
      4,
@@ -1492,7 +1492,7 @@
     [
      4,
      "s9",
-     "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요"
+     "내일, 떠오른 생각 하나를 메모에 적어보세요"
     ],
     [
      5,
@@ -1544,7 +1544,7 @@
     [
      2,
      "s9",
-     "평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다."
+     "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
     ],
     [
      3,
@@ -1564,7 +1564,7 @@
     [
      4,
      "s9",
-     "내일, 하고 싶었던 일 하나를 5분만 시작해보세요"
+     "내일, 책상 위 한 곳만 정리해보세요"
     ],
     [
      5,

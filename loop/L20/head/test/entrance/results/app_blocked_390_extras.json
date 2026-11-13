@@ -1,0 +1,149 @@
+{
+ "tag": "app_blocked_390_extras",
+ "errors": [],
+ "checks": {
+  "first_frame": {
+   "dtMs": 2.900000000372529,
+   "skipText": "건너뛰기",
+   "skipEffectiveOpacity": 0.8,
+   "skipRect": [
+    147,
+    778,
+    96,
+    48
+   ],
+   "sections": 1,
+   "shownLines": 0
+  },
+  "first_screen": "s1",
+  "overlay_at_start": {
+   "sections": [
+    "s1"
+   ],
+   "frameBackground": "none",
+   "layers": [
+    {
+     "tag": "div",
+     "cls": "g0-layer g0-stars2d",
+     "z": "auto",
+     "opacity": "1",
+     "blend": "normal",
+     "pointer": "none",
+     "children": 1,
+     "text": "",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "g0-layer g0-starsgl",
+     "z": "auto",
+     "opacity": "0",
+     "blend": "normal",
+     "pointer": "none",
+     "children": 0,
+     "text": "",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "g0-screens",
+     "z": "2",
+     "opacity": "1",
+     "blend": "normal",
+     "pointer": "auto",
+     "children": 1,
+     "text": "공항의 모든 게이트에는 번호가 있고,각자 정해진 목적지로 향합니다.하지만",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "g0-layer g0-announce",
+     "z": "auto",
+     "opacity": "1",
+     "blend": "normal",
+     "pointer": "none",
+     "children": 1,
+     "text": "",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "g0-layer g0-grain",
+     "z": "3",
+     "opacity": "0",
+     "blend": "overlay",
+     "pointer": "none",
+     "children": 0,
+     "text": "",
+     "bg": "url(\"data:image/svg+xml;utf8,<svg xmlns="
+    }
+   ],
+   "extra": [],
+   "starsMode": "2d",
+   "starsAttr": "2d"
+  },
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_mount_order": [
+   "s1"
+  ],
+  "fit": {
+   "fontPx": 14.7,
+   "boxW": 332,
+   "frameW": 390,
+   "boxRatio": 0.851,
+   "widestLine": 332,
+   "wrapped": 0,
+   "wrapMode": false,
+   "lines": 10
+  },
+  "extras": {
+   "skip": {
+    "screen": "s2",
+    "s2MountedWithin60ms": true,
+    "s1Opacity": "removed",
+    "sections_after_960ms": [
+     "s2"
+    ]
+   },
+   "greetings_seen_in_30_entries": [
+    "여행자님, 오늘 밤도 무사히 도착하셨네요.",
+    "어서 오세요. 오늘 밤도 문이 열렸어요.",
+    "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+   ],
+   "hidden_pause": {
+    "lines_at_8s_hidden_since_2s": 1,
+    "lines_at_9.1s_(expect_1)": 1,
+    "lines_at_9.9s_(expect_2)": 2,
+    "ok": true
+   },
+   "timers_cancelled_on_leave": {
+    "shownBefore": 1,
+    "shownAfter4s": 1,
+    "coreTimersAfterLeave": 0,
+    "screen": "s4"
+   },
+   "slot_filled": {
+    "slot": true,
+    "scrim": true,
+    "scrimBg": "linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6))",
+    "starsAttr": "off"
+   },
+   "slot_after_leave": {
+    "starsAttr": "2d",
+    "slotsLeft": 0,
+    "screen": "s4"
+   },
+   "slot_empty": {
+    "slot": false,
+    "starsAttr": "2d"
+   }
+  }
+ },
+ "times": {}
+}

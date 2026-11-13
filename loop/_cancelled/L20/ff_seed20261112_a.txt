@@ -1,0 +1,42 @@
+page /home/claude/gate0_app/loop/L20/index.html (fragment, 325,304 bytes served), seed 20261112
+[blocked]
+  [blocked] plain: s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 0 -> 1, 54s)
+  [blocked] hopeful: s4 > s5 > s7 > s8 > s9 > home  (journal 1 -> 2, 43s)
+  [blocked] heavy: s1 > s2 > s3 > s4 > s5 > s7 > s8 > s9 > home  (journal 2 -> 3, 66s)
+  [blocked] wish: s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 3 -> 4, 59s)
+[reduced]
+  [reduced] plain: s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 0 -> 1, 21s)
+  [reduced] hopeful: s4 > s5 > s7 > s8 > s9 > home  (journal 1 -> 2, 18s)
+  [reduced] heavy: s1 > s2 > s3 > s4 > s5 > s7 > s8 > s9 > home  (journal 2 -> 3, 26s)
+  [reduced] wish: s4 > s5 > s6 > s7 > s8 > s9 > home  (journal 3 -> 4, 22s)
+
+[blocked] PASS: 0 failure(s), 0 script error(s), gaps (unregistered screens): none
+    note: max screens visible at once, first load: 1
+    note: seeded streams saved before reload: 22 call sites
+    note: seeded streams restored after reload: 22 call sites
+    note: reload -> s1
+    note: max screens visible at once after reload: 1
+    draw: plain    ride comet  greeting '여행자님, 오늘 밤도 무사히 도착하셨네요.'  affirmation '당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.'  action '내일, 떠오른 생각 하나를 메모에 적어보세요'
+    draw: hopeful  ride comet  greeting None  affirmation '당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다.'  action '내일, 창문을 열고 바깥 공기를 천천히 마셔보세요'
+    draw: heavy    ride ferry  greeting '여행자님, 오늘 밤도 무사히 도착하셨네요.'  affirmation '다 해결하지 못해도, 당신은 여전히 소중한 사람입니다.'  action '내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요'
+    draw: wish     ride ferry  greeting None  affirmation '당신이 품은 마음은 결코 헛되지 않습니다.'  action '내일, 창문을 열고 바깥 공기를 천천히 마셔보세요'
+    draws distinct: 4 of 4 nights; rides comet comet ferry ferry (2 different)
+    journal: {"date": "2026-11-12", "night": "plain", "wishCategory": null, "ride": "comet", "summary": "", "action": "내일, 떠오른 생각 하나를 메모에 적어보세요", "actionDone": false, "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."}
+    journal: {"date": "2026-11-12", "night": "hopeful", "wishCategory": null, "ride": "comet", "summary": "", "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요", "actionDone": false, "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."}
+    journal: {"date": "2026-11-12", "night": "heavy", "wishCategory": null, "ride": "ferry", "summary": "오늘 회의에서 했던 말이 계속 마음에", "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요", "actionDone": false, "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."}
+    journal: {"date": "2026-11-12", "night": "wish", "wishCategory": "love", "ride": "ferry", "summary": "그 사람과 다시 편하게 웃으며 이야기", "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요", "actionDone": false, "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."}
+[reduced] PASS: 0 failure(s), 0 script error(s), gaps (unregistered screens): none
+    note: max screens visible at once, first load: 1
+    note: seeded streams saved before reload: 4 call sites
+    note: seeded streams restored after reload: 4 call sites
+    note: reload -> s1
+    note: max screens visible at once after reload: 1
+    draw: plain    ride comet  greeting '여행자님, 오늘 밤도 무사히 도착하셨네요.'  affirmation '당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.'  action '내일, 떠오른 생각 하나를 메모에 적어보세요'
+    draw: hopeful  ride comet  greeting None  affirmation '당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다.'  action '내일, 창문을 열고 바깥 공기를 천천히 마셔보세요'
+    draw: heavy    ride ferry  greeting '여행자님, 오늘 밤도 무사히 도착하셨네요.'  affirmation '다 해결하지 못해도, 당신은 여전히 소중한 사람입니다.'  action '내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요'
+    draw: wish     ride ferry  greeting None  affirmation '당신이 품은 마음은 결코 헛되지 않습니다.'  action '내일, 창문을 열고 바깥 공기를 천천히 마셔보세요'
+    draws distinct: 4 of 4 nights; rides comet comet ferry ferry (2 different)
+    journal: {"date": "2026-11-12", "night": "plain", "wishCategory": null, "ride": "comet", "summary": "", "action": "내일, 떠오른 생각 하나를 메모에 적어보세요", "actionDone": false, "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."}
+    journal: {"date": "2026-11-12", "night": "hopeful", "wishCategory": null, "ride": "comet", "summary": "", "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요", "actionDone": false, "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."}
+    journal: {"date": "2026-11-12", "night": "heavy", "wishCategory": null, "ride": "ferry", "summary": "오늘 회의에서 했던 말이 계속 마음에", "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요", "actionDone": false, "affirmation": "다 해결하지 못해도, 당신은 여전히 소중한 사람입니다."}
+    journal: {"date": "2026-11-12", "night": "wish", "wishCategory": "love", "ride": "ferry", "summary": "그 사람과 다시 편하게 웃으며 이야기", "action": "내일, 창문을 열고 바깥 공기를 천천히 마셔보세요", "actionDone": false, "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."}

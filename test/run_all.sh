@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Gate 0: run every test runner in sequence, under the shared lock, and write test/summary.json.
 #
-#   bash test/run_all.sh            full mode: every runner listed below
+#   bash test/run_all.sh            full mode: every runner listed below (the last, layout, builds the
+#                                   working tree into the log folder and fails only on layout issues not
+#                                   in test/layout/known_issues.json; not run in --quick)
 #   bash test/run_all.sh --quick    copy check, node --check on every src JS file, full flow
 #   add --min to either             also build with build.py --min (into the log folder) and run the
 #                                   full flow on that page (runner full_flow_min, after full_flow)
@@ -25,7 +27,7 @@ for a in "$@"; do
     --quick) MODE=quick ;;
     --full) MODE=full ;;
     --min) WITH_MIN=1 ;;
-    -h|--help) sed -n '2,16p' "$SELF"; exit 0 ;;
+    -h|--help) sed -n '2,17p' "$SELF"; exit 0 ;;
     *) echo "unknown option: $a (use --quick, --min or nothing)" >&2; exit 2 ;;
   esac
 done
@@ -113,6 +115,7 @@ if [ "$MODE" = full ]; then
   cleanup; SERVER_PID=""
   run s8direct       python3 test/core/s8direct/run.py
   run layout_probe   python3 test/core/layout_probe.py "$LOGS/layout_probe.json"
+  run layout         python3 test/layout/run_layout.py --out "$LOGS/layout"   # audit vs known_issues.json
 fi
 
 python3 - "$TSV" "$LOGS" "$MODE" "$APP/test/summary.json" <<'PY'
@@ -158,6 +161,9 @@ def counts(name, text):
     if name == "arrival":
         m = re.search(r"(\d+)/(\d+) checks passed", text)
         return {"checks": int(m.group(2)), "failed": int(m.group(2)) - int(m.group(1))} if m else {}
+    if name == "layout":
+        return ints(re.search(r"layout: (?P<measurements>\d+) measurements, (?P<findings>\d+) findings; .*?"
+                              r"new (?P<new>\d+), worse (?P<worse>\d+), gone (?P<gone>\d+)", text))
     if name == "s8direct":
         return {"nights": len(re.findall(r"^\w+ mid ", text, re.M))}
     return {}

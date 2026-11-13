@@ -1,0 +1,4 @@
+seed 20261112: old load0 0.906314 load1 0.906314 | new load0 0.906314 load1 0.254960
+seed 7: old load0 0.843401 load1 0.843401 | new load0 0.843401 load1 0.173898
+seed 4242: old load0 0.435861 load1 0.435861 | new load0 0.435861 load1 0.357359
+check_seed: 0 failure(s)

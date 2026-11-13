@@ -1,0 +1,56 @@
+audit: /home/claude/gate0_app/test/layout/audit.py --page /home/claude/gate0_app/loop/L20/fault/index.html --out /home/claude/gate0_app/loop/L20/layout_l20fault --no-crops --jobs 2 --sizes 320x568,360x740,390x844,414x896,844x390 --only s2
+  [414x896] done: 3 measurements, 0 not driven
+  [844x390] done: 3 measurements, 0 not driven
+  15 state measurements, 4 issues, 0 scenario(s) not driven, 15 s -> /home/claude/gate0_app/loop/L20/layout_l20fault/report.txt
+
+NEW   s2 | s2 greeting-1 | 320x568 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"textLeft": 324, "textRight": 743.6, "frameLeft": 0, "frameRight": 320, "pastBy": 423.6}
+NEW   s2 | s2 greeting-1 | 320x568 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 324, "t": 232, "r": 743.6, "b": 261}, "box": {"l": 0, "t": 0, "r": 320, "b": 568}}
+NEW   s2 | s2 greeting-1 | 320x568 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-1 | 320x568 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"inkWidth": 419.6, "boxWidth": 300, "frameWidth": 320, "pct": 131.1, "maxPct": 85}
+NEW   s2 | s2 greeting-2 | 320x568 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"textLeft": 324, "textRight": 658, "frameLeft": 0, "frameRight": 320, "pastBy": 338}
+NEW   s2 | s2 greeting-2 | 320x568 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 324, "t": 232, "r": 658, "b": 261}, "box": {"l": 0, "t": 0, "r": 320, "b": 568}}
+NEW   s2 | s2 greeting-2 | 320x568 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-2 | 320x568 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"inkWidth": 334, "boxWidth": 300, "frameWidth": 320, "pct": 104.4, "maxPct": 85}
+NEW   s2 | s2 greeting-3 | 320x568 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"textLeft": 324, "textRight": 690.5, "frameLeft": 0, "frameRight": 320, "pastBy": 370.5}
+NEW   s2 | s2 greeting-3 | 320x568 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 324, "t": 232, "r": 690.5, "b": 261}, "box": {"l": 0, "t": 0, "r": 320, "b": 568}}
+NEW   s2 | s2 greeting-3 | 320x568 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-3 | 320x568 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"inkWidth": 366.5, "boxWidth": 300, "frameWidth": 320, "pct": 114.5, "maxPct": 85}
+NEW   s2 | s2 greeting-1 | 360x740 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"textLeft": 327, "textRight": 746.6, "frameLeft": 0, "frameRight": 360, "pastBy": 386.6}
+NEW   s2 | s2 greeting-1 | 360x740 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 327, "t": 318, "r": 746.6, "b": 347}, "box": {"l": 0, "t": 0, "r": 360, "b": 740}}
+NEW   s2 | s2 greeting-1 | 360x740 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-1 | 360x740 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"inkWidth": 419.6, "boxWidth": 306, "frameWidth": 360, "pct": 116.6, "maxPct": 85}
+NEW   s2 | s2 greeting-2 | 360x740 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"textLeft": 327, "textRight": 661, "frameLeft": 0, "frameRight": 360, "pastBy": 301}
+NEW   s2 | s2 greeting-2 | 360x740 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 327, "t": 318, "r": 661, "b": 347}, "box": {"l": 0, "t": 0, "r": 360, "b": 740}}
+NEW   s2 | s2 greeting-2 | 360x740 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-2 | 360x740 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"inkWidth": 334, "boxWidth": 306, "frameWidth": 360, "pct": 92.8, "maxPct": 85}
+NEW   s2 | s2 greeting-3 | 360x740 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"textLeft": 327, "textRight": 693.5, "frameLeft": 0, "frameRight": 360, "pastBy": 333.5}
+NEW   s2 | s2 greeting-3 | 360x740 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 327, "t": 318, "r": 693.5, "b": 347}, "box": {"l": 0, "t": 0, "r": 360, "b": 740}}
+NEW   s2 | s2 greeting-3 | 360x740 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-3 | 360x740 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"inkWidth": 366.5, "boxWidth": 306, "frameWidth": 360, "pct": 101.8, "maxPct": 85}
+NEW   s2 | s2 greeting-1 | 390x844 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"textLeft": 329.3, "textRight": 748.9, "frameLeft": 0, "frameRight": 390, "pastBy": 358.9}
+NEW   s2 | s2 greeting-1 | 390x844 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 329.3, "t": 370, "r": 748.9, "b": 399}, "box": {"l": 0, "t": 0, "r": 390, "b": 844}}
+NEW   s2 | s2 greeting-1 | 390x844 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-1 | 390x844 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"inkWidth": 419.6, "boxWidth": 331.5, "frameWidth": 390, "pct": 107.6, "maxPct": 85}
+NEW   s2 | s2 greeting-2 | 390x844 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"textLeft": 329.3, "textRight": 663.3, "frameLeft": 0, "frameRight": 390, "pastBy": 273.3}
+NEW   s2 | s2 greeting-2 | 390x844 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 329.3, "t": 370, "r": 663.3, "b": 399}, "box": {"l": 0, "t": 0, "r": 390, "b": 844}}
+NEW   s2 | s2 greeting-2 | 390x844 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-2 | 390x844 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"inkWidth": 334, "boxWidth": 331.5, "frameWidth": 390, "pct": 85.7, "maxPct": 85}
+NEW   s2 | s2 greeting-3 | 390x844 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"textLeft": 329.3, "textRight": 695.7, "frameLeft": 0, "frameRight": 390, "pastBy": 305.7}
+NEW   s2 | s2 greeting-3 | 390x844 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 329.3, "t": 370, "r": 695.7, "b": 399}, "box": {"l": 0, "t": 0, "r": 390, "b": 844}}
+NEW   s2 | s2 greeting-3 | 390x844 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-3 | 390x844 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"inkWidth": 366.5, "boxWidth": 331.5, "frameWidth": 390, "pct": 94, "maxPct": 85}
+NEW   s2 | s2 greeting-1 | 414x896 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"textLeft": 331, "textRight": 750.7, "frameLeft": 0, "frameRight": 414, "pastBy": 336.7}
+NEW   s2 | s2 greeting-1 | 414x896 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 331, "t": 396, "r": 750.7, "b": 425}, "box": {"l": 0, "t": 0, "r": 414, "b": 896}}
+NEW   s2 | s2 greeting-1 | 414x896 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-1 | 414x896 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?" | {"inkWidth": 419.6, "boxWidth": 351.9, "frameWidth": 414, "pct": 101.4, "maxPct": 85}
+NEW   s2 | s2 greeting-2 | 414x896 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"textLeft": 331, "textRight": 665.1, "frameLeft": 0, "frameRight": 414, "pastBy": 251.1}
+NEW   s2 | s2 greeting-2 | 414x896 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "어서 오세요. 오늘 밤도 문이 열렸어요." | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 331, "t": 396, "r": 665.1, "b": 425}, "box": {"l": 0, "t": 0, "r": 414, "b": 896}}
+NEW   s2 | s2 greeting-2 | 414x896 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-3 | 414x896 | offscreen | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"textLeft": 331, "textRight": 697.5, "frameLeft": 0, "frameRight": 414, "pastBy": 283.5}
+NEW   s2 | s2 greeting-3 | 414x896 | clipped | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"by": "section.g0-screen.s2", "axis": "x", "text": {"l": 331, "t": 396, "r": 697.5, "b": 425}, "box": {"l": 0, "t": 0, "r": 414, "b": 896}}
+NEW   s2 | s2 greeting-3 | 414x896 | target | section.g0-screen.s2 > div.s2-box > button.g0-btn.g0-btn--primary.s2-enter | "입장하기" | {"width": 180, "height": 30, "min": 44, "disabled": false}
+NEW   s2 | s2 greeting-3 | 414x896 | measure | section.g0-screen.s2 > div.s2-box > p.s2-greet | "여행자님, 오늘 밤도 무사히 도착하셨네요." | {"inkWidth": 366.5, "boxWidth": 351.9, "frameWidth": 414, "pct": 88.5, "maxPct": 85}
+
+layout: 15 measurements, 47 findings; baseline 0 in scope (of 459), matched 0; new 47, worse 0, gone 0, page errors 0, not driven 0; 15 s; report /home/claude/gate0_app/loop/L20/layout_l20fault
+layout: FAIL
+exit 1

@@ -655,8 +655,11 @@ body {
 
 /* screens/s5.css */
 /* Gate 0 — S5 mind input. Owner: Mind worker. Tokens only (plus black/white alpha). */
+/* L15: no justify-content:center. Each step's block centres itself with margin:auto, which looks the same
+   when it fits and, when it is taller than the view (844x390), starts at the top so the section's own
+   scroll reaches every control (centring would push the top above the scroll origin). */
 .s5 {
-  justify-content: center;
+  justify-content: flex-start;
   align-items: stretch;
 }
 
@@ -889,9 +892,18 @@ body {
 .g0r-skip.g0-btn:hover,
 .g0r-skip.g0-btn:focus-visible { opacity: 1; }
 
+/* 320-wide phones (L19): a little less air so "건너뛰기" stays in view under the three fields. */
+@media (max-width: 359px) {
+  .g0r-s6 .g0r-step { gap: 14px; }
+  .g0r-s6 .g0r-wrap { padding-top: 12px; padding-bottom: 20px; }
+  .g0r-s6 .g0r-body { margin-top: 3vh; margin-top: 3svh; }
+}
+
 /* screens/s7.css */
 /* S7 — ride reveal (handoff section 5). Owner: Ride and jump worker.
-   Card sizes scale with --cw (card width in px, set from JS) so the card reads the same at 360 and 390 wide. */
+   Card sizes scale with --cw (card width in px, set from JS) so the card reads the same at 360 and 390 wide.
+   Every line on the revealed face has a 12px floor (max(px, --cw share)): small cards keep readable words,
+   large cards keep the old proportions. --ix / --iy are the face's inner margins (inside the drawn frame). */
 .g0-screen.s7 {
   position: absolute;
   inset: 0;
@@ -925,6 +937,8 @@ body {
 /* ---------------------------------------------------------------- card */
 .s7-card {
   --cw: 300px;
+  --ix: max(17px, calc(var(--cw) * 0.08));
+  --iy: max(20px, calc(var(--cw) * 0.08));
   position: relative;
   width: var(--cw);
   height: calc(var(--cw) * 1.5);
@@ -1024,17 +1038,18 @@ body {
   display: none;
   background: linear-gradient(to bottom, transparent 30%, rgba(0, 0, 0, 0.5) 52%, rgba(0, 0, 0, 0.58) 100%);
 }
-.s7-front.has-art .s7-scrim { display: block; }
+/* With her picture on the face, the words sit on their own dark layer (below), sized to the words, so the
+   picture stays clear above them however many lines the words take. The old fixed scrim stays off. */
 .s7-tag {
   position: absolute;
-  top: calc(var(--cw) * 0.065);
-  right: calc(var(--cw) * 0.07);
-  max-width: 62%;
+  top: var(--iy);
+  right: var(--ix);
+  max-width: calc(100% - 2 * var(--ix));
   margin: 0;
   font-family: var(--font-sign);
-  font-size: calc(var(--cw) * 0.038);
-  letter-spacing: 0.16em;
-  line-height: 1.5;
+  font-size: max(12px, calc(var(--cw) * 0.042));
+  letter-spacing: 0.12em;
+  line-height: 1.4;
   text-align: right;
   color: var(--gold);
 }
@@ -1045,18 +1060,30 @@ body {
 }
 .s7-words {
   position: absolute;
-  left: 8%;
-  right: 8%;
-  bottom: calc(var(--cw) * 0.085);
+  left: var(--ix);
+  right: var(--ix);
+  bottom: var(--iy);
+  isolation: isolate;    /* keeps the words' dark layer (::before) behind the words, above the picture */
   text-align: center;
   word-break: keep-all;
   overflow-wrap: break-word;
   line-height: 1.5;
 }
 .s7-words p { margin: 0; }
+.s7-front.has-art .s7-words::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: calc(-1 * var(--ix));
+  right: calc(-1 * var(--ix));
+  bottom: calc(-1 * var(--iy));
+  top: calc(-1 * max(28px, var(--cw) * 0.14));
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5) max(28px, calc(var(--cw) * 0.14)), rgba(0, 0, 0, 0.58));
+  pointer-events: none;
+}
 .s7-en {
   font-family: var(--font-sign);
-  font-size: calc(var(--cw) * 0.08);
+  font-size: max(17px, calc(var(--cw) * 0.08));
   letter-spacing: 0.04em;
   line-height: 1.2;
   color: var(--cream);
@@ -1064,8 +1091,8 @@ body {
 .s7-ko {
   margin-top: calc(var(--cw) * 0.012) !important;
   font-family: var(--font-ko);
-  font-size: calc(var(--cw) * 0.05);
-  letter-spacing: 0.1em;
+  font-size: max(13px, calc(var(--cw) * 0.05));
+  letter-spacing: 0.08em;
   color: var(--text2);
 }
 .s7-mark {
@@ -1078,13 +1105,13 @@ body {
 }
 .s7-desc {
   font-family: var(--font-ko);
-  font-size: calc(var(--cw) * 0.047);
+  font-size: max(12px, calc(var(--cw) * 0.047));
   color: var(--cream);
 }
 .s7-quote {
-  margin-top: calc(var(--cw) * 0.03) !important;
+  margin-top: max(6px, calc(var(--cw) * 0.03)) !important;
   font-family: var(--font-ko);
-  font-size: calc(var(--cw) * 0.047);
+  font-size: max(12px, calc(var(--cw) * 0.047));
   color: var(--gold);
 }
 /* The words arrive after the picture. */
@@ -1123,7 +1150,8 @@ body {
 .s7-card.is-flipping .s7-inner { animation: s7-flip 1800ms cubic-bezier(0.45, 0.05, 0.25, 1) forwards; }
 .s7-card.is-flipping .s7-light { animation: s7-sheen 1800ms ease-in-out forwards; }
 .s7-card.is-flipping .s7-shadow { animation: s7-shadow 1800ms ease-in-out forwards; }
-.s7-card.is-flipping .s7-run { animation: s7-run 2400ms linear 900ms 1 forwards; }
+/* Border light runs 900 to 3300 ms after the tap, past the end of the turn (1800), as the GL trail does. */
+.s7-card.is-lit .s7-run { animation: s7-run 2400ms linear 900ms 1 forwards; }
 .s7-card.is-flipped .s7-inner { transform: rotateY(180deg); }
 
 @keyframes s7-flip {
@@ -1199,6 +1227,23 @@ body {
   min-width: 44px;
 }
 .is-on-text { opacity: 1 !important; }
+
+/* Landscape phone (class from s7.js when the screen is wider than tall and short): card and lines side by
+   side, so the board button sits in view. Portrait is unchanged. */
+.g0-screen.s7.s7--wide .s7-stage {
+  flex-direction: row;
+  gap: clamp(24px, 6vw, 64px);
+  padding: 26px max(24px, env(safe-area-inset-right)) 26px max(24px, env(safe-area-inset-left));
+  overflow-y: auto;
+}
+.g0-screen.s7.s7--wide .s7-below {
+  flex: 0 1 380px;
+  width: auto;
+  min-width: 0;
+  margin-top: 0;
+  min-height: 0;
+  align-self: center;
+}
 
 @media (prefers-reduced-motion: reduce) {
   .s7-card { transform: none; transition: opacity 600ms ease; }
@@ -1433,6 +1478,15 @@ body {
   .s9-box, .s9-box::after { transition: none; }
 }
 
+/* s9's own live region: visually hidden, read by screen readers (L17) */
+.s9-sr {
+  position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+/* page hidden: s9 pauses its running transitions through getAnimations (s9.js); this covers CSS animations
+   where that API is missing */
+.s9-held, .s9-held * { animation-play-state: paused !important; }
+
 /* screens/home.css */
 /* Gate 0 — home */
 .g0-screen.home {
@@ -1621,6 +1675,19 @@ body {
 .g0r-universe .g0r-wrap > * { animation: g0r-in .6s ease-out both; }
 .g0r-universe .g0r-wrap > :nth-child(2) { animation-delay: .08s; }
 .g0r-universe .g0r-wrap > :nth-child(3) { animation-delay: .16s; }
+
+/* 320-wide phones (L19): the empty state fits one view with [홈으로] (390 and up unchanged). */
+@media (max-width: 359px) {
+  .g0r-universe .g0r-wrap { padding-top: 4px; gap: 18px; }
+  .g0r-universe .g0r-head { gap: 0; }
+  .g0r-universe .g0r-summary { padding: 16px 16px 12px; }
+  .g0r-universe .g0r-summary::before { inset: 6px; }
+  .g0r-universe .g0r-summary__head { padding-bottom: 6px; }
+  .g0r-universe .g0r-stat { padding: 8px 0; }
+  .g0r-universe .g0r-empty-text { margin: 0; }
+  .g0r-universe .g0r-closing { margin-top: 6px; }
+  .g0r-universe .g0r-actions { margin-top: 0; }
+}
 
 /* screens/profile.css */
 /* Gate 0: Records screens, shared pieces (s6, profile, universe) + the profile screen.
@@ -1829,6 +1896,38 @@ body {
   .g0r-profile .g0r-wrap > *,
   .g0r-fade,
   .g0r-universe .g0r-wrap > * { animation: g0r-fade .3s linear both !important; }
+}
+
+/* ---------------------------------------------------------------- scrolling (L19) */
+/* More content below the visible edge: the screen's bottom edge fades out softly, so it reads as
+   "keep scrolling". A mask (alpha only, no colour of its own), never a bar over the text; it goes
+   away once the end is in view. Toggled by watchMore() in profile.js. */
+.g0r.g0r-more {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), rgba(0, 0, 0, .12) 100%);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), rgba(0, 0, 0, .12) 100%);
+}
+/* A heading or card that only holds focus after a re-render never shows a ring. */
+.g0r [data-g0r-focus]:focus,
+.g0r [data-g0r-focus]:focus-visible { outline: none; }
+
+/* 320-wide phones: the saved Future Self fits one view with its actions (390 and up unchanged). */
+@media (max-width: 359px) {
+  .g0r-profile .g0r-wrap { padding-top: 4px; gap: 14px; }
+  .g0r-profile .g0r-actions { flex-direction: row; gap: 8px; margin-top: 0; }
+  .g0r-profile .g0r-actions .g0-btn { flex: 1 1 0; min-height: 44px; }
+  .g0r-profile .g0r-sheet { padding-bottom: 8px; }
+  .g0r-profile .g0r-card { padding: 16px 16px 14px; }
+  .g0r-profile .g0r-card::before { inset: 6px; }
+  .g0r-profile .g0r-card__kicker { margin-bottom: 4px; padding-top: 0; }
+  .g0r-profile .g0r-card__name { font-size: 24px; }
+  .g0r-profile .g0r-card__year { margin-top: 0; }
+  .g0r-profile .g0r-card__rule { margin: 8px auto; }
+  .g0r-profile .g0r-card__identity { font-size: 16px; }
+  .g0r-profile .g0r-qa { padding: 0 16px; }
+  .g0r-profile .g0r-qa__q { margin: 6px 0 0; }
+  .g0r-profile .g0r-qa__a { padding-bottom: 6px; font-size: 15px; }
+  .g0r-profile .g0r-sheet--edit { padding: 18px 16px 18px; }
+  .g0r-profile .g0r-empty { margin-top: 56px; }
 }
 
 </style>
@@ -3726,7 +3825,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
    Gate0.config.mailSend(email, merge) -> Promise<{status:"sent"|"pending"|"error", ...}>
      - empty settings: resolves {status:"pending"} at once, without touching the network
-     - never throws, never rejects, gives up after 8 seconds
+     - never throws, never rejects, gives up after 8 seconds of time the page is shown (the clock
+       stops while the phone is locked or the tab is hidden; a reply that arrives meanwhile still wins)
      - an address already on the list resolves {status:"sent", already:true}; Mailchimp's form does
        NOT update that person's STATE / VEHICLE / ACTION (see docs/mailchimp_setup.md, "한계") */
 (function () {
@@ -3771,6 +3871,44 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     return { url: url, u: u, id: id };
   }
 
+  // The give-up clock. It counts only while the page is shown: Gate0.ui.later(..., {pausable:true})
+  // when the core has it, else a plain timer. The core clears a screen's timers when that screen
+  // leaves; if that happens mid-request (nobody is waiting on this screen any more), a plain timer
+  // with the full time takes over so the request still ends. Returns stop().
+  function giveUpClock(fn, ms) {
+    var ui = G.ui, h = null, watch = null, stopped = false, scope = null, screen = null;
+    function plain() { h = setTimeout(fn, ms); }
+    if (ui && typeof ui.later === "function") {
+      try {
+        scope = typeof G._scope === "function" ? G._scope() : null;
+        screen = typeof G.current === "function" ? G.current() : null;
+        h = ui.later(fn, ms, { pausable: true });
+      } catch (e) { h = null; }
+    }
+    if (h == null) plain();
+    else {
+      var gone = function () {
+        if (scope && typeof scope === "object" && "dead" in scope) return !!scope.dead;
+        return typeof G.current === "function" && G.current() !== screen;
+      };
+      var check = function () {
+        watch = null;
+        if (stopped) return;
+        if (gone()) { h = null; plain(); return; }
+        watch = setTimeout(check, 1000);
+      };
+      watch = setTimeout(check, 1000);
+    }
+    return function stop() {
+      stopped = true;
+      if (watch) { clearTimeout(watch); watch = null; }
+      if (h == null) return;
+      if (typeof h === "object") { try { if (ui && ui.cancel) ui.cancel(h); else if (h.cancel) h.cancel(); } catch (e) {} }
+      else clearTimeout(h);
+      h = null;
+    };
+  }
+
   function cleanMsg(m) {
     return str(m).replace(/<[^>]*>/g, "").replace(/^\d+\s*-\s*/, "").slice(0, 200);
   }
@@ -3781,7 +3919,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       function finish(res) {
         if (done) return;
         done = true;
-        if (timer) clearTimeout(timer);
+        if (timer) { timer(); timer = null; }
         if (cb) { try { delete window[cb]; } catch (e) { window[cb] = undefined; } }
         if (script && script.parentNode) { try { script.parentNode.removeChild(script); } catch (e) {} }
         resolve(res);
@@ -3816,7 +3954,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         };
         url.searchParams.set("c", cb);
 
-        timer = setTimeout(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
+        timer = giveUpClock(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
         script = document.createElement("script");
         script.async = true;
         script.onerror = function () { finish({ status: "error", reason: "network" }); };
@@ -5042,6 +5180,15 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     state = { root: root, night: night, effect: null, three: null, done: false, cleanups: [] };
     var s = state;
     s.clock = new ShownClock(s);
+    // L15: was the last input a key press (true) or a touch/click (false)? Decides where focus goes after an
+    // in-screen step change (the text field only by keyboard, so a tap never pops the on-screen keyboard).
+    s.keyed = false;
+    on(s, document, "keydown", function (ev) {
+      if (ev && !/^(Shift|Control|Alt|Meta|CapsLock|Process|Unidentified)$/.test(ev.key || "")) s.keyed = true;
+    }, true);
+    ["pointerdown", "mousedown", "touchstart"].forEach(function (t) {
+      on(s, document, t, function () { s.keyed = false; }, { capture: true, passive: true });
+    });
     root.classList.add("s5", "s5--" + night);
     root.setAttribute("data-night", night);
     try { if (G.fx && G.fx.stars) G.fx.stars(true); } catch (e) {}
@@ -5080,6 +5227,25 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     G.next();
   }
 
+  /* ---- L15: focus after an in-screen step change */
+  // The old step's focused control is gone with it, so focus would fall to <body>. Put it on the new step's
+  // lead: a line takes tabindex=-1 only while it holds focus (a tap elsewhere never focuses it). No scroll.
+  // The ring follows the core rule (none after a tap, :focus-visible after a key press).
+  function focusStep(s, node) {
+    if (!node || state !== s || !node.isConnected) return;
+    if (node.tabIndex < 0 && !node.hasAttribute("tabindex")) {   // a line, not a control
+      node.setAttribute("tabindex", "-1");
+      node.setAttribute("data-s5-focus", "");
+      var drop = function () {
+        if (document.hasFocus && !document.hasFocus()) return; // window lost focus: focus comes back here
+        node.removeEventListener("blur", drop);
+        if (node.hasAttribute("data-s5-focus")) { node.removeAttribute("tabindex"); node.removeAttribute("data-s5-focus"); }
+      };
+      node.addEventListener("blur", drop);
+    }
+    try { node.focus({ preventScroll: true }); } catch (e) { try { node.focus(); } catch (e2) {} }
+  }
+
   /* ---- plain / hopeful: a short quiet beat */
   function buildBeat(s) {
     var wrap = el("div", "s5-beat");
@@ -5101,7 +5267,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   }
 
   /* ---- wish: category first */
-  function buildCategories(s) {
+  function buildCategories(s, again) {
     s.root.textContent = "";
     var wrap = el("div", "s5-cats");
     wrap.appendChild(el("p", "s5-cats__night", nightName("wish")));
@@ -5115,18 +5281,20 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       b.addEventListener("click", function () {
         if (state !== s || s.busy) return;
         G.session.wishCategory = c.id;
-        buildWrite(s, c);
+        buildWrite(s, c, true);
       });
       list.appendChild(b);
     });
     wrap.appendChild(list);
     s.root.appendChild(wrap);
     var first = list.querySelector("button");
-    if (first) ui.later(function () { try { first.focus({ preventScroll: true }); } catch (e) {} }, 50);
+    // Back from the writing step (in-screen): focus at once, so it never sits on <body>. On mount: as before.
+    if (first && again) { s.root.scrollTop = 0; focusStep(s, first); }
+    else if (first) ui.later(function () { try { first.focus({ preventScroll: true }); } catch (e) {} }, 50);
   }
 
   /* ---- heavy and wish: the writing step */
-  function buildWrite(s, cat) {
+  function buildWrite(s, cat, again) {
     var wish = s.night === "wish";
     s.root.textContent = "";
     var form = el("div", "s5-write");
@@ -5137,7 +5305,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       chip.addEventListener("click", function () {
         if (s.busy || state !== s) return;
         s.draft = s.ta ? s.ta.value : ""; // switching category keeps what she wrote
-        buildCategories(s);
+        buildCategories(s, true);
       });
       form.appendChild(chip);
     }
@@ -5173,6 +5341,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     on(s, ta, "compositionend", function () { s.composing = false; });
     on(s, ta, "input", function () { if (nudge.textContent) { nudge.textContent = ""; nudge.classList.remove("is-on"); } });
     on(s, btn, "click", function () { submit(s, cat); });
+    // In-screen change (a category was chosen): the title, or the field when she came by keyboard.
+    if (again) { s.root.scrollTop = 0; focusStep(s, s.keyed ? ta : title); }
   }
 
   // Resolve once any IME composition has been committed (blur commits it on most keyboards).
@@ -5236,6 +5406,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     var after = el("div", "s5-after" + (wish ? " s5-after--wish" : ""));
     s.root.appendChild(after);
     var lines = wish ? [str(["s5", "wish", "line"], FB.wishLine)] : arr(["s5", "heavy", "lines"], FB.heavyLines);
+    focusStep(s, after); // the field is gone from use: her lines' box holds focus (no keyboard, no scroll)
 
     var showLines = function () {
       if (state !== s || s.linesShown) return;
@@ -5347,9 +5518,13 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         createdAt: existing ? existing.createdAt : null,
         returnTo: ctx && ctx.params && ctx.params.returnTo
       };
+      st.more = G._records.watchMore ? G._records.watchMore(root) : null; // bottom fade when more is below (L19)
       render(true);
     },
-    unmount: function () { st = null; }
+    unmount: function () {
+      if (st && st.more) st.more.stop();
+      st = null;
+    }
   });
 
   function leave() {
@@ -5398,7 +5573,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       collect = function () { if (st) st.answers[i] = t.value; };
       actions.appendChild(G.ui.button(UI.next, function () { go(i + 1); }, "primary"));
       if (i > 0) actions.appendChild(G.ui.button(UI.back, function () { go(i - 1); }, "text"));
-      focusLater(t);
+      place(first, t, q);
     } else if (st.step === 5) {
       var inputs = {};
       var order = [["name", 20, null], ["year", 12, "numeric"], ["identity", 60, null]];
@@ -5422,11 +5597,14 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       };
       actions.appendChild(G.ui.button(UI.save, save, "primary"));
       actions.appendChild(G.ui.button(UI.back, function () { go(4); }, "text"));
-      focusLater(inputs.name);
+      place(first, inputs.name, top.firstChild);
     } else {
       var p = R.loadProfile();
-      if (p) body.appendChild(R.card(p));
-      actions.appendChild(G.ui.button(UI.go, leave, "primary"));
+      var cardNode = p ? R.card(p) : null;
+      if (cardNode) body.appendChild(cardNode);
+      var goBtn = G.ui.button(UI.go, leave, "primary");
+      actions.appendChild(goBtn);
+      if (!first) st.focusAfter = cardNode || goBtn;
     }
     wrap.appendChild(actions);
 
@@ -5436,6 +5614,21 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       skip.classList.add("g0r-skip");
       wrap.appendChild(skip);
     }
+    if (!first) {
+      // A re-render removed the button that held focus: put it back inside the screen at once.
+      root.scrollTop = 0;
+      var target = st.focusAfter;
+      st.focusAfter = null;
+      if (target) R.focusQuiet(target);
+    }
+  }
+
+  // Where focus goes on a step. First mount: the field after 60 ms on a fine pointer (the core has
+  // just moved focus to the screen), nothing on touch. A re-render (step change): at once, the field
+  // for a keyboard or mouse user; on touch the step's text (no on-screen keyboard over the question).
+  function place(first, fieldNode, textNode) {
+    if (first) { focusLater(fieldNode); return; }
+    st.focusAfter = G._records.inputMode() === "touch" ? textNode : fieldNode;
   }
 
   function save() {
@@ -5892,7 +6085,13 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       var card = ui.el("div", "s7-card");
       card.setAttribute("role", "button");
       card.tabIndex = 0;
+      // The card's name is her line, from a hidden copy (never read in browse mode, only as the name). The
+      // visible line below starts empty and gets its words when it appears, so the screen's own polite live
+      // region announces it once, at that moment (a region created with its text is never announced).
       var leadId = "s7-lead-" + Date.now();
+      var leadName = ui.el("span", null, C.s7.lead);
+      leadName.id = leadId;
+      leadName.hidden = true;
       card.setAttribute("aria-labelledby", leadId);
       var shadow = ui.el("div", "s7-shadow");
       var inner = ui.el("div", "s7-inner");
@@ -5933,12 +6132,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       front.appendChild(tag);
 
       inner.appendChild(back); inner.appendChild(front);
-      card.appendChild(shadow); card.appendChild(inner);
+      card.appendChild(shadow); card.appendChild(inner); card.appendChild(leadName);
 
       var below = ui.el("div", "s7-below");
       below.setAttribute("aria-live", "polite");
-      var lead = ui.el("p", "s7-lead", C.s7.lead);
-      lead.id = leadId;
+      var lead = ui.el("p", "s7-lead");
       var after = ui.el("div", "s7-after");
       var announce = ui.el("p", "s7-announce");
       var parts = String(C.s7.announce).split("[이름]");
@@ -5969,7 +6167,12 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       var art = null, backArt = null;
       function layout() {
         var W = root.clientWidth || 390, H = root.clientHeight || 844;
-        var cw = Math.floor(Math.max(200, Math.min(300, W * 0.76, (H - 64 - 26 - 170) / 1.5)));
+        // Landscape phone (wider than tall, short): card on the left, her lines and the button beside it.
+        var wide = W > H * 1.15 && H < 640;
+        root.classList.toggle("s7--wide", wide);
+        var cw = wide
+          ? Math.floor(Math.max(180, Math.min(300, W * 0.4, (H - 52 - 18) / 1.5)))
+          : Math.floor(Math.max(200, Math.min(300, W * 0.76, (H - 64 - 26 - 170) / 1.5)));
         card.style.setProperty("--cw", cw + "px");
         box.w = cw; box.h = Math.round(cw * 1.5);
         var rcss = parseFloat(getComputedStyle(back).borderTopLeftRadius);
@@ -6081,7 +6284,10 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
       /* ---- sequence */
       beat(function () { card.classList.add("is-in"); }, 60);
-      beat(function () { lead.classList.add("is-on-text"); }, reduced ? 500 : 1100);
+      beat(function () {
+        lead.textContent = C.s7.lead;   // into the existing live region: said once, politely, as it appears
+        lead.classList.add("is-on-text");
+      }, reduced ? 500 : 1100);
       var tapReady = false;
       beat(function () { tapReady = true; }, 400);
 
@@ -6097,7 +6303,10 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
           front.classList.add("show-words");
           front.removeAttribute("aria-hidden");   // read as text once the words are on the card
         }, tWords);
-        beat(function () { lead.classList.remove("is-on-text"); }, Math.max(0, tWords - 600));
+        beat(function () {
+          lead.classList.remove("is-on-text");
+          lead.setAttribute("aria-hidden", "true");   // faded out: not read again (its text never changes)
+        }, Math.max(0, tWords - 600));
         beat(function () { after.classList.add("is-on"); announce.classList.add("is-on-text"); }, tAnn);
         beat(function () {
           board.disabled = false;
@@ -6112,6 +6321,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       function cssFlip(withSparkles) {
         card.classList.remove("is-gl");
         card.classList.add("is-flipping");
+        card.classList.add("is-lit");   // border light: 900 to 3300 ms, the same span as the GL trail
         beat(function () { card.classList.add("is-flipped"); card.classList.remove("is-flipping"); st.busy = false; }, T_FLIP);
         if (!withSparkles || !G.fx || !G.fx.canvas) return;
         var cv;
@@ -6195,6 +6405,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         // Not a button any more, but it keeps the focus it has (tabindex -1: out of the tab order).
         card.removeAttribute("role");
         card.removeAttribute("aria-labelledby");
+        if (leadName.parentNode) leadName.parentNode.removeChild(leadName);
         card.tabIndex = -1;
         card.style.cursor = "default";
         fillWords();
@@ -7078,8 +7289,9 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   function mount(root) {
     var ui = G.ui, s = G.session || (G.session = {});
     var P = pool();
-    var st = state = { alive: true, urls: [], root: root, cards: {} };
+    var st = state = { alive: true, urls: [], root: root, cards: {}, away: false, held: [], waiting: [], offs: [] };
     root.classList.add("s9");
+    root.__s9 = st; // read by tests (loop/L17/check.py)
     if (G.fx && G.fx.stars) G.fx.stars(true);
 
     // decide tonight's content once (kept if s9 is mounted again for the same night)
@@ -7096,39 +7308,120 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
     var reduced = ui.reduced();
     var slow = function (ms) { return reduced ? Math.round(ms * 0.5) : ms; };
+    // Every visible beat counts only while the page is shown (core pausable timers). The card pre-render and
+    // the journal are not beats: they keep the wall clock.
+    var beat = function (fn, ms) { return ui.later(fn, ms, { pausable: true }); };
+
+    // ---------- hold while hidden (L17) ----------
+    // The core holds its pausable timers on these same signals. What it cannot hold is held here: running CSS
+    // transitions (step fades, the arrival line's per-part transition-delay, the backdrop fade, button fades)
+    // are paused and played again on return, and visual changes due while away (a frame callback, a mail reply)
+    // wait for the return.
+    var doc = document;
+    function on(t, type, fn, opt) {
+      if (!t || !t.addEventListener) return;
+      t.addEventListener(type, fn, opt);
+      st.offs.push(function () { t.removeEventListener(type, fn, opt); });
+    }
+    function hold() {
+      if (!st.alive) return;
+      st.away = true;
+      root.classList.add("s9-held");
+      if (!root.getAnimations) return;
+      try {
+        root.getAnimations({ subtree: true }).forEach(function (a) {
+          if (a.playState !== "running") return;
+          a.pause();
+          if (st.held.indexOf(a) < 0) st.held.push(a);
+        });
+      } catch (e) { /* no Web Animations: the s9-held class is all there is */ }
+    }
+    function release() {
+      if (!st.alive) return;
+      st.away = false;
+      root.classList.remove("s9-held");
+      var h = st.held; st.held = [];
+      h.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
+      var w = st.waiting; st.waiting = [];
+      w.forEach(function (fn) { try { fn(); } catch (e) { /* ignore */ } });
+    }
+    function whenShown(fn) { if (st.away) st.waiting.push(fn); else fn(); }
+    on(doc, "visibilitychange", function () { if (doc.hidden) hold(); else release(); });
+    on(doc, "freeze", hold);
+    on(doc, "resume", function () { if (!doc.hidden) release(); });
+    on(window, "pagehide", hold);
+    on(window, "pageshow", release);
+    on(window, "focus", release);
+    // A real touch or key press proves the page is shown even if no return signal came: send the core's own
+    // return signal (window focus), so core timers and this screen resume together.
+    var proveShown = function (e) {
+      if (st.away && e.isTrusted) { try { window.dispatchEvent(new Event("focus")); } catch (x) { release(); } }
+    };
+    on(doc, "pointerdown", proveShown, true);
+    on(doc, "keydown", proveShown, true);
 
     var backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
     if (backdrop) { backdrop.classList.add("s9-backdrop"); root.appendChild(backdrop); }
 
+    // The stage is not a live region (it read each step whole, controls included, as it was appended).
+    // s9 speaks for itself in its own visually hidden region: each step's words once, in reading order, as they
+    // appear (additions only; the region is emptied when the next step comes). Later controls stay silent.
+    // The closing lines are .g0-line reveals, which the core says once each as they appear.
     var stage = ui.el("div", "s9-stage");
-    stage.setAttribute("aria-live", "polite");
     root.appendChild(stage);
+    var sr = ui.el("div", "s9-sr");
+    sr.setAttribute("aria-live", "polite");
+    sr.setAttribute("aria-atomic", "false");
+    sr.setAttribute("aria-relevant", "additions");
+    root.appendChild(sr);
+    function speak(text) {
+      text = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+      if (text && st.alive) sr.appendChild(ui.el("p", null, text));
+    }
+    // not yet shown: out of the reading order and the tab order until it appears
+    function pending(n) { n.setAttribute("aria-hidden", "true"); n.inert = true; }
+    function appear(n) { n.removeAttribute("aria-hidden"); n.inert = false; }
 
     var steps = [stepArrival, stepAffirmation, stepFuture, stepAction, stepEmail, stepClosing];
-    var current = null;
+    var current = null, at = -1;
 
     function show(i) {
-      if (!st.alive) return;
+      if (!st.alive || i <= at || i >= steps.length) return; // each step once, in order (repeat taps land here)
+      at = i;
       var prev = current;
+      var reached = i === 1 ? "affirmation" : i === 3 ? "action" : i === 5 ? "all" : undefined;
       var build = function () {
         if (!st.alive) return;
         if (prev && prev.parentNode) prev.parentNode.removeChild(prev);
         var box = ui.el("div", "s9-step s9-step--" + (i + 1));
         box.setAttribute("data-step", String(i + 1));
+        box.__in = [];
         current = box;
+        sr.textContent = "";
         stage.appendChild(box);
         stage.scrollTop = 0;
         // the night is recorded from the first step; the same entry is updated as she goes on
-        writeJournal(s, i === 1 ? "affirmation" : i === 3 ? "action" : i === 5 ? "all" : undefined);
-        steps[i](box, function () { show(i + 1); });
-        requestAnimationFrame(function () { requestAnimationFrame(function () { box.classList.add("is-in"); }); });
+        if (!prev) writeJournal(s, reached);
+        var done = false;
+        steps[i](box, function () { if (done) return; done = true; show(i + 1); });
+        requestAnimationFrame(function () { requestAnimationFrame(function () {
+          whenShown(function () {
+            if (!st.alive || current !== box) return;
+            box.classList.add("is-in");
+            box.__in.forEach(function (fn) { fn(); });
+          });
+        }); });
       };
       if (prev) {
         prev.classList.remove("is-in"); prev.classList.add("is-out");
         if (i === 1 && backdrop) backdrop.classList.add("is-gone");
-        ui.later(build, slow(700));
+        // the journal keeps the wall clock (same moment as before), the step itself waits for shown time
+        ui.later(function () { if (st.alive) writeJournal(s, reached); }, slow(700));
+        beat(build, slow(700));
       } else build();
     }
+    // run when the step has visibly come in
+    function onIn(box, fn) { box.__in.push(fn); }
 
     // quiet continue, shown after a pause
     function cont(box, onNext, delay, label) {
@@ -7138,7 +7431,9 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       }, "text");
       row.appendChild(b);
       box.appendChild(row);
-      ui.later(function () { row.classList.add("is-in"); }, slow(delay == null ? 1600 : delay));
+      pending(row);
+      beat(function () { whenShown(function () { row.classList.add("is-in"); appear(row); }); },
+        slow(delay == null ? 1600 : delay));
       return row;
     }
     function label(text) { return ui.el("p", "s9-label", text); }
@@ -7166,6 +7461,15 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         p.appendChild(sp);
       });
       box.appendChild(p);
+      // each sentence is said as it appears (same delays as the CSS); the visible line joins the reading
+      // order once it is whole
+      p.setAttribute("aria-hidden", "true");
+      onIn(box, function () {
+        parts.forEach(function (t, k) {
+          var say = function () { speak(t); if (k === parts.length - 1) p.removeAttribute("aria-hidden"); };
+          if (k) beat(say, k * slow(1400)); else say();
+        });
+      });
       cont(box, next, 1400 * parts.length + 1200);
     }
 
@@ -7173,7 +7477,9 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     function stepAffirmation(box, next) {
       box.appendChild(label(copy("affirmationLabel")));
       var card = ui.el("div", "s9-paper s9-paper--affirm");
-      card.appendChild(ui.el("span", "s9-orn", "✦"));
+      var orn = ui.el("span", "s9-orn", "✦");
+      orn.setAttribute("aria-hidden", "true");
+      card.appendChild(orn);
       var t = ui.el("p", "s9-affirm", s.affirmation);
       card.appendChild(t);
       box.appendChild(card);
@@ -7181,9 +7487,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       tools.appendChild(ui.button(UI.share, function () { deliver("share"); }, "text"));
       tools.appendChild(ui.button(UI.wallpaper, function () { deliver("wallpaper"); }, "text"));
       box.appendChild(tools);
-      ui.later(function () { tools.classList.add("is-in"); }, slow(2200));
+      pending(tools);
+      beat(function () { whenShown(function () { tools.classList.add("is-in"); appear(tools); }); }, slow(2200));
       cont(box, next, 2600);
-      // pre-render so a tap can open the share sheet straight away (keeps the user gesture)
+      onIn(box, function () { speak(copy("affirmationLabel")); speak(s.affirmation); });
+      // pre-render so a tap can open the share sheet straight away (keeps the user gesture); not a beat
       st.family = getComputedStyle(t).fontFamily || "sans-serif";
       ui.later(function () { prerender("share"); prerender("wallpaper"); }, 400);
     }
@@ -7196,6 +7504,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       if (futureSig) card.appendChild(ui.el("p", "s9-sig", "— " + futureSig));
       box.appendChild(card);
       cont(box, next, 2400);
+      onIn(box, function () { speak(copy("futureLabel")); speak(s.futureNote); if (futureSig) speak("— " + futureSig); });
     }
 
     // 4. tomorrow's small move
@@ -7214,6 +7523,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       lab.appendChild(ui.el("span", "s9-check-text", copy("actionCheck")));
       box.appendChild(lab);
       cont(box, next, 1800);
+      onIn(box, function () { speak(copy("actionLabel")); speak(s.action); });
     }
 
     // 5. morning arrival report (email): never blocks, skipping is one tap
@@ -7247,6 +7557,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       form.addEventListener("submit", function (e) { e.preventDefault(); submit(); });
       box.appendChild(form);
       box.appendChild(note);
+      onIn(box, function () { speak(copy("emailLabel")); speak(UI.consent); });
       var busy = false;
       function submit() {
         if (busy) return;
@@ -7259,20 +7570,25 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         try {
           call = Promise.resolve(G.mail.subscribe(email, { STATE: nightName(s.night), VEHICLE: rideName(s.ride), ACTION: s.action || "" }));
         } catch (e) { call = Promise.resolve({ status: "error" }); }
-        var timeout = new Promise(function (res) { ui.later(function () { res({ status: "pending" }); }, 8000); });
+        // only the waiting is held while hidden: a real reply that comes meanwhile wins and is shown on return
+        var clock = null;
+        var timeout = new Promise(function (res) { clock = beat(function () { res({ status: "pending" }); }, 8000); });
         Promise.race([call, timeout]).catch(function () { return { status: "error" }; }).then(function (r) {
-          if (!st.alive) return;
-          var status = r && r.status;
-          note.innerHTML = "";
-          if (status === "sent") note.textContent = UI.mailSent;
-          else if (status === "pending") {
-            note.appendChild(ui.el("span", "s9-tag", copy("mailPending")));
-            note.appendChild(ui.el("span", null, UI.mailPendingNote));
-          } else note.textContent = UI.mailError;
-          note.className = "s9-note is-in";
-          form.classList.add("is-done");
-          row.style.display = "none";
-          cont(box, next, 900);
+          if (clock) ui.cancel(clock);
+          whenShown(function () {
+            if (!st.alive || at !== 4) return; // she already went on (skip)
+            var status = r && r.status;
+            note.innerHTML = "";
+            if (status === "sent") note.textContent = UI.mailSent;
+            else if (status === "pending") {
+              note.appendChild(ui.el("span", "s9-tag", copy("mailPending")));
+              note.appendChild(ui.el("span", null, UI.mailPendingNote));
+            } else note.textContent = UI.mailError;
+            note.className = "s9-note is-in";
+            form.classList.add("is-done");
+            row.style.display = "none";
+            cont(box, next, 900);
+          });
         });
       }
     }
@@ -7282,15 +7598,21 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       var lines = ui.el("div", "s9-closing");
       box.appendChild(lines);
       var texts = [[copy("closing")], [copy("foreshadow")]]; // two stanzas
+      var home = false;
       var done = function () {
         if (!st.alive) return;
-        cont(box, function () { G.go("home"); }, 1400, UI.home);
+        cont(box, function () { if (home) return; home = true; G.go("home"); }, 1400, UI.home);
       };
       if (ui.reveal) {
+        // core reveal: pausable lines, each said once by the core as it appears
         var revealing = ui.reveal(lines, texts, { gap: slow(2200), stanzaGap: slow(2600) });
         [].forEach.call(lines.querySelectorAll(".g0-line"), sentences); // spans exist synchronously
         revealing.then(done, done);
-      } else { texts.forEach(function (t) { lines.appendChild(sentences(ui.el("p", null, t[0]))); }); done(); }
+      } else {
+        texts.forEach(function (t) { lines.appendChild(sentences(ui.el("p", null, t[0]))); });
+        onIn(box, function () { texts.forEach(function (t) { speak(t[0]); }); });
+        done();
+      }
     }
 
     // ---------- save / share ----------
@@ -7360,6 +7682,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   function unmount() {
     if (!state) return;
     state.alive = false;
+    state.offs.forEach(function (off) { try { off(); } catch (e) { /* ignore */ } });
+    state.offs = []; state.waiting = []; state.held = [];
     state.urls.forEach(function (u) { try { URL.revokeObjectURL(u); } catch (e) {} });
     state = null;
   }
@@ -7438,9 +7762,14 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     mount: function (root) {
       root.classList.add("g0r", "g0r-universe");
       st = { root: root };
+      // Soft fade at the bottom edge while more of the list is below (profile.js helper; L19).
+      if (G._records && G._records.watchMore) st.more = G._records.watchMore(root);
       render();
     },
-    unmount: function () { st = null; }
+    unmount: function () {
+      if (st && st.more) st.more.stop();
+      st = null;
+    }
   });
 
   function readJournal() {
@@ -7604,6 +7933,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         x.e.actionDone = box.checked;
         // Update the count on the summary card in place (no re-render, no jump).
         if (st && st.doneNode) st.doneNode.textContent = String(summarize(readJournal(), new Date()).done);
+        // Focus stays on the box (a tap on its label does not move focus there in every browser).
+        if (document.activeElement !== box) {
+          if (G._records && G._records.focusQuiet) G._records.focusQuiet(box);
+          else { try { box.focus({ preventScroll: true }); } catch (e) {} }
+        }
       });
       row.appendChild(box);
       row.appendChild(lab);
@@ -7708,9 +8042,117 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     return box;
   }
 
+  /* ---- focus after an in-screen re-render (L19) ----
+     The last kind of input: "key", "touch" or "mouse" (null before any). A re-render removes the button
+     that held focus, so each screen puts focus back on something inside itself, never on <body>. */
+  var lastInput = null;
+  (function () {
+    var d = typeof document !== "undefined" ? document : null;
+    if (!d || !d.addEventListener) return;
+    try {
+      d.addEventListener("keydown", function (ev) {
+        if (ev && !/^(Shift|Control|Alt|Meta|CapsLock)$/.test(ev.key || "")) lastInput = "key";
+      }, true);
+      d.addEventListener("pointerdown", function (ev) {
+        lastInput = ev && (ev.pointerType === "touch" || ev.pointerType === "pen") ? "touch" : "mouse";
+      }, { capture: true, passive: true });
+      d.addEventListener("touchstart", function () { lastInput = "touch"; }, { capture: true, passive: true });
+    } catch (e) {}
+  })();
+
+  function coarse() {
+    try { return !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches); } catch (e) { return false; }
+  }
+
+  // How the user is moving: "key" (keyboard), "touch" (a tap, or a touch screen) or "mouse".
+  function inputMode() {
+    if (lastInput === "key") return "key";
+    if (lastInput === "touch" || coarse()) return "touch";
+    return "mouse";
+  }
+
+  // Focus a node without scrolling and without a ring. A node that is not focusable by itself gets
+  // tabindex=-1 only while it holds focus, so a later tap never lands on it.
+  function focusQuiet(node) {
+    if (!node || !node.focus) return false;
+    var added = false;
+    if (!node.hasAttribute("tabindex") && !/^(BUTTON|INPUT|TEXTAREA|SELECT|A)$/.test(node.tagName)) {
+      node.setAttribute("tabindex", "-1");
+      node.setAttribute("data-g0r-focus", "");
+      added = true;
+    }
+    if (added) {
+      var drop = function () {
+        node.removeEventListener("blur", drop);
+        if (node.getAttribute("data-g0r-focus") != null) { node.removeAttribute("tabindex"); node.removeAttribute("data-g0r-focus"); }
+      };
+      node.addEventListener("blur", drop);
+    }
+    try { node.focus({ preventScroll: true, focusVisible: false }); } catch (e) { try { node.focus(); } catch (e2) {} }
+    return document.activeElement === node;
+  }
+
+  /* ---- "more below" fade (L19) ----
+     A scrolling Records screen gets .g0r-more while some of its content sits below the visible edge;
+     profile.css turns that into a soft fade at the bottom edge (a mask: no colour of its own). */
+  function watchMore(root) {
+    var ro = null, mo = null, raf = 0, dead = false;
+    function measure() {
+      raf = 0;
+      if (dead) return;
+      var wrap = root.firstElementChild;
+      var more = false;
+      if (wrap && root.scrollHeight > root.clientHeight + 1) {
+        var edge = root.getBoundingClientRect().bottom;
+        var kids = wrap.children, low = -Infinity;
+        for (var i = 0; i < kids.length; i++) {
+          var r = kids[i].getBoundingClientRect();
+          if (r.height > 0 && r.bottom > low) low = r.bottom;
+        }
+        more = low > edge + 1;
+      }
+      root.classList.toggle("g0r-more", more);
+    }
+    function update() {
+      if (dead) return;
+      if (raf) return;
+      raf = window.requestAnimationFrame ? requestAnimationFrame(measure) : (setTimeout(measure, 16), 1);
+    }
+    function observe() {
+      if (!ro) return;
+      ro.disconnect();
+      ro.observe(root);
+      if (root.firstElementChild) ro.observe(root.firstElementChild);
+    }
+    root.addEventListener("scroll", update, { passive: true });
+    root.addEventListener("animationend", update);
+    window.addEventListener("resize", update);
+    if (window.ResizeObserver) ro = new ResizeObserver(update);
+    if (window.MutationObserver) {
+      mo = new MutationObserver(function () { observe(); update(); });
+      mo.observe(root, { childList: true });
+    }
+    observe();
+    update();
+    return {
+      update: update,
+      stop: function () {
+        dead = true;
+        root.removeEventListener("scroll", update);
+        root.removeEventListener("animationend", update);
+        window.removeEventListener("resize", update);
+        if (ro) ro.disconnect();
+        if (mo) mo.disconnect();
+        if (raf && window.cancelAnimationFrame) cancelAnimationFrame(raf);
+        root.classList.remove("g0r-more");
+      }
+    };
+  }
+
   G._records = {
     UI: UI, el: el, str: str, field: field, card: card,
-    loadProfile: loadProfile, saveProfile: saveProfile, isEmptyProfile: isEmptyProfile
+    loadProfile: loadProfile, saveProfile: saveProfile, isEmptyProfile: isEmptyProfile,
+    inputMode: inputMode, focusQuiet: focusQuiet, watchMore: watchMore
   };
 
   /* ------------------------------------------------------------ the screen */
@@ -7719,11 +8161,31 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   G.screen("profile", {
     mount: function (root, ctx) {
       root.classList.add("g0r", "g0r-profile");
-      state = { root: root, editing: false };
+      state = { root: root, editing: false, more: watchMore(root) };
       render();
     },
-    unmount: function () { state = null; }
+    unmount: function () {
+      if (state && state.more) state.more.stop();
+      state = null;
+    }
   });
+
+  // After an in-screen re-render, where focus goes. how: "edit" (just opened the form) or "card".
+  function refocus(how, ev) {
+    if (!state) return;
+    var root = state.root;
+    root.scrollTop = 0; // a new view starts at its top, where the focused heading/card/field is
+    if (how === "edit") {
+      // The first field only for a keyboard user; a tap (or click) gets the heading, so no on-screen
+      // keyboard pops up over the form.
+      var byKey = inputMode() === "key" && !(ev && ev.detail > 0);
+      var first = root.querySelector("#g0r-p-name");
+      if (byKey && first && focusQuiet(first)) return;
+      focusQuiet(root.querySelector(".g0r-sheet--edit .g0r-title"));
+      return;
+    }
+    if (!focusQuiet(root.querySelector(".g0r-card"))) focusQuiet(root.querySelector(".g0r-title") || root);
+  }
 
   function render() {
     if (!state) return;
@@ -7759,7 +8221,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       sheet.appendChild(qa);
       wrap.appendChild(sheet);
       var actions = el("div", "g0r-actions");
-      actions.appendChild(G.ui.button(UI.edit, function () { state.editing = true; render(); }, "primary"));
+      actions.appendChild(G.ui.button(UI.edit, function (ev) { state.editing = true; render(); refocus("edit", ev); }, "primary"));
       actions.appendChild(G.ui.button(UI.home, function () { G.go("home"); }, "text"));
       wrap.appendChild(actions);
       return;
@@ -7795,8 +8257,9 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       });
       state.editing = false;
       render();
+      refocus("card");
     }, "primary"));
-    row2.appendChild(G.ui.button(UI.cancel, function () { state.editing = false; render(); }, "text"));
+    row2.appendChild(G.ui.button(UI.cancel, function () { state.editing = false; render(); refocus("card"); }, "text"));
     wrap.appendChild(row2);
   }
 })();

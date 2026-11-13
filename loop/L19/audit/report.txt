@@ -1,0 +1,171 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L19/index.html  seed 20261112  2026-11-13 16:09
+states measured: 130 (26 states x sizes 320x568, 360x740, 390x844, 414x896, 844x390)
+issues: 6 (from 200 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== src/screens/universe.css  (2 issues, top score 28.4)
+   1. [fold] score 28.4  div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary
+      text: "홈으로"
+      worst: universe one-entry @ 320x568: {"top": 636, "bottom": 684.1, "viewportBottom": 568}
+      where (4 states, sizes 320x568, 360x740, 390x844, 414x896): universe abandoned-partial @ 320x568,360x740; universe month @ 320x568,360x740,390x844,414x896; universe month+long @ 320x568,360x740,390x844,414x896; universe one-entry @ 320x568,360x740
+      crop: crops/universe_one-entry__320x568__fold__a432c7033c.png  (+7)
+   2. [fold] score 24.4  li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box
+      text: "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요"
+      worst: universe month @ 320x568: {"top": 686.5, "bottom": 756.5, "viewportBottom": 568}
+      where (2 states, sizes 320x568, 360x740, 390x844, 414x896): universe month @ 320x568,360x740,390x844,414x896; universe month+long @ 320x568,360x740,390x844,414x896
+      crop: crops/universe_month__320x568__fold__13a051e4c5.png  (+7)
+
+== src/screens/profile.css  (3 issues, top score 27.2)
+   3. [fold] score 27.2  div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary
+      text: "저장하기"
+      worst: profile editing @ 320x568: {"top": 1286, "bottom": 1334.1, "viewportBottom": 568}
+      where (4 states, sizes 320x568, 360x740, 390x844, 414x896): profile editing @ 320x568,360x740,390x844,414x896; profile editing+long @ 320x568,360x740,390x844,414x896; profile saved @ 360x740; profile saved+long @ 320x568,360x740,390x844,414x896
+      crop: crops/profile_editing__320x568__fold__b013fd1bd5.png  (+7)
+   4. [fold] score 27.2  div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text
+      text: "취소"
+      worst: profile editing @ 320x568: {"top": 1286, "bottom": 1334.1, "viewportBottom": 568}
+      where (4 states, sizes 320x568, 360x740, 390x844, 414x896): profile editing @ 320x568,360x740,390x844,414x896; profile editing+long @ 320x568,360x740,390x844,414x896; profile saved @ 360x740,390x844; profile saved+long @ 320x568,360x740,390x844,414x896
+      crop: crops/profile_editing__320x568__fold__ee6984d02b.png  (+7)
+   5. [fold] score 23.2  div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area
+      worst: profile editing @ 320x568: {"top": 570, "bottom": 702, "viewportBottom": 568}
+      where (2 states, sizes 320x568, 360x740, 390x844, 414x896): profile editing @ 320x568,360x740,390x844,414x896; profile editing+long @ 320x568,360x740,390x844,414x896
+      crop: crops/profile_editing__320x568__fold__a823a823f9.png  (+7)
+
+== src/screens/s6.css  (1 issues, top score 15.0)
+   6. [fold] score 15.0  div.g0r-wrap.g0r-step.g0r-fade > div.g0r-actions > button.g0-btn.g0-btn--primary
+      text: "계속"
+      worst: s6 saved-card+long @ 320x568: {"top": 575.5, "bottom": 623.6, "viewportBottom": 568}
+      where (2 states, sizes 320x568, 360x740): s6 saved-card+long @ 320x568; s6 saved-card-stored-60+long @ 320x568,360x740
+      crop: crops/s6_saved-card+long__320x568__fold__2a00f5fb31.png  (+2)
+
+== coverage: every state at every size (screenshot, findings)
+  s6 question-1                        320x568    0  shots/s6_question-1__320x568.jpg
+  s6 question-2                        320x568    0  shots/s6_question-2__320x568.jpg
+  s6 question-3                        320x568    0  shots/s6_question-3__320x568.jpg
+  s6 question-4                        320x568    0  shots/s6_question-4__320x568.jpg
+  s6 question-5                        320x568    0  shots/s6_question-5__320x568.jpg
+  s6 three-fields                      320x568    0  shots/s6_three-fields__320x568.jpg
+  s6 saved-card                        320x568    0  shots/s6_saved-card__320x568.jpg
+  s6 question-1+long                   320x568    0  shots/s6_question-1+long__320x568.jpg
+  s6 question-2+long                   320x568    0  shots/s6_question-2+long__320x568.jpg
+  s6 question-3+long                   320x568    0  shots/s6_question-3+long__320x568.jpg
+  s6 question-4+long                   320x568    0  shots/s6_question-4+long__320x568.jpg
+  s6 question-5+long                   320x568    0  shots/s6_question-5+long__320x568.jpg
+  s6 three-fields+long                 320x568    0  shots/s6_three-fields+long__320x568.jpg
+  s6 saved-card+long                   320x568    1  shots/s6_saved-card+long__320x568.jpg
+  s6 three-fields-stored-60+long       320x568    0  shots/s6_three-fields-stored-60+long__320x568.jpg
+  s6 saved-card-stored-60+long         320x568    1  shots/s6_saved-card-stored-60+long__320x568.jpg
+  universe empty                       320x568    0  shots/universe_empty__320x568.jpg
+  universe one-entry                   320x568    1  shots/universe_one-entry__320x568.jpg
+  universe month                       320x568   24  shots/universe_month__320x568.jpg
+  universe abandoned-partial           320x568    1  shots/universe_abandoned-partial__320x568.jpg
+  universe month+long                  320x568   13  shots/universe_month+long__320x568.jpg
+  profile empty                        320x568    0  shots/profile_empty__320x568.jpg
+  profile saved                        320x568    0  shots/profile_saved__320x568.jpg
+  profile editing                      320x568    6  shots/profile_editing__320x568.jpg
+  profile saved+long                   320x568    2  shots/profile_saved+long__320x568.jpg
+  profile editing+long                 320x568    6  shots/profile_editing+long__320x568.jpg
+  s6 question-1                        360x740    0  shots/s6_question-1__360x740.jpg
+  s6 question-2                        360x740    0  shots/s6_question-2__360x740.jpg
+  s6 question-3                        360x740    0  shots/s6_question-3__360x740.jpg
+  s6 question-4                        360x740    0  shots/s6_question-4__360x740.jpg
+  s6 question-5                        360x740    0  shots/s6_question-5__360x740.jpg
+  s6 three-fields                      360x740    0  shots/s6_three-fields__360x740.jpg
+  s6 saved-card                        360x740    0  shots/s6_saved-card__360x740.jpg
+  s6 question-1+long                   360x740    0  shots/s6_question-1+long__360x740.jpg
+  s6 question-2+long                   360x740    0  shots/s6_question-2+long__360x740.jpg
+  s6 question-3+long                   360x740    0  shots/s6_question-3+long__360x740.jpg
+  s6 question-4+long                   360x740    0  shots/s6_question-4+long__360x740.jpg
+  s6 question-5+long                   360x740    0  shots/s6_question-5+long__360x740.jpg
+  s6 three-fields+long                 360x740    0  shots/s6_three-fields+long__360x740.jpg
+  s6 saved-card+long                   360x740    0  shots/s6_saved-card+long__360x740.jpg
+  s6 three-fields-stored-60+long       360x740    0  shots/s6_three-fields-stored-60+long__360x740.jpg
+  s6 saved-card-stored-60+long         360x740    1  shots/s6_saved-card-stored-60+long__360x740.jpg
+  universe empty                       360x740    0  shots/universe_empty__360x740.jpg
+  universe one-entry                   360x740    1  shots/universe_one-entry__360x740.jpg
+  universe month                       360x740   24  shots/universe_month__360x740.jpg
+  universe abandoned-partial           360x740    1  shots/universe_abandoned-partial__360x740.jpg
+  universe month+long                  360x740   12  shots/universe_month+long__360x740.jpg
+  profile empty                        360x740    0  shots/profile_empty__360x740.jpg
+  profile saved                        360x740    2  shots/profile_saved__360x740.jpg
+  profile editing                      360x740    5  shots/profile_editing__360x740.jpg
+  profile saved+long                   360x740    2  shots/profile_saved+long__360x740.jpg
+  profile editing+long                 360x740    5  shots/profile_editing+long__360x740.jpg
+  s6 question-1                        390x844    0  shots/s6_question-1__390x844.jpg
+  s6 question-2                        390x844    0  shots/s6_question-2__390x844.jpg
+  s6 question-3                        390x844    0  shots/s6_question-3__390x844.jpg
+  s6 question-4                        390x844    0  shots/s6_question-4__390x844.jpg
+  s6 question-5                        390x844    0  shots/s6_question-5__390x844.jpg
+  s6 three-fields                      390x844    0  shots/s6_three-fields__390x844.jpg
+  s6 saved-card                        390x844    0  shots/s6_saved-card__390x844.jpg
+  s6 question-1+long                   390x844    0  shots/s6_question-1+long__390x844.jpg
+  s6 question-2+long                   390x844    0  shots/s6_question-2+long__390x844.jpg
+  s6 question-3+long                   390x844    0  shots/s6_question-3+long__390x844.jpg
+  s6 question-4+long                   390x844    0  shots/s6_question-4+long__390x844.jpg
+  s6 question-5+long                   390x844    0  shots/s6_question-5+long__390x844.jpg
+  s6 three-fields+long                 390x844    0  shots/s6_three-fields+long__390x844.jpg
+  s6 saved-card+long                   390x844    0  shots/s6_saved-card+long__390x844.jpg
+  s6 three-fields-stored-60+long       390x844    0  shots/s6_three-fields-stored-60+long__390x844.jpg
+  s6 saved-card-stored-60+long         390x844    0  shots/s6_saved-card-stored-60+long__390x844.jpg
+  universe empty                       390x844    0  shots/universe_empty__390x844.jpg
+  universe one-entry                   390x844    0  shots/universe_one-entry__390x844.jpg
+  universe month                       390x844   23  shots/universe_month__390x844.jpg
+  universe abandoned-partial           390x844    0  shots/universe_abandoned-partial__390x844.jpg
+  universe month+long                  390x844   11  shots/universe_month+long__390x844.jpg
+  profile empty                        390x844    0  shots/profile_empty__390x844.jpg
+  profile saved                        390x844    1  shots/profile_saved__390x844.jpg
+  profile editing                      390x844    5  shots/profile_editing__390x844.jpg
+  profile saved+long                   390x844    2  shots/profile_saved+long__390x844.jpg
+  profile editing+long                 390x844    5  shots/profile_editing+long__390x844.jpg
+  s6 question-1                        414x896    0  shots/s6_question-1__414x896.jpg
+  s6 question-2                        414x896    0  shots/s6_question-2__414x896.jpg
+  s6 question-3                        414x896    0  shots/s6_question-3__414x896.jpg
+  s6 question-4                        414x896    0  shots/s6_question-4__414x896.jpg
+  s6 question-5                        414x896    0  shots/s6_question-5__414x896.jpg
+  s6 three-fields                      414x896    0  shots/s6_three-fields__414x896.jpg
+  s6 saved-card                        414x896    0  shots/s6_saved-card__414x896.jpg
+  s6 question-1+long                   414x896    0  shots/s6_question-1+long__414x896.jpg
+  s6 question-2+long                   414x896    0  shots/s6_question-2+long__414x896.jpg
+  s6 question-3+long                   414x896    0  shots/s6_question-3+long__414x896.jpg
+  s6 question-4+long                   414x896    0  shots/s6_question-4+long__414x896.jpg
+  s6 question-5+long                   414x896    0  shots/s6_question-5+long__414x896.jpg
+  s6 three-fields+long                 414x896    0  shots/s6_three-fields+long__414x896.jpg
+  s6 saved-card+long                   414x896    0  shots/s6_saved-card+long__414x896.jpg
+  s6 three-fields-stored-60+long       414x896    0  shots/s6_three-fields-stored-60+long__414x896.jpg
+  s6 saved-card-stored-60+long         414x896    0  shots/s6_saved-card-stored-60+long__414x896.jpg
+  universe empty                       414x896    0  shots/universe_empty__414x896.jpg
+  universe one-entry                   414x896    0  shots/universe_one-entry__414x896.jpg
+  universe month                       414x896   22  shots/universe_month__414x896.jpg
+  universe abandoned-partial           414x896    0  shots/universe_abandoned-partial__414x896.jpg
+  universe month+long                  414x896   11  shots/universe_month+long__414x896.jpg
+  profile empty                        414x896    0  shots/profile_empty__414x896.jpg
+  profile saved                        414x896    0  shots/profile_saved__414x896.jpg
+  profile editing                      414x896    5  shots/profile_editing__414x896.jpg
+  profile saved+long                   414x896    2  shots/profile_saved+long__414x896.jpg
+  profile editing+long                 414x896    5  shots/profile_editing+long__414x896.jpg
+  s6 question-1                        844x390    0  shots/s6_question-1__844x390.jpg
+  s6 question-2                        844x390    0  shots/s6_question-2__844x390.jpg
+  s6 question-3                        844x390    0  shots/s6_question-3__844x390.jpg
+  s6 question-4                        844x390    0  shots/s6_question-4__844x390.jpg
+  s6 question-5                        844x390    0  shots/s6_question-5__844x390.jpg
+  s6 three-fields                      844x390    0  shots/s6_three-fields__844x390.jpg
+  s6 saved-card                        844x390    0  shots/s6_saved-card__844x390.jpg
+  s6 question-1+long                   844x390    0  shots/s6_question-1+long__844x390.jpg
+  s6 question-2+long                   844x390    0  shots/s6_question-2+long__844x390.jpg
+  s6 question-3+long                   844x390    0  shots/s6_question-3+long__844x390.jpg
+  s6 question-4+long                   844x390    0  shots/s6_question-4+long__844x390.jpg
+  s6 question-5+long                   844x390    0  shots/s6_question-5+long__844x390.jpg
+  s6 three-fields+long                 844x390    0  shots/s6_three-fields+long__844x390.jpg
+  s6 saved-card+long                   844x390    0  shots/s6_saved-card+long__844x390.jpg
+  s6 three-fields-stored-60+long       844x390    0  shots/s6_three-fields-stored-60+long__844x390.jpg
+  s6 saved-card-stored-60+long         844x390    0  shots/s6_saved-card-stored-60+long__844x390.jpg
+  universe empty                       844x390    0  shots/universe_empty__844x390.jpg
+  universe one-entry                   844x390    0  shots/universe_one-entry__844x390.jpg
+  universe month                       844x390    0  shots/universe_month__844x390.jpg
+  universe abandoned-partial           844x390    0  shots/universe_abandoned-partial__844x390.jpg
+  universe month+long                  844x390    0  shots/universe_month+long__844x390.jpg
+  profile empty                        844x390    0  shots/profile_empty__844x390.jpg
+  profile saved                        844x390    0  shots/profile_saved__844x390.jpg
+  profile editing                      844x390    0  shots/profile_editing__844x390.jpg
+  profile saved+long                   844x390    0  shots/profile_saved+long__844x390.jpg
+  profile editing+long                 844x390    0  shots/profile_editing+long__844x390.jpg

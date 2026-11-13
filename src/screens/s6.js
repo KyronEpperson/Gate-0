@@ -26,9 +26,13 @@
         createdAt: existing ? existing.createdAt : null,
         returnTo: ctx && ctx.params && ctx.params.returnTo
       };
+      st.more = G._records.watchMore ? G._records.watchMore(root) : null; // bottom fade when more is below (L19)
       render(true);
     },
-    unmount: function () { st = null; }
+    unmount: function () {
+      if (st && st.more) st.more.stop();
+      st = null;
+    }
   });
 
   function leave() {
@@ -77,7 +81,7 @@
       collect = function () { if (st) st.answers[i] = t.value; };
       actions.appendChild(G.ui.button(UI.next, function () { go(i + 1); }, "primary"));
       if (i > 0) actions.appendChild(G.ui.button(UI.back, function () { go(i - 1); }, "text"));
-      focusLater(t);
+      place(first, t, q);
     } else if (st.step === 5) {
       var inputs = {};
       var order = [["name", 20, null], ["year", 12, "numeric"], ["identity", 60, null]];
@@ -101,11 +105,14 @@
       };
       actions.appendChild(G.ui.button(UI.save, save, "primary"));
       actions.appendChild(G.ui.button(UI.back, function () { go(4); }, "text"));
-      focusLater(inputs.name);
+      place(first, inputs.name, top.firstChild);
     } else {
       var p = R.loadProfile();
-      if (p) body.appendChild(R.card(p));
-      actions.appendChild(G.ui.button(UI.go, leave, "primary"));
+      var cardNode = p ? R.card(p) : null;
+      if (cardNode) body.appendChild(cardNode);
+      var goBtn = G.ui.button(UI.go, leave, "primary");
+      actions.appendChild(goBtn);
+      if (!first) st.focusAfter = cardNode || goBtn;
     }
     wrap.appendChild(actions);
 
@@ -115,6 +122,21 @@
       skip.classList.add("g0r-skip");
       wrap.appendChild(skip);
     }
+    if (!first) {
+      // A re-render removed the button that held focus: put it back inside the screen at once.
+      root.scrollTop = 0;
+      var target = st.focusAfter;
+      st.focusAfter = null;
+      if (target) R.focusQuiet(target);
+    }
+  }
+
+  // Where focus goes on a step. First mount: the field after 60 ms on a fine pointer (the core has
+  // just moved focus to the screen), nothing on touch. A re-render (step change): at once, the field
+  // for a keyboard or mouse user; on touch the step's text (no on-screen keyboard over the question).
+  function place(first, fieldNode, textNode) {
+    if (first) { focusLater(fieldNode); return; }
+    st.focusAfter = G._records.inputMode() === "touch" ? textNode : fieldNode;
   }
 
   function save() {

@@ -1,0 +1,70 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L18/index.html  seed 20261112  2026-11-12 23:06
+states measured: 5 (1 states x sizes 320x568, 360x740, 390x844, 414x896, 844x390)
+issues: 11 (from 24 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== src/core/core.css  (10 issues, top score 18.8)
+   1. [target] score 18.8  div.g0-debug > button.g0-debug__copy
+      text: "copy"
+      worst: debug overlay-on-s4 @ 320x568: {"width": 40, "height": 12, "min": 44, "disabled": false}
+      where (1 states, sizes 320x568, 360x740, 390x844, 414x896): debug overlay-on-s4 @ 320x568,360x740,390x844,414x896
+      crop: crops/debug_overlay-on-s4__320x568__target__37e5925445.png  (+3)
+   2. [clipped] score 18.0  div.g0-debug > pre.g0-debug__text
+      text: "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n"
+      worst: debug overlay-on-s4 @ 320x568: {"by": "div.g0-debug", "axis": "x", "text": {"l": 20, "t": 555, "r": 333.1, "b": 568}, "box": {"l": 16, "t": 556, "r": 304, "b": 568}}
+      where (1 states, sizes 320x568, 360x740, 390x844): debug overlay-on-s4 @ 320x568,360x740,390x844
+      crop: crops/debug_overlay-on-s4__320x568__clipped__7afcaaf579.png  (+2)
+   3. [small] score 16.0  div.g0-debug > pre.g0-debug__text
+      text: "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n"
+      worst: debug overlay-on-s4 @ 320x568: {"fontPx": 9, "cssPx": 9, "scale": 1, "min": 12}
+      where (1 states, sizes 320x568, 360x740, 390x844, 414x896): debug overlay-on-s4 @ 320x568,360x740,390x844,414x896
+      crop: crops/debug_overlay-on-s4__320x568__small__fb9ccba2f5.png  (+3)
+   4. [small] score 16.0  div.g0-debug > button.g0-debug__copy
+      text: "copy"
+      worst: debug overlay-on-s4 @ 320x568: {"fontPx": 9, "cssPx": 9, "scale": 1, "min": 12}
+      where (1 states, sizes 320x568, 360x740, 390x844, 414x896): debug overlay-on-s4 @ 320x568,360x740,390x844,414x896
+      crop: crops/debug_overlay-on-s4__320x568__small__a23c9779ce.png  (+3)
+   5. [overlap/text-text] score 14.0  div.g0-debug > pre.g0-debug__text
+      text: "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n"
+      worst: debug overlay-on-s4 @ 320x568: {"kind": "text-text", "with": "div.g0-debug > button.g0-debug__copy", "withText": "copy", "overlapW": 20.1, "overlapH": 13}
+      where (1 states, sizes 320x568, 360x740): debug overlay-on-s4 @ 320x568,360x740
+      crop: crops/debug_overlay-on-s4__320x568__overlap__6679f4a70a.png  (+1)
+   6. [offscreen] score 9.8  div.g0-debug > pre.g0-debug__text
+      text: "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n"
+      worst: debug overlay-on-s4 @ 320x568: {"textLeft": 20, "textRight": 333.1, "frameLeft": 0, "frameRight": 320, "pastBy": 13.1}
+      where (1 states, sizes 320x568): debug overlay-on-s4 @ 320x568
+      crop: crops/debug_overlay-on-s4__320x568__offscreen__48fd35fc3a.png
+   7. [measure] score 9.5  div.g0-debug > pre.g0-debug__text
+      text: "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n"
+      worst: debug overlay-on-s4 @ 320x568: {"inkWidth": 313.1, "boxWidth": 240, "frameWidth": 320, "pct": 97.9, "maxPct": 85}
+      where (1 states, sizes 320x568, 360x740): debug overlay-on-s4 @ 320x568,360x740
+      crop: crops/debug_overlay-on-s4__320x568__measure__1745bc0353.png  (+1)
+   8. [overlap/text-control] score 8.3  div.g0-debug > pre.g0-debug__text
+      text: "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n"
+      worst: debug overlay-on-s4 @ 320x568: {"kind": "text-control", "with": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice", "withText": "간절한 밤 정말 이루고 싶은 것이 있어요", "overlapW": 272, "overlapH": 13}
+      where (1 states, sizes 320x568): debug overlay-on-s4 @ 320x568
+      crop: crops/debug_overlay-on-s4__320x568__overlap__664daae396.png
+   9. [overlap/text-control] score 8.3  div.g0-debug > button.g0-debug__copy
+      text: "copy"
+      worst: debug overlay-on-s4 @ 320x568: {"kind": "text-control", "with": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice", "withText": "간절한 밤 정말 이루고 싶은 것이 있어요", "overlapW": 20.1, "overlapH": 13}
+      where (1 states, sizes 320x568): debug overlay-on-s4 @ 320x568
+      crop: crops/debug_overlay-on-s4__320x568__overlap__b6b1175e59.png
+  10. [overlap/control-control] score 8.0  div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice
+      text: "간절한 밤 정말 이루고 싶은 것이 있어요"
+      worst: debug overlay-on-s4 @ 320x568: {"kind": "control-control", "with": "div.g0-debug > button.g0-debug__copy", "withText": "copy", "overlapW": 32, "overlapH": 12}
+      where (1 states, sizes 320x568): debug overlay-on-s4 @ 320x568
+      crop: crops/debug_overlay-on-s4__320x568__overlap__d39b1bbcd8.png
+
+== src/screens/s4.css  (1 issues, top score 5.7)
+  11. [fold] score 5.7  div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice
+      text: "간절한 밤 정말 이루고 싶은 것이 있어요"
+      worst: debug overlay-on-s4 @ 320x568: {"top": 488, "bottom": 571, "viewportBottom": 568}
+      where (1 states, sizes 320x568): debug overlay-on-s4 @ 320x568
+      crop: crops/debug_overlay-on-s4__320x568__fold__3e0b4a2c00.png
+
+== coverage: every state at every size (screenshot, findings)
+  debug overlay-on-s4                  320x568   11  shots/debug_overlay-on-s4__320x568.jpg
+  debug overlay-on-s4                  360x740    6  shots/debug_overlay-on-s4__360x740.jpg
+  debug overlay-on-s4                  390x844    4  shots/debug_overlay-on-s4__390x844.jpg
+  debug overlay-on-s4                  414x896    3  shots/debug_overlay-on-s4__414x896.jpg
+  debug overlay-on-s4                  844x390    0  shots/debug_overlay-on-s4__844x390.jpg

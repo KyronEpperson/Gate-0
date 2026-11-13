@@ -1,0 +1,39 @@
+  FAIL L18: ui.away, ui.hold and ui.onAway exist
+  FAIL away(): visibilitychange -> pageshow gives false/true/false (false/true/true)
+  FAIL away(): visibilitychange -> focus gives false/true/false (false/true/true)
+  FAIL away(): pagehide -> pageshow gives false/true/false (false/true/true)
+  FAIL away(): pagehide -> focus gives false/true/false (false/true/true)
+  FAIL away(): freeze -> visibilitychange gives false/true/false (false/false/false)
+  FAIL away(): freeze -> pageshow gives false/true/false (false/false/false)
+  FAIL away(): freeze -> focus gives false/true/false (false/false/false)
+  FAIL away(): freeze -> resume gives false/true/false (false/false/false)
+  FAIL trusted pointerdown after visibilitychange: returns, timer fires with 600 left (-35401)
+  FAIL trusted pointerdown after pagehide: returns, timer fires with 600 left (-35401)
+  FAIL untrusted pointerdown after freeze: still away, timer held (away=false, n=0)
+  FAIL trusted pointerdown after freeze: returns, timer fires with 600 left (-35401)
+  FAIL trusted touchstart after visibilitychange: returns, timer fires with 600 left (-35401)
+  FAIL trusted touchstart after pagehide: returns, timer fires with 600 left (-35401)
+  FAIL untrusted touchstart after freeze: still away, timer held (away=false, n=0)
+  FAIL trusted touchstart after freeze: returns, timer fires with 600 left (-35401)
+  FAIL trusted keydown after visibilitychange: returns, timer fires with 600 left (-35401)
+  FAIL trusted keydown after pagehide: returns, timer fires with 600 left (-35401)
+  FAIL untrusted keydown after freeze: still away, timer held (away=false, n=0)
+  FAIL trusted keydown after freeze: returns, timer fires with 600 left (-35401)
+  FAIL s7 compat: synthetic window focus still returns ()
+  FAIL onAway: fn(true) once on hide, fn(false) once on return ()
+  FAIL onAway: freeze then trusted touch ()
+  FAIL onAway: release removes it and its scope cleanup
+  FAIL onAway: a throwing callback does not stop the others
+  FAIL hold: CSS animation and transition paused 30 s at the same progress (30500/30500)
+  FAIL hold: an animation that starts while away is paused too
+  FAIL hold: progress continues from the held point (30600)
+  FAIL hold: freeze -> visibilitychange held and resumed
+  FAIL hold: freeze -> pageshow held and resumed
+  FAIL hold: freeze -> focus held and resumed
+  FAIL hold: freeze -> resume held and resumed
+  FAIL hold: freeze -> input held and resumed
+  FAIL hold made while away: pauses at once
+  FAIL fallback: g0-held while away, removed on return
+  FAIL unmount test: hold and onAway work while mounted
+  FAIL unmount: hold and onAway released automatically (running, )
+timers_test: 302 passed, 38 failed

@@ -8,6 +8,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SHOTS = os.path.join(HERE, "shots")
 PAGE = "file://" + os.path.join(HERE, "index.html")
 HANDOFF = open("/home/claude/gate0_handoff.txt", encoding="utf-8").read()
+sys.path.insert(0, os.path.dirname(HERE))
+import make_harness  # noqa: E402
+make_harness.ensure("mind")  # shell part of index.html from src/core/shell.html
 MOCK = open(os.path.join(HERE, "three-mock.js"), encoding="utf-8").read()
 os.makedirs(SHOTS, exist_ok=True)
 

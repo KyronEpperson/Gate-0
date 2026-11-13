@@ -1,0 +1,45 @@
+/* Gate 0 — S1 opening monologue. Stars and her text only. */
+
+.g0-screen.s1 {
+  justify-content: center;
+  align-items: center;
+  padding-top: 40px;
+}
+/* Skip: s1 leaves at once, like the prototype (the core reads this zero fade and mounts S2 straight
+   away). The automatic hand-off keeps the core fade-out. */
+.g0-screen.s1.s1-skipped.g0-leaving { transition: none; }
+
+/* The poem box is 85% of the screen (not of the padded content box), as in the prototype. */
+.g0-screen.s1 > .s1-poem {
+  width: calc((100% + 2 * var(--pad)) * 0.85);
+  max-width: calc((100% + 2 * var(--pad)) * 0.85);
+  margin: -28px auto 0;
+  font-size: 17px;
+  line-height: var(--lh);
+  color: var(--cream);
+  text-align: center;
+}
+.s1-poem .g0-stanza + .g0-stanza { margin-top: 1.5em; }
+.s1-poem .g0-line { white-space: nowrap; }
+.s1-poem.s1-wrap .g0-line { white-space: normal; }
+.s1-poem .g0-line.g0-pending { opacity: 0; transform: translateY(6px); }
+.s1-poem .g0-line.g0-shown {
+  opacity: 1;
+  transform: none;
+  transition: opacity 2.2s ease, transform 2.6s var(--ease);
+}
+
+/* "건너뛰기": always there, quiet, at the bottom. */
+.g0-screen.s1 > .s1-skip {
+  position: absolute;
+  left: 50%;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  min-width: 96px;
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .s1-poem .g0-line.g0-pending { transform: none; }
+  .s1-poem .g0-line.g0-shown { transform: none; transition: opacity 1.2s ease; }
+}

@@ -234,17 +234,118 @@
   // the core keeps its own "away" state: every return signal re-arms all paused timers, and a timer made
   // after a return starts at once even if document.hidden is stale. Listeners are attached once, guarded
   // for a bare window.
+  // A trusted pointerdown, touchstart or keydown while away is also a return (some browsers send no
+  // visibility event after a lock screen); a synthetic (untrusted) one is not.
+  // The same away state drives ui.away(), ui.hold(root) and ui.onAway(fn).
   var win = typeof window !== "undefined" ? window : null;
   var pageAway = !!(doc && doc.hidden);
-  var live = [];   // active pausable timers: { away(), back() }
-  function pageHide() { pageAway = true; live.slice().forEach(function (x) { x.away(); }); }
-  function pageBack() { pageAway = false; live.slice().forEach(function (x) { x.back(); }); }
+  var live = [];     // active pausable timers: { away(), back() }
+  var holds = [];    // active holds: { away(), back() }
+  var awayFns = [];  // onAway callbacks
+  function each(list, name) { list.slice().forEach(function (x) { try { x[name](); } catch (e) { report(e, "away"); } }); }
+  function tell(list, v) { list.slice().forEach(function (fn) { try { fn(v); } catch (e) { report(e, "away"); } }); }
+  function pageHide() {
+    var was = pageAway;
+    pageAway = true;
+    each(live, "away");
+    each(holds, "away");
+    if (!was) tell(awayFns, true);
+  }
+  function pageBack() {
+    var was = pageAway;
+    pageAway = false;
+    each(live, "back");
+    each(holds, "back");
+    if (was) tell(awayFns, false);
+  }
   on(doc, "visibilitychange", function () { if (doc.hidden) pageHide(); else pageBack(); });
   on(doc, "freeze", pageHide);
   on(doc, "resume", function () { if (!doc.hidden) pageBack(); });
   on(win, "pagehide", pageHide);
   on(win, "pageshow", pageBack);
   on(win, "focus", pageBack);
+  ["pointerdown", "touchstart", "keydown"].forEach(function (t) {
+    on(doc, t, function (ev) { if (pageAway && ev && ev.isTrusted === true) pageBack(); }, { capture: true, passive: true });
+  });
+
+  // Remove fn from a list and from a scope's cleanups; returned as the "release" of a registration.
+  function register(s, list, item, stop) {
+    var gone = false;
+    var release = function () {
+      if (gone) return;
+      gone = true;
+      var i = list.indexOf(item);
+      if (i >= 0) list.splice(i, 1);
+      var k = s.cleanups.indexOf(release);
+      if (k >= 0) s.cleanups.splice(k, 1);
+      if (stop) { try { stop(); } catch (e) { report(e, "away"); } }
+    };
+    list.push(item);
+    s.cleanups.push(release);
+    return release;
+  }
+
+  ui.away = function () { return pageAway; };
+
+  ui.onAway = function (fn) {
+    if (typeof fn !== "function") return function () {};
+    return register(scope, awayFns, fn, null);
+  };
+
+  // While away, every running CSS animation and transition under root is paused (Web Animations API),
+  // including ones that start while away; on return the ones it paused play on from the same point.
+  // Without getAnimations, root gets the class g0-held (core.css pauses CSS animations under it).
+  ui.hold = function (root) {
+    var noop = function () {};
+    try {
+      if (!root || typeof root !== "object" || !root.classList) return noop;
+      var useApi = typeof root.getAnimations === "function";
+      var paused = [], held = false, mo = null;
+      var sweep = function () {
+        if (!held || !useApi) return;
+        var list;
+        try { list = root.getAnimations({ subtree: true }); } catch (e) { return; }
+        list.forEach(function (a) {
+          if (a.playState === "running" && paused.indexOf(a) < 0) {
+            try { a.pause(); paused.push(a); } catch (e) { /* ignore */ }
+          }
+        });
+      };
+      var onStart = function () { sweep(); };
+      var EVTS = ["transitionrun", "transitionstart", "animationstart"];
+      var item = {
+        away: function () {
+          if (!held) {
+            held = true;
+            if (!useApi) { try { root.classList.add("g0-held"); } catch (e) { /* ignore */ } return; }
+            EVTS.forEach(function (t) { on(root, t, onStart, true); });
+            try {
+              if (typeof MutationObserver === "function") {
+                // A change under root while away (a class, a style, a new node) can start an animation:
+                // getAnimations() in the observer's microtask sees it before it moves.
+                mo = new MutationObserver(sweep);
+                mo.observe(root, { subtree: true, childList: true, attributes: true });
+              }
+            } catch (e) { mo = null; }
+          }
+          sweep();
+        },
+        back: function () {
+          if (!held) return;
+          held = false;
+          try { root.classList.remove("g0-held"); } catch (e) { /* ignore */ }
+          EVTS.forEach(function (t) { off(root, t, onStart, true); });
+          if (mo) { try { mo.disconnect(); } catch (e) { /* ignore */ } mo = null; }
+          var list = paused;
+          paused = [];
+          list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
+        }
+      };
+      var release = register(scope, holds, item, item.back);
+      if (pageAway) item.away();
+      return release;
+    } catch (e) { report(e, "hold"); return noop; }
+  };
 
   function pausable(s, fn, ms) {
     var left = ms, startedAt = 0, t = null, done = false;
@@ -870,6 +971,15 @@
     s.errors.forEach(function (x) { lines.push("! " + (x.message.length > 80 ? x.message.slice(0, 79) + "…" : x.message) + " (" + (x.screen || "-") + ")"); });
     return lines.join("\n");
   }
+  // The overlay's one visible line (errors first, after the screen); copy gives the full snapshotText.
+  function snapshotLine(s) {
+    var parts = ["screen " + (s.screen || "-") + " " + (s.sinceMountMs == null ? "-" : (s.sinceMountMs / 1000).toFixed(1) + "s")];
+    s.errors.slice().reverse().forEach(function (x) { parts.push("! " + x.message + " (" + (x.screen || "-") + ")"); });
+    parts.push("stars " + (s.starfield || "-"), "THREE " + (s.three ? "yes" : "no"),
+      s.viewport.width + "×" + s.viewport.height + "@" + s.dpr, "reduced " + (s.reducedMotion ? "on" : "off"));
+    if (!s.errors.length) parts.push("errors none");
+    return parts.join(" · ").replace(/\s+/g, " ");
+  }
 
   var debugView = null;
   function makeDebugView() {
@@ -883,6 +993,7 @@
     copyBtn.addEventListener("click", function (ev) {
       ev.stopPropagation();
       view.render();
+      var full = snapshotText(snapshot());
       try {
         var range = document.createRange();
         range.selectNodeContents(pre);
@@ -892,7 +1003,7 @@
       } catch (e) { /* selection unavailable */ }
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(pre.textContent).then(null, function () { /* selected only */ });
+          navigator.clipboard.writeText(full).then(null, function () { /* selected only */ });
         }
       } catch (e) { /* selected only */ }
     });
@@ -902,7 +1013,7 @@
     var view = {
       node: box,
       render: function () {
-        var t = snapshotText(snapshot());
+        var t = snapshotLine(snapshot());
         // Keep a user's selection intact between refreshes.
         if (pre.textContent !== t && !(window.getSelection && String(window.getSelection()).length &&
             box.contains(window.getSelection().anchorNode))) pre.textContent = t;

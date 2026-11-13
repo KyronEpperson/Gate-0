@@ -1,0 +1,46 @@
+{
+ "mode": "quick",
+ "ok": true,
+ "runners": [
+  {
+   "name": "copy_check",
+   "command": "python3 test/copy_check.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 0.1,
+   "counts": {
+    "strings": 118,
+    "mismatches": 0
+   },
+   "log": "/tmp/gate0_run_all.KPLe7O/copy_check.log"
+  },
+  {
+   "name": "node_check",
+   "command": "bash -c node_check",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 0.4,
+   "counts": {
+    "files": 17,
+    "failed": 0
+   },
+   "log": "/tmp/gate0_run_all.KPLe7O/node_check.log"
+  },
+  {
+   "name": "full_flow",
+   "command": "python3 test/full_flow.py",
+   "status": "pass",
+   "exit_code": 0,
+   "seconds": 328.6,
+   "counts": {
+    "passes": 2,
+    "passes_ok": 2,
+    "failures": 0,
+    "script_errors": 0
+   },
+   "log": "/tmp/gate0_run_all.KPLe7O/full_flow.log"
+  }
+ ],
+ "failed": [],
+ "logs": "/tmp/gate0_run_all.KPLe7O"
+}

@@ -16,7 +16,10 @@ Math.random is replaced, before any app script runs, by a seeded generator with 
 site (the caller's line:column, found from the stack). Ride, greeting, affirmation and action picks then
 repeat run to run for the same build and seed, however many frames the animated effects draw from their
 own call sites. Line positions differ between the normal and the --min build, so the same seed draws
-differently in the two builds.
+differently in the two builds. The stream continues across the mid-run reload: each page load in the tab
+gets its own derived seed (load 0 uses the seed itself, load k uses "seed:k"; the load count is kept in
+sessionStorage), so nights 3 and 4 do not repeat the draws of nights 1 and 2. The ride and greeting
+drawn each night are printed ("draws:" note).
 
 Usage: python3 test/full_flow.py [--page PATH] [--seed N] [--shots DIR]
   (no --page)   build dist/index.html with build.py and drive it, as always
@@ -53,9 +56,20 @@ SEED = DEFAULT_SEED  # read by Driver; main() sets it from --seed
 PAGE_URL = "/test/full_flow_page.html"  # path of the page on the test server; main() sets it for --page
 
 # Harness only: seeded Math.random, one mulberry32 stream per call site. The stream for a site starts
-# from hash(seed, "line:col") and advances only when that site draws, so particle and flap effects
+# from hash(load seed, "line:col") and advances only when that site draws, so particle and flap effects
 # (their own sites, a frame-dependent number of draws) cannot shift the ride or affirmation picks.
+# Load seed: the seed itself on the tab's first load (so a single-load harness such as the layout audit
+# draws exactly as before), "seed:k" on its k-th reload. The count lives in sessionStorage, which
+# survives a reload in the same tab; only the top frame counts a load. window.__g0Seed reports it.
 SEED_JS = r"""(seed => {
+  let load = 0;
+  try {
+    const k = '__g0_seed_load', prev = sessionStorage.getItem(k);
+    if (window.top === window) { load = prev === null ? 0 : parseInt(prev, 10) + 1; sessionStorage.setItem(k, String(load)); }
+    else load = prev === null ? 0 : parseInt(prev, 10);
+  } catch (e) { load = 0; }
+  const base = load ? seed + ':' + load : String(seed);
+  window.__g0Seed = { seed: seed, load: load };
   const streams = new Map();
   const hash = (str, h) => { for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619);
     return h >>> 0; };
@@ -67,7 +81,7 @@ SEED_JS = r"""(seed => {
     const m = /:(\d+):(\d+)\)?\s*$/.exec(line);
     const key = m ? m[1] + ':' + m[2] : line.trim();
     let s = streams.get(key);
-    if (s === undefined) s = hash(key, hash(String(seed), 2166136261));
+    if (s === undefined) s = hash(key, hash(base, 2166136261));
     s = (s + 0x6D2B79F5) >>> 0;
     streams.set(key, s);
     let t = s;
@@ -182,6 +196,7 @@ class Driver:
                                             locale="ko-KR")
         self.page = self.ctx.new_page()
         self.errors, self.fails, self.gaps, self.notes = [], [], set(), []
+        self.draws = []  # (night, page load, ride, greeting) per night
         self.page.on("pageerror", lambda e: self.errors.append("pageerror: " + str(e)))
         self.page.on("console", self._console)
         self.page.route(CDN, lambda r: r.abort())
@@ -281,9 +296,14 @@ class Driver:
         t_start = time.time()
         before = len(self.journal())
         seen, last, s6_count, shots_taken = [], None, 0, set()
+        greeting = None
         for _ in range(900):
             st = self.state()
             cur = st["cur"]
+            if cur == "s2" and greeting is None:
+                greeting = self.page.evaluate(
+                    "(() => { const g = document.querySelector('[data-screen=s2] .s2-greet');"
+                    " return g ? g.textContent.trim() : null; })()")
             if cur != last:
                 seen.append(cur)
                 last = cur
@@ -361,6 +381,8 @@ class Driver:
         expect_s6 = skip_s6 or fill_s6
         if expect_s6 != ("s6" in seen):
             self.fail(f"{night}: s6 {'missing' if expect_s6 else 'shown unexpectedly'}")
+        load = self.page.evaluate("window.__g0Seed ? __g0Seed.load : null")
+        self.draws.append((night, load, j[-1].get("ride") if len(j) > before else None, greeting))
         print(f"  [{self.label}] {night}: {' > '.join(seen)}  (journal {before} -> {len(j)}, {time.time() - t_start:.0f}s)", flush=True)
         return seen
 
@@ -426,6 +448,10 @@ def run(p, base, label, reduced):
     j = d.journal()
     if len(j) != 4:
         d.fail(f"journal has {len(j)} entries after four nights")
+    d.notes.append("draws: " + "; ".join(f"{n} (load {ld}) ride={r} greeting={g!r}" for n, ld, r, g in d.draws))
+    pairs = [(r, g) for _, _, r, g in d.draws]
+    if len(pairs) == 4 and pairs[2:] == pairs[:2]:
+        d.notes.append("draws: nights 3-4 repeat nights 1-2 (seeded stream restarted at the reload)")
     for e in d.errors:
         d.fail(e)
     d.close()

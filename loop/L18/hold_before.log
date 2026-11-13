@@ -1,0 +1,41 @@
+[hold] FAIL  26/66 hold checks
+    FAIL ui.hold / ui.away / ui.onAway exist
+    FAIL vis -> vis: away() true while hidden (None/None)
+    FAIL vis -> vis: CSS animation paused 30 s + 400 ms real at the same progress ({'t': 749.8870000002591, 's': 'running'} -> {'t': 1166.5370000002592, 's': 'running'})
+    FAIL vis -> vis: CSS transition paused 30 s + 400 ms real at the same progress ({'t': 2149.912, 's': 'running'} -> {'t': 2566.5620000000004, 's': 'running'})
+    FAIL vis -> vis: held box outside the screen paused 30 s + 400 ms real at the same progress ({'t': 899.8810000001379, 's': 'running'} -> {'t': 1316.531000000138, 's': 'running'})
+    FAIL vis -> vis: away() false after return
+    FAIL vis -> vis: onAway called true then false ([])
+    FAIL page -> page: away() true while hidden (None/None)
+    FAIL page -> page: CSS animation paused 30 s + 400 ms real at the same progress ({'t': 1633.3150000002595, 's': 'running'} -> {'t': 11249.50500000026, 's': 'running'})
+    FAIL page -> page: CSS transition paused 30 s + 400 ms real at the same progress ({'t': 2166.7400000000002, 's': 'running'} -> {'t': 11782.93, 's': 'running'})
+    FAIL page -> page: held box outside the screen paused 30 s + 400 ms real at the same progress ({'t': 1783.3090000001382, 's': 'running'} -> {'t': 11399.499000000138, 's': 'running'})
+    FAIL page -> page: away() false after return
+    FAIL page -> page: onAway called true then false ([])
+    FAIL freeze -> freeze: away() true while hidden (None/None)
+    FAIL freeze -> freeze: CSS animation paused 30 s + 400 ms real at the same progress ({'t': 11732.81500000026, 's': 'running'} -> {'t': 21415.871000000257, 's': 'running'})
+    FAIL freeze -> freeze: CSS transition paused 30 s + 400 ms real at the same progress ({'t': 2166.6400000000012, 's': 'running'} -> {'t': 11849.696, 's': 'running'})
+    FAIL freeze -> freeze: held box outside the screen paused 30 s + 400 ms real at the same progress ({'t': 11882.80900000014, 's': 'running'} -> {'t': 21565.865000000136, 's': 'running'})
+    FAIL freeze -> freeze: away() false after return
+    FAIL freeze -> freeze: onAway called true then false ([])
+    FAIL vis -> focus: away() true while hidden (None/None)
+    FAIL vis -> focus: CSS animation paused 30 s + 400 ms real at the same progress ({'t': 21882.44900000026, 's': 'running'} -> {'t': 22282.40500000026, 's': 'running'})
+    FAIL vis -> focus: CSS transition paused 30 s + 400 ms real at the same progress ({'t': 2149.974, 's': 'running'} -> {'t': 2549.93, 's': 'running'})
+    FAIL vis -> focus: held box outside the screen paused 30 s + 400 ms real at the same progress ({'t': 22032.443000000138, 's': 'running'} -> {'t': 22432.39900000014, 's': 'running'})
+    FAIL vis -> focus: away() false after return
+    FAIL vis -> focus: onAway called true then false ([])
+    FAIL page -> pointer: away() true while hidden (None/None)
+    FAIL page -> pointer: CSS animation paused 30 s + 400 ms real at the same progress ({'t': 22765.71500000026, 's': 'running'} -> {'t': 23165.70500000026, 's': 'running'})
+    FAIL page -> pointer: CSS transition paused 30 s + 400 ms real at the same progress ({'t': 2166.6400000000012, 's': 'running'} -> {'t': 2566.63, 's': 'running'})
+    FAIL page -> pointer: held box outside the screen paused 30 s + 400 ms real at the same progress ({'t': 22915.709000000137, 's': 'running'} -> {'t': 23315.69900000014, 's': 'running'})
+    FAIL page -> pointer: untrusted pointerdown/keydown is not a return
+    FAIL page -> pointer: away() false after return
+    FAIL page -> pointer: onAway called true then false ([])
+    FAIL vis -> key: away() true while hidden (None/None)
+    FAIL vis -> key: CSS animation paused 30 s + 400 ms real at the same progress ({'t': 23649.115000000256, 's': 'running'} -> {'t': 24049.099000000257, 's': 'running'})
+    FAIL vis -> key: CSS transition paused 30 s + 400 ms real at the same progress ({'t': 2166.705999999998, 's': 'running'} -> {'t': 2566.689999999998, 's': 'running'})
+    FAIL vis -> key: held box outside the screen paused 30 s + 400 ms real at the same progress ({'t': 23799.109000000135, 's': 'running'} -> {'t': 24199.093000000135, 's': 'running'})
+    FAIL vis -> key: away() false after return
+    FAIL vis -> key: onAway called true then false ([])
+    FAIL onAway called once per transition (0 for 6 cycles)
+    FAIL after unmount: onAway no longer called

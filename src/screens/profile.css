@@ -205,3 +205,35 @@
   .g0r-fade,
   .g0r-universe .g0r-wrap > * { animation: g0r-fade .3s linear both !important; }
 }
+
+/* ---------------------------------------------------------------- scrolling (L19) */
+/* More content below the visible edge: the screen's bottom edge fades out softly, so it reads as
+   "keep scrolling". A mask (alpha only, no colour of its own), never a bar over the text; it goes
+   away once the end is in view. Toggled by watchMore() in profile.js. */
+.g0r.g0r-more {
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) calc(100% - 56px), rgba(0, 0, 0, .12) 100%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) calc(100% - 56px), rgba(0, 0, 0, .12) 100%);
+}
+/* A heading or card that only holds focus after a re-render never shows a ring. */
+.g0r [data-g0r-focus]:focus,
+.g0r [data-g0r-focus]:focus-visible { outline: none; }
+
+/* 320-wide phones: the saved Future Self fits one view with its actions (390 and up unchanged). */
+@media (max-width: 359px) {
+  .g0r-profile .g0r-wrap { padding-top: 4px; gap: 14px; }
+  .g0r-profile .g0r-actions { flex-direction: row; gap: 8px; margin-top: 0; }
+  .g0r-profile .g0r-actions .g0-btn { flex: 1 1 0; min-height: 44px; }
+  .g0r-profile .g0r-sheet { padding-bottom: 8px; }
+  .g0r-profile .g0r-card { padding: 16px 16px 14px; }
+  .g0r-profile .g0r-card::before { inset: 6px; }
+  .g0r-profile .g0r-card__kicker { margin-bottom: 4px; padding-top: 0; }
+  .g0r-profile .g0r-card__name { font-size: 24px; }
+  .g0r-profile .g0r-card__year { margin-top: 0; }
+  .g0r-profile .g0r-card__rule { margin: 8px auto; }
+  .g0r-profile .g0r-card__identity { font-size: 16px; }
+  .g0r-profile .g0r-qa { padding: 0 16px; }
+  .g0r-profile .g0r-qa__q { margin: 6px 0 0; }
+  .g0r-profile .g0r-qa__a { padding-bottom: 6px; font-size: 15px; }
+  .g0r-profile .g0r-sheet--edit { padding: 18px 16px 18px; }
+  .g0r-profile .g0r-empty { margin-top: 56px; }
+}

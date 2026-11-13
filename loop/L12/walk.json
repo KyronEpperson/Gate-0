@@ -2,10 +2,26 @@
  "noSteal": "outside:input#l12-typing",
  "coreFocusMoves": 9,
  "coreFocusMovesWithFocusVisibleTrue": 0,
- "keyTabStopsWithRing": 65,
+ "keyTabStopsWithRing": 64,
  "screenOwnFocus": [
   {
    "d": "s5:button[role=listitem] \"사랑\"",
+   "byKey": false,
+   "fv": true,
+   "outline": "solid 2px",
+   "core": false,
+   "screen": "s5"
+  },
+  {
+   "d": "s5:textarea",
+   "byKey": false,
+   "fv": true,
+   "outline": "none",
+   "core": false,
+   "screen": "s5"
+  },
+  {
+   "d": "s5:div",
    "byKey": false,
    "fv": true,
    "outline": "solid 2px",
@@ -23,7 +39,7 @@
   {
    "d": "s6:textarea#g0r-s6-q1",
    "byKey": false,
-   "fv": true,
+   "fv": false,
    "outline": "none",
    "core": false,
    "screen": "s6"
@@ -31,7 +47,7 @@
   {
    "d": "s6:textarea#g0r-s6-q2",
    "byKey": false,
-   "fv": true,
+   "fv": false,
    "outline": "none",
    "core": false,
    "screen": "s6"
@@ -39,7 +55,7 @@
   {
    "d": "s6:textarea#g0r-s6-q3",
    "byKey": false,
-   "fv": true,
+   "fv": false,
    "outline": "none",
    "core": false,
    "screen": "s6"
@@ -47,7 +63,7 @@
   {
    "d": "s6:textarea#g0r-s6-q4",
    "byKey": false,
-   "fv": true,
+   "fv": false,
    "outline": "none",
    "core": false,
    "screen": "s6"
@@ -55,7 +71,7 @@
   {
    "d": "s6:input#g0r-s6-name",
    "byKey": false,
-   "fv": true,
+   "fv": false,
    "outline": "none",
    "core": false,
    "screen": "s6"
@@ -72,6 +88,14 @@
    "d": "s6:input#g0r-s6-identity",
    "byKey": false,
    "fv": true,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s6:article \"미래의 나, 별, 2031, 빛나\"",
+   "byKey": false,
+   "fv": false,
    "outline": "none",
    "core": false,
    "screen": "s6"
@@ -156,7 +180,7 @@
    "focusAfter": "s2:section",
    "heading": null,
    "said": [
-    "어서 오세요. 오늘 밤도 문이 열렸어요."
+    "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
    ],
    "s0": {
     "cur": "s2",
@@ -190,7 +214,7 @@
    "screenOwnFocus": [],
    "screenOwnFocusRing": [],
    "entryLog": [
-    "enter:어서 오세요. 오늘 밤도 문이 열렸어요."
+    "enter:좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
    ],
    "tabOrder": [
     "s2:button \"입장하기\"",
@@ -357,7 +381,7 @@
   {
    "night": "plain",
    "screen": "s6",
-   "focusAtMount": "s6:textarea#g0r-s6-q0",
+   "focusAtMount": "s6:section",
    "focusAfter": "s6:textarea#g0r-s6-q0",
    "heading": null,
    "said": [
@@ -366,12 +390,12 @@
    "s0": {
     "cur": "s6",
     "mounted": true,
-    "active": "s6:textarea#g0r-s6-q0",
-    "activeIsSection": false,
+    "active": "s6:section",
+    "activeIsSection": true,
     "activeIsHeading": false,
-    "activeCore": false,
+    "activeCore": true,
     "activeOutline": "none",
-    "activeFV": true,
+    "activeFV": false,
     "heading": null,
     "containerLive": null,
     "ann": {
@@ -452,12 +476,12 @@
     "enter-none:"
    ],
    "tabOrder": [
-    "s7:div[role=button]",
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\"",
     "BODY",
-    "s7:div[role=button]"
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\""
    ],
    "shiftTab": "BODY",
-   "afterFlip": "s7:div \"Drift Liner드리프트 라이\"",
+   "afterFlip": "s7:div \"Moon Elevator문 엘리베\"",
    "boardTabOrder": [
     "BODY",
     "s7:button \"탑승하기\"",
@@ -490,13 +514,7 @@
     },
     "secHidden": null,
     "secInert": false,
-    "leaving": [
-     {
-      "id": "s7",
-      "inert": true,
-      "hidden": "true"
-     }
-    ],
+    "leaving": [],
     "pendingVisibleToAT": 0,
     "pending": 0,
     "scroll": [
@@ -544,7 +562,13 @@
     },
     "secHidden": null,
     "secInert": false,
-    "leaving": [],
+    "leaving": [
+     {
+      "id": "s8",
+      "inert": true,
+      "hidden": "true"
+     }
+    ],
     "pendingVisibleToAT": 0,
     "pending": 0,
     "scroll": [
@@ -966,12 +990,12 @@
     "enter-none:"
    ],
    "tabOrder": [
-    "s7:div[role=button]",
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\"",
     "BODY",
-    "s7:div[role=button]"
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\""
    ],
    "shiftTab": "BODY",
-   "afterFlip": "s7:div \"Mist Crossing미스트 크\"",
+   "afterFlip": "s7:div \"Resonance Ferry레조넌\"",
    "boardTabOrder": [
     "BODY",
     "s7:button \"탑승하기\"",
@@ -1234,7 +1258,7 @@
    "focusAfter": "s2:section",
    "heading": null,
    "said": [
-    "여행자님, 오늘 밤도 무사히 도착하셨네요."
+    "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
    ],
    "s0": {
     "cur": "s2",
@@ -1268,7 +1292,7 @@
    "screenOwnFocus": [],
    "screenOwnFocusRing": [],
    "entryLog": [
-    "enter:여행자님, 오늘 밤도 무사히 도착하셨네요."
+    "enter:좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
    ],
    "tabOrder": [
     "s2:button \"입장하기\"",
@@ -1470,15 +1494,19 @@
     "s3": null
    },
    "coreFocus": "s7:section",
-   "screenOwnFocus": [],
-   "screenOwnFocusRing": [],
+   "screenOwnFocus": [
+    "s5:div"
+   ],
+   "screenOwnFocusRing": [
+    "s5:div solid 2px"
+   ],
    "entryLog": [
     "enter-none:"
    ],
    "tabOrder": [
-    "s7:div[role=button]",
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\"",
     "BODY",
-    "s7:div[role=button]"
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\""
    ],
    "shiftTab": "BODY",
    "afterFlip": "s7:div \"Drift Liner드리프트 라이\"",
@@ -1743,7 +1771,7 @@
    "focusAfter": "s2:section",
    "heading": null,
    "said": [
-    "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+    "여행자님, 오늘 밤도 무사히 도착하셨네요."
    ],
    "s0": {
     "cur": "s2",
@@ -1777,7 +1805,7 @@
    "screenOwnFocus": [],
    "screenOwnFocusRing": [],
    "entryLog": [
-    "enter:좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+    "enter:여행자님, 오늘 밤도 무사히 도착하셨네요."
    ],
    "tabOrder": [
     "s2:button \"입장하기\"",
@@ -1865,13 +1893,7 @@
     },
     "secHidden": null,
     "secInert": false,
-    "leaving": [
-     {
-      "id": "s3",
-      "inert": true,
-      "hidden": "true"
-     }
-    ],
+    "leaving": [],
     "pendingVisibleToAT": 0,
     "pending": 0,
     "scroll": [
@@ -1952,7 +1974,7 @@
     "s5:button[role=listitem] \"커리어\""
    ],
    "shiftTab": "s5:button[role=listitem] \"사랑\"",
-   "afterCategory": "BODY",
+   "afterCategory": "s5:textarea",
    "writeTabOrder": [
     "s5:button \"여기에 맡겨두기\"",
     "BODY",
@@ -2001,9 +2023,11 @@
    },
    "coreFocus": "s6:section",
    "screenOwnFocus": [
+    "s5:div",
     "s6:textarea#g0r-s6-q0"
    ],
    "screenOwnFocusRing": [
+    "s5:div solid 2px",
     "s6:textarea#g0r-s6-q0 none"
    ],
    "entryLog": [
@@ -2018,7 +2042,7 @@
    ],
    "shiftTab": "s6:textarea#g0r-s6-q0",
    "fieldsFocus": "s6:input#g0r-s6-name",
-   "cardStepFocus": "BODY",
+   "cardStepFocus": "s6:article \"미래의 나, 별, 2031, 빛나\"",
    "cardTabOrder": [
     "s6:button \"계속\"",
     "BODY",
@@ -2067,12 +2091,12 @@
     "enter-none:"
    ],
    "tabOrder": [
-    "s7:div[role=button]",
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\"",
     "BODY",
-    "s7:div[role=button]"
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\""
    ],
    "shiftTab": "BODY",
-   "afterFlip": "s7:div \"Resonance Ferry레조넌\"",
+   "afterFlip": "s7:div \"Moon Elevator문 엘리베\"",
    "boardTabOrder": [
     "BODY",
     "s7:button \"탑승하기\"",
@@ -2153,13 +2177,7 @@
     },
     "secHidden": null,
     "secInert": false,
-    "leaving": [
-     {
-      "id": "s8",
-      "inert": true,
-      "hidden": "true"
-     }
-    ],
+    "leaving": [],
     "pendingVisibleToAT": 0,
     "pending": 0,
     "scroll": [

@@ -22,7 +22,7 @@
  {
   "name": "plain hide@mount+100 via vis: first beat after return (nameOut) >= 1000 ms later",
   "ok": true,
-  "detail": "1350 ms"
+  "detail": "1335 ms"
  },
  {
   "name": "plain hide@mount+100 via vis: no errors",
@@ -40,12 +40,12 @@
   "detail": "1"
  },
  {
-  "name": "plain hide@mount+1600 via bfcache: nameIn on screen 1699 ms (>= 1700)",
+  "name": "plain hide@mount+1600 via bfcache: nameIn on screen 1700 ms (>= 1700)",
   "ok": true,
   "detail": ""
  },
  {
-  "name": "plain hide@mount+1600 via bfcache: nameOut on screen 1158 ms (>= 800)",
+  "name": "plain hide@mount+1600 via bfcache: nameOut on screen 1156 ms (>= 800)",
   "ok": true,
   "detail": ""
  },
@@ -95,19 +95,19 @@
   "detail": "1"
  },
  {
-  "name": "hopeful hide@mount+100 via focus-only: nameIn on screen 1700 ms (>= 1700)",
+  "name": "hopeful hide@mount+100 via focus-only: nameIn on screen 1699 ms (>= 1700)",
   "ok": true,
   "detail": ""
  },
  {
-  "name": "hopeful hide@mount+100 via focus-only: nameOut on screen 800 ms (>= 800)",
+  "name": "hopeful hide@mount+100 via focus-only: nameOut on screen 801 ms (>= 800)",
   "ok": true,
   "detail": ""
  },
  {
   "name": "hopeful hide@mount+100 via focus-only: first beat after return (nameOut) >= 1000 ms later",
   "ok": true,
-  "detail": "1341 ms"
+  "detail": "1321 ms"
  },
  {
   "name": "hopeful hide@mount+100 via focus-only: no errors",
@@ -125,12 +125,12 @@
   "detail": "1"
  },
  {
-  "name": "hopeful hide@mount+1600 via touch-only: nameIn on screen 1699 ms (>= 1700)",
+  "name": "hopeful hide@mount+1600 via touch-only: nameIn on screen 1700 ms (>= 1700)",
   "ok": true,
   "detail": ""
  },
  {
-  "name": "hopeful hide@mount+1600 via touch-only: nameOut on screen 1155 ms (>= 800)",
+  "name": "hopeful hide@mount+1600 via touch-only: nameOut on screen 1169 ms (>= 800)",
   "ok": true,
   "detail": ""
  },
@@ -202,7 +202,7 @@
  {
   "name": "heavy hide@click+1500 via vis: first beat after return (line0) follows the held effect",
   "ok": true,
-  "detail": "1144 ms, effect t 1.248"
+  "detail": "1143 ms, effect t 1.248"
  },
  {
   "name": "heavy hide@click+1500 via vis: no errors",
@@ -217,12 +217,12 @@
  {
   "name": "heavy hide@line0+100 via bfcache: effect held its place while hidden",
   "ok": true,
-  "detail": "t 2.512 -> 2.512"
+  "detail": "t 2.496 -> 2.496"
  },
  {
   "name": "heavy hide@line0+100 via bfcache: effect did not jump on return",
   "ok": true,
-  "detail": "t 2.512 -> 2.56 after 48 ms"
+  "detail": "t 2.496 -> 2.544 after 48 ms"
  },
  {
   "name": "heavy hide@line0+100 via bfcache: next() ran once",
@@ -242,7 +242,7 @@
  {
   "name": "heavy hide@line0+100 via bfcache: first beat after return (line1) >= 1000 ms later",
   "ok": true,
-  "detail": "2486 ms"
+  "detail": "2494 ms"
  },
  {
   "name": "heavy hide@line0+100 via bfcache: no errors",
@@ -257,12 +257,12 @@
  {
   "name": "heavy hide@line0+2500 via pageshow-only: effect held its place while hidden",
   "ok": true,
-  "detail": "t 4.912 -> 4.912"
+  "detail": "t 4.896 -> 4.896"
  },
  {
   "name": "heavy hide@line0+2500 via pageshow-only: effect did not jump on return",
   "ok": true,
-  "detail": "t 4.912 -> 4.96 after 48 ms"
+  "detail": "t 4.896 -> 4.944 after 48 ms"
  },
  {
   "name": "heavy hide@line0+2500 via pageshow-only: next() ran once",
@@ -270,7 +270,7 @@
   "detail": "1"
  },
  {
-  "name": "heavy hide@line0+2500 via pageshow-only: line0 on screen 3511 ms (>= 2600)",
+  "name": "heavy hide@line0+2500 via pageshow-only: line0 on screen 3507 ms (>= 2600)",
   "ok": true,
   "detail": ""
  },
@@ -355,7 +355,7 @@
   "detail": ""
  },
  {
-  "name": "heavy hide@line1+4000 via touch-only: line1 on screen 5011 ms (>= 4100)",
+  "name": "heavy hide@line1+4000 via touch-only: line1 on screen 5010 ms (>= 4100)",
   "ok": true,
   "detail": ""
  },
@@ -377,12 +377,12 @@
  {
   "name": "wish hide@click+2000 via freeze: effect held its place while hidden",
   "ok": true,
-  "detail": "t 1.744 -> 1.744"
+  "detail": "t 1.760 -> 1.760"
  },
  {
   "name": "wish hide@click+2000 via freeze: effect did not jump on return",
   "ok": true,
-  "detail": "t 1.744 -> 1.792 after 48 ms"
+  "detail": "t 1.760 -> 1.808 after 48 ms"
  },
  {
   "name": "wish hide@click+2000 via freeze: next() ran once",
@@ -397,7 +397,7 @@
  {
   "name": "wish hide@click+2000 via freeze: first beat after return (line0) follows the held effect",
   "ok": true,
-  "detail": "4994 ms, effect t 1.744"
+  "detail": "4990 ms, effect t 1.760"
  },
  {
   "name": "wish hide@click+2000 via freeze: no errors",
@@ -460,7 +460,7 @@
   "detail": "1"
  },
  {
-  "name": "wish hide@line0+100 via bfcache: line0 on screen 5309 ms (>= 5100)",
+  "name": "wish hide@line0+100 via bfcache: line0 on screen 5300 ms (>= 5100)",
   "ok": true,
   "detail": ""
  },
@@ -530,7 +530,7 @@
   "detail": "1"
  },
  {
-  "name": "wish hide@line0+4800 via focus-only: line0 on screen 5804 ms (>= 5100)",
+  "name": "wish hide@line0+4800 via focus-only: line0 on screen 5800 ms (>= 5100)",
   "ok": true,
   "detail": ""
  },
@@ -577,7 +577,7 @@
  {
   "name": "heavy hide@line0+1200 via vis: first beat after return (line1) >= 1000 ms later",
   "ok": true,
-  "detail": "1389 ms"
+  "detail": "1386 ms"
  },
  {
   "name": "heavy hide@line0+1200 via vis: no errors",
@@ -617,7 +617,7 @@
  {
   "name": "heavy hide@line0+1200 via bfcache: first beat after return (line1) >= 1000 ms later",
   "ok": true,
-  "detail": "1386 ms"
+  "detail": "1390 ms"
  },
  {
   "name": "heavy hide@line0+1200 via bfcache: no errors",
@@ -657,7 +657,7 @@
  {
   "name": "heavy hide@line0+1200 via pageshow-only: first beat after return (line1) >= 1000 ms later",
   "ok": true,
-  "detail": "1386 ms"
+  "detail": "1390 ms"
  },
  {
   "name": "heavy hide@line0+1200 via pageshow-only: no errors",
@@ -697,7 +697,7 @@
  {
   "name": "heavy hide@line0+1200 via focus-only: first beat after return (line1) >= 1000 ms later",
   "ok": true,
-  "detail": "1393 ms"
+  "detail": "1389 ms"
  },
  {
   "name": "heavy hide@line0+1200 via focus-only: no errors",
@@ -712,12 +712,12 @@
  {
   "name": "heavy hide@line0+1200 via touch-only: effect held its place while hidden",
   "ok": true,
-  "detail": "t 3.600 -> 3.600"
+  "detail": "t 3.616 -> 3.616"
  },
  {
   "name": "heavy hide@line0+1200 via touch-only: effect did not jump on return",
   "ok": true,
-  "detail": "t 3.600 -> 3.648 after 48 ms"
+  "detail": "t 3.616 -> 3.664 after 48 ms"
  },
  {
   "name": "heavy hide@line0+1200 via touch-only: next() ran once",
@@ -737,7 +737,7 @@
  {
   "name": "heavy hide@line0+1200 via touch-only: first beat after return (line1) >= 1000 ms later",
   "ok": true,
-  "detail": "1392 ms"
+  "detail": "1385 ms"
  },
  {
   "name": "heavy hide@line0+1200 via touch-only: no errors",
@@ -777,7 +777,7 @@
  {
   "name": "heavy hide@line0+1200 via freeze: first beat after return (line1) >= 1000 ms later",
   "ok": true,
-  "detail": "1392 ms"
+  "detail": "1390 ms"
  },
  {
   "name": "heavy hide@line0+1200 via freeze: no errors",
@@ -840,7 +840,7 @@
   "detail": ""
  },
  {
-  "name": "heavy debugger 5 s during line 0 (no signal, real clock): line0 live on screen 2691 ms (>= 2600, halt 5006 ms)",
+  "name": "heavy debugger 5 s during line 0 (no signal, real clock): line0 live on screen 2692 ms (>= 2600, halt 5005 ms)",
   "ok": true,
   "detail": ""
  },

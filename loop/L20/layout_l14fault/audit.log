@@ -1,0 +1,12 @@
+[320x568] started in a worker process
+[360x740] started in a worker process
+[320x568] done: 3 measurements, 0 not driven
+[390x844] started in a worker process
+[360x740] done: 3 measurements, 0 not driven
+[414x896] started in a worker process
+[390x844] done: 3 measurements, 0 not driven
+[844x390] started in a worker process
+[414x896] done: 3 measurements, 0 not driven
+[844x390] done: 3 measurements, 0 not driven
+
+15 state measurements, 4 issues, 0 scenario(s) not driven, 15 s -> /home/claude/gate0_app/loop/L20/layout_l14fault/report.txt

@@ -1,0 +1,346 @@
+/* Gate 0 core styles: frame, layers, text rules, buttons, cards, image slots, transitions. */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--cream);
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-ko);
+  font-size: var(--fs-md);
+  line-height: var(--lh);
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+*, *::before, *::after { box-sizing: border-box; }
+
+/* ---------- phone frame: full-bleed on a phone, framed and centred on desktop */
+.g0-stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+.g0-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  isolation: isolate;
+}
+/* The faint glow of the shared background, as its own layer so a plain screen can turn it off. */
+.g0-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgba(201, 182, 228, 0.07), transparent 60%),
+    radial-gradient(90% 60% at 50% 110%, rgba(244, 201, 93, 0.05), transparent 70%);
+  transition: opacity 1.2s var(--ease);
+}
+/* Plain screens (S1, or any screen registered with {plain:true}): flat #1B1A3A with stars only. */
+.g0-frame[data-plain]::before,
+.g0-frame[data-plain] .g0-grain { opacity: 0; transition: none; }
+@media (min-width: 560px) and (min-height: 640px) {
+  .g0-stage {
+    background: radial-gradient(60% 60% at 50% 50%, rgba(38, 37, 77, 0.6), transparent 80%), var(--bg);
+  }
+  .g0-frame {
+    width: 390px;
+    height: min(844px, calc(100% - 48px));
+    border-radius: 36px;
+    border: 1px solid var(--line);
+    box-shadow: 0 0 0 8px rgba(0, 0, 0, 0.25), 0 30px 80px rgba(0, 0, 0, 0.45);
+  }
+}
+
+/* ---------- star layers (behind every screen) */
+.g0-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.g0-layer canvas, canvas.g0-stars-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.g0-stars2d, .g0-starsgl { transition: opacity 1.6s var(--ease); }
+.g0-frame[data-stars="gl"] .g0-stars2d { opacity: 0; }
+.g0-frame[data-stars="2d"] .g0-starsgl { opacity: 0; }
+.g0-frame[data-stars="off"] .g0-stars2d,
+.g0-frame[data-stars="off"] .g0-starsgl { opacity: 0; }
+
+/* Paper grain: a faint analogue texture over everything, never glossy. */
+.g0-grain {
+  z-index: 3;
+  transition: opacity 1.2s var(--ease);
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ---------- screens and the soft cross-fade */
+.g0-screens {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+.g0-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: max(var(--pad), env(safe-area-inset-top)) var(--pad) max(var(--pad), env(safe-area-inset-bottom));
+  overflow-x: hidden;
+  overflow-y: auto;
+  opacity: 1;
+  transition: opacity var(--fade) var(--ease);
+}
+.g0-screen.g0-entering { opacity: 0; }
+.g0-screen.g0-leaving { opacity: 0; pointer-events: none; transition-duration: 550ms; }
+.g0-fxcanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ---------- text rules (handoff 3): keep-all, 85% max width, line-height 1.5 */
+.g0-text, .g0-screen p, .g0-screen h1, .g0-screen h2, .g0-screen h3, .g0-screen li, .g0-screen label {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: var(--lh);
+}
+.g0-text {
+  max-width: var(--measure);
+  margin: 0 auto;
+  text-align: center;
+  color: var(--cream);
+}
+.g0-stanza + .g0-stanza { margin-top: 1.4em; }
+.g0-line { display: block; }
+.g0-line.g0-pending { opacity: 0; transform: translateY(4px); }
+.g0-line.g0-shown {
+  opacity: 1;
+  transform: none;
+  transition: opacity 1.4s var(--ease), transform 1.4s var(--ease);
+}
+.g0-muted { color: var(--text2); }
+.g0-gold { color: var(--gold); }
+.g0-title {
+  font-size: var(--fs-xl);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  margin: 0 auto;
+  max-width: var(--measure);
+  text-align: center;
+}
+.g0-sign {
+  font-family: var(--font-sign);
+  font-weight: 300;
+  font-size: var(--fs-sign);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-align: center;
+}
+
+/* ---------- buttons */
+.g0-btn {
+  appearance: none;
+  -webkit-appearance: none;
+  font: inherit;
+  min-height: var(--tap);
+  min-width: var(--tap);
+  border-radius: 999px;
+  cursor: pointer;
+  word-break: keep-all;
+  line-height: 1.3;
+  transition: background-color 0.4s var(--ease), color 0.4s var(--ease), border-color 0.4s var(--ease), opacity 0.4s;
+  -webkit-tap-highlight-color: transparent;
+}
+.g0-btn--primary {
+  padding: 12px 28px;
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid rgba(244, 201, 93, 0.7);
+  letter-spacing: 0.04em;
+}
+.g0-btn--primary:hover { background: rgba(244, 201, 93, 0.08); }
+.g0-btn--primary:active { background: rgba(244, 201, 93, 0.16); }
+.g0-btn--text {
+  padding: 10px 16px;
+  background: none;
+  border: none;
+  color: var(--text2);
+  opacity: 0.8;
+  font-size: var(--fs-sm);
+}
+.g0-btn--text:hover { opacity: 1; }
+.g0-btn[disabled] { opacity: 0.4; cursor: default; }
+
+/* ---------- focus states: visible on keyboard, quiet on touch */
+:focus { outline: none; }
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+.g0-btn:focus-visible { border-radius: 999px; }
+/* A heading or screen the core focuses on a screen change is not a control: never a ring, on touch or keys. */
+[data-g0-focus]:focus, [data-g0-focus]:focus-visible { outline: none; }
+/* Focus that came without a key press (a screen's own focus() after a tap, a tap on a field) shows no ring. */
+[data-g0-quiet]:focus, [data-g0-quiet]:focus-visible { outline: none; }
+
+/* ---------- cards */
+.g0-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 18px;
+  box-shadow: 0 1px 0 rgba(251, 249, 246, 0.04) inset, 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+.g0-card--choice {
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: var(--cream);
+  font: inherit;
+  cursor: pointer;
+  min-height: var(--tap);
+}
+.g0-card--choice:hover { border-color: rgba(201, 182, 228, 0.35); }
+
+/* ---------- form fields */
+.g0-input, .g0-textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--cream);
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  line-height: var(--lh);
+  word-break: keep-all;
+}
+.g0-input::placeholder, .g0-textarea::placeholder { color: rgba(201, 182, 228, 0.6); }
+.g0-input:focus-visible, .g0-textarea:focus-visible { border-color: var(--gold); outline-offset: 1px; }
+
+/* ---------- image slot: her illustration, full-bleed, under a 40 to 60% dark scrim */
+.g0-slot {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.g0-slot__img {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+.g0-slot__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6));
+}
+/* Content sits above the image slot. Zero specificity (:where), so any rule a screen writes for its
+   own children, even a single class, wins over this default. */
+:where(.g0-screen) > :where(:not(.g0-slot, .g0-fxcanvas)) { position: relative; z-index: 1; }
+.g0-screen { z-index: 0; }
+
+/* ---------- placeholder for screens not built yet */
+.g0-placeholder { justify-content: center; align-items: center; }
+.g0-placeholder__box { text-align: center; }
+.g0-placeholder__id {
+  font-family: var(--font-sign);
+  letter-spacing: 0.3em;
+  color: var(--text2);
+  opacity: 0.7;
+  margin: 0 0 8px;
+}
+
+/* ---------- reduced motion: simple fades only */
+@media (prefers-reduced-motion: reduce) {
+  .g0-screen, .g0-screen.g0-leaving { transition-duration: 250ms; }
+  .g0-frame::before, .g0-grain { transition: none; }
+  .g0-line.g0-pending { transform: none; }
+  .g0-line.g0-shown { transition: opacity 0.6s linear; transform: none; }
+  .g0-stars2d, .g0-starsgl { transition: none; }
+}
+
+.g0-sr {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- #debug field diagnostic (only with location.hash "#debug"). Top-left, small, and it lets
+   every tap through except on its own "copy" control, so it never takes a tap from a screen. */
+.g0-debug {
+  position: absolute;
+  top: max(6px, env(safe-area-inset-top));
+  left: 6px;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  max-width: min(72%, 280px);
+  padding: 4px 4px 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--text2);
+  pointer-events: none;
+}
+.g0-debug__text {
+  margin: 0;
+  padding: 2px 0;
+  font-family: var(--font-sign);
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+  white-space: pre-wrap;
+  word-break: break-all;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.g0-debug__copy {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding: 0 6px;
+  font: inherit;
+  font-family: var(--font-sign);
+  font-size: var(--fs-xs);
+  color: var(--gold);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+/* The way-on control added to a screen that failed and offers nothing else. */
+.g0-wayout {
+  margin: auto auto 0;
+  text-align: center;
+}

@@ -83,6 +83,32 @@ Gate0.mail.subscribe(email, {STATE, VEHICLE, ACTION})   promise -> {status:"sent
                             "pending" when no Mailchimp settings exist; never throws, never blocks
 ```
 
+Additions since v1 (loop L01 to L20):
+```
+Gate0.screen(id, {mount, unmount, plain?})   mount may return a promise; plain:true forces the plain
+                            background (s1)
+Gate0.ui.later(fn, ms, {pausable:true})   countdown stops while the page is away. Hide: visibilitychange
+                            to hidden, pagehide, freeze. Return: visible, pageshow, focus, resume, or a
+                            trusted pointerdown / touchstart / keydown while away.
+Gate0.ui.reveal(...)        pausable by default ({pausable:false} to opt out)
+Gate0.ui.cancel(handle)     cancels a ui.later timer
+Gate0.ui.away()             true while away
+Gate0.ui.hold(root)         pauses running CSS animations and transitions under root while away; returns
+                            release(); released on unmount
+Gate0.ui.onAway(fn)         fn(true) on hide, fn(false) on return; removed on unmount
+Gate0.fx.canvas("gl", {direct:true})   the shared renderer lent to one screen; fx.lent() says if it is out
+Gate0.fx.three()            resolves null after any 3D failure (2D for the rest of the session)
+Gate0.fx.status()           what the starfield and 3D are doing
+Gate0.debug.snapshot()      state for bug reports; "#debug" in the URL shows a one-line strip at the bottom
+Gate0.config.mailSend       set in mail-config.js; Gate0.mail.subscribe delegates to it
+```
+Screen changes: the core moves focus to the new screen's heading (or the section) and one hidden polite
+region (`[data-g0-announce]` in shell.html) speaks once per change. Screens that re-render inside
+themselves put focus back on their own content. Every timed beat on every screen counts only while the
+page is shown. s5, s7 and s9 still carry their own hold code; they may move to `ui.hold` / `ui.onAway`.
+Navigation safety net: one screen at a time, a 3 s watchdog, and a fallback placeholder if a mount fails.
+The journal entry is written when arrival begins and updated in place (one entry per night).
+
 Fixed ids. Nights: `plain` (평범한 밤), `hopeful` (기대되는 밤), `heavy` (무거운 밤), `wish` (간절한 밤).
 Wish categories: `love`, `career`, `self`, `other`. Rides: `train`, `ferry`, `comet`, `liner`, `mist`,
 `elevator`. Screens: `s1 s2 s3 s4 s5 s6 s7 s8 s9 home universe profile`.

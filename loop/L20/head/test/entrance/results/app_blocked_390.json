@@ -1,0 +1,453 @@
+{
+ "tag": "app_blocked_390",
+ "errors": [],
+ "checks": {
+  "first_frame": {
+   "dtMs": 2.7000000001862645,
+   "skipText": "건너뛰기",
+   "skipEffectiveOpacity": 0.8,
+   "skipRect": [
+    147,
+    778,
+    96,
+    48
+   ],
+   "sections": 1,
+   "shownLines": 0
+  },
+  "first_screen": "s1",
+  "overlay_at_start": {
+   "sections": [
+    "s1"
+   ],
+   "frameBackground": "none",
+   "layers": [
+    {
+     "tag": "div",
+     "cls": "g0-layer g0-stars2d",
+     "z": "auto",
+     "opacity": "1",
+     "blend": "normal",
+     "pointer": "none",
+     "children": 1,
+     "text": "",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "g0-layer g0-starsgl",
+     "z": "auto",
+     "opacity": "0",
+     "blend": "normal",
+     "pointer": "none",
+     "children": 0,
+     "text": "",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "g0-screens",
+     "z": "2",
+     "opacity": "1",
+     "blend": "normal",
+     "pointer": "auto",
+     "children": 1,
+     "text": "공항의 모든 게이트에는 번호가 있고,각자 정해진 목적지로 향합니다.하지만",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "g0-layer g0-announce",
+     "z": "auto",
+     "opacity": "1",
+     "blend": "normal",
+     "pointer": "none",
+     "children": 1,
+     "text": "",
+     "bg": "none"
+    },
+    {
+     "tag": "div",
+     "cls": "g0-layer g0-grain",
+     "z": "3",
+     "opacity": "0",
+     "blend": "overlay",
+     "pointer": "none",
+     "children": 0,
+     "text": "",
+     "bg": "url(\"data:image/svg+xml;utf8,<svg xmlns="
+    }
+   ],
+   "extra": [],
+   "starsMode": "2d",
+   "starsAttr": "2d"
+  },
+  "plain_at_start": {
+   "dataPlain": true,
+   "frameBg": "rgb(27, 26, 58)",
+   "glowOpacity": "0",
+   "grainOpacity": "0",
+   "s1Background": "none / rgba(0, 0, 0, 0)"
+  },
+  "first_mount_order": [
+   "s1"
+  ],
+  "fit": {
+   "fontPx": 14.7,
+   "boxW": 332,
+   "frameW": 390,
+   "boxRatio": 0.851,
+   "widestLine": 332,
+   "wrapped": 0,
+   "wrapMode": false,
+   "lines": 10
+  },
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3011,
+    "shotStartMs": 3029,
+    "shotEndMs": 3186,
+    "lines": 1,
+    "skip": {
+     "ok": true,
+     "opacity": 0.8,
+     "rect": [
+      147,
+      778,
+      96,
+      48
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   },
+   {
+    "t": 8,
+    "readAtMs": 8010,
+    "shotStartMs": 8013,
+    "shotEndMs": 8123,
+    "lines": 3,
+    "skip": {
+     "ok": true,
+     "opacity": 0.8,
+     "rect": [
+      147,
+      778,
+      96,
+      48
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   },
+   {
+    "t": 14,
+    "readAtMs": 14010,
+    "shotStartMs": 14013,
+    "shotEndMs": 14208,
+    "lines": 5,
+    "skip": {
+     "ok": true,
+     "opacity": 0.8,
+     "rect": [
+      147,
+      778,
+      96,
+      48
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   },
+   {
+    "t": 22,
+    "readAtMs": 22012,
+    "shotStartMs": 22024,
+    "shotEndMs": 22181,
+    "lines": 8,
+    "skip": {
+     "ok": true,
+     "opacity": 0.8,
+     "rect": [
+      147,
+      778,
+      96,
+      48
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   },
+   {
+    "t": 31,
+    "readAtMs": 31024,
+    "shotStartMs": 31027,
+    "shotEndMs": 31211,
+    "lines": 10,
+    "skip": {
+     "ok": true,
+     "opacity": 0.8,
+     "rect": [
+      147,
+      778,
+      96,
+      48
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   }
+  ],
+  "text_rules_s1": {
+   "bad": [],
+   "hscroll": false
+  },
+  "text_rules_s2": {
+   "bad": [],
+   "hscroll": false
+  },
+  "s3_ready_attr": "ready",
+  "text_rules_s3": {
+   "bad": [],
+   "hscroll": false
+  },
+  "text_rules_s4": {
+   "bad": [],
+   "hscroll": false
+  },
+  "handoff": [
+   {
+    "night": "plain",
+    "screen": "s5",
+    "ms": 467
+   },
+   {
+    "night": "hopeful",
+    "screen": "s5",
+    "ms": 415
+   },
+   {
+    "night": "heavy",
+    "screen": "s5",
+    "ms": 412
+   },
+   {
+    "night": "wish",
+    "screen": "s5",
+    "ms": 144
+   }
+  ],
+  "screens_lifecycle": {
+   "maxVisible": 1,
+   "overlaps": [],
+   "frames": 3453,
+   "secs": [
+    {
+     "id": "s1",
+     "seen": 122,
+     "full": 122,
+     "leaving": 33240,
+     "gone": 33747
+    },
+    {
+     "id": "s2",
+     "seen": 33785,
+     "full": 34449,
+     "leaving": 35959,
+     "gone": 36465
+    },
+    {
+     "id": "s3",
+     "seen": 36548,
+     "full": 37262,
+     "leaving": 47324,
+     "gone": 47930
+    },
+    {
+     "id": "s4",
+     "seen": 47916,
+     "full": 48601,
+     "leaving": 50459,
+     "gone": 51012
+    },
+    {
+     "id": "s5",
+     "seen": 51012,
+     "full": 51660,
+     "leaving": 52274,
+     "gone": 52773
+    },
+    {
+     "id": "s4",
+     "seen": 52838,
+     "full": 53490,
+     "leaving": 54397,
+     "gone": 54923
+    },
+    {
+     "id": "s5",
+     "seen": 54958,
+     "full": 55647,
+     "leaving": 56464,
+     "gone": 56974
+    },
+    {
+     "id": "s4",
+     "seen": 57062,
+     "full": 57761,
+     "leaving": 58825,
+     "gone": 59321
+    },
+    {
+     "id": "s5",
+     "seen": 59389,
+     "full": 60037,
+     "leaving": 61062,
+     "gone": 61556
+    },
+    {
+     "id": "s4",
+     "seen": 61632,
+     "full": 62312,
+     "leaving": 63317,
+     "gone": 63817
+    },
+    {
+     "id": "s5",
+     "seen": 63871,
+     "full": 64517,
+     "leaving": null,
+     "gone": null
+    }
+   ]
+  }
+ },
+ "times": {
+  "s1_to_s2_ms": 33126
+ },
+ "strings_s1": [
+  [
+   "line0",
+   "공항의 모든 게이트에는 번호가 있고,"
+  ],
+  [
+   "line1",
+   "각자 정해진 목적지로 향합니다."
+  ],
+  [
+   "line2",
+   "하지만 Gate 0은 다릅니다."
+  ],
+  [
+   "line3",
+   "어떤 항공사의 시간표에도, 어떤 지도에도 없습니다."
+  ],
+  [
+   "line4",
+   "이 문 너머는 아직 정해지지 않은,"
+  ],
+  [
+   "line5",
+   "당신이 만들어가는 차원이기 때문이에요."
+  ],
+  [
+   "line6",
+   "존재하지 않는 문,"
+  ],
+  [
+   "line7",
+   "그래서 무엇이든 될 수 있는 문."
+  ],
+  [
+   "line8",
+   "모든 가능성이 다시 0에서 시작되는 곳,"
+  ],
+  [
+   "line9",
+   "Gate 0은 매일 밤 당신을 위해 열립니다."
+  ],
+  [
+   "skip",
+   "건너뛰기"
+  ],
+  [
+   "stanzas",
+   "4"
+  ]
+ ],
+ "strings_s2": [
+  [
+   "greet",
+   "어서 오세요. 오늘 밤도 문이 열렸어요."
+  ],
+  [
+   "button",
+   "입장하기"
+  ]
+ ],
+ "strings_s3": [
+  [
+   "signLabel",
+   "GATE 0 TERMINAL"
+  ],
+  [
+   "signTiles",
+   "GATE 0 / TERMINAL"
+  ],
+  [
+   "signShown",
+   "GATE 0 / TERMINAL"
+  ],
+  [
+   "say0",
+   "마지막 출발 안내입니다."
+  ],
+  [
+   "say1",
+   "오늘 밤도 입장하시겠습니까?"
+  ],
+  [
+   "button",
+   "문 열기"
+  ]
+ ],
+ "strings_s4": [
+  [
+   "title",
+   "오늘 밤은 어떤 여행인가요?"
+  ],
+  [
+   "name:plain",
+   "평범한 밤"
+  ],
+  [
+   "desc:plain",
+   "그냥 편안하게 쉬고 싶어요"
+  ],
+  [
+   "name:hopeful",
+   "기대되는 밤"
+  ],
+  [
+   "desc:hopeful",
+   "내일의 좋은 가능성을 만나고 싶어요"
+  ],
+  [
+   "name:heavy",
+   "무거운 밤"
+  ],
+  [
+   "desc:heavy",
+   "오늘의 마음을 조금 내려놓고 싶어요"
+  ],
+  [
+   "name:wish",
+   "간절한 밤"
+  ],
+  [
+   "desc:wish",
+   "정말 이루고 싶은 것이 있어요"
+  ]
+ ]
+}

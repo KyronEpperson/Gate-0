@@ -1,0 +1,501 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L20/index.html  seed 20261112  2026-11-13 15:50
+states measured: 420 (84 states x sizes 320x568, 360x740, 390x844, 414x896, 844x390)
+issues: 16 (from 459 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== src/screens/s9.css  (6 issues, top score 112.0)
+   1. [offscreen] score 112.0  section.g0-screen.s9 > div.s9-sr > p
+      text: "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요."
+      worst: s9 step-3-future-self+long @ 320x568: {"textLeft": 19, "textRight": 6565.6, "frameLeft": 0, "frameRight": 320, "pastBy": 6245.6}
+      where (13 states, sizes 320x568, 360x740, 390x844, 414x896): s9 email-note-error @ 320x568,360x740,390x844,414x896; s9 email-note-error+long @ 320x568,360x740,390x844,414x896; s9 email-note-invalid @ 320x568,360x740,390x844,414x896; s9 email-note-invalid+long @ 320x568,360x740,390x844,414x896; s9 email-note-pending @ 320x568,360x740,390x844,414x896; s9 email-note-pending+long @ 320x568,360x740,390x844,414x896; (+7 more states)
+   2. [clipped] score 102.0  section.g0-screen.s9 > div.s9-sr > p
+      text: "도착했습니다."
+      worst: s9 step-1-arrival @ 320x568: {"by": "div.s9-sr", "axis": "x", "text": {"l": 19, "t": 19, "r": 123.2, "b": 44}, "box": {"l": 19, "t": 19, "r": 20, "b": 20}}
+      where (15 states, sizes 320x568, 360x740, 390x844, 414x896): s9 email-note-error @ 320x568,360x740,390x844,414x896; s9 email-note-error+long @ 320x568,360x740,390x844,414x896; s9 email-note-invalid @ 320x568,360x740,390x844,414x896; s9 email-note-invalid+long @ 320x568,360x740,390x844,414x896; s9 email-note-pending @ 320x568,360x740,390x844,414x896; s9 email-note-pending+long @ 320x568,360x740,390x844,414x896; (+9 more states)
+   3. [overlap/text-text] score 56.0  div.s9-stage > div.s9-step.s9-step--3 > p.s9-label
+      text: "미래의 나로부터"
+      worst: s9 step-3-future-self+long @ 320x568: {"kind": "text-text", "with": "section.g0-screen.s9 > div.s9-sr > p", "withText": "미래의 나로부터", "overlapW": 36.6, "overlapH": 12}
+      where (1 states, sizes 320x568, 360x740, 390x844, 414x896): s9 step-3-future-self+long @ 320x568,360x740,390x844,414x896
+   4. [measure] score 47.0  section.g0-screen.s9 > div.s9-sr > p
+      text: "당신은 새로운 Verse에 착륙했습니다."
+      worst: s9 step-3-future-self+long @ 320x568: {"inkWidth": 6546.6, "boxWidth": 1, "frameWidth": 320, "pct": 2045.8, "maxPct": 85}
+      where (14 states, sizes 320x568, 360x740, 390x844, 414x896): s9 email-note-error @ 320x568,360x740,390x844,414x896; s9 email-note-error+long @ 320x568,360x740,390x844,414x896; s9 email-note-invalid @ 320x568,360x740,390x844,414x896; s9 email-note-invalid+long @ 320x568,360x740,390x844,414x896; s9 email-note-pending @ 320x568,360x740,390x844,414x896; s9 email-note-pending+long @ 320x568,360x740,390x844,414x896; (+8 more states)
+   5. [fold] score 22.4  div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text
+      text: "계속"
+      worst: s9 step-3-future-self+long @ 320x568: {"top": 1526, "bottom": 1570, "viewportBottom": 568}
+      where (1 states, sizes 320x568, 360x740, 390x844, 414x896): s9 step-3-future-self+long @ 320x568,360x740,390x844,414x896
+   6. [edge] score 15.0  section.g0-screen.s9 > div.s9-sr > p
+      text: "내일, 떠오른 생각 하나를 메모에 적어보세요"
+      worst: s9 step-4-small-move @ 360x740: {"leftGap": 19, "rightGap": 13.4, "min": 16}
+      where (1 states, sizes 360x740): s9 step-4-small-move @ 360x740
+
+== src/screens/universe.css  (2 issues, top score 30.4)
+   7. [fold] score 30.4  div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary
+      text: "홈으로"
+      worst: universe empty @ 320x568: {"top": 592.5, "bottom": 640.6, "viewportBottom": 568}
+      where (5 states, sizes 320x568, 360x740, 390x844, 414x896): universe abandoned-partial @ 320x568,360x740; universe empty @ 320x568; universe month @ 320x568,360x740,390x844,414x896; universe month+long @ 320x568,360x740,390x844,414x896; universe one-entry @ 320x568,360x740
+   8. [fold] score 26.4  li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box
+      text: "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요"
+      worst: universe one-entry @ 320x568: {"top": 526, "bottom": 596, "viewportBottom": 568}
+      where (3 states, sizes 320x568, 360x740, 390x844, 414x896): universe month @ 320x568,360x740,390x844,414x896; universe month+long @ 320x568,360x740,390x844,414x896; universe one-entry @ 320x568
+
+== src/screens/profile.css  (3 issues, top score 27.2)
+   9. [fold] score 27.2  div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary
+      text: "고치기"
+      worst: profile saved @ 320x568: {"top": 784, "bottom": 832.1, "viewportBottom": 568}
+      where (4 states, sizes 320x568, 360x740, 390x844, 414x896): profile editing @ 320x568,360x740,390x844,414x896; profile editing+long @ 320x568,360x740,390x844,414x896; profile saved @ 320x568,360x740; profile saved+long @ 320x568,360x740,390x844,414x896
+  10. [fold] score 27.2  div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text
+      text: "홈으로"
+      worst: profile saved @ 320x568: {"top": 840.1, "bottom": 888.1, "viewportBottom": 568}
+      where (4 states, sizes 320x568, 360x740, 390x844, 414x896): profile editing @ 320x568,360x740,390x844,414x896; profile editing+long @ 320x568,360x740,390x844,414x896; profile saved @ 320x568,360x740,390x844; profile saved+long @ 320x568,360x740,390x844,414x896
+  11. [fold] score 23.2  div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area
+      worst: profile editing @ 320x568: {"top": 594, "bottom": 726, "viewportBottom": 568}
+      where (2 states, sizes 320x568, 360x740, 390x844, 414x896): profile editing @ 320x568,360x740,390x844,414x896; profile editing+long @ 320x568,360x740,390x844,414x896
+
+== src/core/core.css  (2 issues, top score 20.0)
+  12. [overlap/text-text] score 20.0  section.g0-screen.s4 > div.s4-box > h1.g0-title.s4-title
+      text: "오늘 밤은 어떤 여행인가요?"
+      worst: debug overlay-on-s4 @ 360x740: {"kind": "text-text", "with": "div.g0-debug > pre.g0-debug__text", "withText": "screen s4 · 1.3s stars 2d · THREE no 360×740 @1 · reduced off errors n", "overlapW": 47.8, "overlapH": 19}
+      where (1 states, sizes 320x568, 360x740, 390x844, 414x896): debug overlay-on-s4 @ 320x568,360x740,390x844,414x896
+  13. [edge] score 15.0  div.g0-debug > pre.g0-debug__text
+      text: "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n"
+      worst: debug overlay-on-s4 @ 320x568: {"leftGap": 15, "rightGap": 145.1, "min": 16}
+      where (1 states, sizes 320x568, 360x740, 390x844, 414x896): debug overlay-on-s4 @ 320x568,360x740,390x844,414x896
+
+== src/screens/s6.css  (2 issues, top score 15.0)
+  14. [fold] score 15.0  div.g0r-wrap.g0r-step.g0r-fade > div.g0r-actions > button.g0-btn.g0-btn--primary
+      text: "계속"
+      worst: s6 saved-card+long @ 320x568: {"top": 612.6, "bottom": 660.7, "viewportBottom": 568}
+      where (2 states, sizes 320x568, 360x740): s6 saved-card+long @ 320x568; s6 saved-card-stored-60+long @ 320x568,360x740
+  15. [fold] score 13.3  section.g0-screen.g0r.g0r-s6 > div.g0r-wrap.g0r-step.g0r-fade > button.g0-btn.g0-btn--text.g0r-skip
+      text: "건너뛰기"
+      worst: s6 three-fields @ 320x568: {"top": 532.7, "bottom": 576.7, "viewportBottom": 568}
+      where (3 states, sizes 320x568): s6 three-fields @ 320x568; s6 three-fields+long @ 320x568; s6 three-fields-stored-60+long @ 320x568
+
+== src/screens/s4.css  (1 issues, top score 14.2)
+  16. [fold] score 14.2  div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice
+      text: "간절한 밤 정말 이루고 싶은 것이 있어요"
+      worst: s4 unchosen @ 320x568: {"top": 488, "bottom": 571, "viewportBottom": 568}
+      where (2 states, sizes 320x568): debug overlay-on-s4 @ 320x568; s4 unchosen @ 320x568
+
+== coverage: every state at every size (screenshot, findings)
+  s1 first-frame                       320x568    0  shots/s1_first-frame__320x568.jpg
+  s1 mid-monologue                     320x568    0  shots/s1_mid-monologue__320x568.jpg
+  s1 all-lines                         320x568    0  shots/s1_all-lines__320x568.jpg
+  s2 greeting-1                        320x568    0  shots/s2_greeting-1__320x568.jpg
+  s2 greeting-2                        320x568    0  shots/s2_greeting-2__320x568.jpg
+  s2 greeting-3                        320x568    0  shots/s2_greeting-3__320x568.jpg
+  s3 sign-mid-flap                     320x568    0  shots/s3_sign-mid-flap__320x568.jpg
+  s3 ready                             320x568    0  shots/s3_ready__320x568.jpg
+  s4 unchosen                          320x568    1  shots/s4_unchosen__320x568.jpg
+  s4 chosen                            320x568    0  shots/s4_chosen__320x568.jpg
+  debug overlay-on-s4                  320x568    3  shots/debug_overlay-on-s4__320x568.jpg
+  s5 plain-beat                        320x568    0  shots/s5_plain-beat__320x568.jpg
+  s5 heavy-empty                       320x568    0  shots/s5_heavy-empty__320x568.jpg
+  s5 heavy-nudge                       320x568    0  shots/s5_heavy-nudge__320x568.jpg
+  s5 heavy-after-lines                 320x568    0  shots/s5_heavy-after-lines__320x568.jpg
+  s5 heavy-long-entry+long             320x568    0  shots/s5_heavy-long-entry+long__320x568.jpg
+  s5 heavy-after-lines+long            320x568    0  shots/s5_heavy-after-lines+long__320x568.jpg
+  s5 wish-categories                   320x568    0  shots/s5_wish-categories__320x568.jpg
+  s5 wish-write-love                   320x568    0  shots/s5_wish-write-love__320x568.jpg
+  s5 wish-write-career                 320x568    0  shots/s5_wish-write-career__320x568.jpg
+  s5 wish-write-self                   320x568    0  shots/s5_wish-write-self__320x568.jpg
+  s5 wish-write-other                  320x568    0  shots/s5_wish-write-other__320x568.jpg
+  s5 wish-after-line                   320x568    0  shots/s5_wish-after-line__320x568.jpg
+  s5 wish-write-love+long              320x568    0  shots/s5_wish-write-love+long__320x568.jpg
+  s5 wish-write-career+long            320x568    0  shots/s5_wish-write-career+long__320x568.jpg
+  s5 wish-write-self+long              320x568    0  shots/s5_wish-write-self+long__320x568.jpg
+  s5 wish-write-other+long             320x568    0  shots/s5_wish-write-other+long__320x568.jpg
+  s5 wish-after-line+long              320x568    0  shots/s5_wish-after-line+long__320x568.jpg
+  s6 question-1                        320x568    0  shots/s6_question-1__320x568.jpg
+  s6 question-2                        320x568    0  shots/s6_question-2__320x568.jpg
+  s6 question-3                        320x568    0  shots/s6_question-3__320x568.jpg
+  s6 question-4                        320x568    0  shots/s6_question-4__320x568.jpg
+  s6 question-5                        320x568    0  shots/s6_question-5__320x568.jpg
+  s6 three-fields                      320x568    1  shots/s6_three-fields__320x568.jpg
+  s6 saved-card                        320x568    0  shots/s6_saved-card__320x568.jpg
+  s6 question-1+long                   320x568    0  shots/s6_question-1+long__320x568.jpg
+  s6 question-2+long                   320x568    0  shots/s6_question-2+long__320x568.jpg
+  s6 question-3+long                   320x568    0  shots/s6_question-3+long__320x568.jpg
+  s6 question-4+long                   320x568    0  shots/s6_question-4+long__320x568.jpg
+  s6 question-5+long                   320x568    0  shots/s6_question-5+long__320x568.jpg
+  s6 three-fields+long                 320x568    1  shots/s6_three-fields+long__320x568.jpg
+  s6 saved-card+long                   320x568    1  shots/s6_saved-card+long__320x568.jpg
+  s6 three-fields-stored-60+long       320x568    1  shots/s6_three-fields-stored-60+long__320x568.jpg
+  s6 saved-card-stored-60+long         320x568    1  shots/s6_saved-card-stored-60+long__320x568.jpg
+  s7 face-down                         320x568    0  shots/s7_face-down__320x568.jpg
+  s7 revealed-train                    320x568    0  shots/s7_revealed-train__320x568.jpg
+  s7 revealed-ferry                    320x568    0  shots/s7_revealed-ferry__320x568.jpg
+  s7 revealed-comet                    320x568    0  shots/s7_revealed-comet__320x568.jpg
+  s7 revealed-liner                    320x568    0  shots/s7_revealed-liner__320x568.jpg
+  s7 revealed-mist                     320x568    0  shots/s7_revealed-mist__320x568.jpg
+  s7 revealed-elevator                 320x568    0  shots/s7_revealed-elevator__320x568.jpg
+  s8 loading-line-1                    320x568    0  shots/s8_loading-line-1__320x568.jpg
+  s8 loading-line-2                    320x568    0  shots/s8_loading-line-2__320x568.jpg
+  s8 loading-line-3                    320x568    0  shots/s8_loading-line-3__320x568.jpg
+  s8 loading-line-4                    320x568    0  shots/s8_loading-line-4__320x568.jpg
+  s9 step-1-arrival                    320x568    3  shots/s9_step-1-arrival__320x568.jpg
+  s9 step-2-affirmation                320x568    2  shots/s9_step-2-affirmation__320x568.jpg
+  s9 preview-share                     320x568    0  shots/s9_preview-share__320x568.jpg
+  s9 preview-wallpaper                 320x568    0  shots/s9_preview-wallpaper__320x568.jpg
+  s9 step-3-future-self                320x568    4  shots/s9_step-3-future-self__320x568.jpg
+  s9 step-4-small-move                 320x568    4  shots/s9_step-4-small-move__320x568.jpg
+  s9 step-5-email                      320x568    4  shots/s9_step-5-email__320x568.jpg
+  s9 step-6-closing                    320x568    0  shots/s9_step-6-closing__320x568.jpg
+  s9 step-3-future-self+long           320x568    9  shots/s9_step-3-future-self+long__320x568.jpg
+  s9 step-5-email+long                 320x568    4  shots/s9_step-5-email+long__320x568.jpg
+  s9 email-note-invalid                320x568    4  shots/s9_email-note-invalid__320x568.jpg
+  s9 email-note-sent                   320x568    4  shots/s9_email-note-sent__320x568.jpg
+  s9 email-note-pending                320x568    4  shots/s9_email-note-pending__320x568.jpg
+  s9 email-note-error                  320x568    4  shots/s9_email-note-error__320x568.jpg
+  s9 email-note-invalid+long           320x568    4  shots/s9_email-note-invalid+long__320x568.jpg
+  s9 email-note-sent+long              320x568    4  shots/s9_email-note-sent+long__320x568.jpg
+  s9 email-note-pending+long           320x568    4  shots/s9_email-note-pending+long__320x568.jpg
+  s9 email-note-error+long             320x568    4  shots/s9_email-note-error+long__320x568.jpg
+  home                                 320x568    0  shots/home__320x568.jpg
+  universe empty                       320x568    1  shots/universe_empty__320x568.jpg
+  universe one-entry                   320x568    2  shots/universe_one-entry__320x568.jpg
+  universe month                       320x568   25  shots/universe_month__320x568.jpg
+  universe abandoned-partial           320x568    1  shots/universe_abandoned-partial__320x568.jpg
+  universe month+long                  320x568   13  shots/universe_month+long__320x568.jpg
+  profile empty                        320x568    0  shots/profile_empty__320x568.jpg
+  profile saved                        320x568    2  shots/profile_saved__320x568.jpg
+  profile editing                      320x568    6  shots/profile_editing__320x568.jpg
+  profile saved+long                   320x568    2  shots/profile_saved+long__320x568.jpg
+  profile editing+long                 320x568    6  shots/profile_editing+long__320x568.jpg
+  s1 first-frame                       360x740    0  shots/s1_first-frame__360x740.jpg
+  s1 mid-monologue                     360x740    0  shots/s1_mid-monologue__360x740.jpg
+  s1 all-lines                         360x740    0  shots/s1_all-lines__360x740.jpg
+  s2 greeting-1                        360x740    0  shots/s2_greeting-1__360x740.jpg
+  s2 greeting-2                        360x740    0  shots/s2_greeting-2__360x740.jpg
+  s2 greeting-3                        360x740    0  shots/s2_greeting-3__360x740.jpg
+  s3 sign-mid-flap                     360x740    0  shots/s3_sign-mid-flap__360x740.jpg
+  s3 ready                             360x740    0  shots/s3_ready__360x740.jpg
+  s4 unchosen                          360x740    0  shots/s4_unchosen__360x740.jpg
+  s4 chosen                            360x740    0  shots/s4_chosen__360x740.jpg
+  debug overlay-on-s4                  360x740    2  shots/debug_overlay-on-s4__360x740.jpg
+  s5 plain-beat                        360x740    0  shots/s5_plain-beat__360x740.jpg
+  s5 heavy-empty                       360x740    0  shots/s5_heavy-empty__360x740.jpg
+  s5 heavy-nudge                       360x740    0  shots/s5_heavy-nudge__360x740.jpg
+  s5 heavy-after-lines                 360x740    0  shots/s5_heavy-after-lines__360x740.jpg
+  s5 heavy-long-entry+long             360x740    0  shots/s5_heavy-long-entry+long__360x740.jpg
+  s5 heavy-after-lines+long            360x740    0  shots/s5_heavy-after-lines+long__360x740.jpg
+  s5 wish-categories                   360x740    0  shots/s5_wish-categories__360x740.jpg
+  s5 wish-write-love                   360x740    0  shots/s5_wish-write-love__360x740.jpg
+  s5 wish-write-career                 360x740    0  shots/s5_wish-write-career__360x740.jpg
+  s5 wish-write-self                   360x740    0  shots/s5_wish-write-self__360x740.jpg
+  s5 wish-write-other                  360x740    0  shots/s5_wish-write-other__360x740.jpg
+  s5 wish-after-line                   360x740    0  shots/s5_wish-after-line__360x740.jpg
+  s5 wish-write-love+long              360x740    0  shots/s5_wish-write-love+long__360x740.jpg
+  s5 wish-write-career+long            360x740    0  shots/s5_wish-write-career+long__360x740.jpg
+  s5 wish-write-self+long              360x740    0  shots/s5_wish-write-self+long__360x740.jpg
+  s5 wish-write-other+long             360x740    0  shots/s5_wish-write-other+long__360x740.jpg
+  s5 wish-after-line+long              360x740    0  shots/s5_wish-after-line+long__360x740.jpg
+  s6 question-1                        360x740    0  shots/s6_question-1__360x740.jpg
+  s6 question-2                        360x740    0  shots/s6_question-2__360x740.jpg
+  s6 question-3                        360x740    0  shots/s6_question-3__360x740.jpg
+  s6 question-4                        360x740    0  shots/s6_question-4__360x740.jpg
+  s6 question-5                        360x740    0  shots/s6_question-5__360x740.jpg
+  s6 three-fields                      360x740    0  shots/s6_three-fields__360x740.jpg
+  s6 saved-card                        360x740    0  shots/s6_saved-card__360x740.jpg
+  s6 question-1+long                   360x740    0  shots/s6_question-1+long__360x740.jpg
+  s6 question-2+long                   360x740    0  shots/s6_question-2+long__360x740.jpg
+  s6 question-3+long                   360x740    0  shots/s6_question-3+long__360x740.jpg
+  s6 question-4+long                   360x740    0  shots/s6_question-4+long__360x740.jpg
+  s6 question-5+long                   360x740    0  shots/s6_question-5+long__360x740.jpg
+  s6 three-fields+long                 360x740    0  shots/s6_three-fields+long__360x740.jpg
+  s6 saved-card+long                   360x740    0  shots/s6_saved-card+long__360x740.jpg
+  s6 three-fields-stored-60+long       360x740    0  shots/s6_three-fields-stored-60+long__360x740.jpg
+  s6 saved-card-stored-60+long         360x740    1  shots/s6_saved-card-stored-60+long__360x740.jpg
+  s7 face-down                         360x740    0  shots/s7_face-down__360x740.jpg
+  s7 revealed-train                    360x740    0  shots/s7_revealed-train__360x740.jpg
+  s7 revealed-ferry                    360x740    0  shots/s7_revealed-ferry__360x740.jpg
+  s7 revealed-comet                    360x740    0  shots/s7_revealed-comet__360x740.jpg
+  s7 revealed-liner                    360x740    0  shots/s7_revealed-liner__360x740.jpg
+  s7 revealed-mist                     360x740    0  shots/s7_revealed-mist__360x740.jpg
+  s7 revealed-elevator                 360x740    0  shots/s7_revealed-elevator__360x740.jpg
+  s8 loading-line-1                    360x740    0  shots/s8_loading-line-1__360x740.jpg
+  s8 loading-line-2                    360x740    0  shots/s8_loading-line-2__360x740.jpg
+  s8 loading-line-3                    360x740    0  shots/s8_loading-line-3__360x740.jpg
+  s8 loading-line-4                    360x740    0  shots/s8_loading-line-4__360x740.jpg
+  s9 step-1-arrival                    360x740    2  shots/s9_step-1-arrival__360x740.jpg
+  s9 step-2-affirmation                360x740    2  shots/s9_step-2-affirmation__360x740.jpg
+  s9 preview-share                     360x740    0  shots/s9_preview-share__360x740.jpg
+  s9 preview-wallpaper                 360x740    0  shots/s9_preview-wallpaper__360x740.jpg
+  s9 step-3-future-self                360x740    4  shots/s9_step-3-future-self__360x740.jpg
+  s9 step-4-small-move                 360x740    4  shots/s9_step-4-small-move__360x740.jpg
+  s9 step-5-email                      360x740    4  shots/s9_step-5-email__360x740.jpg
+  s9 step-6-closing                    360x740    0  shots/s9_step-6-closing__360x740.jpg
+  s9 step-3-future-self+long           360x740    9  shots/s9_step-3-future-self+long__360x740.jpg
+  s9 step-5-email+long                 360x740    4  shots/s9_step-5-email+long__360x740.jpg
+  s9 email-note-invalid                360x740    4  shots/s9_email-note-invalid__360x740.jpg
+  s9 email-note-sent                   360x740    4  shots/s9_email-note-sent__360x740.jpg
+  s9 email-note-pending                360x740    4  shots/s9_email-note-pending__360x740.jpg
+  s9 email-note-error                  360x740    4  shots/s9_email-note-error__360x740.jpg
+  s9 email-note-invalid+long           360x740    4  shots/s9_email-note-invalid+long__360x740.jpg
+  s9 email-note-sent+long              360x740    4  shots/s9_email-note-sent+long__360x740.jpg
+  s9 email-note-pending+long           360x740    4  shots/s9_email-note-pending+long__360x740.jpg
+  s9 email-note-error+long             360x740    4  shots/s9_email-note-error+long__360x740.jpg
+  home                                 360x740    0  shots/home__360x740.jpg
+  universe empty                       360x740    0  shots/universe_empty__360x740.jpg
+  universe one-entry                   360x740    1  shots/universe_one-entry__360x740.jpg
+  universe month                       360x740   24  shots/universe_month__360x740.jpg
+  universe abandoned-partial           360x740    1  shots/universe_abandoned-partial__360x740.jpg
+  universe month+long                  360x740   12  shots/universe_month+long__360x740.jpg
+  profile empty                        360x740    0  shots/profile_empty__360x740.jpg
+  profile saved                        360x740    2  shots/profile_saved__360x740.jpg
+  profile editing                      360x740    5  shots/profile_editing__360x740.jpg
+  profile saved+long                   360x740    2  shots/profile_saved+long__360x740.jpg
+  profile editing+long                 360x740    5  shots/profile_editing+long__360x740.jpg
+  s1 first-frame                       390x844    0  shots/s1_first-frame__390x844.jpg
+  s1 mid-monologue                     390x844    0  shots/s1_mid-monologue__390x844.jpg
+  s1 all-lines                         390x844    0  shots/s1_all-lines__390x844.jpg
+  s2 greeting-1                        390x844    0  shots/s2_greeting-1__390x844.jpg
+  s2 greeting-2                        390x844    0  shots/s2_greeting-2__390x844.jpg
+  s2 greeting-3                        390x844    0  shots/s2_greeting-3__390x844.jpg
+  s3 sign-mid-flap                     390x844    0  shots/s3_sign-mid-flap__390x844.jpg
+  s3 ready                             390x844    0  shots/s3_ready__390x844.jpg
+  s4 unchosen                          390x844    0  shots/s4_unchosen__390x844.jpg
+  s4 chosen                            390x844    0  shots/s4_chosen__390x844.jpg
+  debug overlay-on-s4                  390x844    2  shots/debug_overlay-on-s4__390x844.jpg
+  s5 plain-beat                        390x844    0  shots/s5_plain-beat__390x844.jpg
+  s5 heavy-empty                       390x844    0  shots/s5_heavy-empty__390x844.jpg
+  s5 heavy-nudge                       390x844    0  shots/s5_heavy-nudge__390x844.jpg
+  s5 heavy-after-lines                 390x844    0  shots/s5_heavy-after-lines__390x844.jpg
+  s5 heavy-long-entry+long             390x844    0  shots/s5_heavy-long-entry+long__390x844.jpg
+  s5 heavy-after-lines+long            390x844    0  shots/s5_heavy-after-lines+long__390x844.jpg
+  s5 wish-categories                   390x844    0  shots/s5_wish-categories__390x844.jpg
+  s5 wish-write-love                   390x844    0  shots/s5_wish-write-love__390x844.jpg
+  s5 wish-write-career                 390x844    0  shots/s5_wish-write-career__390x844.jpg
+  s5 wish-write-self                   390x844    0  shots/s5_wish-write-self__390x844.jpg
+  s5 wish-write-other                  390x844    0  shots/s5_wish-write-other__390x844.jpg
+  s5 wish-after-line                   390x844    0  shots/s5_wish-after-line__390x844.jpg
+  s5 wish-write-love+long              390x844    0  shots/s5_wish-write-love+long__390x844.jpg
+  s5 wish-write-career+long            390x844    0  shots/s5_wish-write-career+long__390x844.jpg
+  s5 wish-write-self+long              390x844    0  shots/s5_wish-write-self+long__390x844.jpg
+  s5 wish-write-other+long             390x844    0  shots/s5_wish-write-other+long__390x844.jpg
+  s5 wish-after-line+long              390x844    0  shots/s5_wish-after-line+long__390x844.jpg
+  s6 question-1                        390x844    0  shots/s6_question-1__390x844.jpg
+  s6 question-2                        390x844    0  shots/s6_question-2__390x844.jpg
+  s6 question-3                        390x844    0  shots/s6_question-3__390x844.jpg
+  s6 question-4                        390x844    0  shots/s6_question-4__390x844.jpg
+  s6 question-5                        390x844    0  shots/s6_question-5__390x844.jpg
+  s6 three-fields                      390x844    0  shots/s6_three-fields__390x844.jpg
+  s6 saved-card                        390x844    0  shots/s6_saved-card__390x844.jpg
+  s6 question-1+long                   390x844    0  shots/s6_question-1+long__390x844.jpg
+  s6 question-2+long                   390x844    0  shots/s6_question-2+long__390x844.jpg
+  s6 question-3+long                   390x844    0  shots/s6_question-3+long__390x844.jpg
+  s6 question-4+long                   390x844    0  shots/s6_question-4+long__390x844.jpg
+  s6 question-5+long                   390x844    0  shots/s6_question-5+long__390x844.jpg
+  s6 three-fields+long                 390x844    0  shots/s6_three-fields+long__390x844.jpg
+  s6 saved-card+long                   390x844    0  shots/s6_saved-card+long__390x844.jpg
+  s6 three-fields-stored-60+long       390x844    0  shots/s6_three-fields-stored-60+long__390x844.jpg
+  s6 saved-card-stored-60+long         390x844    0  shots/s6_saved-card-stored-60+long__390x844.jpg
+  s7 face-down                         390x844    0  shots/s7_face-down__390x844.jpg
+  s7 revealed-train                    390x844    0  shots/s7_revealed-train__390x844.jpg
+  s7 revealed-ferry                    390x844    0  shots/s7_revealed-ferry__390x844.jpg
+  s7 revealed-comet                    390x844    0  shots/s7_revealed-comet__390x844.jpg
+  s7 revealed-liner                    390x844    0  shots/s7_revealed-liner__390x844.jpg
+  s7 revealed-mist                     390x844    0  shots/s7_revealed-mist__390x844.jpg
+  s7 revealed-elevator                 390x844    0  shots/s7_revealed-elevator__390x844.jpg
+  s8 loading-line-1                    390x844    0  shots/s8_loading-line-1__390x844.jpg
+  s8 loading-line-2                    390x844    0  shots/s8_loading-line-2__390x844.jpg
+  s8 loading-line-3                    390x844    0  shots/s8_loading-line-3__390x844.jpg
+  s8 loading-line-4                    390x844    0  shots/s8_loading-line-4__390x844.jpg
+  s9 step-1-arrival                    390x844    2  shots/s9_step-1-arrival__390x844.jpg
+  s9 step-2-affirmation                390x844    2  shots/s9_step-2-affirmation__390x844.jpg
+  s9 preview-share                     390x844    0  shots/s9_preview-share__390x844.jpg
+  s9 preview-wallpaper                 390x844    0  shots/s9_preview-wallpaper__390x844.jpg
+  s9 step-3-future-self                390x844    4  shots/s9_step-3-future-self__390x844.jpg
+  s9 step-4-small-move                 390x844    2  shots/s9_step-4-small-move__390x844.jpg
+  s9 step-5-email                      390x844    4  shots/s9_step-5-email__390x844.jpg
+  s9 step-6-closing                    390x844    0  shots/s9_step-6-closing__390x844.jpg
+  s9 step-3-future-self+long           390x844    9  shots/s9_step-3-future-self+long__390x844.jpg
+  s9 step-5-email+long                 390x844    4  shots/s9_step-5-email+long__390x844.jpg
+  s9 email-note-invalid                390x844    4  shots/s9_email-note-invalid__390x844.jpg
+  s9 email-note-sent                   390x844    4  shots/s9_email-note-sent__390x844.jpg
+  s9 email-note-pending                390x844    4  shots/s9_email-note-pending__390x844.jpg
+  s9 email-note-error                  390x844    4  shots/s9_email-note-error__390x844.jpg
+  s9 email-note-invalid+long           390x844    4  shots/s9_email-note-invalid+long__390x844.jpg
+  s9 email-note-sent+long              390x844    4  shots/s9_email-note-sent+long__390x844.jpg
+  s9 email-note-pending+long           390x844    4  shots/s9_email-note-pending+long__390x844.jpg
+  s9 email-note-error+long             390x844    4  shots/s9_email-note-error+long__390x844.jpg
+  home                                 390x844    0  shots/home__390x844.jpg
+  universe empty                       390x844    0  shots/universe_empty__390x844.jpg
+  universe one-entry                   390x844    0  shots/universe_one-entry__390x844.jpg
+  universe month                       390x844   23  shots/universe_month__390x844.jpg
+  universe abandoned-partial           390x844    0  shots/universe_abandoned-partial__390x844.jpg
+  universe month+long                  390x844   11  shots/universe_month+long__390x844.jpg
+  profile empty                        390x844    0  shots/profile_empty__390x844.jpg
+  profile saved                        390x844    1  shots/profile_saved__390x844.jpg
+  profile editing                      390x844    5  shots/profile_editing__390x844.jpg
+  profile saved+long                   390x844    2  shots/profile_saved+long__390x844.jpg
+  profile editing+long                 390x844    5  shots/profile_editing+long__390x844.jpg
+  s1 first-frame                       414x896    0  shots/s1_first-frame__414x896.jpg
+  s1 mid-monologue                     414x896    0  shots/s1_mid-monologue__414x896.jpg
+  s1 all-lines                         414x896    0  shots/s1_all-lines__414x896.jpg
+  s2 greeting-1                        414x896    0  shots/s2_greeting-1__414x896.jpg
+  s2 greeting-2                        414x896    0  shots/s2_greeting-2__414x896.jpg
+  s2 greeting-3                        414x896    0  shots/s2_greeting-3__414x896.jpg
+  s3 sign-mid-flap                     414x896    0  shots/s3_sign-mid-flap__414x896.jpg
+  s3 ready                             414x896    0  shots/s3_ready__414x896.jpg
+  s4 unchosen                          414x896    0  shots/s4_unchosen__414x896.jpg
+  s4 chosen                            414x896    0  shots/s4_chosen__414x896.jpg
+  debug overlay-on-s4                  414x896    2  shots/debug_overlay-on-s4__414x896.jpg
+  s5 plain-beat                        414x896    0  shots/s5_plain-beat__414x896.jpg
+  s5 heavy-empty                       414x896    0  shots/s5_heavy-empty__414x896.jpg
+  s5 heavy-nudge                       414x896    0  shots/s5_heavy-nudge__414x896.jpg
+  s5 heavy-after-lines                 414x896    0  shots/s5_heavy-after-lines__414x896.jpg
+  s5 heavy-long-entry+long             414x896    0  shots/s5_heavy-long-entry+long__414x896.jpg
+  s5 heavy-after-lines+long            414x896    0  shots/s5_heavy-after-lines+long__414x896.jpg
+  s5 wish-categories                   414x896    0  shots/s5_wish-categories__414x896.jpg
+  s5 wish-write-love                   414x896    0  shots/s5_wish-write-love__414x896.jpg
+  s5 wish-write-career                 414x896    0  shots/s5_wish-write-career__414x896.jpg
+  s5 wish-write-self                   414x896    0  shots/s5_wish-write-self__414x896.jpg
+  s5 wish-write-other                  414x896    0  shots/s5_wish-write-other__414x896.jpg
+  s5 wish-after-line                   414x896    0  shots/s5_wish-after-line__414x896.jpg
+  s5 wish-write-love+long              414x896    0  shots/s5_wish-write-love+long__414x896.jpg
+  s5 wish-write-career+long            414x896    0  shots/s5_wish-write-career+long__414x896.jpg
+  s5 wish-write-self+long              414x896    0  shots/s5_wish-write-self+long__414x896.jpg
+  s5 wish-write-other+long             414x896    0  shots/s5_wish-write-other+long__414x896.jpg
+  s5 wish-after-line+long              414x896    0  shots/s5_wish-after-line+long__414x896.jpg
+  s6 question-1                        414x896    0  shots/s6_question-1__414x896.jpg
+  s6 question-2                        414x896    0  shots/s6_question-2__414x896.jpg
+  s6 question-3                        414x896    0  shots/s6_question-3__414x896.jpg
+  s6 question-4                        414x896    0  shots/s6_question-4__414x896.jpg
+  s6 question-5                        414x896    0  shots/s6_question-5__414x896.jpg
+  s6 three-fields                      414x896    0  shots/s6_three-fields__414x896.jpg
+  s6 saved-card                        414x896    0  shots/s6_saved-card__414x896.jpg
+  s6 question-1+long                   414x896    0  shots/s6_question-1+long__414x896.jpg
+  s6 question-2+long                   414x896    0  shots/s6_question-2+long__414x896.jpg
+  s6 question-3+long                   414x896    0  shots/s6_question-3+long__414x896.jpg
+  s6 question-4+long                   414x896    0  shots/s6_question-4+long__414x896.jpg
+  s6 question-5+long                   414x896    0  shots/s6_question-5+long__414x896.jpg
+  s6 three-fields+long                 414x896    0  shots/s6_three-fields+long__414x896.jpg
+  s6 saved-card+long                   414x896    0  shots/s6_saved-card+long__414x896.jpg
+  s6 three-fields-stored-60+long       414x896    0  shots/s6_three-fields-stored-60+long__414x896.jpg
+  s6 saved-card-stored-60+long         414x896    0  shots/s6_saved-card-stored-60+long__414x896.jpg
+  s7 face-down                         414x896    0  shots/s7_face-down__414x896.jpg
+  s7 revealed-train                    414x896    0  shots/s7_revealed-train__414x896.jpg
+  s7 revealed-ferry                    414x896    0  shots/s7_revealed-ferry__414x896.jpg
+  s7 revealed-comet                    414x896    0  shots/s7_revealed-comet__414x896.jpg
+  s7 revealed-liner                    414x896    0  shots/s7_revealed-liner__414x896.jpg
+  s7 revealed-mist                     414x896    0  shots/s7_revealed-mist__414x896.jpg
+  s7 revealed-elevator                 414x896    0  shots/s7_revealed-elevator__414x896.jpg
+  s8 loading-line-1                    414x896    0  shots/s8_loading-line-1__414x896.jpg
+  s8 loading-line-2                    414x896    0  shots/s8_loading-line-2__414x896.jpg
+  s8 loading-line-3                    414x896    0  shots/s8_loading-line-3__414x896.jpg
+  s8 loading-line-4                    414x896    0  shots/s8_loading-line-4__414x896.jpg
+  s9 step-1-arrival                    414x896    2  shots/s9_step-1-arrival__414x896.jpg
+  s9 step-2-affirmation                414x896    2  shots/s9_step-2-affirmation__414x896.jpg
+  s9 preview-share                     414x896    0  shots/s9_preview-share__414x896.jpg
+  s9 preview-wallpaper                 414x896    0  shots/s9_preview-wallpaper__414x896.jpg
+  s9 step-3-future-self                414x896    4  shots/s9_step-3-future-self__414x896.jpg
+  s9 step-4-small-move                 414x896    2  shots/s9_step-4-small-move__414x896.jpg
+  s9 step-5-email                      414x896    4  shots/s9_step-5-email__414x896.jpg
+  s9 step-6-closing                    414x896    0  shots/s9_step-6-closing__414x896.jpg
+  s9 step-3-future-self+long           414x896    9  shots/s9_step-3-future-self+long__414x896.jpg
+  s9 step-5-email+long                 414x896    4  shots/s9_step-5-email+long__414x896.jpg
+  s9 email-note-invalid                414x896    4  shots/s9_email-note-invalid__414x896.jpg
+  s9 email-note-sent                   414x896    4  shots/s9_email-note-sent__414x896.jpg
+  s9 email-note-pending                414x896    4  shots/s9_email-note-pending__414x896.jpg
+  s9 email-note-error                  414x896    4  shots/s9_email-note-error__414x896.jpg
+  s9 email-note-invalid+long           414x896    4  shots/s9_email-note-invalid+long__414x896.jpg
+  s9 email-note-sent+long              414x896    4  shots/s9_email-note-sent+long__414x896.jpg
+  s9 email-note-pending+long           414x896    4  shots/s9_email-note-pending+long__414x896.jpg
+  s9 email-note-error+long             414x896    4  shots/s9_email-note-error+long__414x896.jpg
+  home                                 414x896    0  shots/home__414x896.jpg
+  universe empty                       414x896    0  shots/universe_empty__414x896.jpg
+  universe one-entry                   414x896    0  shots/universe_one-entry__414x896.jpg
+  universe month                       414x896   22  shots/universe_month__414x896.jpg
+  universe abandoned-partial           414x896    0  shots/universe_abandoned-partial__414x896.jpg
+  universe month+long                  414x896   11  shots/universe_month+long__414x896.jpg
+  profile empty                        414x896    0  shots/profile_empty__414x896.jpg
+  profile saved                        414x896    0  shots/profile_saved__414x896.jpg
+  profile editing                      414x896    5  shots/profile_editing__414x896.jpg
+  profile saved+long                   414x896    2  shots/profile_saved+long__414x896.jpg
+  profile editing+long                 414x896    5  shots/profile_editing+long__414x896.jpg
+  s1 first-frame                       844x390    0  shots/s1_first-frame__844x390.jpg
+  s1 mid-monologue                     844x390    0  shots/s1_mid-monologue__844x390.jpg
+  s1 all-lines                         844x390    0  shots/s1_all-lines__844x390.jpg
+  s2 greeting-1                        844x390    0  shots/s2_greeting-1__844x390.jpg
+  s2 greeting-2                        844x390    0  shots/s2_greeting-2__844x390.jpg
+  s2 greeting-3                        844x390    0  shots/s2_greeting-3__844x390.jpg
+  s3 sign-mid-flap                     844x390    0  shots/s3_sign-mid-flap__844x390.jpg
+  s3 ready                             844x390    0  shots/s3_ready__844x390.jpg
+  s4 unchosen                          844x390    0  shots/s4_unchosen__844x390.jpg
+  s4 chosen                            844x390    0  shots/s4_chosen__844x390.jpg
+  debug overlay-on-s4                  844x390    0  shots/debug_overlay-on-s4__844x390.jpg
+  s5 plain-beat                        844x390    0  shots/s5_plain-beat__844x390.jpg
+  s5 heavy-empty                       844x390    0  shots/s5_heavy-empty__844x390.jpg
+  s5 heavy-nudge                       844x390    0  shots/s5_heavy-nudge__844x390.jpg
+  s5 heavy-after-lines                 844x390    0  shots/s5_heavy-after-lines__844x390.jpg
+  s5 heavy-long-entry+long             844x390    0  shots/s5_heavy-long-entry+long__844x390.jpg
+  s5 heavy-after-lines+long            844x390    0  shots/s5_heavy-after-lines+long__844x390.jpg
+  s5 wish-categories                   844x390    0  shots/s5_wish-categories__844x390.jpg
+  s5 wish-write-love                   844x390    0  shots/s5_wish-write-love__844x390.jpg
+  s5 wish-write-career                 844x390    0  shots/s5_wish-write-career__844x390.jpg
+  s5 wish-write-self                   844x390    0  shots/s5_wish-write-self__844x390.jpg
+  s5 wish-write-other                  844x390    0  shots/s5_wish-write-other__844x390.jpg
+  s5 wish-after-line                   844x390    0  shots/s5_wish-after-line__844x390.jpg
+  s5 wish-write-love+long              844x390    0  shots/s5_wish-write-love+long__844x390.jpg
+  s5 wish-write-career+long            844x390    0  shots/s5_wish-write-career+long__844x390.jpg
+  s5 wish-write-self+long              844x390    0  shots/s5_wish-write-self+long__844x390.jpg
+  s5 wish-write-other+long             844x390    0  shots/s5_wish-write-other+long__844x390.jpg
+  s5 wish-after-line+long              844x390    0  shots/s5_wish-after-line+long__844x390.jpg
+  s6 question-1                        844x390    0  shots/s6_question-1__844x390.jpg
+  s6 question-2                        844x390    0  shots/s6_question-2__844x390.jpg
+  s6 question-3                        844x390    0  shots/s6_question-3__844x390.jpg
+  s6 question-4                        844x390    0  shots/s6_question-4__844x390.jpg
+  s6 question-5                        844x390    0  shots/s6_question-5__844x390.jpg
+  s6 three-fields                      844x390    0  shots/s6_three-fields__844x390.jpg
+  s6 saved-card                        844x390    0  shots/s6_saved-card__844x390.jpg
+  s6 question-1+long                   844x390    0  shots/s6_question-1+long__844x390.jpg
+  s6 question-2+long                   844x390    0  shots/s6_question-2+long__844x390.jpg
+  s6 question-3+long                   844x390    0  shots/s6_question-3+long__844x390.jpg
+  s6 question-4+long                   844x390    0  shots/s6_question-4+long__844x390.jpg
+  s6 question-5+long                   844x390    0  shots/s6_question-5+long__844x390.jpg
+  s6 three-fields+long                 844x390    0  shots/s6_three-fields+long__844x390.jpg
+  s6 saved-card+long                   844x390    0  shots/s6_saved-card+long__844x390.jpg
+  s6 three-fields-stored-60+long       844x390    0  shots/s6_three-fields-stored-60+long__844x390.jpg
+  s6 saved-card-stored-60+long         844x390    0  shots/s6_saved-card-stored-60+long__844x390.jpg
+  s7 face-down                         844x390    0  shots/s7_face-down__844x390.jpg
+  s7 revealed-train                    844x390    0  shots/s7_revealed-train__844x390.jpg
+  s7 revealed-ferry                    844x390    0  shots/s7_revealed-ferry__844x390.jpg
+  s7 revealed-comet                    844x390    0  shots/s7_revealed-comet__844x390.jpg
+  s7 revealed-liner                    844x390    0  shots/s7_revealed-liner__844x390.jpg
+  s7 revealed-mist                     844x390    0  shots/s7_revealed-mist__844x390.jpg
+  s7 revealed-elevator                 844x390    0  shots/s7_revealed-elevator__844x390.jpg
+  s8 loading-line-1                    844x390    0  shots/s8_loading-line-1__844x390.jpg
+  s8 loading-line-2                    844x390    0  shots/s8_loading-line-2__844x390.jpg
+  s8 loading-line-3                    844x390    0  shots/s8_loading-line-3__844x390.jpg
+  s8 loading-line-4                    844x390    0  shots/s8_loading-line-4__844x390.jpg
+  s9 step-1-arrival                    844x390    0  shots/s9_step-1-arrival__844x390.jpg
+  s9 step-2-affirmation                844x390    0  shots/s9_step-2-affirmation__844x390.jpg
+  s9 preview-share                     844x390    0  shots/s9_preview-share__844x390.jpg
+  s9 preview-wallpaper                 844x390    0  shots/s9_preview-wallpaper__844x390.jpg
+  s9 step-3-future-self                844x390    0  shots/s9_step-3-future-self__844x390.jpg
+  s9 step-4-small-move                 844x390    0  shots/s9_step-4-small-move__844x390.jpg
+  s9 step-5-email                      844x390    0  shots/s9_step-5-email__844x390.jpg
+  s9 step-6-closing                    844x390    0  shots/s9_step-6-closing__844x390.jpg
+  s9 step-3-future-self+long           844x390    0  shots/s9_step-3-future-self+long__844x390.jpg
+  s9 step-5-email+long                 844x390    0  shots/s9_step-5-email+long__844x390.jpg
+  s9 email-note-invalid                844x390    0  shots/s9_email-note-invalid__844x390.jpg
+  s9 email-note-sent                   844x390    0  shots/s9_email-note-sent__844x390.jpg
+  s9 email-note-pending                844x390    0  shots/s9_email-note-pending__844x390.jpg
+  s9 email-note-error                  844x390    0  shots/s9_email-note-error__844x390.jpg
+  s9 email-note-invalid+long           844x390    0  shots/s9_email-note-invalid+long__844x390.jpg
+  s9 email-note-sent+long              844x390    0  shots/s9_email-note-sent+long__844x390.jpg
+  s9 email-note-pending+long           844x390    0  shots/s9_email-note-pending+long__844x390.jpg
+  s9 email-note-error+long             844x390    0  shots/s9_email-note-error+long__844x390.jpg
+  home                                 844x390    0  shots/home__844x390.jpg
+  universe empty                       844x390    0  shots/universe_empty__844x390.jpg
+  universe one-entry                   844x390    0  shots/universe_one-entry__844x390.jpg
+  universe month                       844x390    0  shots/universe_month__844x390.jpg
+  universe abandoned-partial           844x390    0  shots/universe_abandoned-partial__844x390.jpg
+  universe month+long                  844x390    0  shots/universe_month+long__844x390.jpg
+  profile empty                        844x390    0  shots/profile_empty__844x390.jpg
+  profile saved                        844x390    0  shots/profile_saved__844x390.jpg
+  profile editing                      844x390    0  shots/profile_editing__844x390.jpg
+  profile saved+long                   844x390    0  shots/profile_saved+long__844x390.jpg
+  profile editing+long                 844x390    0  shots/profile_editing+long__844x390.jpg

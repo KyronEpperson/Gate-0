@@ -1,0 +1,10 @@
+  FAIL away basic: threw ui.away is not a function
+  FAIL input return: threw ui.away is not a function
+  FAIL hold basic: threw ui.hold is not a function
+  FAIL hold details: threw ui.hold is not a function
+  FAIL hold fallback/bare: threw ui.hold is not a function
+  FAIL onAway: threw ui.onAway is not a function
+  FAIL mounted screen: hold and onAway active
+  FAIL after unmount: hide no longer pauses its animations
+  FAIL after unmount: its onAway fn is not called ()
+timers_test: 284 passed, 9 failed

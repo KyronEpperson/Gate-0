@@ -1,0 +1,17 @@
+node --check core.js OK
+build exit 0
+timers exit 0
+timers_before exit 1
+hold exit 0
+hold_before exit 1
+debug_probe exit 0
+debug_probe_before exit 1
+run_core exit 0
+mail exit 0
+copy exit 0
+l12 exit 0
+l09 exit 0
+l13 exit 0
+l17 exit 0
+DONE2
+l12_before exit 0

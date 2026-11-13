@@ -20,9 +20,14 @@
     mount: function (root) {
       root.classList.add("g0r", "g0r-universe");
       st = { root: root };
+      // Soft fade at the bottom edge while more of the list is below (profile.js helper; L19).
+      if (G._records && G._records.watchMore) st.more = G._records.watchMore(root);
       render();
     },
-    unmount: function () { st = null; }
+    unmount: function () {
+      if (st && st.more) st.more.stop();
+      st = null;
+    }
   });
 
   function readJournal() {
@@ -186,6 +191,11 @@
         x.e.actionDone = box.checked;
         // Update the count on the summary card in place (no re-render, no jump).
         if (st && st.doneNode) st.doneNode.textContent = String(summarize(readJournal(), new Date()).done);
+        // Focus stays on the box (a tap on its label does not move focus there in every browser).
+        if (document.activeElement !== box) {
+          if (G._records && G._records.focusQuiet) G._records.focusQuiet(box);
+          else { try { box.focus({ preventScroll: true }); } catch (e) {} }
+        }
       });
       row.appendChild(box);
       row.appendChild(lab);

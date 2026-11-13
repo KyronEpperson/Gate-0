@@ -1,0 +1,88 @@
+built /home/claude/gate0_app/test/records/out/app.html: 153,836 bytes (150.2 KB)
+  screens css: s6.css, home.css, universe.css, profile.css
+  screens js:  s6.js, home.js, universe.js, profile.js
+  content js:  affirmations.js
+s6 first visit
+  ok   q1: 건너뛰기 visible
+  ok   q2: 건너뛰기 visible
+  ok   q3: 건너뛰기 visible
+  ok   q4: 건너뛰기 visible
+  ok   q5: 건너뛰기 visible
+  ok   five questions shown in order, exactly as in the handoff
+  ok   detail labels ['이름', '연도', '한 줄 정체성']
+  ok   IME: Enter mid-composition stays put
+  ok   IME: Enter after composition moves to 연도
+  ok   profile saved with schema keys
+  ok   profile values
+  ok   card shows the name
+  ok   after the card, Gate0.next() goes on to s7 (got s7)
+  ok   no page errors
+  ok   이전 keeps what was written
+s6 skip
+  ok   건너뛰기 leaves quietly, nothing saved
+  ok   all blank + 저장하기 saves nothing and moves on
+profile
+  ok   profile: five questions exactly as in the handoff
+  ok   profile edit saved, createdAt kept
+  ok   edited answer readable on the card
+  ok   profile empty state -> 만들기 opens s6
+  ok   s6 opened from profile returns to profile
+universe
+  ok   empty: summary ['0', '—', '0']
+  ok   closing line exactly as in the handoff
+  ok   one entry: summary ['1', '무거운 밤', '0']
+  ok   summary clipped to 20 chars: “오늘 회의에서 했던 말이 계속 마음에…”
+  ok   tap marks the small move done (saved)
+  ok   done count updates
+  ok   tap again un-marks it
+  ok   month: summary ['12', '간절한 밤', '4'] (expected 12, 간절한 밤, 4)
+  ok   all 16 entries listed (16)
+  ok   newest first
+  ok   one heading for the previous month: ['2026년 10월']
+  ok   no streak / consecutive-day language
+  ok   no horizontal scroll
+  ok   360px: universe has no horizontal scroll (360)
+  ok   360px: universe touch targets >= 44px
+  ok   360px: profile has no horizontal scroll (360)
+  ok   360px: profile touch targets >= 44px
+  ok   360px: s6 has no horizontal scroll (360)
+  ok   360px: s6 touch targets >= 44px
+reduced motion
+  ok   reduced motion uses the plain fade (g0r-fade)
+storage throws
+  ok   storage throwing: card still shown
+  ok   storage throwing: profile reads from memory
+  ok   storage throwing: mark done works in memory
+  ok   storage throwing: no page errors
+static
+  ok   s6.js: no colours outside the tokens 
+  ok   s6.js: rgba only black/white alpha 
+  ok   s6.js: no 100vh / alert / confirm / prompt
+  ok   s6.js: no streak wording
+  ok   s6.css: no colours outside the tokens 
+  ok   s6.css: rgba only black/white alpha 
+  ok   s6.css: no 100vh / alert / confirm / prompt
+  ok   s6.css: no streak wording
+  ok   universe.js: no colours outside the tokens 
+  ok   universe.js: rgba only black/white alpha 
+  ok   universe.js: no 100vh / alert / confirm / prompt
+  ok   universe.js: no streak wording
+  ok   universe.css: no colours outside the tokens 
+  ok   universe.css: rgba only black/white alpha 
+  ok   universe.css: no 100vh / alert / confirm / prompt
+  ok   universe.css: no streak wording
+  ok   profile.js: no colours outside the tokens 
+  ok   profile.js: rgba only black/white alpha 
+  ok   profile.js: no 100vh / alert / confirm / prompt
+  ok   profile.js: no streak wording
+  ok   profile.css: no colours outside the tokens 
+  ok   profile.css: rgba only black/white alpha 
+  ok   profile.css: no 100vh / alert / confirm / prompt
+  ok   profile.css: no streak wording
+  ok   mail-config.js: no colours outside the tokens 
+  ok   mail-config.js: rgba only black/white alpha 
+  ok   mail-config.js: no 100vh / alert / confirm / prompt
+  ok   mail-config.js: no streak wording
+
+ALL PASSED
+run exit 0

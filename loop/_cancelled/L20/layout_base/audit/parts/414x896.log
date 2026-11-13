@@ -1,0 +1,17 @@
+[414x896]
+  414x896  s1 first-frame                     s1        findings 0
+  414x896  s1 mid-monologue                   s1        findings 0
+  414x896  s1 all-lines                       s1        findings 0
+  414x896  s2 greeting-1                      s2        findings 0
+  414x896  s2 greeting-2                      s2        findings 0
+  414x896  s2 greeting-3                      s2        findings 0
+  414x896  s3 sign-mid-flap                   s3        findings 0
+  414x896  s3 ready                           s3        findings 0
+  414x896  s4 unchosen                        s4        findings 0
+  414x896  s4 chosen                          s4        findings 0
+  414x896  debug overlay-on-s4                s4        findings 2
+  414x896  s5 plain-beat                      s5        findings 0
+  414x896  s5 heavy-empty                     s5        findings 0
+  414x896  s5 heavy-nudge                     s5        findings 0
+  414x896  s5 heavy-after-lines               s5        findings 0
+  414x896  s5 heavy-long-entry+long           s5        findings 0

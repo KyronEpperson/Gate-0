@@ -1,0 +1,22 @@
+built /home/claude/gate0_app/test/core/fragment.html: 112,947 bytes (110.3 KB)
+  screens css: home.css
+  screens js:  home.js
+  content js:  affirmations.js
+    pausable later PASS: {'pausedFor': 900, 'plainFired': 1, 'cancelled': True}
+[blocked] PASS  flow=s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home
+    stars=2d (2d) reduced=False hscroll=False home->trip=s4 home->universe=universe timers-cleared=True mail={'status': 'pending'} safety={'ok': True}
+    (2 deliberately blocked request(s): Three.js / Google Fonts)
+    pausable later PASS: {'pausedFor': 898, 'plainFired': 1, 'cancelled': True}
+[blocked_reduced] PASS  flow=s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home
+    stars=2d (2d) reduced=True hscroll=False home->trip=s4 home->universe=universe timers-cleared=True mail={'status': 'pending'} safety={'ok': True}
+    (2 deliberately blocked request(s): Three.js / Google Fonts)
+    pausable later PASS: {'pausedFor': 900, 'plainFired': 1, 'cancelled': True}
+[desktop] PASS  flow=s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home
+    stars=2d (2d) reduced=False hscroll=False home->trip=s4 home->universe=universe timers-cleared=True mail={'status': 'pending'} safety={'ok': True}
+    (2 deliberately blocked request(s): Three.js / Google Fonts)
+    pausable later PASS: {'pausedFor': 900, 'plainFired': 1, 'cancelled': True}
+    direct lease PASS: {'three': True, 'modeBefore': 'gl', 'direct': True, 'gl': True, 'inScreen': True, 'render': True, 'lent': True, 'starsWhileLent': '2d', 'secondIsCopy': True, 'cssW': 390, 'dpr': 2, 'lentAfter': False, 'backInStars': True, 'renderAfter': False, 'starsAfter': 'gl'}
+[three_mock] PASS  flow=s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home
+    stars=gl (gl) reduced=False hscroll=False home->trip=s4 home->universe=universe timers-cleared=True mail={'status': 'pending'} safety={'ok': True}
+    (1 deliberately blocked request(s): Three.js / Google Fonts)
+[hold] PASS  66/66 hold checks

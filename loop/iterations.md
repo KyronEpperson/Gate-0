@@ -139,3 +139,26 @@ Records screens (s6, universe, profile) and mail: keep focus inside the screen a
 
 ## L20 — prompt
 Tests only: make test/full_flow.py keep its seeded random stream across the mid-run reload so nights 3 and 4 do not repeat rides; bring test/ride/harness.html, test/mind and test/entrance harness shells in line with src/core/shell.html (generated from it, not copied); and add the layout audit as a runner in test/run_all.sh full mode with a known-issues baseline so only new issues fail. Verified by full_flow showing 4 distinct seeded nights, each area runner still passing, and run_all full mode listing the layout runner.
+
+### 2026-11-13 restart
+Batch 6 workers were stopped overnight; their partial edits were discarded (kept under loop/_cancelled/) and L18–L20 relaunched from commit a6b547d with the same prompts (L20 now builds from HEAD and stays out of test/core and test/records). Published the batch 5 build (version 2 of the Gate 0 page). User instruction: publish after every 10 passed iterations (20, 30, 40, 50).
+
+### L18 — results (PASS, counted)
+Core: ui.away(), ui.hold(root), ui.onAway(fn); trusted input counts as a return; #debug is a 13px strip at the bottom. timers_test 340/0 (old core 302/38); hold_test 66/66 (old 26/66); L09 171/0, L13 1082/0, L17 223/0, L12 507/0 (same on old core in today's tree).
+
+### L19 — results (PASS, counted)
+s6/profile/universe keep focus inside after re-renders; mail give-up clock pausable (mail_pause_test 20/20, old fails 11); bottom fade when more content is below; universe empty and profile saved fit 320x568. check.py 147/0 (old fails 53). Gap: universe checkbox focus fix is for Safari, unproven in Chromium.
+
+### L20 — results (FAIL at the gate, not counted)
+Worker reported PASS (seeded stream continues across reload; harness shells generated; layout runner + baseline). Full suite (loop/batch6_full.txt): 14/15 runners pass; the new `layout` runner FAILS with 43 new, 3 worse. Analysis: none is a product regression. (a) 12 are the visually hidden `.s9-sr` live-region text measured as if visible (text varies by drawn affirmation, so it never matches the baseline); (b) 31 are the #debug strip itself (9px text, 13px copy button, one-line ellipsis), a developer tool the audit judges by user-facing rules. The runner as delivered cannot pass on a correct page.
+
+### Batch 6 gate (lead, alone): full suite, 14/15. Passed so far: 19/50 (L18, L19 counted; L20 re-prompted as L20b).
+
+## L20b — prompt
+Layout audit (test only): ignore text that is visually hidden for screen readers (1px clipped boxes such as .g0-sr and .s9-sr), judge the #debug overlay only by whether it covers screen text or blocks a screen control's centre, make findings match the baseline regardless of drawn random text, then regenerate test/layout/known_issues.json from the current page. Verified by the layout runner passing on the current build, still failing on the seeded fault, and the baseline no longer containing any hidden-text finding.
+
+## L21 — prompt
+Screens s4, s7 and s9: replace each screen's private hide/return listeners and animation holding with the core's ui.onAway / ui.hold / ui.away, and remove the fake window focus event in s7 and s9, with no change in behaviour. Verified by the existing checks passing unchanged (loop/L07, loop/L13 via loop/L16/l13, loop/L16, loop/L17, entrance, ride and arrival runners) and a count showing no document/window visibility listeners left in those three files.
+
+## L22 — prompt
+Picture-slot audit (test only): with test pictures placed in every image slot (terminal, ride-<id> x6, card-back, wormhole, arrival, home), drive every screen at 320x568 and 390x844 and report any text over a picture without the 40 to 60% dark layer, contrast under 4.5:1, a picture that is stretched, cropped past its subject box or fails to load (including the cross-origin case used by the share card), and any text baked in or lost. Verified by a seeded fault being caught, a clean run listing real findings per screen file, and screenshots for each slot.

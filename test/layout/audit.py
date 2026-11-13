@@ -14,7 +14,9 @@ Each state is also run with long user content where the content is user-supplied
 
 Usage:
   python3 test/layout/audit.py --page loop/L14/index.html --out loop/L14/audit
-      [--sizes 390x844,360x740] [--only s2,s9] [--seed N] [--settle MS] [--no-crops]
+      [--sizes 390x844,360x740] [--only s2,s9] [--seed N] [--settle MS] [--no-crops] [--jobs N]
+  Faster paths: --sizes and --only measure a subset; --jobs N measures the sizes in N parallel processes
+  (one size per process, same scenarios, seed and settle, so the same findings; merged into one report).
   Never builds and never writes dist/ or site/. Writes into --out: report.json, report.txt (findings grouped
   by owner file and ranked), index.html (every state at every size with its screenshot), shots/, crops/.
 Exit code: 0 when it ran (findings are data, not failures); 2 when a scenario could not be driven.
@@ -673,6 +675,8 @@ def main():
     ap.add_argument("--no-crops", action="store_true")
     ap.add_argument("--rerank", action="store_true", help="only rebuild the reports from --out/report.json")
     ap.add_argument("--merge", action="store_true", help="replace only the measured states in an existing --out/report.json")
+    ap.add_argument("--jobs", type=int, default=1, help="measure the sizes in N parallel processes (default 1)")
+    ap.add_argument("--part", default=None, help=argparse.SUPPRESS)  # internal: a --jobs worker writes raw results here
     a = ap.parse_args()
     out = Path(a.out).resolve()
     if a.rerank:
@@ -683,18 +687,65 @@ def main():
     prev = json.loads((out / "report.json").read_text()) if a.merge and (out / "report.json").is_file() else None
     for d in ("shots", "crops"):
         (out / d).mkdir(parents=True, exist_ok=True)
-        if not prev:
+        if not prev and not a.part:
             for f in (out / d).glob("*"):
                 f.unlink()
     if any(p in out.parts for p in ("dist", "site")) and out.is_relative_to(APP):
         sys.exit("refusing to write into dist/ or site/")
     sizes = [s.strip() for s in a.sizes.split(",") if s.strip()]
     only = {x.strip() for x in a.only.split(",") if x.strip()}
+    t0 = time.time()
+    if a.jobs > 1 and len(sizes) > 1 and not a.part:
+        results, failures = measure_parallel(a, sizes, out)
+    else:
+        results, failures = measure(a, sizes, only, out)
+    if a.part:
+        Path(a.part).write_text(json.dumps({"results": results, "failures": failures}, ensure_ascii=False))
+        return
+    finish(a, out, prev, results, failures, sizes, t0)
+
+
+def measure_parallel(a, sizes, out):
+    """--jobs: one child process per size (at most a.jobs at once); results come back in size order."""
+    import subprocess
+    parts = out / "_parts"
+    parts.mkdir(exist_ok=True)
+    todo, running, done = list(sizes), [], {}
+    while todo or running:
+        while todo and len(running) < a.jobs:
+            size = todo.pop(0)
+            pf, log = parts / f"{size}.json", open(parts / f"{size}.log", "w")
+            pf.unlink(missing_ok=True)
+            cmd = [sys.executable, str(Path(__file__).resolve()), "--page", a.page, "--out", str(out), "--sizes", size,
+                   "--seed", str(a.seed), "--settle", str(a.settle), "--part", str(pf)]
+            cmd += ["--only", a.only] if a.only else []
+            cmd += ["--no-crops"] if a.no_crops else []
+            running.append((size, pf, log, subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT)))
+            print(f"[{size}] started in a worker process", flush=True)
+        for item in list(running):
+            size, pf, log, proc = item
+            if proc.poll() is None:
+                continue
+            log.close()
+            running.remove(item)
+            try:
+                done[size] = json.loads(pf.read_text())
+            except Exception as e:
+                done[size] = {"results": [], "failures": [f"{size}: worker exit {proc.returncode}, no results ({e}); see {log.name}"]}
+            print(f"[{size}] done: {len(done[size]['results'])} measurements, {len(done[size]['failures'])} not driven", flush=True)
+        time.sleep(0.5)
+    results, failures = [], []
+    for size in sizes:
+        results += done[size]["results"]
+        failures += done[size]["failures"]
+    return results, failures
+
+
+def measure(a, sizes, only, out):
     root, url, data, _ = page_for(a.page)
     httpd = serve(root, (url, data))
     base = f"http://127.0.0.1:{httpd.server_address[1]}"
     results, failures = [], []
-    t0 = time.time()
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path="/usr/bin/google-chrome")
         for size in sizes:
@@ -718,6 +769,10 @@ def main():
                         r.close()
         browser.close()
     httpd.shutdown()
+    return results, failures
+
+
+def finish(a, out, prev, results, failures, sizes, t0):
     if prev:
         new = {(x["state"], x["size"]): x for x in results}
         merged = [new.pop((x["state"], x["size"]), x) for x in prev["states"]]

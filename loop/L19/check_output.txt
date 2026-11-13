@@ -1,0 +1,151 @@
+L19 check against /home/claude/gate0_app/loop/L19/index.html
+  ok   touch context reports pointer: coarse
+  ok   s6 touch 다음 -> question 2: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 touch 다음 -> question 2: on the right element (got LABEL#.g0r-question '당신은 아침을 어떻게 보내나요?')
+  ok   s6 touch 다음 -> question 2: no ring after a tap
+  ok   s6 touch 다음 -> question 2: no text field focused on touch (no keyboard pop-up)
+  ok   s6 touch 다음 -> question 2: focused element is in view
+  ok   s6 touch 다음 -> question 3: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 touch 다음 -> question 3: on the right element (got LABEL#.g0r-question '당신은 더 이상 견디지 않는 게 뭔가요?')
+  ok   s6 touch 다음 -> question 3: no ring after a tap
+  ok   s6 touch 다음 -> question 3: no text field focused on touch (no keyboard pop-up)
+  ok   s6 touch 다음 -> question 3: focused element is in view
+  ok   s6 touch 다음 -> question 4: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 touch 다음 -> question 4: on the right element (got LABEL#.g0r-question '무서웠을 때 당신은 무엇을 했나요?')
+  ok   s6 touch 다음 -> question 4: no ring after a tap
+  ok   s6 touch 다음 -> question 4: no text field focused on touch (no keyboard pop-up)
+  ok   s6 touch 다음 -> question 4: focused element is in view
+  ok   s6 touch 다음 -> question 5: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 touch 다음 -> question 5: on the right element (got LABEL#.g0r-question '당신은 더 이상 기다리지 않기로 한 게 뭔가요?')
+  ok   s6 touch 다음 -> question 5: no ring after a tap
+  ok   s6 touch 다음 -> question 5: no text field focused on touch (no keyboard pop-up)
+  ok   s6 touch 다음 -> question 5: focused element is in view
+  ok   s6 touch 다음 -> name/year/identity: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 touch 다음 -> name/year/identity: on the right element (got P#.g0r-kicker '미래의 나')
+  ok   s6 touch 다음 -> name/year/identity: no ring after a tap
+  ok   s6 touch 다음 -> name/year/identity: no text field focused on touch (no keyboard pop-up)
+  ok   s6 touch 다음 -> name/year/identity: focused element is in view
+  ok   s6 touch 이전 -> question 5: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 touch 이전 -> question 5: on the right element (got LABEL#.g0r-question '당신은 더 이상 기다리지 않기로 한 게 뭔가요?')
+  ok   s6 touch 이전 -> question 5: no ring after a tap
+  ok   s6 touch 이전 -> question 5: no text field focused on touch (no keyboard pop-up)
+  ok   s6 touch 이전 -> question 5: focused element is in view
+  ok   s6 touch 저장하기 -> card: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 touch 저장하기 -> card: on the right element (got ARTICLE#.g0r-card '미래의 나하늘별')
+  ok   s6 touch 저장하기 -> card: no ring after a tap
+  ok   s6 touch 저장하기 -> card: no text field focused on touch (no keyboard pop-up)
+  ok   s6 touch 저장하기 -> card: focused element is in view
+  ok   profile touch 고치기 -> form heading: focus inside the screen, never body (frames 43, off 0)
+  ok   profile touch 고치기 -> form heading: on the right element (got H1#.g0r-title g0r-title--ink '미래의 나')
+  ok   profile touch 고치기 -> form heading: no ring after a tap
+  ok   profile touch 고치기 -> form heading: no text field focused on touch (no keyboard pop-up)
+  ok   profile touch 고치기 -> form heading: focused element is in view
+  ok   profile touch 저장하기 -> card: focus inside the screen, never body (frames 43, off 0)
+  ok   profile touch 저장하기 -> card: on the right element (got ARTICLE#.g0r-card '미래의 나하늘2031별을 세는 사람')
+  ok   profile touch 저장하기 -> card: no ring after a tap
+  ok   profile touch 저장하기 -> card: no text field focused on touch (no keyboard pop-up)
+  ok   profile touch 저장하기 -> card: focused element is in view
+  ok   profile touch 취소 -> card: focus inside the screen, never body (frames 43, off 0)
+  ok   profile touch 취소 -> card: on the right element (got ARTICLE#.g0r-card '미래의 나하늘2031별을 세는 사람')
+  ok   profile touch 취소 -> card: no ring after a tap
+  ok   profile touch 취소 -> card: no text field focused on touch (no keyboard pop-up)
+  ok   profile touch 취소 -> card: focused element is in view
+  ok   universe touch tick #1 -> stays on the checkbox: focus inside the screen, never body (frames 43, off 0)
+  ok   universe touch tick #1 -> stays on the checkbox: on the right element (got INPUT#g0r-done-4.g0r-move__box '')
+  ok   universe touch tick #1 -> stays on the checkbox: no ring after a tap
+  ok   universe touch tick #1 -> stays on the checkbox: no text field focused on touch (no keyboard pop-up)
+  ok   universe touch tick #1 -> stays on the checkbox: focused element is in view
+  ok   universe touch tick #2 -> stays on the checkbox: focus inside the screen, never body (frames 43, off 0)
+  ok   universe touch tick #2 -> stays on the checkbox: on the right element (got INPUT#g0r-done-4.g0r-move__box '')
+  ok   universe touch tick #2 -> stays on the checkbox: no ring after a tap
+  ok   universe touch tick #2 -> stays on the checkbox: no text field focused on touch (no keyboard pop-up)
+  ok   universe touch tick #2 -> stays on the checkbox: focused element is in view
+  ok   universe label click without a focus move (Safari-like) -> checkbox (got INPUT.g0r-move__box)
+  ok   universe Safari-like tick: no ring
+  ok   touch: no page errors ([])
+  ok   s6 key 다음 -> question 2: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 key 다음 -> question 2: on the right element (got TEXTAREA#g0r-s6-q1.g0r-field g0r-field--area '')
+  ok   s6 key 다음 -> question 2: focused element is in view
+  ok   s6 key 다음 -> question 3: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 key 다음 -> question 3: on the right element (got TEXTAREA#g0r-s6-q2.g0r-field g0r-field--area '')
+  ok   s6 key 다음 -> question 3: focused element is in view
+  ok   s6 key 다음 -> question 4: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 key 다음 -> question 4: on the right element (got TEXTAREA#g0r-s6-q3.g0r-field g0r-field--area '')
+  ok   s6 key 다음 -> question 4: focused element is in view
+  ok   s6 key 다음 -> question 5: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 key 다음 -> question 5: on the right element (got TEXTAREA#g0r-s6-q4.g0r-field g0r-field--area '')
+  ok   s6 key 다음 -> question 5: focused element is in view
+  ok   s6 key 다음 -> name/year/identity: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 key 다음 -> name/year/identity: on the right element (got INPUT#g0r-s6-name.g0r-field '')
+  ok   s6 key 다음 -> name/year/identity: focused element is in view
+  ok   s6 key 이전 -> question 5: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 key 이전 -> question 5: on the right element (got TEXTAREA#g0r-s6-q4.g0r-field g0r-field--area '')
+  ok   s6 key 이전 -> question 5: focused element is in view
+  ok   s6 key 저장하기 -> card: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 key 저장하기 -> card: on the right element (got ARTICLE#.g0r-card '미래의 나하늘별')
+  ok   s6 key 저장하기 -> card: focused element is in view
+  ok   profile key 고치기 -> first field: focus inside the screen, never body (frames 43, off 0)
+  ok   profile key 고치기 -> first field: on the right element (got INPUT#g0r-p-name.g0r-field '')
+  ok   profile key 고치기 -> first field: focused element is in view
+  ok   profile key 저장하기 -> card: focus inside the screen, never body (frames 44, off 0)
+  ok   profile key 저장하기 -> card: on the right element (got ARTICLE#.g0r-card '미래의 나하늘2031별을 세는 사람')
+  ok   profile key 저장하기 -> card: focused element is in view
+  ok   profile key 취소 -> card: focus inside the screen, never body (frames 43, off 0)
+  ok   profile key 취소 -> card: on the right element (got ARTICLE#.g0r-card '미래의 나하늘2031별을 세는 사람')
+  ok   profile key 취소 -> card: focused element is in view
+  ok   universe key tick #1 -> stays on the checkbox: focus inside the screen, never body (frames 43, off 0)
+  ok   universe key tick #1 -> stays on the checkbox: on the right element (got INPUT#g0r-done-4.g0r-move__box '')
+  ok   universe key tick #1 -> stays on the checkbox: focused element is in view
+  ok   universe key tick #2 -> stays on the checkbox: focus inside the screen, never body (frames 43, off 0)
+  ok   universe key tick #2 -> stays on the checkbox: on the right element (got INPUT#g0r-done-4.g0r-move__box '')
+  ok   universe key tick #2 -> stays on the checkbox: focused element is in view
+  ok   key: no page errors ([])
+  ok   s6 mouse 다음 -> question 2: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 mouse 다음 -> question 2: on the right element (got TEXTAREA#g0r-s6-q1.g0r-field g0r-field--area '')
+  ok   s6 mouse 다음 -> question 2: focused element is in view
+  ok   s6 mouse 다음 -> question 3: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 mouse 다음 -> question 3: on the right element (got TEXTAREA#g0r-s6-q2.g0r-field g0r-field--area '')
+  ok   s6 mouse 다음 -> question 3: focused element is in view
+  ok   s6 mouse 다음 -> question 4: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 mouse 다음 -> question 4: on the right element (got TEXTAREA#g0r-s6-q3.g0r-field g0r-field--area '')
+  ok   s6 mouse 다음 -> question 4: focused element is in view
+  ok   s6 mouse 다음 -> question 5: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 mouse 다음 -> question 5: on the right element (got TEXTAREA#g0r-s6-q4.g0r-field g0r-field--area '')
+  ok   s6 mouse 다음 -> question 5: focused element is in view
+  ok   s6 mouse 다음 -> name/year/identity: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 mouse 다음 -> name/year/identity: on the right element (got INPUT#g0r-s6-name.g0r-field '')
+  ok   s6 mouse 다음 -> name/year/identity: focused element is in view
+  ok   s6 mouse 이전 -> question 5: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 mouse 이전 -> question 5: on the right element (got TEXTAREA#g0r-s6-q4.g0r-field g0r-field--area '')
+  ok   s6 mouse 이전 -> question 5: focused element is in view
+  ok   s6 mouse 저장하기 -> card: focus inside the screen, never body (frames 43, off 0)
+  ok   s6 mouse 저장하기 -> card: on the right element (got ARTICLE#.g0r-card '미래의 나하늘별')
+  ok   s6 mouse 저장하기 -> card: focused element is in view
+  ok   profile mouse 고치기 -> form heading: focus inside the screen, never body (frames 43, off 0)
+  ok   profile mouse 고치기 -> form heading: on the right element (got H1#.g0r-title g0r-title--ink '미래의 나')
+  ok   profile mouse 고치기 -> form heading: focused element is in view
+  ok   profile mouse 저장하기 -> card: focus inside the screen, never body (frames 43, off 0)
+  ok   profile mouse 저장하기 -> card: on the right element (got ARTICLE#.g0r-card '미래의 나하늘2031별을 세는 사람')
+  ok   profile mouse 저장하기 -> card: focused element is in view
+  ok   profile mouse 취소 -> card: focus inside the screen, never body (frames 43, off 0)
+  ok   profile mouse 취소 -> card: on the right element (got ARTICLE#.g0r-card '미래의 나하늘2031별을 세는 사람')
+  ok   profile mouse 취소 -> card: focused element is in view
+  ok   universe mouse tick #1 -> stays on the checkbox: focus inside the screen, never body (frames 43, off 0)
+  ok   universe mouse tick #1 -> stays on the checkbox: on the right element (got INPUT#g0r-done-4.g0r-move__box '')
+  ok   universe mouse tick #1 -> stays on the checkbox: focused element is in view
+  ok   universe mouse tick #2 -> stays on the checkbox: focus inside the screen, never body (frames 43, off 0)
+  ok   universe mouse tick #2 -> stays on the checkbox: on the right element (got INPUT#g0r-done-4.g0r-move__box '')
+  ok   universe mouse tick #2 -> stays on the checkbox: focused element is in view
+  ok   mouse: no page errors ([])
+  ok   320x568 universe empty: bottom fade off (class False, mask none)
+  ok   320x568 universe empty: [홈으로] in the first view (bottom 531 <= 568)
+  ok   320x568 profile saved: bottom fade off (class False, mask none)
+  ok   320x568 profile saved: [고치기] in the first view (bottom 559 <= 568)
+  ok   320x568 profile saved: [홈으로] in the first view (bottom 559 <= 568)
+  ok   320x568 universe entries: bottom fade on (class True, mask gradient)
+  ok   320x568 universe entries: fade goes away once scrolled to the end
+  ok   390x844 universe entries: bottom fade on (class True, mask gradient)
+  ok   390x844 universe entries: fade goes away once scrolled to the end
+
+147 passed, 0 failed
+exit 0

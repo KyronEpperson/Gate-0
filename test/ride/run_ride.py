@@ -244,6 +244,9 @@ def main():
     ap.add_argument("--three", default=None)
     ap.add_argument("--modes", default="blocked,reduced,mock,img")
     a = ap.parse_args()
+    sys.path.insert(0, str(HERE.parent))
+    import make_harness
+    make_harness.ensure("ride")  # shell part of harness.html from src/core/shell.html
     SHOTS.mkdir(exist_ok=True)
     modes = a.modes.split(",")
     if a.three:

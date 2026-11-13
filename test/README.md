@@ -44,6 +44,7 @@ never load, so they test the 2D / fallback paths with system fonts.
 | arrival | `python3 test/arrival/run.py` | S9 arrival, all six steps: copy, card and wallpaper image making, email notes, 360 wide, reduced motion. Needs the 8765 server. | exit code |
 | s8direct | `python3 test/core/s8direct/run.py` | Scratch check that S8 can borrow the shared GL canvas and hand it back (on the stand-in). Prints only. | exit code, and fails if it prints page errors |
 | layout_probe | `python3 test/core/layout_probe.py OUT.json` | Records where every element of S5, S7, S8 sits, for before/after comparison of a `core.css` change (`--diff A.json B.json`). It has no pass/fail of its own; here it only proves it still runs. | exit code |
+| layout | `python3 test/layout/run_layout.py --out LOGS/layout` | Full mode only. Builds the working tree into the log folder and runs the layout audit (every screen and state at 5 sizes; `--jobs 2`, no crops). Fails only on findings not in `test/layout/known_issues.json` (matched on screen, state, size, kind, selector), on a known one that got clearly worse, on page errors or an undriven scenario; prints how many baseline issues are gone. Rewrite the baseline with `--page PAGE --write-baseline` after a fix is accepted. | exit code |
 
 ## full_flow options
 
@@ -60,10 +61,23 @@ python3 test/full_flow.py --shots DIR              # screenshots somewhere other
   build and seed give the same rides, greetings, affirmations and actions every run, so journals can be
   compared run to run. The normal and `--min` builds put code on different lines, so the same seed draws
   differently in the two. The printed summary and the exit code are as before.
+- The stream continues across the mid-run reload: each page load in the tab draws from its own derived
+  seed (first load: the seed; k-th reload: "seed:k"), so nights 3 and 4 are new draws, not repeats of
+  nights 1 and 2. A `draws:` note lists the ride and greeting of each night (nights entered from home skip
+  S2, so they have no greeting).
+
+## Harness shells
+
+`test/ride/harness.html`, `test/mind/index.html` and `test/arrival/index.html` load src files one by one, so
+they carry the markup shell themselves. That block is generated from `src/core/shell.html` by
+`python3 test/make_harness.py` (between `g0-shell` marker comments; `--check` only compares), and the ride,
+mind and arrival runners regenerate it before they run. `test/entrance/preview.html` is written from the
+build, so its shell is shell.html already (entrance/run_all.py checks it). test/core harnesses are not
+generated yet.
 
 ## What none of them can cover here
 
-- Real Three.js rendering: cdnjs is blocked, so every 3D path runs on a stand-in that draws nothing.
+- Real Three.js rendering: cdnjs is blocked, so every 3D path runs on a stand-in (test/mind's draws s5's dust as flat 2D squares; the others draw nothing).
   Nothing here shows what the 3D scenes look like.
 - Real fonts: Google Fonts is blocked; Gowun Batang and Josefin Sans are replaced by system fonts, so line
   breaks and text widths may differ on a real device.
