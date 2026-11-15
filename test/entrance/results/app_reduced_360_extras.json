@@ -3,7 +3,7 @@
  "errors": [],
  "checks": {
   "first_frame": {
-   "dtMs": 12,
+   "dtMs": 4.600000000093132,
    "skipText": "건너뛰기",
    "skipEffectiveOpacity": 0.8,
    "skipRect": [

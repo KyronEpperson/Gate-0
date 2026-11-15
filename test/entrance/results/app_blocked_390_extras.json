@@ -3,7 +3,7 @@
  "errors": [],
  "checks": {
   "first_frame": {
-   "dtMs": 3.400000000372529,
+   "dtMs": 3.900000000023283,
    "skipText": "건너뛰기",
    "skipEffectiveOpacity": 0.8,
    "skipRect": [
@@ -112,9 +112,9 @@
     ]
    },
    "greetings_seen_in_30_entries": [
-    "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?",
     "어서 오세요. 오늘 밤도 문이 열렸어요.",
-    "여행자님, 오늘 밤도 무사히 도착하셨네요."
+    "여행자님, 오늘 밤도 무사히 도착하셨네요.",
+    "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
    ],
    "hidden_pause": {
     "lines_at_8s_hidden_since_2s": 1,

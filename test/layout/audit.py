@@ -7,7 +7,10 @@ test/layout/audit.js on each state. It reports: horizontal scroll, text or contr
 clipped text, overlapping text/controls, touch targets under 44px, text blocks wider than 85% of the frame,
 text closer than 16px to the edge, and controls that no user scroll can reach (or that are covered);
 low-ranked notes: text rendered under 12px, controls reachable only by scrolling (fold).
-Landscape (844x390) is not a target layout: only unreachable controls are reported there.
+Text hidden visually for screen readers (1px clipped boxes: .g0-sr, .s9-sr, [data-g0-announce]) is not measured.
+The #debug overlay is judged only by check "debug": its box covering screen text (covers-text) or a screen
+control's centre (covers-control); its own text size, target size, measure or ellipsis are not findings.
+Landscape (844x390) is not a target layout: only unreachable controls (and debug covers-control) are reported there.
 
 Each state is also run with long user content where the content is user-supplied (a 60-character name, a
 500-character answer, a long email): those states carry "+long" in their name.
@@ -42,6 +45,7 @@ from playwright.sync_api import sync_playwright  # noqa: E402
 SIZES = ["320x568", "360x740", "390x844", "414x896", "844x390"]
 LANDSCAPE = {"844x390"}
 FROZEN = "2026-11-12T22:00:00"
+FROZEN_INSTALL = "2026-11-12T21:59:00"
 AUDIT_JS = (HERE / "audit.js").read_text(encoding="utf-8")
 NO_TRANSITIONS = ("*,*::before,*::after{transition-duration:0s!important;transition-delay:0s!important}")
 
@@ -61,7 +65,7 @@ CATS = ["love", "career", "self", "other"]
 FREQ = {"s1": 1.0, "s2": 1.0, "s3": 1.0, "s4": 1.0, "s5": 0.8, "s6": 0.6, "s7": 1.0, "s8": 1.0, "s9": 1.0,
         "home": 1.0, "universe": 0.7, "profile": 0.6, "debug": 0.1}
 SEVERITY = {"unreachable": 100, "offscreen": 80, "hscroll": 80, "clipped": 70, "overlap": 60, "target": 40,
-            "measure": 15, "edge": 10, "small": 20, "fold": 12, "cut": 50}
+            "measure": 15, "edge": 10, "small": 20, "fold": 12, "cut": 50, "debug": 60}
 VIEW_W = {"320x568": 0.6, "360x740": 1.0, "390x844": 1.0, "414x896": 0.9, "844x390": 0.5}
 
 
@@ -83,7 +87,10 @@ class Run:
         for pat in (CDN, "https://fonts.googleapis.com/**", "https://fonts.gstatic.com/**",
                     "https://**.list-manage.com/**"):
             self.page.route(pat, lambda r: r.abort())
-        self.page.clock.install(time=FROZEN)
+        # Install a minute early, then pause at FROZEN: installing at FROZEN itself let the fake clock run past
+        # it under load, and pause_at then failed ("Cannot fast-forward to the past"). No page is loaded yet, so
+        # the fast-forward fires nothing; the page starts paused at FROZEN exactly as before.
+        self.page.clock.install(time=FROZEN_INSTALL)
         self.page.clock.pause_at(FROZEN)
         self.page.add_init_script(f"{SEED_JS}({int(seed)})")
         # The share sheet never opens here: remove it so the save/share preview is used.
@@ -162,7 +169,8 @@ class Run:
         res["state"], res["size"], res["shot"] = state, self.size, str(shot.relative_to(self.out))
         res["errors"] = list(self.errors)
         if self.size in LANDSCAPE:
-            res["findings"] = [f for f in res["findings"] if f["check"] == "unreachable"]
+            res["findings"] = [f for f in res["findings"] if f["check"] == "unreachable" or
+                               (f["check"] == "debug" and f["numbers"].get("kind") == "covers-control")]
         for f in res["findings"]:
             f["state"], f["size"] = state, self.size
             if self.crops:
@@ -246,6 +254,17 @@ def sc_debug(r):
     r.go("s4")
     r.tick(600)
     r.cp("debug overlay-on-s4")
+
+
+def sc_debug_s7(r):
+    """#debug strip with a bottom button on screen: s7 revealed card, [탑승하기] at the bottom."""
+    r.go("s7", params={"ride": RIDES[0]})
+    r.tick(1400)
+    r.click(".s7-card[role=button], [role=button]")
+    r.until("(() => { const b = Array.from(document.querySelectorAll('.s7 button')).find(x => x.textContent.trim() === '탑승하기'); return b && !b.disabled; })()",
+            limit=9000)
+    r.tick(800)
+    r.cp("debug overlay-on-s7-revealed")
 
 
 def sc_s5_plain(r):
@@ -510,7 +529,7 @@ def sc_profile(r, long=False):
 
 
 SCENARIOS = [
-    ("s1", sc_s1, ""), ("s2", sc_s2, ""), ("s3", sc_s3, ""), ("s4", sc_s4, ""), ("debug", sc_debug, "#debug"),
+    ("s1", sc_s1, ""), ("s2", sc_s2, ""), ("s3", sc_s3, ""), ("s4", sc_s4, ""), ("debug", sc_debug, "#debug"), ("debug", sc_debug_s7, "#debug"),
     ("s5", sc_s5_plain, ""), ("s5", sc_s5_heavy, ""), ("s5", sc_s5_heavy_long, ""),
     ("s5", sc_s5_wish, ""), ("s5", lambda r: sc_s5_wish(r, True), ""),
     ("s6", sc_s6, ""), ("s6", lambda r: sc_s6(r, True), ""), ("s6", sc_s6_card_stored_long, ""),
@@ -554,7 +573,10 @@ def owner_of(f, screen, idx):
 
 
 def norm_sel(s):
-    return re.sub(r"#g0r-(done|s6-q|p-a)-?\d+", r"#g0r-\1N", s)
+    """Selector without per-render ids or indices: a trailing number in an id (#g0r-p-a3, #s6-q-12) -> N,
+    a :nth-child(...) index -> (N). Text is never part of a selector."""
+    s = re.sub(r"(#[A-Za-z_][\w-]*?)-?\d+(?=[.\s>:#\[]|$)", r"\1N", s)
+    return re.sub(r":nth-(child|of-type)\([^)]*\)", r":nth-\1(N)", s)
 
 
 def rank(results, idx):

@@ -62,10 +62,10 @@
 .s7-card.is-flipped:focus-visible .s7-front {
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold) 70%, transparent), 0 10px 28px rgba(0, 0, 0, 0.35);
 }
-/* Page hidden, in a browser without element.getAnimations(): hold every animation where it is (s7.js). */
-.g0-screen.s7.s7-held *,
-.g0-screen.s7.s7-held *::before,
-.g0-screen.s7.s7-held *::after { animation-play-state: paused !important; }
+/* Page hidden, in a browser without element.getAnimations(): the core's ui.hold fallback class (g0-held)
+   pauses animations on elements; the card back's breathing glow is on ::after, so hold pseudo-elements too. */
+.g0-screen.s7.g0-held *::before,
+.g0-screen.s7.g0-held *::after { animation-play-state: paused !important; }
 
 .s7-shadow {
   position: absolute;

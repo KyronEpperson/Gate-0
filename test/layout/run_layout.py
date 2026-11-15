@@ -6,8 +6,9 @@ finding, on a known one that got clearly worse, on a scenario the audit could no
 Also prints how many baseline issues are now gone (fixed since the baseline was taken).
 
 A finding matches a baseline issue on (screen, state, size, kind, selector): kind is the audit check plus its
-sub-kind (overlap/text-text ...); the selector is normalised as in the audit's own ranking. The numbers are
-not part of the match, so small changes are tolerated; a matched finding counts as WORSE only when its
+sub-kind (overlap/text-text, debug/covers-text ...); the selector is normalised as in the audit's own ranking
+(per-render id numbers and nth indices removed). The text (often a randomly drawn affirmation or action) is
+never part of the match: it is kept only to print. The numbers are not part of the match either, so small changes are tolerated; a matched finding counts as WORSE only when its
 measure grew past the baseline by more than max(an absolute step for its check, 50%), e.g. text 8px further
 past the edge, or a touch target 4px smaller. Each key is counted, so a second copy of a known issue in
 the same state is new.
@@ -17,9 +18,12 @@ Usage: python3 test/layout/run_layout.py [--page PAGE] [--out DIR] [--jobs N] [-
   (no --page)       build the working tree with build.py --out DIR/page.html (dist/ and site/ untouched)
   --page PAGE       audit an already-built fragment or standalone page instead
   --out DIR         audit report folder (default: a fresh temporary folder)
-  --jobs N          parallel audit processes, one size each (default 2)
+  --jobs N          parallel audit processes, one size each (default 5: all sizes at once; the settle
+                    waits overlap, about 300 s against 550 s with 2 jobs on 2 CPUs, same findings)
   --sizes, --only   audit a subset; only the baseline issues of the measured states and sizes are compared
   --write-baseline  write the baseline from this run (full sizes and screens only) and exit 0
+Before the audit it runs test/layout/unit_audit.py (about 2 s): hidden screen-reader text skipped, visible
+off-edge text still caught, #debug judged only by covering screen text or a control's centre. --no-unit skips it.
 Exit code: 0 pass, 1 new or worse issues or page errors, 2 the audit did not run or a scenario was not driven.
 """
 import argparse
@@ -47,6 +51,7 @@ WORSE = {
     "small": (lambda n: n.get("min", 12) - n.get("fontPx", 12), 1),
     "edge": (lambda n: n.get("min", 16) - min(n.get("leftGap", 99), n.get("rightGap", 99)), 4),
     "measure": (lambda n: n.get("pct", 0) - n.get("maxPct", 85), 5),
+    "debug": (lambda n: (max(n.get("overlapW", 0), 0) * max(n.get("overlapH", 0), 0)) ** 0.5, 8),
 }
 
 
@@ -63,8 +68,11 @@ def findings(report):
     return out
 
 
+KEY_FIELDS = ("screen", "state", "size", "kind", "selector")   # never "text" or "numbers"
+
+
 def key(r):
-    return (r["screen"], r["state"], r["size"], r["kind"], r["selector"])
+    return tuple(r[f] for f in KEY_FIELDS)
 
 
 def badness(r):
@@ -125,15 +133,23 @@ def main():
     ap = argparse.ArgumentParser(description="Gate 0 layout runner (audit vs baseline)")
     ap.add_argument("--page", default=None)
     ap.add_argument("--out", default=None)
-    ap.add_argument("--jobs", type=int, default=2)
+    ap.add_argument("--jobs", type=int, default=5)
     ap.add_argument("--sizes", default=",".join(SIZES))
     ap.add_argument("--only", default="")
     ap.add_argument("--baseline", default=str(BASELINE))
     ap.add_argument("--write-baseline", action="store_true")
+    ap.add_argument("--no-unit", action="store_true")
     a = ap.parse_args()
     out = Path(a.out).resolve() if a.out else Path(tempfile.mkdtemp(prefix="gate0_layout_"))
     out.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
+    if not a.no_unit:
+        u = subprocess.run([sys.executable, str(HERE / "unit_audit.py")], stdout=subprocess.PIPE,
+                           stderr=subprocess.STDOUT, text=True)
+        print((u.stdout.strip().splitlines() or ["unit_audit: no output"])[-1], flush=True)
+        if u.returncode:
+            print(u.stdout + "\nlayout: FAIL: the audit's own unit cases failed")
+            sys.exit(2)
     if a.page:
         page = Path(a.page).resolve()
     else:
@@ -159,7 +175,7 @@ def main():
             sys.exit("--write-baseline needs a full run (all sizes, no --only) with every scenario driven")
         data = {"meta": {"page": str(page), "seed": report["meta"]["seed"], "sizes": report["meta"]["sizes"],
                          "states_measured": len(report["states"]), "written": time.strftime("%Y-%m-%d %H:%M"),
-                         "match": "screen, state, size, kind, selector (numbers kept for the WORSE check)"},
+                         "match": "screen, state, size, kind, selector (never text; numbers kept for the WORSE check)"},
                 "issues": sorted(cur, key=lambda r: (key(r), json.dumps(r["numbers"], sort_keys=True)))}
         Path(a.baseline).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"layout: baseline written: {a.baseline} ({len(cur)} issues from {len(report['states'])} measurements)")

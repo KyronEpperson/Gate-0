@@ -969,10 +969,10 @@ body {
 .s7-card.is-flipped:focus-visible .s7-front {
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold) 70%, transparent), 0 10px 28px rgba(0, 0, 0, 0.35);
 }
-/* Page hidden, in a browser without element.getAnimations(): hold every animation where it is (s7.js). */
-.g0-screen.s7.s7-held *,
-.g0-screen.s7.s7-held *::before,
-.g0-screen.s7.s7-held *::after { animation-play-state: paused !important; }
+/* Page hidden, in a browser without element.getAnimations(): the core's ui.hold fallback class (g0-held)
+   pauses animations on elements; the card back's breathing glow is on ::after, so hold pseudo-elements too. */
+.g0-screen.s7.g0-held *::before,
+.g0-screen.s7.g0-held *::after { animation-play-state: paused !important; }
 
 .s7-shadow {
   position: absolute;
@@ -1488,9 +1488,6 @@ body {
   position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
   overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
 }
-/* page hidden: s9 pauses its running transitions through getAnimations (s9.js); this covers CSS animations
-   where that API is missing */
-.s9-held, .s9-held * { animation-play-state: paused !important; }
 
 /* screens/home.css */
 /* Gate 0 — home */
@@ -4476,7 +4473,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
    Her title and four nights from Gate0.copy.s4. Choosing one sets Gate0.session.night
    (plain | hopeful | heavy | wish), lights the chosen card at once and goes on with Gate0.next()
    after a short beat (L01: the choice must visibly register and always reach S5).
-   L07: the beat only counts while the page is shown. If the page is hidden, the phone locks or the
+   L07: the beat only counts while the page is shown (L21: through the core's ui.onAway / ui.away). If the page is hidden, the phone locks or the
    page goes into the back/forward cache during the beat, the card stays lit and, on return, the flow
    goes on after the time that was left (at least a short look at the lit card, never more than the
    beat), exactly once. */
@@ -4514,18 +4511,17 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       }
 
       // The beat after a choice. It runs only while the page is shown: hidden, frozen or cached time
-      // does not count. Every way back (visibilitychange, pageshow, focus, resume, a touch) re-arms it, so a
-      // browser that misses one of them still moves on; advance() runs at most once.
+      // does not count (the core's away state: ui.away / ui.onAway). On return the beat re-arms with what
+      // was left, but the lit card is seen again for at least BACK ms first; advance() runs at most once.
       var reduced = ui.reduced();
       var hold = (function () {
-        var left = reduced ? HOLD_REDUCED_MS : HOLD_MS;
-        var back = reduced ? BACK_REDUCED_MS : BACK_MS;
-        var timer = null, armedAt = 0, armedFor = 0, advanced = false;
+        var full = reduced ? HOLD_REDUCED_MS : HOLD_MS;
+        var left = full, back = reduced ? BACK_REDUCED_MS : BACK_MS;
+        var timer = null, armedAt = 0, advanced = false;
         function now() { return window.performance ? performance.now() : Date.now(); }
-        function hidden() { return !!document.hidden; }
         function arm(ms) {
           disarm();
-          armedAt = now(); armedFor = ms;
+          armedAt = now();
           timer = ui.later(advance, ms);
         }
         function disarm() {
@@ -4540,25 +4536,13 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
           try { G.next(); } catch (e) { if (window.console) console.error("[Gate0] s4", e); }
           if (G.current() === "s4") G.go("s5"); // never left on S4 after a choice
         }
-        function away() { if (chosen && !advanced) disarm(); }
-        function returned() {
+        ui.onAway(function (away) {
           if (!chosen || advanced) return;
-          // Overdue (a timer that was frozen and has not fired yet) counts as no timer: re-arm.
-          if (timer != null && now() - armedAt <= armedFor + 50) return;
-          if (timer != null) { ui.cancel(timer); timer = null; left = 0; }
-          arm(Math.min(reduced ? HOLD_REDUCED_MS : HOLD_MS, Math.max(left, back)));
-        }
-        function onVis() { if (hidden()) away(); else returned(); }
-        function onResume() { if (!hidden()) returned(); }
-        function onHide() { away(); }
-        var subs = [[document, "visibilitychange", onVis], [document, "resume", onResume],
-                    [document, "freeze", onHide], [window, "pagehide", onHide],
-                    [window, "pageshow", returned], [window, "focus", returned],
-                    [document, "pointerdown", returned]];   // last resort: any touch on the page
-        subs.forEach(function (x) { x[0].addEventListener(x[1], x[2]); });
-        G._onUnmount(function () { subs.forEach(function (x) { x[0].removeEventListener(x[1], x[2]); }); });
-        // Chosen while already hidden: the beat starts when the page is shown again.
-        return { start: function () { if (!hidden()) arm(left); } };
+          if (away) disarm();
+          else arm(Math.min(full, Math.max(left, back)));
+        });
+        // Chosen while already away: the beat starts when the page is shown again.
+        return { start: function () { if (!ui.away()) arm(left); } };
       })();
 
       var box = ui.el("div", "s4-box");
@@ -6313,53 +6297,28 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       }
 
       /* ---- page shown / hidden
-         Every timed beat goes through the core's pausable timers (beat below). Two things the core cannot
-         hold are held here, on the same signals the core uses: the running CSS animations and transitions
-         (paused through the Web Animations API) and the flip timeline that requestAnimationFrame drives
-         (timeline(): its time does not move while away, and the first frame after return is a zero step). */
+         Every timed beat goes through the core's pausable timers (beat below), and the running CSS animations
+         and transitions are held by the core (ui.hold(root), below). The flip timeline that
+         requestAnimationFrame drives is held here through ui.onAway (timeline(): its time does not move while
+         away, and the first frame after return is a zero step). */
       function beat(fn, ms) { return ui.later(fn, ms, { pausable: true }); }
-      st.away = !!document.hidden;
-      var heldAnims = [];
-      function holdAnims() {
-        if (!root.getAnimations) { root.classList.add("s7-held"); return; }
-        root.getAnimations({ subtree: true }).forEach(function (a) {
-          if (a.playState === "running") { try { a.pause(); heldAnims.push(a); } catch (e) { /* ignore */ } }
-        });
-      }
-      function releaseAnims() {
-        root.classList.remove("s7-held");
-        var list = heldAnims;
-        heldAnims = [];
-        list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
-      }
+      st.away = ui.away();
       function nowMs() { return window.performance ? performance.now() : Date.now(); }
-      function goAway() {
+      ui.onAway(function (away) {
         if (st.dead) return;
-        if (st.tl && !st.away) st.tl.step(nowMs());   // count the shown time up to the hide
-        st.away = true;
-        holdAnims();
-      }
-      function comeBack() {
-        if (st.dead || !st.away) return;
-        st.away = false;
-        if (st.tl) st.tl.last = nowMs();               // shown time counts again from here
-        releaseAnims();
-      }
-      listen(document, "visibilitychange", function () { if (document.hidden) goAway(); else comeBack(); });
-      listen(document, "freeze", goAway);
-      listen(document, "resume", function () { if (!document.hidden) comeBack(); });
-      listen(window, "pagehide", goAway);
-      listen(window, "pageshow", comeBack);
-      listen(window, "focus", comeBack);
-      // A real touch or key press proves the page is shown even when the browser sent no return signal.
-      // The core's pausable timers re-arm on a window focus event, so that is the signal passed on.
-      function shownProof(ev) {
-        if (st.away && ev.isTrusted) { try { window.dispatchEvent(new Event("focus")); } catch (e) { comeBack(); } }
-      }
+        if (away) {
+          if (st.tl && !st.away) st.tl.step(nowMs());   // count the shown time up to the hide
+          st.away = true;
+        } else if (st.away) {
+          st.away = false;
+          if (st.tl) st.tl.last = nowMs();               // shown time counts again from here
+        }
+      });
       // Input mode, for the board button's focus: keyboard until the next touch or click, and back.
+      // (A real touch or key press while away is a return by itself in the core.)
       st.keys = false;
-      listen(document, "keydown", function (ev) { st.keys = true; shownProof(ev); }, true);
-      listen(document, "pointerdown", function (ev) { st.keys = false; shownProof(ev); }, true);
+      listen(document, "keydown", function () { st.keys = true; }, true);
+      listen(document, "pointerdown", function () { st.keys = false; }, true);
       // Shown-time timeline for a requestAnimationFrame loop (ms since the tap, does not move while away).
       function timeline() {
         var tl = { t: 0, last: nowMs() };
@@ -6547,7 +6506,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       board.addEventListener("keydown", function (ev) {
         if (ev.repeat && (ev.key === "Enter" || ev.key === " ")) ev.preventDefault();
       });
-      if (st.away) holdAnims();
+      ui.hold(root);
       root.__s7 = st;   // test hook: away, keys, tl (read only)
     },
 
@@ -7405,7 +7364,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   function mount(root) {
     var ui = G.ui, s = G.session || (G.session = {});
     var P = pool();
-    var st = state = { alive: true, urls: [], root: root, cards: {}, away: false, held: [], waiting: [], offs: [] };
+    var st = state = { alive: true, urls: [], root: root, cards: {}, away: false, waiting: [] };
     root.classList.add("s9");
     root.__s9 = st; // read by tests (loop/L17/check.py)
     if (G.fx && G.fx.stars) G.fx.stars(true);
@@ -7428,53 +7387,20 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     // the journal are not beats: they keep the wall clock.
     var beat = function (fn, ms) { return ui.later(fn, ms, { pausable: true }); };
 
-    // ---------- hold while hidden (L17) ----------
-    // The core holds its pausable timers on these same signals. What it cannot hold is held here: running CSS
-    // transitions (step fades, the arrival line's per-part transition-delay, the backdrop fade, button fades)
-    // are paused and played again on return, and visual changes due while away (a frame callback, a mail reply)
-    // wait for the return.
-    var doc = document;
-    function on(t, type, fn, opt) {
-      if (!t || !t.addEventListener) return;
-      t.addEventListener(type, fn, opt);
-      st.offs.push(function () { t.removeEventListener(type, fn, opt); });
-    }
-    function hold() {
+    // ---------- hold while hidden (L17, L21) ----------
+    // The core holds the pausable timers and, through ui.hold(root), the running CSS transitions and animations
+    // (step fades, the arrival line's per-part transition-delay, the backdrop fade, button fades). Visual
+    // changes due while away (a frame callback, a mail reply) wait here for the return (ui.onAway).
+    st.away = ui.away();
+    ui.hold(root);
+    ui.onAway(function (away) {
       if (!st.alive) return;
-      st.away = true;
-      root.classList.add("s9-held");
-      if (!root.getAnimations) return;
-      try {
-        root.getAnimations({ subtree: true }).forEach(function (a) {
-          if (a.playState !== "running") return;
-          a.pause();
-          if (st.held.indexOf(a) < 0) st.held.push(a);
-        });
-      } catch (e) { /* no Web Animations: the s9-held class is all there is */ }
-    }
-    function release() {
-      if (!st.alive) return;
-      st.away = false;
-      root.classList.remove("s9-held");
-      var h = st.held; st.held = [];
-      h.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
+      st.away = away;
+      if (away) return;
       var w = st.waiting; st.waiting = [];
       w.forEach(function (fn) { try { fn(); } catch (e) { /* ignore */ } });
-    }
+    });
     function whenShown(fn) { if (st.away) st.waiting.push(fn); else fn(); }
-    on(doc, "visibilitychange", function () { if (doc.hidden) hold(); else release(); });
-    on(doc, "freeze", hold);
-    on(doc, "resume", function () { if (!doc.hidden) release(); });
-    on(window, "pagehide", hold);
-    on(window, "pageshow", release);
-    on(window, "focus", release);
-    // A real touch or key press proves the page is shown even if no return signal came: send the core's own
-    // return signal (window focus), so core timers and this screen resume together.
-    var proveShown = function (e) {
-      if (st.away && e.isTrusted) { try { window.dispatchEvent(new Event("focus")); } catch (x) { release(); } }
-    };
-    on(doc, "pointerdown", proveShown, true);
-    on(doc, "keydown", proveShown, true);
 
     var backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
     if (backdrop) { backdrop.classList.add("s9-backdrop"); root.appendChild(backdrop); }
@@ -7798,8 +7724,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   function unmount() {
     if (!state) return;
     state.alive = false;
-    state.offs.forEach(function (off) { try { off(); } catch (e) { /* ignore */ } });
-    state.offs = []; state.waiting = []; state.held = [];
+    state.waiting = [];
     state.urls.forEach(function (u) { try { URL.revokeObjectURL(u); } catch (e) {} });
     state = null;
   }

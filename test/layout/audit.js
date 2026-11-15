@@ -4,7 +4,12 @@
    clipped (text cut by its own box or by a hidden-overflow ancestor), overlap (text on text, text under a
    control, control on control), target (touch target under 44px), measure (a text block wider than 85% of
    the frame), edge (text closer than 16px to the frame edge), unreachable (a control below/beside the fold
-   that no user scroll brings into view, or covered by another element at its centre). */
+   that no user scroll brings into view, or covered by another element at its centre).
+   Not measured: text hidden visually for screen readers (an element or ancestor clipped to a box of 2px or
+   less: clip / clip-path / overflow on a <=2x2 box, or the classes g0-sr / s9-sr, or [data-g0-announce]).
+   The #debug overlay (.g0-debug, a developer strip shown only with #debug) is judged by its own rule only:
+   check "debug", kind covers-text (its box over any screen text) or covers-control (its box over the centre
+   of a screen control). Its own font size, target size, measure, ellipsis and self-overlap are not findings. */
 (opts) => {
   opts = opts || {};
   const MIN_TAP = opts.minTap || 44, MEASURE = opts.measure || 0.85, EDGE = opts.edge || 16;
@@ -79,6 +84,30 @@
     return ok;
   };
 
+  // ---------- screen-reader-only text (visually hidden) and the #debug overlay: not judged as screen content
+  const SR_CLASS = /(^|\s)(g0-sr|s9-sr)(\s|$)/;
+  const srCache = new Map();
+  const srHidden = e => {
+    const chain = [];
+    let hit = false;
+    for (let n = e; n && n.nodeType === 1 && n !== frame && n !== document.body; n = n.parentElement) {
+      if (srCache.has(n)) { hit = srCache.get(n); break; }
+      chain.push(n);
+      if ((typeof n.className === 'string' && SR_CLASS.test(n.className)) || n.hasAttribute('data-g0-announce')) { hit = true; break; }
+      const r = n.getBoundingClientRect();
+      if (r.width <= 2 && r.height <= 2) {
+        const cs = getComputedStyle(n);
+        const clipped = (cs.clip && cs.clip !== 'auto') || (cs.clipPath && cs.clipPath !== 'none') ||
+          /hidden|clip/.test(cs.overflowX) || /hidden|clip/.test(cs.overflowY);
+        if (clipped) { hit = true; break; }
+      }
+    }
+    chain.forEach(n => srCache.set(n, hit));
+    return hit;
+  };
+  const DEBUG_SEL = '.g0-debug, [data-g0-debug]';
+  const isDebug = e => !!(e && e.nodeType === 1 && e.closest(DEBUG_SEL));
+
   // ---------- what to scan: the live screen and anything layered over it in the frame (debug, dialogs)
   const scanRoots = [];
   if (sec) scanRoots.push(sec);
@@ -89,7 +118,8 @@
   const all = [];
   roots.forEach(r => { all.push(r); r.querySelectorAll('*').forEach(n => all.push(n)); });
   const isFx = e => e.closest('canvas, svg, .g0-fxcanvas, .g0-slot');
-  const els = all.filter(e => !isFx(e) && visible(e));
+  const els = all.filter(e => !isFx(e) && !isDebug(e) && !srHidden(e) && visible(e));
+  const debugBoxes = Array.from(frame.querySelectorAll(DEBUG_SEL)).filter(d => !d.parentElement.closest(DEBUG_SEL) && visible(d));
 
   // ---------- text boxes: line rects per text node, grouped by owner element and by block container
   const isBlock = e => { const d = getComputedStyle(e).display; return !/^inline/.test(d) && d !== 'contents'; };
@@ -258,7 +288,7 @@
     }
     return r;
   };
-  const targets = all.filter(e => !isFx(e) && e.matches(CONTROL)).filter(c => {
+  const targets = all.filter(e => !isFx(e) && !isDebug(e) && !srHidden(e) && e.matches(CONTROL)).filter(c => {
     if (visible(c)) return true;
     // a hidden checkbox whose label is visible: the label is the target
     return (c.type === 'checkbox' || c.type === 'radio') && c.labels && Array.from(c.labels).some(visible);
@@ -300,6 +330,23 @@
       scale: r1(scaleOf.get(t.owner) || 1), min: MIN_FS }, asRect(union(t.rects)));
   });
 
+  // ---------- 6c. the #debug overlay: a finding only where its box covers screen text or a control's centre
+  debugBoxes.forEach(d => {
+    const D = d.getBoundingClientRect();
+    texts.forEach(t => {
+      let best = null, ra = null;
+      for (const a of t.rects) { const x = inter(a, D); if (x && (!best || x.area > best.area)) { best = x; ra = a; } }
+      if (best && best.w > 2 && best.h > 2) add('debug', t.owner, { kind: 'covers-text', with: selector(d),
+        overlapW: r1(best.w), overlapH: r1(best.h) }, asRect(union([ra, D])));
+    });
+    targets.forEach(c => {
+      const r = targetRect(c);
+      const cx = (r.left + r.right) / 2, cy = (r.top + r.bottom) / 2;
+      if (cx >= D.left && cx <= D.right && cy >= D.top && cy <= D.bottom) add('debug', c, { kind: 'covers-control',
+        with: selector(d), centreX: r1(cx), centreY: r1(cy) }, r);
+    });
+  });
+
   // ---------- 7. reachability: below the fold with no user scroll, or covered at the centre
   const scrollers = [];
   for (const c of targets) {
@@ -336,7 +383,7 @@
         const rr = cheated ? targetRect(c) : r;
         const cx = (rr.left + rr.right) / 2, cy = (rr.top + rr.bottom) / 2;
         const h0 = cy > VT && cy < VH && cx > VL && cx < VW ? document.elementFromPoint(cx, cy) : null;
-        if (h0 && (c.contains(h0) || (c.labels && Array.from(c.labels).some(l => l.contains(h0))))) {
+        if (h0 && (isDebug(h0) || c.contains(h0) || (c.labels && Array.from(c.labels).some(l => l.contains(h0))))) {
           add('cut', c, { top: r1(rr.top), bottom: r1(rr.bottom), viewTop: r1(VT), viewBottom: r1(VH),
             why: 'part of it can never be scrolled into view; its centre still takes the tap' }, rr);
           before.forEach(([n, t, l]) => { n.scrollTop = t; n.scrollLeft = l; });
@@ -348,7 +395,7 @@
         // centre hit test while it is in view
         const cx = (r.left + r.right) / 2, cy = (r.top + r.bottom) / 2;
         const hit = document.elementFromPoint(cx, cy);
-        if (hit && !(c.contains(hit) || (c.labels && Array.from(c.labels).some(l => l.contains(hit))))) {
+        if (hit && !isDebug(hit) && !(c.contains(hit) || (c.labels && Array.from(c.labels).some(l => l.contains(hit))))) {
           reachable = false; how = 'covered at its centre by ' + selector(hit);
         }
       }
@@ -357,7 +404,7 @@
     } else {
       const cx = (r0.left + r0.right) / 2, cy = (r0.top + r0.bottom) / 2;
       const hit = document.elementFromPoint(cx, cy);
-      if (hit && !(c.contains(hit) || (c.labels && Array.from(c.labels).some(l => l.contains(hit))))) {
+      if (hit && !isDebug(hit) && !(c.contains(hit) || (c.labels && Array.from(c.labels).some(l => l.contains(hit))))) {
         // something visible sits on it; pointer-events:none layers are ignored by the hit test
         add('unreachable', c, { why: 'covered at its centre by ' + selector(hit) + ' "' + textOf(hit).slice(0, 30) + '"' }, r0);
       }

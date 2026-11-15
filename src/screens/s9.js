@@ -294,7 +294,7 @@
   function mount(root) {
     var ui = G.ui, s = G.session || (G.session = {});
     var P = pool();
-    var st = state = { alive: true, urls: [], root: root, cards: {}, away: false, held: [], waiting: [], offs: [] };
+    var st = state = { alive: true, urls: [], root: root, cards: {}, away: false, waiting: [] };
     root.classList.add("s9");
     root.__s9 = st; // read by tests (loop/L17/check.py)
     if (G.fx && G.fx.stars) G.fx.stars(true);
@@ -317,53 +317,20 @@
     // the journal are not beats: they keep the wall clock.
     var beat = function (fn, ms) { return ui.later(fn, ms, { pausable: true }); };
 
-    // ---------- hold while hidden (L17) ----------
-    // The core holds its pausable timers on these same signals. What it cannot hold is held here: running CSS
-    // transitions (step fades, the arrival line's per-part transition-delay, the backdrop fade, button fades)
-    // are paused and played again on return, and visual changes due while away (a frame callback, a mail reply)
-    // wait for the return.
-    var doc = document;
-    function on(t, type, fn, opt) {
-      if (!t || !t.addEventListener) return;
-      t.addEventListener(type, fn, opt);
-      st.offs.push(function () { t.removeEventListener(type, fn, opt); });
-    }
-    function hold() {
+    // ---------- hold while hidden (L17, L21) ----------
+    // The core holds the pausable timers and, through ui.hold(root), the running CSS transitions and animations
+    // (step fades, the arrival line's per-part transition-delay, the backdrop fade, button fades). Visual
+    // changes due while away (a frame callback, a mail reply) wait here for the return (ui.onAway).
+    st.away = ui.away();
+    ui.hold(root);
+    ui.onAway(function (away) {
       if (!st.alive) return;
-      st.away = true;
-      root.classList.add("s9-held");
-      if (!root.getAnimations) return;
-      try {
-        root.getAnimations({ subtree: true }).forEach(function (a) {
-          if (a.playState !== "running") return;
-          a.pause();
-          if (st.held.indexOf(a) < 0) st.held.push(a);
-        });
-      } catch (e) { /* no Web Animations: the s9-held class is all there is */ }
-    }
-    function release() {
-      if (!st.alive) return;
-      st.away = false;
-      root.classList.remove("s9-held");
-      var h = st.held; st.held = [];
-      h.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
+      st.away = away;
+      if (away) return;
       var w = st.waiting; st.waiting = [];
       w.forEach(function (fn) { try { fn(); } catch (e) { /* ignore */ } });
-    }
+    });
     function whenShown(fn) { if (st.away) st.waiting.push(fn); else fn(); }
-    on(doc, "visibilitychange", function () { if (doc.hidden) hold(); else release(); });
-    on(doc, "freeze", hold);
-    on(doc, "resume", function () { if (!doc.hidden) release(); });
-    on(window, "pagehide", hold);
-    on(window, "pageshow", release);
-    on(window, "focus", release);
-    // A real touch or key press proves the page is shown even if no return signal came: send the core's own
-    // return signal (window focus), so core timers and this screen resume together.
-    var proveShown = function (e) {
-      if (st.away && e.isTrusted) { try { window.dispatchEvent(new Event("focus")); } catch (x) { release(); } }
-    };
-    on(doc, "pointerdown", proveShown, true);
-    on(doc, "keydown", proveShown, true);
 
     var backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
     if (backdrop) { backdrop.classList.add("s9-backdrop"); root.appendChild(backdrop); }
@@ -687,8 +654,7 @@
   function unmount() {
     if (!state) return;
     state.alive = false;
-    state.offs.forEach(function (off) { try { off(); } catch (e) { /* ignore */ } });
-    state.offs = []; state.waiting = []; state.held = [];
+    state.waiting = [];
     state.urls.forEach(function (u) { try { URL.revokeObjectURL(u); } catch (e) {} });
     state = null;
   }

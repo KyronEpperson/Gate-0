@@ -162,3 +162,14 @@ Screens s4, s7 and s9: replace each screen's private hide/return listeners and a
 
 ## L22 — prompt
 Picture-slot audit (test only): with test pictures placed in every image slot (terminal, ride-<id> x6, card-back, wormhole, arrival, home), drive every screen at 320x568 and 390x844 and report any text over a picture without the 40 to 60% dark layer, contrast under 4.5:1, a picture that is stretched, cropped past its subject box or fails to load (including the cross-origin case used by the share card), and any text baked in or lost. Verified by a seeded fault being caught, a clean run listing real findings per screen file, and screenshots for each slot.
+
+### L20b — results (PASS, counted)
+Layout audit ignores screen-reader-only text; #debug strip judged only for covering screen text or a control centre; baseline key has no text; baseline regenerated (206 findings, all `fold`). unit_audit 5/5 (old audit.js 0/5); seeded faults still fail (47 and 10 new); 5 jobs, about 5 min. Admitted risk: a clock race at 5 jobs seen once.
+
+### L21 — results (PASS, counted)
+s4, s7, s9 use core ui.onAway / ui.hold / ui.away; 18 private lifecycle listeners -> 0; 74 lines removed; fake focus events gone. L07 96/96, L13 1082/0, L16 1733/0, L17 223/223, L11 79/79. Accepted difference: a page frozen with no hide signal now advances on wake without the 200 ms second look.
+
+### L22 — interrupted
+Container restart on 2026-11-15 stopped the worker mid-run; partial files in test/art and loop/L22 (untrusted). To be relaunched.
+
+### Batch 7 gate (lead, alone): full suite loop/batch7_full.txt, 15/15 runners (layout: new 0, worse 0). Passed so far: 21/50.
