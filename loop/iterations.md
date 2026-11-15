@@ -173,3 +173,14 @@ s4, s7, s9 use core ui.onAway / ui.hold / ui.away; 18 private lifecycle listener
 Container restart on 2026-11-15 stopped the worker mid-run; partial files in test/art and loop/L22 (untrusted). To be relaunched.
 
 ### Batch 7 gate (lead, alone): full suite loop/batch7_full.txt, 15/15 runners (layout: new 0, worse 0). Passed so far: 21/50.
+
+Published version 3 of the Gate 0 page after batch 7 (smoke walk: all four nights reach s5, 0 page errors; only the 2D path is checked locally, real Three.js is not reachable from the sandbox).
+
+## L22 — prompt (relaunch)
+Same as the L22 prompt above; the new worker starts from the files on disk, treats the partial report as untrusted, and refreshes its snapshot from the current commit.
+
+## L23 — prompt
+Wormhole (s8): every timed beat, the tunnel clock (2D and 3D), CSS animations and the sound loop count only while the page is shown, through the core helpers; a 3D failure at any frame continues in 2D from the same progress; each loading line is announced once. Verified by a paused-clock check hiding the page at five moments on normal and heavy nights (offsets equal the baseline, next() once), a failing 3D stand-in, and s8direct plus the layout runner still passing.
+
+## L24 — prompt
+Entrance and home (s1, s2, s3, home): timed beats and animations hold while hidden through the core helpers; double taps and held keys act once; controls reachable by keyboard with rings only after key presses; home correct with 0, 1 and 40 journal entries. Verified by a paused-clock check with hide, repeat-input, Tab-walk and announcement cases, the entrance runner (pacing and copy 159/159), the L12 check and the layout runner.
