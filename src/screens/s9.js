@@ -265,22 +265,40 @@
     lines.forEach(function (l, k) { ctx.fillText(l, cw / 2, top + lh * (k + 0.5)); });
     ctx.restore();
     // small brand mark on the scrim / stars
+    var by = kind === "wallpaper" ? H * 0.9 : H - 70 * u;
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.fillStyle = TOKENS.text2; ctx.globalAlpha = 0.85;
     ctx.font = "500 " + (26 * u) + "px " + family;
     if ("letterSpacing" in ctx) ctx.letterSpacing = (26 * u * 0.3) + "px";
-    ctx.fillText(brand().toUpperCase(), W / 2, kind === "wallpaper" ? H * 0.9 : H - 70 * u);
+    if (img) {
+      // over her picture: cream on a soft local backing (20% more black under the mark: 1 - 0.5 x 0.8 =
+      // 60% in all, inside her 40 to 60%), full strength over the mark's box, fading out around it
+      var tw = ctx.measureText(brand().toUpperCase()).width;
+      var rx = (tw / 2 + 40 * u) / 0.65, ry = (28 * u) / 0.65;
+      ctx.save();
+      ctx.translate(W / 2, by); ctx.scale(rx, ry);
+      var bg = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+      bg.addColorStop(0, "rgba(0,0,0,0.2)"); bg.addColorStop(0.65, "rgba(0,0,0,0.2)"); bg.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = bg; ctx.beginPath(); ctx.arc(0, 0, 1, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+      ctx.fillStyle = TOKENS.cream;
+    } else {
+      ctx.fillStyle = TOKENS.text2; ctx.globalAlpha = 0.85;
+    }
+    ctx.fillText(brand().toUpperCase(), W / 2, by);
     ctx.globalAlpha = 1;
     return cv;
   }
-  function renderCard(kind, text, family) {
+  // Draws at once with what is there: her arrival picture if it has already loaded (img), else the star
+  // background. Never waits for the picture (the screen redraws when it arrives). Resolves {cv, art}.
+  function renderCard(kind, text, family, img) {
     var ready = document.fonts && document.fonts.ready ? document.fonts.ready.catch(function () {}) : Promise.resolve();
-    return ready.then(function () { return loadImage(G.assets && G.assets.url ? G.assets.url("arrival") : null); })
-      .then(function (img) {
-        var cv = drawCard(kind, text, family, img);
-        try { cv.toDataURL("image/png").length; } catch (e) { cv = drawCard(kind, text, family, null); } // tainted
-        return cv;
-      });
+    return ready.then(function () {
+      var cv = drawCard(kind, text, family, img), art = !!img;
+      if (img) {
+        try { cv.toDataURL("image/png").length; } catch (e) { cv = drawCard(kind, text, family, null); art = false; } // tainted
+      }
+      return { cv: cv, art: art };
+    });
   }
   function toBlob(cv) {
     return new Promise(function (res) {
@@ -332,8 +350,18 @@
     });
     function whenShown(fn) { if (st.away) st.waiting.push(fn); else fn(); }
 
-    var backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
-    if (backdrop) { backdrop.classList.add("s9-backdrop"); root.appendChild(backdrop); }
+    // Her arrival picture. The backdrop goes in only once the file has really loaded (own preload) while
+    // the arrival line is still showing; an error, or no load within 4 s, keeps the no-picture look (stars
+    // at full strength, no dark layer). Inserted later, below, once the stage exists.
+    var backdrop = null;
+    var artUrl = G.assets && G.assets.url ? G.assets.url("arrival", "image") : null;
+    // the share card and wallpaper: their own (CORS) load from the start; they never wait for it
+    st.art = null;
+    if (artUrl) loadImage(artUrl).then(function (img) {
+      if (!st.alive || !img) return;
+      st.art = img;
+      redrawCards();
+    });
 
     // The stage is not a live region (it read each step whole, controls included, as it was appended).
     // s9 speaks for itself in its own visually hidden region: each step's words once, in reading order, as they
@@ -346,6 +374,22 @@
     sr.setAttribute("aria-atomic", "false");
     sr.setAttribute("aria-relevant", "additions");
     root.appendChild(sr);
+    if (artUrl && typeof Image === "function") {
+      var picOver = false, probe = new Image();
+      ui.later(function () { picOver = true; }, 4000, { pausable: true });
+      probe.onload = function () {
+        if (picOver || !st.alive) return;
+        picOver = true;
+        if (at > 0) return; // the arrival line has gone: its backdrop is not shown any more
+        backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
+        if (!backdrop) return;
+        backdrop.classList.add("s9-backdrop");
+        root.insertBefore(backdrop, stage);
+        root.classList.add("g0-onpic");
+      };
+      probe.onerror = function () { picOver = true; };
+      probe.src = artUrl;
+    }
     function speak(text) {
       text = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
       if (text && st.alive) sr.appendChild(ui.el("p", null, text));
@@ -365,6 +409,7 @@
       var build = function () {
         if (!st.alive) return;
         if (prev && prev.parentNode) prev.parentNode.removeChild(prev);
+        if (i > 0) root.classList.remove("g0-onpic"); // the picture look belongs to the arrival line only
         var box = ui.el("div", "s9-step s9-step--" + (i + 1));
         box.setAttribute("data-step", String(i + 1));
         box.__in = [];
@@ -590,16 +635,43 @@
     // ---------- save / share ----------
     function prerender(kind) {
       if (st.cards[kind]) return st.cards[kind];
-      st.cards[kind] = renderCard(kind, s.affirmation, st.family || "sans-serif").then(function (cv) {
-        return toBlob(cv).then(function (blob) {
+      return build(kind);
+    }
+    // (Re)draws one card with whatever is there now; the newest drawing is the one kept as kind+"Ready".
+    function build(kind) {
+      var p = renderCard(kind, s.affirmation, st.family || "sans-serif", st.art).then(function (r) {
+        return toBlob(r.cv).then(function (blob) {
           var name = kind === "wallpaper" ? "gate0-wallpaper.png" : "gate0-card.png";
           var file = null;
           try { if (blob) file = new File([blob], name, { type: "image/png" }); } catch (e) {}
-          return { canvas: cv, blob: blob, file: file, name: name, ready: true };
+          return { canvas: r.cv, blob: blob, file: file, name: name, ready: true, art: r.art };
         });
       });
-      st.cards[kind].then(function (c) { st.cards[kind + "Ready"] = c; });
-      return st.cards[kind];
+      st.cards[kind] = p;
+      p.then(function (c) { if (st.cards[kind] === p) st.cards[kind + "Ready"] = c; });
+      return p;
+    }
+    // Her picture arrived after a card was drawn on the star background: draw it again with the picture,
+    // and an open preview of that card shows the new drawing.
+    function redrawCards() {
+      ["share", "wallpaper"].forEach(function (kind) {
+        var old = st.cards[kind];
+        if (!old) return; // not drawn yet: it will be drawn with the picture
+        old.then(function (c) {
+          if (!st.alive || c.art || st.cards[kind] !== old) return;
+          build(kind).then(function (n) {
+            if (!st.alive || st.cards[kind + "Ready"] !== n) return;
+            if (st.preview && st.previewKind === kind) refreshPreview(n);
+          });
+        });
+      });
+    }
+    function refreshPreview(c) {
+      try { st.previewImg.src = c.canvas.toDataURL("image/png"); } catch (e) {}
+      if (st.previewLink && c.blob && window.URL && URL.createObjectURL) {
+        var u = URL.createObjectURL(c.blob); st.urls.push(u);
+        st.previewLink.href = u;
+      }
     }
     function canShare(file) {
       try { return !!(file && navigator.share && navigator.canShare && navigator.canShare({ files: [file] })); }
@@ -636,16 +708,20 @@
         var a = ui.el("a", "s9-download", UI.download);
         a.href = u; a.download = c.name;
         row.appendChild(a);
+        st.previewLink = a;
       }
       row.appendChild(ui.button(UI.close, closePreview, "text"));
       ov.appendChild(row);
       root.appendChild(ov);
       st.preview = ov;
+      st.previewKind = kind;
+      st.previewImg = img;
       requestAnimationFrame(function () { ov.classList.add("is-in"); });
     }
     function closePreview() {
       if (st.preview && st.preview.parentNode) st.preview.parentNode.removeChild(st.preview);
       st.preview = null;
+      st.previewKind = st.previewImg = st.previewLink = null;
     }
 
     show(0);

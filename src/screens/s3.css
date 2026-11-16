@@ -139,3 +139,24 @@
   .s3-lights.s3-on i { animation: none; opacity: 0.6; }
   .g0-btn.s3-door.s3-on { animation: none; }
 }
+
+/* ---- over her terminal picture (root.g0-onpic, set only once the file has loaded; core.css has the
+   shared 42% layer and 30% backings): each announcement line on its own soft backing, cream; the door on
+   its backed pill, its gold glow kept outside the dark halo so the edge stays readable. */
+.g0-onpic .s3-say {
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: rgba(0, 0, 0, 0.3);
+  box-shadow: 0 0 14px 8px rgba(0, 0, 0, 0.3);
+  border-radius: 999px;
+}
+.g0-onpic .s3-say--sub { color: var(--cream); }
+.g0-onpic .g0-btn.s3-door.s3-on { animation-name: s3-doorglow-pic; }
+@keyframes s3-doorglow-pic {
+  0%, 100% { box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3), 0 0 34px 6px rgba(244, 201, 93, 0); }
+  50% { box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3), 0 0 34px 6px rgba(244, 201, 93, 0.28); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .g0-onpic .g0-btn.s3-door.s3-on { animation: none; }
+}

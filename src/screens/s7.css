@@ -151,10 +151,13 @@
   text-align: right;
   color: var(--gold);
 }
+/* With her picture: the tag sits on its own small plate, black 58% over the whole box of the words, with a
+   soft blurred rim outside it (never a hard pill edge, and no darkening of the rest of the picture). */
 .s7-front.has-art .s7-tag {
-  padding: 2px 8px;
-  border-radius: 999px;
-  background: rgba(0, 0, 0, 0.45);
+  padding: 3px 9px;
+  border-radius: 9px;
+  background: rgba(0, 0, 0, 0.58);
+  box-shadow: 0 0 9px 3px rgba(0, 0, 0, 0.42);
 }
 .s7-words {
   position: absolute;
@@ -168,6 +171,11 @@
   line-height: 1.5;
 }
 .s7-words p { margin: 0; }
+/* With her picture: one even layer of black 58% under the words, from a little above the first line down to
+   the card's bottom edge, with a soft eased fade above it (--s7-fade tall) so her art stays clear above. The
+   canvas draws no vignette under it then (s7.js), so 58% is all the darkening the words get. --s7-fade is
+   also read by s7.js to keep the picture's centre box above the layer. */
+.s7-words { --s7-fade: max(28px, calc(var(--cw) * 0.14)); }
 .s7-front.has-art .s7-words::before {
   content: "";
   position: absolute;
@@ -175,10 +183,22 @@
   left: calc(-1 * var(--ix));
   right: calc(-1 * var(--ix));
   bottom: calc(-1 * var(--iy));
-  top: calc(-1 * max(28px, var(--cw) * 0.14));
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5) max(28px, calc(var(--cw) * 0.14)), rgba(0, 0, 0, 0.58));
+  top: calc(-1 * var(--s7-fade));
+  background: linear-gradient(to bottom,
+    rgba(0, 0, 0, 0) 0,
+    rgba(0, 0, 0, 0.06) calc(var(--s7-fade) * 0.25),
+    rgba(0, 0, 0, 0.2) calc(var(--s7-fade) * 0.45),
+    rgba(0, 0, 0, 0.4) calc(var(--s7-fade) * 0.65),
+    rgba(0, 0, 0, 0.53) calc(var(--s7-fade) * 0.82),
+    rgba(0, 0, 0, 0.58) calc(var(--s7-fade) - 6px),
+    rgba(0, 0, 0, 0.58) 100%);
   pointer-events: none;
 }
+/* Over a picture, small words are cream: under 58% black, gold and lavender cannot reach 4.5:1 on a light
+   picture (cream does). The gold star mark between them stays as thin decoration. No picture: unchanged. */
+.s7-front.has-art .s7-tag,
+.s7-front.has-art .s7-ko,
+.s7-front.has-art .s7-quote { color: var(--cream); }
 .s7-en {
   font-family: var(--font-sign);
   font-size: max(17px, calc(var(--cw) * 0.08));

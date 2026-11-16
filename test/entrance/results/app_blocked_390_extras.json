@@ -3,7 +3,7 @@
  "errors": [],
  "checks": {
   "first_frame": {
-   "dtMs": 4.900000000372529,
+   "dtMs": 6.5,
    "skipText": "건너뛰기",
    "skipEffectiveOpacity": 0.8,
    "skipRect": [
@@ -131,7 +131,7 @@
    "slot_filled": {
     "slot": true,
     "scrim": true,
-    "scrimBg": "linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6))",
+    "scrimBg": "linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42))",
     "starsAttr": "off"
    },
    "slot_after_leave": {

@@ -205,3 +205,23 @@ Ride card (s7): with a picture on the revealed face, every line of text must rea
 
 ## L27 — prompt
 Text and buttons over pictures on s3, s9 arrival and home (core.css buttons, s3, s9, home css; s3.js stars): every label and line over a picture reaches 4.5:1 over the brightest test picture with the layer inside 40–60%; s9 arrival layer at least 40%; s3 keeps its stars when the terminal picture is missing; the share preview does not wait on a slow arrival picture. Verified by test/art/audit.py reporting no contrast, layer or fallback finding for these screens, the layout runner showing no new finding, and no visible change when no picture is set (pixel comparison).
+
+### L25 — results (PASS, counted)
+Core: audio handle pause()/resume()/playing/paused; assets.url(id, "image"|"audio"); leave/mount/enter timers and the watchdog count shown time, with holds on both screens; picture slot hidden until loaded, removes itself on 404 or after 4 s (failed / onfail / data-g0-slot), late load returns. l25_test.js 56/0 (old core 16/40); l25_browser.py 20/20 (old 4/20); timers 340/0, hold 66/66, L12 507/0, L23 354/354, L17 223/223. L24's check fails 3 assertions that expect "next screen mounts while hidden": expectation is now wrong by design; to be updated in L29.
+
+### L26 — results (PASS, counted)
+s7 with a picture: even 58% layer under the words, cream small text, tag on a 58% plate; no-CORS picture shown (CSS flip). Contrast bright: ko 2.12->4.71, tag 2.32->4.78, quote 3.29->4.71, en 3.61->4.78, desc 4.08->4.71. check.py 560/0; no-picture look 0 pixels different; L13 1082/0, L16 1733/0. For the owner: words cover the lower ~70% of the card at 320; 3:1 pictures lose 26% of the centre.
+
+### L27 — results (PASS, counted)
+core.css/s3/s9/home over pictures: cream text on soft backings (58% total), s9 layer 0.392->0.584, failed or late picture keeps the default look, share preview 2889 ms -> under 75 ms. check.py 77/77; no-picture look 14/14 pixel checks; L17 223/0, L11 79/79, arrival 265/265. Lead reviewed screenshots: readable; stacked backings make a slightly darker band. Home sign turns cream over a picture.
+
+### Batch 9 gate (lead, alone): full suite loop/batch9_full.txt, 15/15 (core runner now 6 runs). Passed so far: 27/50.
+
+## L28 — prompt
+Screens onto the L25 core contract (s3, s4, s7, s8, s9, home js/css): s8 drops its window.Audio capture and uses the handle's pause/resume; every picture lookup passes "image"; s3, s9 and home use the slot layer's loaded/failed signals instead of their own preloads; s4 gets ui.hold. No behaviour change. Verified by the L23, L26, L27, L07, L17 and L24 checks (L24 with the leave-hide expectation corrected by the lead's note) and the picture audit showing no new finding.
+
+## L29 — prompt
+Tests only: gather the loop's per-iteration checks (L07, L09, L11, L12, L13, L15, L16, L17, L19, L23, L24, L26, L27) into one `regress` runner in the full suite that runs each against the current build from a clean copy, correct L24's three leave-hide assertions to the L25 behaviour, point s8direct at the real s8.js, stop the entrance runner rewriting dist/, and add the picture audit as an `art` runner with a baseline. Verified by each check's count matching its recorded number, a seeded regression being caught by `regress`, and the runner list showing 17 runners.
+
+## L30 — prompt
+Endurance audit (test only): drive 12 consecutive nights in one tab (all four night kinds, three rounds) with CPU slowed 4x and report anything that grows or lingers between nights: event listeners, timers, animation frames, canvases and WebGL contexts, detached DOM nodes, JS heap, localStorage size, plus the slowest frames on s5 dust, s7 flip and s8 tunnel. Verified by a seeded leak (a listener never removed) being caught, and a ranked list of real findings with the file that owns each.

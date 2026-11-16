@@ -33,3 +33,7 @@
   gap: 2px;
 }
 .home__dot { color: var(--text2); opacity: 0.5; }
+
+/* over her home picture (root.g0-onpic, set only once the file has loaded): the sign and the lower row sit
+   on soft backings (core.css), cream like the row's controls */
+.g0-onpic .home__dot { color: var(--cream); opacity: 1; }

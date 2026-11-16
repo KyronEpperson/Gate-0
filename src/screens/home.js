@@ -5,6 +5,8 @@
   "use strict";
   var G = window.Gate0;
   var NEW_TRIP = "오늘 밤의 여행"; // not in the handoff — QUESTIONS.md
+  var PIC_WAIT = 4000;
+  var live = null; // ends the current visit's picture wait on unmount
 
   G.screen("home", {
     mount: function (root) {
@@ -25,11 +27,28 @@
         return b;
       };
 
-      var slot = ui.imageSlot("home");
-      if (slot) root.appendChild(slot);
+      // Her picture (none yet): only once the file has really loaded (own preload; an error or no load
+      // within 4 s keeps the no-picture look). Then the slot goes in under everything, with the picture look.
+      var alive = true;
+      live = function () { alive = false; };
+      var url = G.assets && G.assets.url ? G.assets.url("home", "image") : null;
+      if (url && typeof Image === "function") {
+        var over = false, probe = new Image();
+        ui.later(function () { over = true; }, PIC_WAIT, { pausable: true });
+        probe.onload = function () {
+          if (over || !alive) return;
+          over = true;
+          var slot = ui.imageSlot("home");
+          if (!slot) return;
+          root.insertBefore(slot, root.firstChild);
+          root.classList.add("g0-onpic");
+        };
+        probe.onerror = function () { over = true; };
+        probe.src = url;
+      }
 
       var top = ui.el("header", "home__top");
-      top.appendChild(ui.el("p", "g0-sign home__sign", copy.brand.app));
+      top.appendChild(ui.el("p", "g0-sign home__sign g0-backed", copy.brand.app));
       root.appendChild(top);
 
       var nav = ui.el("nav", "home__ways");
@@ -48,11 +67,12 @@
       more.appendChild(uni);
       more.appendChild(ui.el("span", "home__dot", "·"));
       more.lastChild.setAttribute("aria-hidden", "true");
+      more.classList.add("g0-backed"); // one soft backing for the row, only over her picture (core.css)
       more.appendChild(prof);
       nav.appendChild(more);
 
       root.appendChild(nav);
     },
-    unmount: function () {}
+    unmount: function () { if (live) live(); live = null; }
   });
 })();

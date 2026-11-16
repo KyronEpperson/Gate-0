@@ -258,6 +258,39 @@ body {
   inset: 0;
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6));
 }
+/* ---------- words over her picture (L27). A screen adds .g0-onpic to its root only once its picture has
+   actually loaded (its own preload); without a picture, or while it fails or is late, nothing here applies.
+   The full-screen layer is a light, even 42% so her art stays visible away from the words. Each line or
+   control that sits on it gets its own soft local backing of 30%, so behind the words the total is
+   1 - 0.58 x 0.70 = 59% black (inside her 40 to 60%): cream reads at about 5:1 on her brightest picture.
+   Backings never nest under one line (that would pass 60%). */
+.g0-onpic > .g0-slot .g0-slot__scrim {
+  background: linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42));
+}
+.g0-onpic > .g0-slot { animation: g0-pic-in 0.9s ease backwards; }
+@keyframes g0-pic-in { from { opacity: 0; } }
+.g0-onpic .g0-backed,
+.g0-onpic .g0-btn--primary,
+.g0-onpic .g0-btn--text {
+  background-color: rgba(0, 0, 0, 0.3);
+  box-shadow: 0 0 14px 8px rgba(0, 0, 0, 0.3);   /* the same 30% just past the edge, then a soft fall-off */
+  border-radius: 999px;
+}
+.g0-onpic .g0-backed { color: var(--cream); }
+.g0-onpic .g0-btn--primary,
+.g0-onpic .g0-btn--primary:hover,
+.g0-onpic .g0-btn--primary:active {
+  color: var(--cream);
+  background-color: rgba(0, 0, 0, 0.3);
+  border-color: var(--gold);                      /* gold edge on its 59% backing: about 3.6:1 */
+  box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3);   /* a wider halo: the 59% reaches past the gold edge too */
+}
+.g0-onpic .g0-btn--text,
+.g0-onpic .g0-btn--text:hover { color: var(--cream); opacity: 1; }
+/* A text control inside an already backed row uses the row's backing, never a second one. */
+.g0-onpic .g0-backed .g0-btn--text { background-color: transparent; box-shadow: none; }
+.g0-onpic .g0-btn[disabled] { opacity: 0.4; }
+
 /* Content sits above the image slot. Zero specificity (:where), so any rule a screen writes for its
    own children, even a single class, wins over this default. */
 :where(.g0-screen) > :where(:not(.g0-slot, .g0-fxcanvas)) { position: relative; z-index: 1; }

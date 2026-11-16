@@ -100,12 +100,15 @@
     x.strokeStyle = rgba(pal.lav, a * 0.45);
     roundRect(x, 13 * k, 13 * k, w - 26 * k, h - 26 * k, 6 * k); x.stroke();
   }
-  function finishFace(x, w, h, k) {
+  function finishFace(x, w, h, k, noVignette) {
     var g = x.createPattern(grainTile(), "repeat");
     x.save();
     x.globalCompositeOperation = "source-atop";
     x.fillStyle = g;
     x.fillRect(0, 0, w, h);
+    // With her picture on the revealed face there is no vignette: the words' own layer (s7.css) is the only
+    // darkening, so it stays 58% where the words sit, and the corners of her art stay as she made them.
+    if (noVignette) { x.restore(); return; }
     var v = x.createRadialGradient(w / 2, h / 2, Math.min(w, h) * 0.3, w / 2, h / 2, Math.max(w, h) * 0.75);
     v.addColorStop(0, "rgba(0,0,0,0)");
     v.addColorStop(1, "rgba(0,0,0,0.28)");
@@ -122,10 +125,22 @@
     x.clearRect(0, 0, cv.width, cv.height);
     return { x: x, w: cv.width, h: cv.height, k: cv.width / w };
   }
-  function drawCover(x, img, w, h) {
+  // Cover fit, never stretched. Centred by default. `clear` (canvas px, optional) is how far down the face
+  // stays clear of the words' dark layer: when the picture is taller than the face, it moves (as far as cover
+  // allows) so its centre box (the middle 30%, where a subject usually is) sits in that clear part, whole when
+  // it fits there, and otherwise starts at the top edge so none of it is cut off. A wide picture has no room
+  // to move up or down; centred is already its best fit.
+  var SUBJ = 0.3;
+  function drawCover(x, img, w, h, clear) {
     var s = Math.max(w / img.naturalWidth, h / img.naturalHeight);
     var iw = img.naturalWidth * s, ih = img.naturalHeight * s;
-    x.drawImage(img, (w - iw) / 2, (h - ih) / 2, iw, ih);
+    var y = (h - ih) / 2;
+    if (clear > 0 && clear < h && ih > h + 0.5) {
+      var sh = ih * SUBJ;
+      var top = sh <= clear ? (clear - sh) / 2 : Math.min(0, Math.max(clear - sh, (h - sh) / 2));
+      y = Math.min(0, Math.max(h - ih, top - ih * (1 - SUBJ) / 2));
+    }
+    x.drawImage(img, (w - iw) / 2, y, iw, ih);
   }
   function paintBack(cv, w, h, pal, radius, img) {
     var c = sizeCanvas(cv, w, h), x = c.x, k = c.k;
@@ -158,20 +173,21 @@
     finishFace(x, c.w, c.h, k);
     x.restore();
   }
-  function paintFront(cv, w, h, pal, radius, img) {
+  function paintFront(cv, w, h, pal, radius, img, clear) {
     var c = sizeCanvas(cv, w, h), x = c.x, k = c.k;
+    var art = !!(img && img.naturalWidth);
     roundRect(x, 0, 0, c.w, c.h, radius * k);
     x.fillStyle = rgba(pal.bg, 1);
     x.fill();
     x.save();
     x.clip();
-    if (img && img.naturalWidth) {
-      drawCover(x, img, c.w, c.h);
+    if (art) {
+      drawCover(x, img, c.w, c.h, clear > 0 ? clear * k : 0);
     } else {
       starDust(x, c.w, c.h, k, pal, 23, 130, 1.25);
     }
     frameLines(x, c.w, c.h, k, pal, 0.5);
-    finishFace(x, c.w, c.h, k);
+    finishFace(x, c.w, c.h, k, art);
     x.restore();
   }
 
@@ -506,6 +522,13 @@
       /* ---- sizing and faces */
       var box = { w: 300, h: 450, r: 14 };
       var art = null, backArt = null;
+      // How far down the face stays clear of the words' dark layer (CSS px), once the words are on the card;
+      // 0 before that (the picture is then centred). Only used with her picture.
+      function clearTop() {
+        if (!art || !words.offsetHeight) return 0;
+        var fade = -parseFloat(getComputedStyle(words, "::before").top) || 0;   // the layer's fade (s7.css)
+        return Math.max(0, words.offsetTop - Math.max(0, fade));
+      }
       function layout() {
         var W = root.clientWidth || 390, H = root.clientHeight || 844;
         // Landscape phone (wider than tall, short): card on the left, her lines and the button beside it.
@@ -519,7 +542,7 @@
         var rcss = parseFloat(getComputedStyle(back).borderTopLeftRadius);
         box.r = isFinite(rcss) && rcss > 0 ? rcss : 14;
         paintBack(backCv, box.w, box.h, pal, box.r, backArt);
-        paintFront(frontCv, box.w, box.h, pal, box.r, art);
+        paintFront(frontCv, box.w, box.h, pal, box.r, art, clearTop());
         var w = box.w, h = box.h, r = box.r, i = 1;
         var d = "M" + (r) + "," + i + "H" + (w - r) + "A" + (r - i) + "," + (r - i) + " 0 0 1 " + (w - i) + "," + r +
           "V" + (h - r) + "A" + (r - i) + "," + (r - i) + " 0 0 1 " + (w - r) + "," + (h - i) +
@@ -575,19 +598,35 @@
       }
 
       // Her files, when the slots have them: this ride's illustration, and the card back.
+      // A file on another origin is asked for with CORS first (the WebGL flip needs a clean texture). A server
+      // that sends no CORS headers fails that request; the file is then loaded again as a plain picture: a 2D
+      // canvas still shows it (only reading it back is blocked), and img.__g0tainted sends this card to the
+      // CSS flip instead of WebGL. If that fails too, the face keeps its stars. Nothing here throws.
       function loadSlot(slotId, onLoad) {
         var url = G.assets && G.assets.url ? G.assets.url(slotId) : null;
         if (!url) return;
-        var img = new Image();
-        if (/^https?:/i.test(url) && url.indexOf(location.origin) !== 0) img.crossOrigin = "anonymous";
-        img.onload = function () { if (!st.dead) onLoad(img); };
-        img.src = url;
+        var cross = /^https?:/i.test(url) && url.indexOf(location.origin) !== 0;
+        function attempt(cors) {
+          var img = new Image();
+          if (cors) img.crossOrigin = "anonymous";
+          img.onload = function () {
+            if (st.dead) return;
+            img.__g0tainted = cross && !cors;
+            try { onLoad(img); } catch (e) { /* keep the stars */ }
+          };
+          img.onerror = function () { if (cors && !st.dead) attempt(false); };
+          img.src = url;
+        }
+        attempt(cross);
       }
+      function tainted() { return !!((art && art.__g0tainted) || (backArt && backArt.__g0tainted)); }
       loadSlot("ride-" + rideId, function (img) {
         art = img;
         front.classList.add("has-art");
-        paintFront(frontCv, box.w, box.h, pal, box.r, art);
-        if (st.gl) st.gl.refreshFront();
+        paintFront(frontCv, box.w, box.h, pal, box.r, art, clearTop());
+        // A clean picture refreshes the WebGL face mid-flip; a tainted one must never reach a texture (the
+        // DOM face shows it when it takes over).
+        if (st.gl && !img.__g0tainted) st.gl.refreshFront();
       });
       loadSlot("card-back", function (img) {
         backArt = img;
@@ -613,6 +652,8 @@
         ko.textContent = ride.ko;
         desc.textContent = ride.desc;
         quote.textContent = ride.quote;
+        // The words now have their height: place her picture clear of them (before the flip shows the face).
+        if (art) paintFront(frontCv, box.w, box.h, pal, box.r, art, clearTop());
       }
       function afterReveal(tWords, tAnn, tBtn) {
         beat(function () {
@@ -732,7 +773,8 @@
           return;
         }
         var used = false;
-        if (THREEref || window.THREE) {
+        // A picture without CORS taints its canvas, which WebGL cannot use: this card takes the CSS flip.
+        if ((THREEref || window.THREE) && !tainted()) {
           try { used = glFlip(THREEref || window.THREE); } catch (e) { used = false; }
         }
         if (!used) cssFlip(true);

@@ -31,6 +31,13 @@
 .s9-step.is-in .s9-part { opacity: 1; }
 .s9-part + .s9-part { margin-top: .5em; }
 .s9-backdrop ~ .s9-stage .s9-arrival { text-shadow: 0 1px 12px rgba(0,0,0,.6); }
+/* over her arrival picture (the backdrop exists only once the file has loaded; root.g0-onpic while the
+   arrival line shows): an even 42% layer (was 40 to 60% top to bottom, 39% measured at the top), and the
+   line on its own soft 30% backing, 59% in all, as in core.css */
+.s9-backdrop .g0-slot__scrim { background: linear-gradient(rgba(0,0,0,.42), rgba(0,0,0,.42)); }
+.g0-onpic .s9-arrival {
+  background-color: rgba(0,0,0,.3); box-shadow: 0 0 14px 8px rgba(0,0,0,.3); border-radius: 28px;
+}
 
 /* labels */
 .s9-label { font-size: 14px; letter-spacing: .14em; color: var(--text2); }
@@ -154,7 +161,8 @@
 }
 
 /* s9's own live region: visually hidden, read by screen readers (L17) */
+/* (L27) kept left of the screen: its clipped words never sit over her picture, where a pixel audit read them */
 .s9-sr {
-  position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  position: absolute !important; left: -10000px; top: 0; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
   overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
 }

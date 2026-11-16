@@ -212,6 +212,17 @@ def main():
         sys.path.insert(0, str(HERE))
         from hold_test import run_hold
         results.append(run_hold(p, base + "/test/core/preview.html", label="hold"))
+        # L25: navigation fades and the watchdog on shown time, imageSlot load/404/slow (l25_browser.py).
+        from l25_browser import run_l25
+        results.append(run_l25(p, base + "/test/core/preview.html", label="l25"))
+    # L25: audio pause/resume, kind-aware slots, pausable transitions, imageSlot (node, fake clock).
+    for js in ("timers_test.js", "l25_test.js"):
+        r = subprocess.run(["node", str(HERE / js)], capture_output=True, text=True)
+        tail = (r.stdout.strip().splitlines() or [""])[-1]
+        print(f"[{js}] {'PASS' if r.returncode == 0 else 'FAIL'}  {tail}")
+        if r.returncode:
+            print(r.stdout[-2000:])
+        results.append(r.returncode == 0)
     httpd.shutdown()
     sys.exit(0 if all(results) else 1)
 
