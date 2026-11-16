@@ -8,6 +8,7 @@
     mount: function (root) {
       var ui = G.ui, copy = G.copy.s2;
       var gone = false;
+      ui.hold(root); // its entrance fade counts only while the page is shown
       root.classList.add("s2");
 
       var box = ui.el("div", "s2-box");
@@ -19,6 +20,9 @@
         G.next();
       }, "primary"));
       box.lastChild.classList.add("s2-enter");
+      box.lastChild.addEventListener("keydown", function (ev) { // a held Enter/Space acts once
+        if (ev.repeat && (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar")) ev.preventDefault();
+      });
       root.appendChild(box);
     },
     unmount: function () {}

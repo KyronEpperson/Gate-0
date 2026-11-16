@@ -9,6 +9,7 @@
   background: var(--bg);
 }
 .g0-screen.s8.is-still { background: transparent; }  /* reduced motion: the shared still starfield shows through */
+.g0-screen.s8.is-bare { background: transparent; }   /* no effect canvas: the shared star background shows through */
 .s8-fx {
   position: absolute;
   inset: 0;
@@ -51,6 +52,16 @@
   overflow-wrap: break-word;
   text-shadow: 0 0 14px rgba(0, 0, 0, 0.7), 0 0 3px rgba(0, 0, 0, 0.6);
   opacity: 0;
+}
+/* The lines use the core's line route (g0-pending -> g0-shown) only so each is announced once; their
+   opacity is set every frame from the journey clock, so the core's line transition and lift are off here
+   (inline opacity wins over the class opacity). */
+.g0-screen.s8 .s8-line.g0-line,
+.g0-screen.s8 .s8-line.g0-line.g0-pending,
+.g0-screen.s8 .s8-line.g0-line.g0-shown {
+  display: block;
+  transition: none;
+  transform: none;
 }
 .s8-black { z-index: 4; background: #000; }
 .s8-light {

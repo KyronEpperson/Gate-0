@@ -3,7 +3,7 @@
  "errors": [],
  "checks": {
   "first_frame": {
-   "dtMs": 2.900000000023283,
+   "dtMs": 8.300000000745058,
    "skipText": "건너뛰기",
    "skipEffectiveOpacity": 0.8,
    "skipRect": [
@@ -105,9 +105,9 @@
   "monologue": [
    {
     "t": 3,
-    "readAtMs": 3028,
-    "shotStartMs": 3047,
-    "shotEndMs": 3235,
+    "readAtMs": 3011,
+    "shotStartMs": 3029,
+    "shotEndMs": 3188,
     "lines": 1,
     "skip": {
      "ok": true,
@@ -124,9 +124,9 @@
    },
    {
     "t": 8,
-    "readAtMs": 8018,
-    "shotStartMs": 8036,
-    "shotEndMs": 8335,
+    "readAtMs": 8010,
+    "shotStartMs": 8018,
+    "shotEndMs": 8278,
     "lines": 3,
     "skip": {
      "ok": true,
@@ -143,9 +143,9 @@
    },
    {
     "t": 14,
-    "readAtMs": 14012,
-    "shotStartMs": 14014,
-    "shotEndMs": 14168,
+    "readAtMs": 14127,
+    "shotStartMs": 14139,
+    "shotEndMs": 14798,
     "lines": 5,
     "skip": {
      "ok": true,
@@ -162,9 +162,9 @@
    },
    {
     "t": 22,
-    "readAtMs": 22016,
-    "shotStartMs": 22019,
-    "shotEndMs": 22166,
+    "readAtMs": 22043,
+    "shotStartMs": 22055,
+    "shotEndMs": 22308,
     "lines": 8,
     "skip": {
      "ok": true,
@@ -181,9 +181,9 @@
    },
    {
     "t": 31,
-    "readAtMs": 31036,
-    "shotStartMs": 31046,
-    "shotEndMs": 31207,
+    "readAtMs": 31021,
+    "shotStartMs": 31029,
+    "shotEndMs": 31322,
     "lines": 10,
     "skip": {
      "ok": true,
@@ -220,103 +220,103 @@
    {
     "night": "plain",
     "screen": "s5",
-    "ms": 365
+    "ms": 379
    },
    {
     "night": "hopeful",
     "screen": "s5",
-    "ms": 394
+    "ms": 673
    },
    {
     "night": "heavy",
     "screen": "s5",
-    "ms": 879
+    "ms": 497
    },
    {
     "night": "wish",
     "screen": "s5",
-    "ms": 380
+    "ms": 596
    }
   ],
   "screens_lifecycle": {
    "maxVisible": 1,
    "overlaps": [],
-   "frames": 3261,
+   "frames": 2674,
    "secs": [
     {
      "id": "s1",
-     "seen": 222,
-     "full": 222,
-     "leaving": 33324,
-     "gone": 33841
+     "seen": 575,
+     "full": 575,
+     "leaving": 33694,
+     "gone": 34218
     },
     {
      "id": "s2",
-     "seen": 33885,
-     "full": 34529,
-     "leaving": 35876,
-     "gone": 36400
+     "seen": 34265,
+     "full": 35082,
+     "leaving": 36361,
+     "gone": 36882
     },
     {
      "id": "s3",
-     "seen": 36476,
-     "full": 37107,
-     "leaving": 48183,
-     "gone": 48696
+     "seen": 36998,
+     "full": 37730,
+     "leaving": 48634,
+     "gone": 49134
     },
     {
      "id": "s4",
-     "seen": 48752,
-     "full": 49441,
-     "leaving": 51398,
-     "gone": 51907
+     "seen": 49443,
+     "full": 50145,
+     "leaving": 52074,
+     "gone": 52697
     },
     {
      "id": "s5",
-     "seen": 51960,
-     "full": 52644,
-     "leaving": 53314,
-     "gone": 53816
+     "seen": 52697,
+     "full": 53335,
+     "leaving": 54144,
+     "gone": 54782
     },
     {
      "id": "s4",
-     "seen": 53894,
-     "full": 54590,
-     "leaving": 55645,
-     "gone": 56140
+     "seen": 54820,
+     "full": 55514,
+     "leaving": 56444,
+     "gone": 57050
     },
     {
      "id": "s5",
-     "seen": 56190,
-     "full": 56840,
-     "leaving": 57850,
-     "gone": 58354
+     "seen": 57032,
+     "full": 57666,
+     "leaving": 58865,
+     "gone": 59433
     },
     {
      "id": "s4",
-     "seen": 58489,
-     "full": 59200,
-     "leaving": 59968,
-     "gone": 60492
+     "seen": 59422,
+     "full": 60166,
+     "leaving": 61433,
+     "gone": 61974
     },
     {
      "id": "s5",
-     "seen": 60543,
-     "full": 61375,
-     "leaving": 63023,
-     "gone": 63523
+     "seen": 62018,
+     "full": 62713,
+     "leaving": 64164,
+     "gone": 64795
     },
     {
      "id": "s4",
-     "seen": 63579,
-     "full": 64274,
-     "leaving": 65157,
-     "gone": 65673
+     "seen": 64845,
+     "full": 65550,
+     "leaving": 66386,
+     "gone": 66896
     },
     {
      "id": "s5",
-     "seen": 65707,
-     "full": 66356,
+     "seen": 67021,
+     "full": 67653,
      "leaving": null,
      "gone": null
     }
@@ -324,7 +324,7 @@
   }
  },
  "times": {
-  "s1_to_s2_ms": 33116
+  "s1_to_s2_ms": 33142
  },
  "strings_s1": [
   [

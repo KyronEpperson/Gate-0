@@ -7,12 +7,12 @@
    "command": "python3 test/copy_check.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "counts": {
     "strings": 118,
     "mismatches": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/copy_check.log"
+   "log": "/tmp/gate0_run_all.1BSISF/copy_check.log"
   },
   {
    "name": "node_check",
@@ -24,80 +24,80 @@
     "files": 17,
     "failed": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/node_check.log"
+   "log": "/tmp/gate0_run_all.1BSISF/node_check.log"
   },
   {
    "name": "full_flow",
    "command": "python3 test/full_flow.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 339.0,
+   "seconds": 353.3,
    "counts": {
     "passes": 2,
     "passes_ok": 2,
     "failures": 0,
     "script_errors": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/full_flow.log"
+   "log": "/tmp/gate0_run_all.1BSISF/full_flow.log"
   },
   {
    "name": "probe_built",
    "command": "python3 test/ride/probe_built.py runall",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 40.0,
+   "seconds": 43.3,
    "counts": {
     "failures": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/probe_built.log"
+   "log": "/tmp/gate0_run_all.1BSISF/probe_built.log"
   },
   {
    "name": "core",
    "command": "python3 test/core/run_core.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 99.7,
+   "seconds": 101.6,
    "counts": {
     "runs": 5,
     "failed": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/core.log"
+   "log": "/tmp/gate0_run_all.1BSISF/core.log"
   },
   {
    "name": "entrance",
    "command": "python3 test/entrance/run_all.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 180.7,
+   "seconds": 183.0,
    "counts": {
     "cases": 11,
     "copy_strings": 159,
     "problems": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/entrance.log"
+   "log": "/tmp/gate0_run_all.1BSISF/entrance.log"
   },
   {
    "name": "mind",
    "command": "python3 test/mind/run.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 105.9,
+   "seconds": 106.7,
    "counts": {
     "checks": 126,
     "failed": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/mind.log"
+   "log": "/tmp/gate0_run_all.1BSISF/mind.log"
   },
   {
    "name": "ride",
    "command": "python3 test/ride/run_ride.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 264.1,
+   "seconds": 262.3,
    "counts": {
     "failures": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/ride.log"
+   "log": "/tmp/gate0_run_all.1BSISF/ride.log"
   },
   {
    "name": "ride_copy",
@@ -109,43 +109,43 @@
     "strings": 195,
     "records": 29
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/ride_copy.log"
+   "log": "/tmp/gate0_run_all.1BSISF/ride_copy.log"
   },
   {
    "name": "records",
    "command": "python3 test/records/run.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 48.8,
+   "seconds": 47.7,
    "counts": {
     "checks": 74,
     "failed": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/records.log"
+   "log": "/tmp/gate0_run_all.1BSISF/records.log"
   },
   {
    "name": "records_mail",
    "command": "node test/records/mail_test.js",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 8.2,
+   "seconds": 8.1,
    "counts": {
     "checks": 32,
     "failed": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/records_mail.log"
+   "log": "/tmp/gate0_run_all.1BSISF/records_mail.log"
   },
   {
    "name": "arrival",
    "command": "python3 test/arrival/run.py",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 378.9,
+   "seconds": 378.8,
    "counts": {
     "checks": 265,
     "failed": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/arrival.log"
+   "log": "/tmp/gate0_run_all.1BSISF/arrival.log"
   },
   {
    "name": "s8direct",
@@ -156,23 +156,23 @@
    "counts": {
     "nights": 2
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/s8direct.log"
+   "log": "/tmp/gate0_run_all.1BSISF/s8direct.log"
   },
   {
    "name": "layout_probe",
-   "command": "python3 test/core/layout_probe.py /tmp/gate0_run_all.z2eUNO/layout_probe.json",
+   "command": "python3 test/core/layout_probe.py /tmp/gate0_run_all.1BSISF/layout_probe.json",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 17.1,
+   "seconds": 17.2,
    "counts": {},
-   "log": "/tmp/gate0_run_all.z2eUNO/layout_probe.log"
+   "log": "/tmp/gate0_run_all.1BSISF/layout_probe.log"
   },
   {
    "name": "layout",
-   "command": "python3 test/layout/run_layout.py --out /tmp/gate0_run_all.z2eUNO/layout",
+   "command": "python3 test/layout/run_layout.py --out /tmp/gate0_run_all.1BSISF/layout",
    "status": "pass",
    "exit_code": 0,
-   "seconds": 366.9,
+   "seconds": 355.8,
    "counts": {
     "measurements": 425,
     "findings": 206,
@@ -180,9 +180,9 @@
     "worse": 0,
     "gone": 0
    },
-   "log": "/tmp/gate0_run_all.z2eUNO/layout.log"
+   "log": "/tmp/gate0_run_all.1BSISF/layout.log"
   }
  ],
  "failed": [],
- "logs": "/tmp/gate0_run_all.z2eUNO"
+ "logs": "/tmp/gate0_run_all.1BSISF"
 }

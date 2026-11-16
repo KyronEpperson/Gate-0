@@ -184,3 +184,24 @@ Wormhole (s8): every timed beat, the tunnel clock (2D and 3D), CSS animations an
 
 ## L24 — prompt
 Entrance and home (s1, s2, s3, home): timed beats and animations hold while hidden through the core helpers; double taps and held keys act once; controls reachable by keyboard with rings only after key presses; home correct with 0, 1 and 40 journal entries. Verified by a paused-clock check with hide, repeat-input, Tab-walk and announcement cases, the entrance runner (pacing and copy 159/159), the L12 check and the layout runner.
+
+### L22 — results (PASS, counted)
+test/art/audit.py: 14 picture variants x 11 slots x 2 sizes, 420 states, seeded fault caught (s3 layer 0.0, home stretch 0.384). Findings (loop/L22/report.txt): s7 card text over a bright picture 2.12–4.08:1 inside a 50–61% layer; buttons over pictures 1.85–2.69:1 (core.css); home dot 1.65, s3 sub line 1.86; s9 arrival layer 0.392 (under 40%); s3 stars off when the slot URL 404s; slow arrival file delays share preview 2966 ms; s7 no-CORS picture falls back to stars; 3:1 pictures lose up to 49% of the subject box.
+Lead analysis: cream (#FBF9F6) text over white under a 60% black layer is about 5.5:1, so her 40–60% rule CAN meet 4.5:1 if the layer sits at 58–60% behind text and small text is cream; gold and lavender only pass at large sizes (3:1). No owner decision needed for that; a question is still logged about pictures staying dark where text sits.
+
+### L23 — results (PASS, counted)
+s8: time counts only while shown (ui.onAway stops the frame clock, ui.hold, pausable stars timer), next() once, 3D failure continues in 2D, no-canvas runs over stars, lines announced once. check.py 354/354 x5 (old s8 fails 31). Workaround: wraps window.Audio during audio.play to reach the element (core handle lacks pause/resume). Requests: core audio pause/resume; assets.url("wormhole") returns the sound for the image slot; s8direct tests a private copy.
+
+### L24 — results (PASS, counted)
+s1, s2, s3, home: ui.hold(root); once-only guards; held keys ignored; s3 lines hidden from screen readers until shown. check.py 181/0 (old files 152/29). Requests: core leave/mount fades run while hidden; s4 has no ui.hold; bfcache restore on a later screen stays there; entrance run_all.py rewrites dist/index.html.
+
+### Batch 8 gate (lead, alone): full suite loop/batch8_full.txt, 15/15. Passed so far: 24/50.
+
+## L25 — prompt
+Core (core.js only): give the audio handle pause() and resume() (same position), make image slots and audio slots separate lookups so an audio file never fills a picture slot, make the screen leave/enter transition timers pausable with a hold on both screens so fades do not run while hidden, and make ui.imageSlot report load failure (404, timeout 4 s) so the star background returns. Verified by core unit tests for each (failing on the old core), timers_test and hold_test still passing, and the L23 and L24 checks unchanged.
+
+## L26 — prompt
+Ride card (s7): with a picture on the revealed face, every line of text must reach 4.5:1 against the worst pixel behind it (3:1 for text 24px or larger) over the brightest test picture, by keeping the dark layer behind the words at 58–60% black (inside her 40–60% rule) and using cream for small text; and a picture that cannot be used cross-origin must still be shown on the card. Verified by test/art/audit.py --only on the ride slots reporting no s7 contrast finding, the L13 and L16 checks unchanged, and screenshots of all six rides over bright and dark pictures.
+
+## L27 — prompt
+Text and buttons over pictures on s3, s9 arrival and home (core.css buttons, s3, s9, home css; s3.js stars): every label and line over a picture reaches 4.5:1 over the brightest test picture with the layer inside 40–60%; s9 arrival layer at least 40%; s3 keeps its stars when the terminal picture is missing; the share preview does not wait on a slow arrival picture. Verified by test/art/audit.py reporting no contrast, layer or fallback finding for these screens, the layout runner showing no new finding, and no visible change when no picture is set (pixel comparison).

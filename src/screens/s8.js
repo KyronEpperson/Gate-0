@@ -369,11 +369,32 @@
     this.keep.length = 0;
   };
 
+  /* ---------------------------------------------------------------- sound */
+  // The looping "wormhole" sound through Gate0.audio (silent without a file). It is paused while the page
+  // is away and played on from the same point on return. The core handle offers only stop(), so when it
+  // has no pause()/resume() of its own, the element it makes is captured during that one synchronous call.
+  function startSound() {
+    var h = null, el = null, A = window.Audio;
+    if (!G.audio || !G.audio.play) return { h: null, el: null };
+    try {
+      if (typeof A === "function") {
+        var Spy = function (u) { var a = new A(u); el = a; return a; };
+        Spy.prototype = A.prototype;
+        window.Audio = Spy;
+      }
+      h = G.audio.play("wormhole", { loop: true });
+    } catch (e) { h = null; } finally {
+      if (typeof A === "function") window.Audio = A;
+    }
+    return { h: h, el: el };
+  }
+
   /* ---------------------------------------------------------------- screen */
   G.screen("s8", {
     mount: function (root, ctx) {
       var ui = G.ui, C = G.copy;
-      var st = { dead: false, raf: 0, last: 0, t: 0, r: null, cv: null, done: false, listeners: [], audio: null, starsOff: false };
+      var st = { dead: false, raf: 0, last: 0, t: 0, r: null, cv: null, done: false, audio: null, el: null,
+        soundHeld: false, starsOff: false, shown: [false, false, false, false], gone: [false, false, false, false] };
       this._st = st;
       root.classList.add("s8");
       var heavy = G.session && G.session.night === "heavy";
@@ -384,18 +405,21 @@
       if (reduced) root.classList.add("is-still");
 
       // Her wormhole image, when the slot has a file: a backdrop behind the effect, with its scrim.
-      var slot = ui.imageSlot ? ui.imageSlot("wormhole") : null;
-      if (slot) root.appendChild(slot);
+      // (assets.url("wormhole") also answers with the sound file, which shares the id: ask images only.)
+      var mf = G.assets && G.assets.manifest, hasImg = !!(mf && mf.images && mf.images.wormhole);
+      var slot = hasImg && ui.imageSlot ? ui.imageSlot("wormhole") : null;
+      if (slot) { root.appendChild(slot); root.classList.add("has-slot"); }
       var fx = ui.el("div", "s8-fx");
       fx.setAttribute("aria-hidden", "true");
       var deep = ui.el("div", "s8-deep"), black = ui.el("div", "s8-black"), light = ui.el("div", "s8-light");
       var glow = light.appendChild(ui.el("div", "s8-glow")); // scales inside light, which clips it
       [deep, black, light].forEach(function (n) { n.setAttribute("aria-hidden", "true"); });
+      // Lines go through the core's line route (g0-line: g0-pending -> g0-shown): the core's one live region
+      // says each line once, in order, as it appears. A line that has faded out is hidden again, so it is
+      // never read a second time.
       var linesBox = ui.el("div", "s8-lines");
-      linesBox.setAttribute("aria-live", "polite");
       var lines = C.s8.lines.map(function (t) {
-        var p = ui.el("p", "s8-line", t);
-        p.setAttribute("aria-hidden", "true");
+        var p = ui.el("p", "s8-line g0-line g0-pending", t);
         linesBox.appendChild(p);
         return p;
       });
@@ -405,23 +429,49 @@
       root.appendChild(black);
       root.appendChild(light);
 
-      // Sound slot: silent until she supplies a file. The handle stops on leaving.
-      try { st.audio = G.audio && G.audio.play ? G.audio.play("wormhole", { loop: true }) : null; } catch (e) { st.audio = null; }
+      // CSS animations and transitions under the screen (its fade-in) stop while the page is away.
+      ui.hold(root);
+
+      // Sound slot: silent until she supplies a file. The core stops it on leaving.
+      var snd = startSound();
+      st.audio = snd.h; st.el = snd.el;
+
+      function release(cv) {
+        try { if (cv.release) cv.release(); else if (cv.parentNode) cv.parentNode.removeChild(cv); } catch (e) { /* ignore */ }
+      }
+      // With no effect canvas at all, the screen lets the shared star background show behind the lines.
+      function bare(on) {
+        root.classList.toggle("is-bare", !!on);
+        if (on && st.starsOff && G.fx && G.fx.stars) { G.fx.stars(true); st.starsOff = false; }
+        root.setAttribute("data-renderer", on ? "none" : (st.r && st.r instanceof Renderer2D ? "2d" : "gl"));
+      }
+      function make2d(pal) {
+        try {
+          var c2 = G.fx.canvas("2d");
+          if (c2 && c2.ctx) {
+            c2.setAttribute("aria-hidden", "true");
+            fx.appendChild(c2);
+            st.cv = c2; st.r = new Renderer2D(c2, pal);
+            return true;
+          }
+          if (c2) release(c2);
+        } catch (e) { /* no 2D canvas */ }
+        st.r = null; st.cv = null;
+        return false;
+      }
 
       var sim = null;
       if (!reduced) {
         sim = new Sim();
         var pal = palette();
-        // Our own field replaces the shared one; switch it off once this screen has faded in over it.
+        // Our own field replaces the shared one; switch it off once this screen has faded in over it, and
+        // only while there is an effect to show instead. Counts only while the page is shown.
         ui.later(function () {
-          if (st.dead || !G.fx || !G.fx.stars) return;
+          if (st.dead || !st.r || !G.fx || !G.fx.stars) return;
           G.fx.stars(false);
           st.starsOff = true;
-        }, 800);
-        try {
-          var cv2 = G.fx.canvas("2d");
-          if (cv2 && cv2.ctx) { fx.appendChild(cv2); st.cv = cv2; st.r = new Renderer2D(cv2, pal); }
-        } catch (e) { st.r = null; }
+        }, 800, { pausable: true });
+        bare(!make2d(pal));
         // Upgrade to Three.js whenever it arrives, mid-journey if need be. Never wait for it.
         if (G.fx && G.fx.three) G.fx.three().then(function (T) {
           if (!T || st.dead || st.done || st.t / D > 0.8) return;
@@ -429,26 +479,22 @@
           try {
             cvg = G.fx.canvas("gl", { direct: true });
             if (!cvg || !cvg.gl || typeof cvg.render !== "function") throw new Error("no gl");
+            cvg.setAttribute("aria-hidden", "true");
             fx.appendChild(cvg);
             r3 = new Renderer3D(T, cvg, pal, sim);
             r3.draw(sim);
           } catch (e) {
-            if (r3) r3.dispose();
+            if (r3) { try { r3.dispose(); } catch (e2) { /* ignore */ } }
             if (cvg) release(cvg);
             return;
           }
           if (st.r) st.r.dispose();
           if (st.cv) release(st.cv);
           st.r = r3; st.cv = cvg;
-          root.setAttribute("data-renderer", "gl");
-        });
-        root.setAttribute("data-renderer", st.r ? "2d" : "none");
+          bare(false);
+        }, function () { /* never rejects; stay in 2D */ });
       } else {
         root.setAttribute("data-renderer", "still");
-      }
-
-      function release(cv) {
-        try { if (cv.release) cv.release(); else if (cv.parentNode) cv.parentNode.removeChild(cv); } catch (e) { /* ignore */ }
       }
 
       var lastOp = [-1, -1, -1, -1, -1, -1, -1];
@@ -460,9 +506,19 @@
         return r;
       }
 
+      function finish() {
+        if (st.done || st.dead) return;
+        st.done = true;
+        if (st.raf) cancelAnimationFrame(st.raf);
+        st.raf = 0;
+        G.next();
+      }
+
+      // The journey clock: shown time only. It is advanced by animation frames (at most 50 ms per frame) and
+      // only while the page is not away; every line, fade, the tunnel and the advance are functions of it.
       function frame(now) {
         st.raf = 0;
-        if (st.dead) return;
+        if (st.dead || st.done || ui.away()) return;
         var dt = st.last ? Math.min(50, Math.max(0, now - st.last)) : 16;
         st.last = now;
         st.t += dt;
@@ -471,47 +527,86 @@
           sim.step(dt / 1000, u);
           if (st.r) {
             try { st.r.draw(sim); } catch (e) {
-              // GL trouble: fall back to 2D for the rest of the journey.
+              // GL trouble at any frame: the same journey goes on in 2D from the same point.
               try { st.r.dispose(); } catch (e2) { /* ignore */ }
               if (st.cv) release(st.cv);
               st.r = null; st.cv = null;
-              try {
-                var c2 = G.fx.canvas("2d");
-                if (c2 && c2.ctx) { fx.appendChild(c2); st.cv = c2; st.r = new Renderer2D(c2, palette()); root.setAttribute("data-renderer", "2d"); }
-              } catch (e3) { /* stay without an effect; the lines still run */ }
+              if (make2d(palette())) {
+                bare(false);
+                try { st.r.draw(sim); } catch (e4) { /* next frame */ }
+              } else bare(true);   // no effect at all; the lines still run over the star background
             }
           }
           setOp(4, deep, 0.5 * sim.T);
         }
         for (var i = 0; i < 4; i++) {
-          var r = setOp(i, lines[i], lineAt(i, u));
-          if (r !== undefined) lines[i].setAttribute("aria-hidden", r > 0.5 ? "false" : "true");
+          setOp(i, lines[i], lineAt(i, u));
+          if (!st.shown[i] && u >= LINE_START[i]) {
+            st.shown[i] = true;
+            lines[i].classList.remove("g0-pending");
+            lines[i].classList.add("g0-shown");
+          }
+          if (st.shown[i] && !st.gone[i] && u >= LINE_START[i] + LINE_LEN) {
+            st.gone[i] = true;
+            lines[i].setAttribute("aria-hidden", "true");
+          }
         }
         setOp(5, black, blackAt(u));
         var L = lightAt(u);
         if (setOp(6, light, L) !== undefined) glow.style.transform = "scale(" + (0.7 + 0.6 * L).toFixed(3) + ")";
         root.setAttribute("data-u", u.toFixed(3));
-        if (u >= 1) {
-          st.done = true;
-          G.next();
-          return;
-        }
+        if (u >= 1) { finish(); return; }
+        st.raf = requestAnimationFrame(frame);
+      }
+      function run() {
+        if (st.dead || st.done || st.raf || ui.away()) return;
+        st.last = 0;
         st.raf = requestAnimationFrame(frame);
       }
 
-      var onVis = function () {
-        if (st.dead || st.done) return;
-        if (document.hidden) {
+      // Away (phone locked, tab hidden, page frozen): the clock, the sound and CSS stop where they are.
+      ui.onAway(function (away) {
+        if (st.dead) return;
+        if (away) {
           if (st.raf) cancelAnimationFrame(st.raf);
           st.raf = 0;
-        } else if (!st.raf) {
-          st.last = 0;
-          st.raf = requestAnimationFrame(frame);
+          soundHold(true);
+        } else {
+          soundHold(false);
+          run();
         }
-      };
-      document.addEventListener("visibilitychange", onVis);
-      st.listeners.push(["visibilitychange", onVis, document]);
-      st.raf = requestAnimationFrame(frame);
+      });
+      function soundHold(on) {
+        var h = st.audio, el = st.el;
+        if (!h || h.playing === false) return;
+        try {
+          if (on) {
+            if (st.soundHeld) return;
+            if (typeof h.pause === "function") { h.pause(); st.soundHeld = true; }
+            else if (el && !el.paused) { el.pause(); st.soundHeld = true; }
+          } else if (st.soundHeld) {
+            st.soundHeld = false;
+            if (st.done) return;
+            var p = typeof h.resume === "function" ? h.resume() : el ? el.play() : null;
+            if (p && p.catch) p.catch(function () { /* stays silent */ });
+          }
+        } catch (e) { /* sound is optional */ }
+      }
+      if (ui.away()) soundHold(true);
+
+      // Read-only view for tests.
+      var view = {};
+      ["t", "D", "done", "raf"].forEach(function (k) {
+        Object.defineProperty(view, k, { enumerable: true, get: function () { return st[k]; } });
+      });
+      Object.defineProperty(view, "u", { enumerable: true, get: function () { return Math.min(1, st.t / D); } });
+      Object.defineProperty(view, "simTime", { enumerable: true, get: function () { return sim ? sim.time : null; } });
+      Object.defineProperty(view, "shown", { enumerable: true, get: function () { return st.shown.slice(); } });
+      Object.defineProperty(view, "renderer", { enumerable: true, get: function () { return root.getAttribute("data-renderer"); } });
+      Object.defineProperty(view, "soundHeld", { enumerable: true, get: function () { return st.soundHeld; } });
+      try { Object.defineProperty(root, "__s8", { value: Object.freeze(view) }); } catch (e) { /* ignore */ }
+
+      run();
     },
 
     unmount: function () {
@@ -527,8 +622,6 @@
         st.cv = null;
       }
       if (st.starsOff && G.fx && G.fx.stars) G.fx.stars(true);
-      st.listeners.forEach(function (l) { l[2].removeEventListener(l[0], l[1]); });
-      st.listeners.length = 0;
       this._st = null;
     }
   });

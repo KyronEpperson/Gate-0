@@ -30,12 +30,21 @@
     if (widest > box.clientWidth + 1) box.classList.add("s1-wrap");
   }
 
+  // A held Enter/Space acts once: key repeats on a control are not new presses.
+  function onceKeys(b) {
+    b.addEventListener("keydown", function (ev) {
+      if (ev.repeat && (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar")) ev.preventDefault();
+    });
+  }
+
   var live = null;
 
   G.screen("s1", {
     mount: function (root) {
       var ui = G.ui, copy = G.copy.s1;
       var leaving = false;
+      // CSS transitions (each line's fade) count only while the page is shown, like the timers.
+      ui.hold(root);
       root.classList.add("s1");
       root.setAttribute("aria-label", G.copy.brand.app);
 
@@ -52,6 +61,7 @@
         G.next();
       }, "text");
       skip.classList.add("s1-skip");
+      onceKeys(skip);
       root.appendChild(skip);
 
       fit(poem);

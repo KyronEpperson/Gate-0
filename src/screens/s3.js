@@ -21,6 +21,7 @@
       var reduced = ui.reduced();
       var state = { starsOff: false, ready: false, gone: false };
       live = state;
+      ui.hold(root); // flaps, fades, lights and glow count only while the page is shown
       root.classList.add("s3");
 
       // Her illustration (none yet): full-bleed under the core scrim. Stars only while it is empty.
@@ -57,6 +58,9 @@
 
       var say1 = ui.el("p", "s3-say s3-say--sub", copy.lines[0]);
       var say2 = ui.el("p", "s3-say", copy.lines[1]);
+      // Not read out before they appear (they sit at opacity 0 until then), like the door.
+      say1.setAttribute("aria-hidden", "true");
+      say2.setAttribute("aria-hidden", "true");
       box.appendChild(say1);
       box.appendChild(say2);
 
@@ -71,6 +75,9 @@
         G.next();
       }, "primary");
       door.classList.add("s3-door");
+      door.addEventListener("keydown", function (ev) { // a held Enter/Space acts once
+        if (ev.repeat && (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar")) ev.preventDefault();
+      });
       door.setAttribute("tabindex", "-1");
       door.setAttribute("aria-hidden", "true");
       box.appendChild(door);
@@ -104,8 +111,8 @@
 
       var signDone = (reduced ? 600 : 500 + tiles.length * 120 + 6 * FLAP_STEP + 300);
       at(signDone, function () { sign.classList.add("s3-glow"); root.setAttribute("data-s3", "sign"); });
-      at(signDone + 700, function () { say1.classList.add("s3-on"); });
-      at(signDone + 700 + 2600, function () { say2.classList.add("s3-on"); });
+      at(signDone + 700, function () { say1.classList.add("s3-on"); say1.removeAttribute("aria-hidden"); });
+      at(signDone + 700 + 2600, function () { say2.classList.add("s3-on"); say2.removeAttribute("aria-hidden"); });
       at(signDone + 700 + 2600 + 1800, function () {
         lights.classList.add("s3-on");
         door.classList.add("s3-on");
