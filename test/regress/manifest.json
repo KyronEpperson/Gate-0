@@ -1,0 +1,352 @@
+{
+ "_note": "One entry per check (or part of one). command: argv run from test/regress/ with {page} (the built page), {root} (src tree cut from the page by pagetree.py), {out} (this check's temp folder), {py} (python). count: regex over the log (last match), named groups passed/failed/total. expect: the count recorded when the iteration was accepted. est: rough seconds, used only to start long checks first.",
+ "checks": [
+  {
+   "id": "L07",
+   "what": "s4 hold",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L07/s4_choice.py",
+    "--frag",
+    "{page}"
+   ],
+   "count": "s4_choice: (?P<passed>\\d+)/(?P<total>\\d+) passed",
+   "expect": {
+    "passed": 96,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 200,
+   "note": "copy of test/entrance/s4_choice.py (loop/L07/check.sh ran it plus node --check s4.js; node_check covers that)"
+  },
+  {
+   "id": "L09",
+   "what": "s5 beats hold",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L09/check.py"
+   ],
+   "count": "^(?P<total>\\d+) checks, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 171,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 120
+  },
+  {
+   "id": "L11",
+   "what": "s9 journal entry",
+   "tier": "gate",
+   "command": [
+    "{py}",
+    "checks/L11/check.py"
+   ],
+   "count": "(?P<passed>\\d+)/(?P<total>\\d+) checks passed",
+   "expect": {
+    "passed": 79,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 150
+  },
+  {
+   "id": "L12",
+   "what": "focus on screen change",
+   "tier": "gate",
+   "command": [
+    "{py}",
+    "checks/L12/check.py",
+    "--page",
+    "{page}"
+   ],
+   "count": "L12 check: (?P<passed>\\d+) passed, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 507,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 200,
+   "note": "508 at L12; 507 since L18 (recorded in L18's result)"
+  },
+  {
+   "id": "L13",
+   "what": "s7 ride holds",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L13/check.py"
+   ],
+   "count": "^(?P<total>\\d+) checks, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 1082,
+    "failed": 0
+   },
+   "timeout": 1200,
+   "est": 300,
+   "note": "the loop/L16/l13 copy of loop/L13/check.py. Serial: its gl-path beats anchored on 'mount' allow 10 ms, and mount is logged while the page clock still runs in real time during load; run beside another browser check it read 1086-1089 ms for 1100 (5 of 1082 failed once). L29b: gl leadOn low margin widened 10 -> 20 ms (that one assertion); 1082/0 in 3 of 3 runs",
+   "serial": true
+  },
+  {
+   "id": "L15",
+   "what": "s5 focus per step",
+   "tier": "gate",
+   "command": [
+    "{py}",
+    "checks/L15/check.py",
+    "--page",
+    "{page}"
+   ],
+   "count": "^(?P<passed>\\d+) passed, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 84,
+    "failed": 0
+   },
+   "timeout": 600,
+   "est": 60
+  },
+  {
+   "id": "L16",
+   "what": "s7 card text sizes",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L16/check.py",
+    "--page",
+    "{page}"
+   ],
+   "count": "L16 check \\(.*?\\): (?P<total>\\d+) checks, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 1733,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 200,
+   "serial": true,
+   "note": "serial: border-light and fade checks wait real time (tap+2500); beside another browser 23 of 1733 failed once"
+  },
+  {
+   "id": "L17",
+   "what": "s9 beats hold",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L17/check.py"
+   ],
+   "count": "^(?P<total>\\d+) checks, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 223,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 200
+  },
+  {
+   "id": "L19",
+   "what": "records focus, fold",
+   "tier": "gate",
+   "command": [
+    "{py}",
+    "checks/L19/check.py",
+    "{page}"
+   ],
+   "count": "^(?P<passed>\\d+) passed, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 147,
+    "failed": 0
+   },
+   "timeout": 600,
+   "est": 60
+  },
+  {
+   "id": "L23",
+   "what": "s8 wormhole holds",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L23/check.py",
+    "--page",
+    "{page}"
+   ],
+   "count": "L23 check \\(.*?\\): (?P<total>\\d+) checks, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 354,
+    "failed": 0
+   },
+   "timeout": 1200,
+   "est": 300
+  },
+  {
+   "id": "L24",
+   "what": "entrance and home",
+   "tier": "gate",
+   "command": [
+    "{py}",
+    "checks/L24/check.py",
+    "--page",
+    "{page}",
+    "--src",
+    "{root}/src/screens"
+   ],
+   "count": "L24 check \\(.*?\\): (?P<passed>\\d+) passed, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 181,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 170,
+   "note": "leavehide group corrected in L29 to the L25 core (next screen mounts only after the return, once)"
+  },
+  {
+   "id": "L26",
+   "what": "s7 card over pictures",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L26/check.py",
+    "--page",
+    "{page}",
+    "--no-shots"
+   ],
+   "count": "^(?P<total>\\d+) checks, (?P<failed>\\d+) failed",
+   "expect": {
+    "passed": 560,
+    "failed": 0
+   },
+   "timeout": 1200,
+   "est": 300,
+   "note": "before = the page with the pre-L26 s7.js/.css (checks/L26/s7.before.*) swapped in; a deliberate change to the no-picture look of s7 fails its identity checks: then refresh those two fixtures"
+  },
+  {
+   "id": "L27",
+   "part": "merged",
+   "what": "text over pictures",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L27/check.py",
+    "--page",
+    "{page}",
+    "--only",
+    "merged"
+   ],
+   "count": "L27 check: (?P<passed>\\d+)/(?P<total>\\d+) passed",
+   "expect": {
+    "passed": 6,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 60,
+   "note": "77 = the sum of L27's six item runs (loop/L27/check_all.sh ran each item alone; edge and shots both count the 12 picture-look checks); item 5's before = the page with checks/L27/before/* (the seven files before L27) swapped in. Serial: waits 1.5 s real time for the slot fade; beside another browser the home layer read 0.9998 once",
+   "serial": true
+  },
+  {
+   "id": "L27",
+   "part": "3",
+   "what": "text over pictures",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L27/check.py",
+    "--page",
+    "{page}",
+    "--only",
+    "3"
+   ],
+   "count": "L27 check: (?P<passed>\\d+)/(?P<total>\\d+) passed",
+   "expect": {
+    "passed": 21,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 90
+  },
+  {
+   "id": "L27",
+   "part": "4",
+   "what": "text over pictures",
+   "tier": "gate",
+   "command": [
+    "{py}",
+    "checks/L27/check.py",
+    "--page",
+    "{page}",
+    "--only",
+    "4"
+   ],
+   "count": "L27 check: (?P<passed>\\d+)/(?P<total>\\d+) passed",
+   "expect": {
+    "passed": 8,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 40
+  },
+  {
+   "id": "L27",
+   "part": "5",
+   "what": "text over pictures",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L27/check.py",
+    "--page",
+    "{page}",
+    "--only",
+    "5"
+   ],
+   "count": "L27 check: (?P<passed>\\d+)/(?P<total>\\d+) passed",
+   "expect": {
+    "passed": 14,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 90
+  },
+  {
+   "id": "L27",
+   "part": "edge",
+   "what": "text over pictures",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L27/check.py",
+    "--page",
+    "{page}",
+    "--only",
+    "edge"
+   ],
+   "count": "L27 check: (?P<passed>\\d+)/(?P<total>\\d+) passed",
+   "expect": {
+    "passed": 16,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 90
+  },
+  {
+   "id": "L27",
+   "part": "shots",
+   "what": "text over pictures",
+   "tier": "deep",
+   "command": [
+    "{py}",
+    "checks/L27/check.py",
+    "--page",
+    "{page}",
+    "--only",
+    "shots"
+   ],
+   "count": "L27 check: (?P<passed>\\d+)/(?P<total>\\d+) passed",
+   "expect": {
+    "passed": 12,
+    "failed": 0
+   },
+   "timeout": 900,
+   "est": 80
+  }
+ ],
+ "left_out": []
+}

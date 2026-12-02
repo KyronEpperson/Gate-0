@@ -371,29 +371,17 @@
 
   /* ---------------------------------------------------------------- sound */
   // The looping "wormhole" sound through Gate0.audio (silent without a file). It is paused while the page
-  // is away and played on from the same point on return. The core handle offers only stop(), so when it
-  // has no pause()/resume() of its own, the element it makes is captured during that one synchronous call.
+  // is away and played on from the same point on return, through the core handle's pause() / resume().
   function startSound() {
-    var h = null, el = null, A = window.Audio;
-    if (!G.audio || !G.audio.play) return { h: null, el: null };
-    try {
-      if (typeof A === "function") {
-        var Spy = function (u) { var a = new A(u); el = a; return a; };
-        Spy.prototype = A.prototype;
-        window.Audio = Spy;
-      }
-      h = G.audio.play("wormhole", { loop: true });
-    } catch (e) { h = null; } finally {
-      if (typeof A === "function") window.Audio = A;
-    }
-    return { h: h, el: el };
+    if (!G.audio || !G.audio.play) return null;
+    try { return G.audio.play("wormhole", { loop: true }); } catch (e) { return null; }
   }
 
   /* ---------------------------------------------------------------- screen */
   G.screen("s8", {
     mount: function (root, ctx) {
       var ui = G.ui, C = G.copy;
-      var st = { dead: false, raf: 0, last: 0, t: 0, r: null, cv: null, done: false, audio: null, el: null,
+      var st = { dead: false, raf: 0, last: 0, t: 0, r: null, cv: null, done: false, audio: null,
         soundHeld: false, starsOff: false, shown: [false, false, false, false], gone: [false, false, false, false] };
       this._st = st;
       root.classList.add("s8");
@@ -405,9 +393,8 @@
       if (reduced) root.classList.add("is-still");
 
       // Her wormhole image, when the slot has a file: a backdrop behind the effect, with its scrim.
-      // (assets.url("wormhole") also answers with the sound file, which shares the id: ask images only.)
-      var mf = G.assets && G.assets.manifest, hasImg = !!(mf && mf.images && mf.images.wormhole);
-      var slot = hasImg && ui.imageSlot ? ui.imageSlot("wormhole") : null;
+      // (The sound shares the id "wormhole"; ui.imageSlot looks among the pictures only.)
+      var slot = ui.imageSlot ? ui.imageSlot("wormhole") : null;
       if (slot) { root.appendChild(slot); root.classList.add("has-slot"); }
       var fx = ui.el("div", "s8-fx");
       fx.setAttribute("aria-hidden", "true");
@@ -433,8 +420,7 @@
       ui.hold(root);
 
       // Sound slot: silent until she supplies a file. The core stops it on leaving.
-      var snd = startSound();
-      st.audio = snd.h; st.el = snd.el;
+      st.audio = startSound();
 
       function release(cv) {
         try { if (cv.release) cv.release(); else if (cv.parentNode) cv.parentNode.removeChild(cv); } catch (e) { /* ignore */ }
@@ -577,17 +563,16 @@
         }
       });
       function soundHold(on) {
-        var h = st.audio, el = st.el;
-        if (!h || h.playing === false) return;
+        var h = st.audio;
+        if (!h || h.playing === false || typeof h.pause !== "function") return;
         try {
           if (on) {
             if (st.soundHeld) return;
-            if (typeof h.pause === "function") { h.pause(); st.soundHeld = true; }
-            else if (el && !el.paused) { el.pause(); st.soundHeld = true; }
+            h.pause(); st.soundHeld = true;
           } else if (st.soundHeld) {
             st.soundHeld = false;
             if (st.done) return;
-            var p = typeof h.resume === "function" ? h.resume() : el ? el.play() : null;
+            var p = typeof h.resume === "function" ? h.resume() : null;
             if (p && p.catch) p.catch(function () { /* stays silent */ });
           }
         } catch (e) { /* sound is optional */ }

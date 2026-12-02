@@ -603,7 +603,7 @@
       // canvas still shows it (only reading it back is blocked), and img.__g0tainted sends this card to the
       // CSS flip instead of WebGL. If that fails too, the face keeps its stars. Nothing here throws.
       function loadSlot(slotId, onLoad) {
-        var url = G.assets && G.assets.url ? G.assets.url(slotId) : null;
+        var url = G.assets && G.assets.url ? G.assets.url(slotId, "image") : null;
         if (!url) return;
         var cross = /^https?:/i.test(url) && url.indexOf(location.origin) !== 0;
         function attempt(cors) {

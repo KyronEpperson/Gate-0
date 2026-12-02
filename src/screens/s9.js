@@ -350,12 +350,14 @@
     });
     function whenShown(fn) { if (st.away) st.waiting.push(fn); else fn(); }
 
-    // Her arrival picture. The backdrop goes in only once the file has really loaded (own preload) while
-    // the arrival line is still showing; an error, or no load within 4 s, keeps the no-picture look (stars
-    // at full strength, no dark layer). Inserted later, below, once the stage exists.
+    // Her arrival picture. The backdrop goes in only once the file has really loaded (the core's slot
+    // layer: layer.loaded, not late) while the arrival line is still showing; an error, or no load within
+    // the core's 4 s, keeps the no-picture look (stars at full strength, no dark layer). Set up below,
+    // once the stage exists.
     var backdrop = null;
     var artUrl = G.assets && G.assets.url ? G.assets.url("arrival", "image") : null;
-    // the share card and wallpaper: their own (CORS) load from the start; they never wait for it
+    // the share card and wallpaper: their own (CORS) load from the start; they never wait for it. Kept
+    // private: the canvas needs the decoded picture, loaded with crossOrigin, which the slot layer does not give.
     st.art = null;
     if (artUrl) loadImage(artUrl).then(function (img) {
       if (!st.alive || !img) return;
@@ -374,22 +376,15 @@
     sr.setAttribute("aria-atomic", "false");
     sr.setAttribute("aria-relevant", "additions");
     root.appendChild(sr);
-    if (artUrl && typeof Image === "function") {
-      var picOver = false, probe = new Image();
-      ui.later(function () { picOver = true; }, 4000, { pausable: true });
-      probe.onload = function () {
-        if (picOver || !st.alive) return;
-        picOver = true;
-        if (at > 0) return; // the arrival line has gone: its backdrop is not shown any more
-        backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
-        if (!backdrop) return;
-        backdrop.classList.add("s9-backdrop");
-        root.insertBefore(backdrop, stage);
-        root.classList.add("g0-onpic");
-      };
-      probe.onerror = function () { picOver = true; };
-      probe.src = artUrl;
-    }
+    var slot = ui.imageSlot ? ui.imageSlot("arrival") : null;
+    if (slot) slot.loaded.then(function (r) {
+      if (r.late || !st.alive) return;
+      if (at > 0) return; // the arrival line has gone: its backdrop is not shown any more
+      backdrop = slot;
+      backdrop.classList.add("s9-backdrop");
+      root.insertBefore(backdrop, stage);
+      root.classList.add("g0-onpic");
+    });
     function speak(text) {
       text = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
       if (text && st.alive) sr.appendChild(ui.el("p", null, text));

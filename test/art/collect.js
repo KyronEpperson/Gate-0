@@ -48,7 +48,7 @@ async (opts) => {
     }
     const scs = scrim ? getComputedStyle(scrim) : null;
     slots.push({
-      slot: layer.getAttribute('data-slot'), layer: R(layer.getBoundingClientRect()), img: R(img.getBoundingClientRect()),
+      slot: layer.getAttribute('data-slot'), g0slot: layer.getAttribute('data-g0-slot'), layer: R(layer.getBoundingClientRect()), img: R(img.getBoundingClientRect()),
       ow: img.offsetWidth, oh: img.offsetHeight, size: cs.backgroundSize, pos: cs.backgroundPosition,
       repeat: cs.backgroundRepeat, url: short(url), urlAbs: url && !url.startsWith('data:') ? abs(url) : null,
       isData: !!(url && url.startsWith('data:')), opacity: opac(img), loaded,

@@ -19,6 +19,7 @@
       var ui = G.ui, copy = G.copy.s4;
       var chosen = false;
       root.classList.add("s4");
+      ui.hold(root); // its entrance fade counts only while the page is shown
 
       // A choice registers at once: the chosen card lights gold and the others dim and stop taking taps;
       // after a short beat (so the light is seen before the screen fades) the flow goes on to S5.

@@ -225,3 +225,23 @@ Tests only: gather the loop's per-iteration checks (L07, L09, L11, L12, L13, L15
 
 ## L30 — prompt
 Endurance audit (test only): drive 12 consecutive nights in one tab (all four night kinds, three rounds) with CPU slowed 4x and report anything that grows or lingers between nights: event listeners, timers, animation frames, canvases and WebGL contexts, detached DOM nodes, JS heap, localStorage size, plus the slowest frames on s5 dust, s7 flip and s8 tunnel. Verified by a seeded leak (a listener never removed) being caught, and a ranked list of real findings with the file that owns each.
+
+### L29 — results (FAIL, not counted)
+Worker's own verdict: fail. 17 of 18 regress units match the manifest; L13 misses by timing (gl-path "leadOn at 1100 ms" reads 1084–1089, margin 10 ms). Full pack takes 2517 s with 2 jobs (target was under 10 min). Everything else done: L24 expectations corrected (181/0), s8direct loads real s8.js, entrance no longer rewrites dist/, art runner with 85-finding baseline, run_all lists 17 runners. Seeded faults caught (L16, L17).
+Lead analysis: two defects, both in the test pack, not the app. (1) One margin is tighter than a frame. (2) A 42-minute runner cannot sit in the gate.
+
+## L29b — prompt (Sonnet 5.5: one test runner, written spec, named check; first use of the v2 model rules)
+Test-only. In test/regress: (1) widen the L13 "leadOn" margin from 10 ms to 20 ms (one frame plus timer slack) and confirm L13 matches its manifest count 3 runs in a row, alone. (2) Add a `tier` field per unit in manifest.json: `gate` or `deep`. `python3 test/regress/run.py` (what run_all calls) runs only `gate`; `--all` runs both. Choose tiers so the gate tier finishes in under 8 minutes wall time on this machine and every one of the 13 loop IDs has at least one gate unit unless its only unit takes over 3 minutes alone (then deep, and say so). (3) README: one paragraph on the tiers; lead runs `--all` before each publish. Verify: gate tier timed twice, both under 8 min and all units equal the manifest; `--all --only L13` 3 of 3; seeded s7 9px tag fault still makes the gate tier fail. Files: test/regress/*, test/README.md, loop/L29b/.
+
+### L28 — results (own check PASS; lead diff review PASS)
+s3, s9, home use the core slot layer's `loaded` signal (not late) instead of private preloads; s8 drops the window.Audio capture and uses handle pause/resume; picture lookups pass "image"; s4 has ui.hold(root). `new Image(` 5 → 2, `window.Audio` 3 → 0; ~90 lines out, 46 in. Recorded checks match (L23 354, L27 77, L26 560/0, L17 223, L11 79, arrival 265, L24 181/0).
+### L30 — results (own check PASS)
+test/endurance: 12 nights in one tab, fast clock and CPU 4x: 0 growth findings; both seeded leaks caught and named to file. Slow spots at CPU 4x: s9 tasks 235–350 ms, s5 233 ms frame, s8 frames 34–50 ms, s7 flip peaks 67–133 ms. Heap +0.6 MB over 12 nights (under noise floor).
+### L29b — results (own check PASS)
+Gate tier 6 units, 5m18s / 5m16s, 1006 assertions; L13 margin 20 ms, 3 of 3 at 1082/0. Deep: L07 L09 L13 L16 L17 L23 L26 + five L27 parts. s7 9px fault only caught by --all.
+
+### Batch 10 gate (full suite, lead): 16/17 — NOT PASSED
+`art` fails: 1 new finding, `nocors | s9 step-1-arrival | load | arrival slot`, status "failed net::ERR_FAILED" yet decoded 1200x1600. Baseline was taken before L28. Analysis: after L28 the first request for the arrival file on s9 is the share card's CORS load (expected to fail on a no-CORS host) and the slot layer's plain load succeeds; the audit seems to judge the slot by the failed request. Needs proof either way, not a baseline bump on trust.
+
+## L28b — prompt (Sonnet 5.5: one test runner, named check)
+Test-only, test/art. Establish with evidence whether, in the nocors s9 arrival state on the current working-tree build, the arrival picture is actually shown (slot layer in the page, data-g0-slot="loaded", non-zero opacity, pixels differ from the no-picture page). If shown: fix the audit so a slot's `load` finding is judged by the slot layer's own outcome and a failed CORS request from another loader of the same URL is reported as a separate `info` row that never fails the run; do not edit the baseline by hand, regenerate nothing: the run must give 0 new against the existing baseline. If not shown: change nothing, report FAIL with the evidence (it is then an app regression for an Opus fix). Verify also that a seeded real failure (slot URL 404) still produces a new finding.

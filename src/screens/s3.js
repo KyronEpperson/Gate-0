@@ -15,19 +15,6 @@
 
   var live = null;
 
-  // Calls onLoad once if the slot's file really loads within 4 s; on an error or a later load, never
-  // (the screen keeps its no-picture look). Timer started at mount, so it belongs to this screen.
-  var PIC_WAIT = 4000;
-  function whenPicture(slotId, onLoad) {
-    var url = G.assets && G.assets.url ? G.assets.url(slotId, "image") : null;
-    if (!url || typeof Image !== "function") return;
-    var over = false, img = new Image();
-    at(PIC_WAIT, function () { over = true; });
-    img.onload = function () { if (over) return; over = true; onLoad(); };
-    img.onerror = function () { over = true; };
-    img.src = url;
-  }
-
   G.screen("s3", {
     mount: function (root) {
       var ui = G.ui, copy = G.copy.s3;
@@ -37,15 +24,15 @@
       ui.hold(root); // flaps, fades, lights and glow count only while the page is shown
       root.classList.add("s3");
 
-      // Her illustration (none yet): full-bleed under the core scrim. Until her file has really loaded
-      // (our own preload; error, or no load within 4 s: never) the screen stays exactly as it is with no
-      // file: stars and text at full strength. On load: the slot, the picture look, then the stars rest.
-      whenPicture("terminal", function () {
-        if (live !== state || state.gone) return;
-        var slot = ui.imageSlot("terminal");
-        if (!slot) return;
+      // Her illustration (none yet): full-bleed under the core scrim. The core's slot layer loads the file;
+      // it goes into the page only once the file has really loaded within the core's 4 s (layer.loaded, not
+      // late). On an error or a later load the screen stays exactly as it is with no file: stars and text at
+      // full strength. On load: the slot, the picture look, then the stars rest.
+      var slot = ui.imageSlot("terminal");
+      if (slot) slot.loaded.then(function (r) {
+        if (r.late || live !== state || state.gone) return;
         root.insertBefore(slot, root.firstChild);
-        root.classList.add("s3-has-img", "g0-onpic");
+        root.classList.add("g0-onpic");
         // Once the picture has faded in over them, the stars behind it can rest.
         at(900, function () {
           if (live === state && G.fx && G.fx.stars) { G.fx.stars(false); state.starsOff = true; }

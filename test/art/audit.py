@@ -34,7 +34,12 @@ Checks, per state and size (numbers in report.txt, crops under loop/L22/shots/cr
   fallback-* missing (404) and slow (3 s) files: text still shown, stars still visible, flow not delayed
 
 The lock /tmp/gate0.lock is taken per (variant, size) unit only (fcntl), never while idle.
+With --page PAGE --work DIR (used by test/art/run_art.py) every variant is cut from that built page instead (its
+inlined manifest is replaced, as build.py would inline it; test/regress/pagetree.py) and everything is written
+under DIR instead of loop/L22; nothing in the app folder is touched. When GATE0_LOCK_HELD is set (test/run_all.sh
+holds the lock) the audit does not take the lock itself.
 Usage: python3 test/art/audit.py [--sizes 320x568,390x844] [--variants a,b] [--analyze] [--fault]
+                                 [--page PAGE --work DIR]
   --analyze  only re-analyse the raw records already in loop/L22/raw/
   --fault    seeded-fault proof: a copy of the page with the s3 slot's dark layer removed and the home picture
              stretched; exits 1 unless both are caught (report: loop/L22/fault/report.txt)
@@ -48,6 +53,7 @@ import hashlib
 import http.server
 import importlib.util
 import json
+import os
 import re
 import subprocess
 import sys
@@ -78,6 +84,7 @@ CROPS = SHOTS / "crops"
 PX = L22 / "_px"
 RAW = L22 / "raw"
 LOCK = "/tmp/gate0.lock"
+PAGE = None   # --page: variants cut from this built page (fragment or standalone) instead of loop/L22/head
 SIZES = ["320x568", "390x844"]
 SIZE_W = {"320x568": 0.85, "390x844": 1.0}
 TICK_STEP = 1000
@@ -167,6 +174,9 @@ def start_servers():
 
 @contextmanager
 def locked():
+    if os.environ.get("GATE0_LOCK_HELD"):   # the caller (test/run_all.sh) already holds it: taking it again would block
+        yield
+        return
     with open(LOCK, "w") as f:
         fcntl.flock(f, fcntl.LOCK_EX)
         try:
@@ -201,6 +211,8 @@ def manifest_for(variant, info, port_b):
 
 def build_pages(variants, info, port_b):
     """Build each variant from loop/L22/head with its own manifest (build.py --out), wrapped as a page."""
+    if PAGE:
+        return pages_from_page(variants, info, port_b)
     mf = HEAD / "assets" / "manifest.json"
     orig = mf.read_text(encoding="utf-8")
     sizes, stamps = {}, {}
@@ -225,6 +237,34 @@ def build_pages(variants, info, port_b):
     finally:
         mf.write_text(orig, encoding="utf-8")
     return sizes, stamps
+
+
+def pages_from_page(variants, info, port_b):
+    """--page: each variant is the given built page with its inlined manifest's image slots replaced."""
+    sys.path.insert(0, str(APP / "test" / "regress"))
+    import pagetree
+    text = Path(PAGE).read_text(encoding="utf-8")
+    standalone = text.lstrip("\ufeff \t\r\n")[:20].lower().startswith(("<!doctype", "<html"))
+    sizes, stamps = {}, {}
+    WWW.mkdir(parents=True, exist_ok=True)
+    for v in variants:
+        base_v = v[len("fault-"):] if v.startswith("fault-") else v
+        page = pagetree.set_manifest(text, images=manifest_for(base_v, info, port_b))
+        page = page if standalone else wrap(page)
+        if v.startswith("fault-"):
+            page = page.replace("</head>", FAULT_CSS + "</head>", 1)
+        (WWW / f"{v}.html").write_text(page, encoding="utf-8")
+        sizes[v] = len(page.encode("utf-8"))
+        stamps[v] = hashlib.sha1(page.encode("utf-8")).hexdigest()[:12]
+    return sizes, stamps
+
+
+def set_work(work):
+    """--work: every output (pages, cards, raw records, screenshots, crops, report) under work."""
+    global L22, WWW, SHOTS, CROPS, PX, RAW
+    L22 = Path(work).resolve()
+    WWW, SHOTS, PX, RAW = L22 / "www", L22 / "shots", L22 / "_px", L22 / "raw"
+    CROPS = SHOTS / "crops"
 
 
 # ---------------------------------------------------------------- driving
@@ -302,6 +342,8 @@ class ArtRun(layout.Run):
                 p = SHOTS / self.variant / f"{slug}__{self.size}__canvas-{k}.png"
                 p.write_bytes(base64.b64decode(th.split(",", 1)[1]))
                 c["thumbPath"] = str(p.relative_to(L22))
+        n0, self._nseen = getattr(self, "_nseen", 0), len(self.netlog)
+        rec["netBad"] = [[u, s] for u, s, _ in self.netlog[n0:] if "/art/" in u and s not in (200, 304)]  # since the last checkpoint
         rec.update(state=state, size=self.size, variant=self.variant, shot=str(shot.relative_to(L22)),
                    hid=str(hid.relative_to(L22)) if hid.is_file() and base(self.variant) not in GEO_ONLY else None,
                    errors=list(self.errors), tShot=t_shot, extra=extra or {})
@@ -610,6 +652,14 @@ SCREEN_OF = lambda state: state.split()[0]  # noqa: E731
 class Findings:
     def __init__(self):
         self.items = []
+        self.infos = []     # kind `info`: facts worth printing, never findings (not matched against the baseline)
+
+    def info(self, rec, owner, sel, numbers):
+        k = (base(rec["variant"]), rec["size"], rec["state"], sel)
+        if any((i["variant"], i["size"], i["state"], i["sel"]) == k for i in self.infos):
+            return
+        self.infos.append({"kind": "info", "check": "info-other-loader", "variant": base(rec["variant"]), "size": rec["size"],
+                           "state": rec["state"], "screen": SCREEN_OF(rec["state"]), "owner": owner, "sel": sel, "numbers": numbers})
 
     def add(self, check, rec, owner, sel, text, numbers, crop_rel, note=""):
         sev = SEV[check]
@@ -783,14 +833,39 @@ def geometry_checks(F, rec, info, net_ok, stats):
     vw, vh = rec["vw"], rec["vh"]
     view = {"x": 0, "y": 0, "w": vw, "h": vh}
     screen = rec["screen"] or SCREEN_OF(rec["state"])
+    # L28b: a failed request for a picture, seen since the last checkpoint. The core slot layer removes itself when
+    # its file fails, so the failure is not always on screen as a slot. Judged per URL over the whole run: if the
+    # same URL also loaded fine (the slot's own plain load), the failed request belonged to another loader (s9's CORS
+    # load for its share card) and is an `info` row; if it never loaded, it is a `load` finding.
+    if expect_load and mode != "slow":
+        for u, st_ in rec.get("netBad") or []:
+            stem = re.sub(r"\.[A-Za-z0-9]+$", "", u.split("?")[0].rsplit("/", 1)[-1])
+            sel = f"{stem} slot"
+            if any(x in (200, 304) for x in (net_ok.get(u) or [])):
+                F.info(rec, "src/core/core.js", sel, {"otherLoaderFailed": st_, "url": u, "slotLoaded": True,
+                       "note": "failed request to a slot URL by a different loader (a CORS canvas load: s9 share card, s7 card); the slot's own load succeeded"})
+            elif not any(f["check"] == "load" and f["state"] == rec["state"] and f["size"] == rec["size"]
+                         and f["variant"] == v and f["sel"] == sel for f in F.items):
+                F.add("load", rec, "src/core/core.js", sel, "", {"status": st_, "decoded": None, "url": u, "slotLayer": "absent"},
+                      crop(rec["shot"], view, "load"))
     for s in rec["slots"]:
         if s["opacity"] < 0.05:
             continue
         stats["slots"] += 1
         iw, ih = info[st][s["slot"]][1:]
         ok = s["loaded"]
-        status = "data" if s["isData"] else net_ok.get(s["urlAbs"])
-        if expect_load and mode != "slow" and (ok is False or (status not in ("data", 200, 304))):
+        seen = ["data"] if s["isData"] else (net_ok.get(s["urlAbs"]) or [None])
+        good = [x for x in seen if x in ("data", 200, 304)]
+        status = good[0] if good else seen[-1]
+        # L28b: the slot is judged by its own outcome: the layer's data-g0-slot, the decoded size of the plain
+        # (non-CORS) load, and a successful response for its URL. A failed request to the same URL that some
+        # other loader made (s9's private CORS load for the share card on a host without CORS headers) is not
+        # the slot's failure: it is reported as an `info` row (never new, never fails the run).
+        own_state = s.get("g0slot")
+        if expect_load and mode != "slow" and (ok is False or own_state not in (None, "loaded") or not good):
+            if any(f["check"] == "load" and f["state"] == rec["state"] and f["size"] == rec["size"] and f["variant"] == v
+                   and f["sel"] == f"{s['slot']} slot" for f in F.items):
+                continue        # the same slot already reported from its failed request above
             F.add("load", rec, "src/core/core.js", f"{s['slot']} slot", "", {"status": status, "decoded": ok, "url": s["url"]},
                   crop(rec["shot"], view, "load"))
             continue
@@ -995,8 +1070,9 @@ def fallback_checks(F, recs, failures, stats):
             F.add("fallback-blocked", r, f"src/screens/{f['screen']}.js", "flow", "", {"error": f["error"]}, "")
 
 
-def analyse(roles=None, out_dir=L22, variants=None, sizes=SIZES, page_sizes=None, stamps=None, timing=None):
+def analyse(roles=None, out_dir=None, variants=None, sizes=SIZES, page_sizes=None, stamps=None, timing=None):
     roles = roles or {"bright": "bright", "dark": "dark", "white": "white", "black": "black"}
+    out_dir = out_dir or L22
     info = cards.generate(WWW / "art")
     recs, failures, nets = {}, {}, {}
     stale = []
@@ -1019,7 +1095,10 @@ def analyse(roles=None, out_dir=L22, variants=None, sizes=SIZES, page_sizes=None
         for r in d["records"]:
             recs[(r["variant"], r["size"], r["state"])] = r
         failures[(v, size, tag.split("@")[0])] = d["failures"]
-        nets.setdefault((v, size), {}).update({u: s for u, s, _ in d["net"]})
+        for u, s, _ in d["net"]:       # every response of a URL: more than one loader can ask for the same file
+            lst = nets.setdefault((v, size), {}).setdefault(u, [])
+            if s not in lst:
+                lst.append(s)
     recs = list(recs.values())
     failures = [x for fl in failures.values() for x in fl]
     if stale:
@@ -1041,6 +1120,7 @@ def analyse(roles=None, out_dir=L22, variants=None, sizes=SIZES, page_sizes=None
     fallback_checks(F, recs, failures, stats)
     groups = F.ranked()
     stats["staleRaw"] = stale
+    stats["infos"] = F.infos
     write_report(out_dir, groups, recs, failures, tstats, stats, page_sizes, timing)
     return groups, recs, failures
 
@@ -1057,8 +1137,10 @@ def write_report(out_dir, groups, recs, failures, tstats, stats, page_sizes, tim
     out_dir.mkdir(parents=True, exist_ok=True)
     js = {"groups": [{k: v for k, v in g.items() if k != "items"} | {"n": len(g["items"])} for g in groups],
           "failures": failures, "text": tstats, "stats": stats, "pageSizes": page_sizes, "head": head_commit(),
-          "staleRaw": stats.get("staleRaw", []), "timing": timing,
-          "coverage": sorted({(r["variant"], r["state"], r["size"], r["shot"]) for r in recs})}
+          "staleRaw": stats.get("staleRaw", []), "timing": timing, "info": stats.get("infos", []),
+          "coverage": sorted({(r["variant"], r["state"], r["size"], r["shot"]) for r in recs}),
+          "findings": [{k: f[k] for k in ("check", "variant", "size", "state", "screen", "owner", "sel", "text", "numbers")}
+                       for g in groups for f in g["items"]]}
     (out_dir / "report.json").write_text(json.dumps(js, ensure_ascii=False, indent=1, default=str))
     t = timing or {}
     L = [f"Gate 0 art audit  (loop/L22/head = commit {head_commit()})  {time.strftime('%Y-%m-%d %H:%M')}",
@@ -1090,6 +1172,10 @@ def write_report(out_dir, groups, recs, failures, tstats, stats, page_sizes, tim
         L.append(f"      where ({len(g['items'])} findings; variants {', '.join(g['variants'])}; sizes {', '.join(g['sizes'])}): {where(g)}")
         if w["crop"]:
             L.append(f"      crop: loop/L22/{w['crop']}")
+    L.append("")
+    L.append("== info (not findings; never new, never fail the run)")
+    for i in stats.get("infos", []):
+        L.append(f"   [info] {i['variant']} {i['state']} @ {i['size']} {i['sel']}: {json.dumps(i['numbers'], ensure_ascii=False, default=str)}")
     L.append("")
     L.append("== by screen file")
     for scr in ("s3", "s7", "s8", "s9", "home"):
@@ -1149,6 +1235,8 @@ def refresh_head():
 
 
 def head_commit():
+    if PAGE:
+        return "page " + str(PAGE)
     p = HEAD / ".commit"
     return p.read_text().strip() if p.is_file() else "unknown"
 
@@ -1180,13 +1268,20 @@ def main():
     ap.add_argument("--resume", action="store_true", help="reuse scenarios already in raw/ for the same page build")
     ap.add_argument("--jobs", type=int, default=2, help="scenarios run side by side (own browsers)")
     ap.add_argument("--refresh-head", action="store_true", help="re-extract loop/L22/head from the last commit first")
+    ap.add_argument("--page", default=None, help="cut every variant from this built page (no loop/L22/head)")
+    ap.add_argument("--work", default=None, help="write everything here instead of loop/L22")
     a = ap.parse_args()
     t0 = time.time()
+    global PAGE
+    if a.work:
+        set_work(a.work)
+    if a.page:
+        PAGE = str(Path(a.page).resolve())
     if a.refresh_head:
         refresh_head()
     sizes = [s for s in a.sizes.split(",") if s]
     only = parse_only(a.only)
-    if not (HEAD / "build.py").is_file():
+    if not PAGE and not (HEAD / "build.py").is_file():
         sys.exit("loop/L22/head missing: run with --refresh-head")
     if a.fault:
         return fault_proof(a)

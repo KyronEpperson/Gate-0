@@ -1,0 +1,1761 @@
+{
+ "meta": {
+  "page": "/home/claude/gate0_app/loop/L29/index.html",
+  "states_measured": 420,
+  "written": "2026-11-16 14:18",
+  "match": "variant, screen, state, size, check, owner, selector (never text or numbers)"
+ },
+ "issues": [
+  {
+   "variant": "bright",
+   "screen": "s8",
+   "state": "s8 loading-line-1",
+   "size": "320x568",
+   "check": "contrast",
+   "owner": "src/core/core.css",
+   "selector": "p.s8-line.g0-line.g0-shown",
+   "text": "우주 항로를 계산 중입니다.",
+   "numbers": {
+    "layer": 0.522,
+    "layerRange": [
+     0.514,
+     0.569
+    ],
+    "overPicturePct": 100,
+    "fontPx": 17,
+    "kind": "text",
+    "picture": "bright",
+    "contrastP2": 4.14,
+    "contrastMin": 1.83,
+    "color": [
+     251,
+     249,
+     246
+    ],
+    "alpha": 1.0,
+    "worstBehind": [
+     190,
+     187,
+     172
+    ],
+    "shadow": true,
+    "control": null
+   }
+  },
+  {
+   "variant": "bright",
+   "screen": "s8",
+   "state": "s8 loading-line-1",
+   "size": "390x844",
+   "check": "contrast",
+   "owner": "src/core/core.css",
+   "selector": "p.s8-line.g0-line.g0-shown",
+   "text": "우주 항로를 계산 중입니다.",
+   "numbers": {
+    "layer": 0.522,
+    "layerRange": [
+     0.514,
+     0.553
+    ],
+    "overPicturePct": 100,
+    "fontPx": 17,
+    "kind": "text",
+    "picture": "bright",
+    "contrastP2": 4.14,
+    "contrastMin": 1.74,
+    "color": [
+     251,
+     249,
+     246
+    ],
+    "alpha": 1.0,
+    "worstBehind": [
+     194,
+     192,
+     177
+    ],
+    "shadow": true,
+    "control": null
+   }
+  },
+  {
+   "variant": "bright",
+   "screen": "s8",
+   "state": "s8 loading-line-4",
+   "size": "320x568",
+   "check": "layer-dark",
+   "owner": "src/screens/s8.css",
+   "selector": "p.s8-line.g0-line.g0-shown",
+   "text": "가장 완벽한 엔딩을 향해 정렬 중입니다.",
+   "numbers": {
+    "layer": 0.761,
+    "layerRange": [
+     0.739,
+     0.878
+    ],
+    "overPicturePct": 99,
+    "fontPx": 17,
+    "kind": "text",
+    "rule": "black 40-60%"
+   }
+  },
+  {
+   "variant": "bright",
+   "screen": "s8",
+   "state": "s8 loading-line-4",
+   "size": "390x844",
+   "check": "layer-dark",
+   "owner": "src/screens/s8.css",
+   "selector": "p.s8-line.g0-line.g0-shown",
+   "text": "가장 완벽한 엔딩을 향해 정렬 중입니다.",
+   "numbers": {
+    "layer": 0.761,
+    "layerRange": [
+     0.663,
+     0.868
+    ],
+    "overPicturePct": 95,
+    "fontPx": 17,
+    "kind": "text",
+    "rule": "black 40-60%"
+   }
+  },
+  {
+   "variant": "bright",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "320x568",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "bright",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "390x844",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "bright",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "320x568",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "bright",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "390x844",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "cors",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "320x568",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "cors",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "390x844",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "cors",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "320x568",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "cors",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "390x844",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "embed",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "320x568",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "embed",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "390x844",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "embed",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "320x568",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "embed",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "390x844",
+   "check": "brand-contrast",
+   "owner": "src/screens/s9.js",
+   "selector": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "variant": "slow",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "320x568",
+   "check": "card-no-art",
+   "owner": "src/screens/s9.js",
+   "selector": "share canvas",
+   "text": "",
+   "numbers": {
+    "drawnWithArrival": false,
+    "mode": "slow"
+   }
+  },
+  {
+   "variant": "slow",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "390x844",
+   "check": "card-no-art",
+   "owner": "src/screens/s9.js",
+   "selector": "share canvas",
+   "text": "",
+   "numbers": {
+    "drawnWithArrival": false,
+    "mode": "slow"
+   }
+  },
+  {
+   "variant": "slow",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "320x568",
+   "check": "card-no-art",
+   "owner": "src/screens/s9.js",
+   "selector": "wallpaper canvas",
+   "text": "",
+   "numbers": {
+    "drawnWithArrival": false,
+    "mode": "slow"
+   }
+  },
+  {
+   "variant": "slow",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "390x844",
+   "check": "card-no-art",
+   "owner": "src/screens/s9.js",
+   "selector": "wallpaper canvas",
+   "text": "",
+   "numbers": {
+    "drawnWithArrival": false,
+    "mode": "slow"
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "home",
+   "state": "home",
+   "size": "320x568",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "home slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 5.68,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "home",
+   "state": "home",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "home slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 8.44,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "s3",
+   "state": "s3 ready",
+   "size": "320x568",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "terminal slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 5.68,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "s3",
+   "state": "s3 ready",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "terminal slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 8.44,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "s8",
+   "state": "s8 loading-line-1",
+   "size": "320x568",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 5.68,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "s8",
+   "state": "s8 loading-line-1",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 8.44,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "s8",
+   "state": "s8 loading-line-4",
+   "size": "320x568",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 5.68,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "s8",
+   "state": "s8 loading-line-4",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 8.44,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "320x568",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "arrival slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 5.68,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "small",
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "arrival slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 8.44,
+    "picture": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "home",
+   "state": "home",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "home slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.626,
+    "lostPct": 37.4,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     320,
+     568
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "home",
+   "state": "home",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "home slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     390,
+     844
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "home",
+   "state": "home",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "home slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 2.81,
+    "picture": [
+     1800,
+     600
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s3",
+   "state": "s3 ready",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "terminal slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.626,
+    "lostPct": 37.4,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     320,
+     568
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s3",
+   "state": "s3 ready",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "terminal slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     390,
+     844
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s3",
+   "state": "s3 ready",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "terminal slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 2.81,
+    "picture": [
+     1800,
+     600
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 face-down",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 face-down",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-train)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 face-down",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 face-down",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-train)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-comet",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-comet",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-comet)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-comet",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-comet",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-comet)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-elevator",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-elevator",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-elevator)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-elevator",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-elevator",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-elevator)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-ferry",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-ferry",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-ferry)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-ferry",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-ferry",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-ferry)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-liner",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-liner",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-liner)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-liner",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-liner",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-liner)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-mist",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-mist",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-mist)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-mist",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-mist",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-mist)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-train",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-train",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-train)",
+   "text": "",
+   "numbers": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-train",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-back canvas (card-back)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s7",
+   "state": "s7 revealed-train",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s7.js",
+   "selector": "s7-front canvas (ride-train)",
+   "text": "",
+   "numbers": {
+    "visible": 0.741,
+    "lostPct": 25.9,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     296,
+     444
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s8",
+   "state": "s8 loading-line-1",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.626,
+    "lostPct": 37.4,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     320,
+     568
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s8",
+   "state": "s8 loading-line-1",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     390,
+     844
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s8",
+   "state": "s8 loading-line-1",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 2.81,
+    "picture": [
+     1800,
+     600
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s8",
+   "state": "s8 loading-line-4",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.626,
+    "lostPct": 37.4,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     320,
+     568
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s8",
+   "state": "s8 loading-line-4",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     390,
+     844
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s8",
+   "state": "s8 loading-line-4",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "wormhole slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 2.81,
+    "picture": [
+     1800,
+     600
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-share canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.889,
+    "lostPct": 11.1,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-wallpaper canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1170,
+     2532
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-share canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.889,
+    "lostPct": 11.1,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 preview-share",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-wallpaper canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1170,
+     2532
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-share canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.889,
+    "lostPct": 11.1,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-wallpaper canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1170,
+     2532
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-share canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.889,
+    "lostPct": 11.1,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 preview-wallpaper",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-wallpaper canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1170,
+     2532
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "arrival slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.626,
+    "lostPct": 37.4,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     320,
+     568
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/core/core.css",
+   "selector": "arrival slot",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     390,
+     844
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "390x844",
+   "check": "upscale",
+   "owner": "src/core/core.css",
+   "selector": "arrival slot",
+   "text": "",
+   "numbers": {
+    "devicePxPerPicturePx@dpr2": 2.81,
+    "picture": [
+     1800,
+     600
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-share canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.889,
+    "lostPct": 11.1,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "320x568",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-wallpaper canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1170,
+     2532
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-share canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.889,
+    "lostPct": 11.1,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "variant": "wide",
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "390x844",
+   "check": "crop",
+   "owner": "src/screens/s9.js",
+   "selector": "s9-wallpaper canvas (arrival)",
+   "text": "",
+   "numbers": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1170,
+     2532
+    ]
+   }
+  }
+ ]
+}
