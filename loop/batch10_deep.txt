@@ -1,0 +1,2 @@
+regress: 18 checks on /home/claude/gate0_app/loop/batch10/page.html (33 files cut from the page), jobs 2
+regress: logs in /tmp/g0_regress_tv0wpe1c/logs
