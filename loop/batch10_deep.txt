@@ -1,2 +1,46 @@
 regress: 18 checks on /home/claude/gate0_app/loop/batch10/page.html (33 files cut from the page), jobs 2
 regress: logs in /tmp/g0_regress_tv0wpe1c/logs
+  L23            ok    422.3s       354/0  (expected 354/0) 
+  L26            ok    897.6s       560/0  (expected 560/0) 
+  L12            ok    203.9s       507/0  (expected 507/0) 
+  L07            ok    693.5s        96/0  (expected 96/0) 
+  L24            ok    204.8s       181/0  (expected 181/0) 
+  L11            ok     96.1s        79/0  (expected 79/0) 
+  L17            ok    330.9s       223/0  (expected 223/0) 
+  L27:3          ok     82.1s        21/0  (expected 21/0) 
+  L27:5          ok     46.2s        14/0  (expected 14/0) 
+  L27:edge       ok     85.6s        16/0  (expected 16/0) 
+  L09            ok    351.1s       171/0  (expected 171/0) 
+  L27:shots      ok    128.4s        12/0  (expected 12/0) 
+  L15            ok     34.5s        84/0  (expected 84/0) 
+  L27:4          ok     29.4s         8/0  (expected 8/0) 
+  L19            FAIL   64.0s       146/1  (expected 147/0) exit 1; counts 146/1 != expected 147/0
+  L13            ok    661.2s      1082/0  (expected 1082/0) 
+  L16            ok    183.0s      1733/0  (expected 1733/0) 
+  L27:merged     ok     39.0s         6/0  (expected 6/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L07            s4 hold                   96/0          96/0   693.5  PASS
+L09            s5 beats hold            171/0         171/0   351.1  PASS
+L11            s9 journal entry          79/0          79/0    96.1  PASS
+L12            focus on screen change   507/0         507/0   203.9  PASS
+L13            s7 ride holds           1082/0        1082/0   661.2  PASS
+L15            s5 focus per step         84/0          84/0    34.5  PASS
+L16            s7 card text sizes      1733/0        1733/0   183.0  PASS
+L17            s9 beats hold            223/0         223/0   330.9  PASS
+L19            records focus, fold      147/0         146/1    64.0  FAIL exit 1; counts 146/1 != expected 147/0
+L23            s8 wormhole holds        354/0         354/0   422.3  PASS
+L24            entrance and home        181/0         181/0   204.8  PASS
+L26            s7 card over pictures    560/0         560/0   897.6  PASS
+L27:merged     text over pictures         6/0           6/0    39.0  PASS
+L27:3          text over pictures        21/0          21/0    82.1  PASS
+L27:4          text over pictures         8/0           8/0    29.4  PASS
+L27:5          text over pictures        14/0          14/0    46.2  PASS
+L27:edge       text over pictures        16/0          16/0    85.6  PASS
+L27:shots      text over pictures        12/0          12/0   128.4  PASS
+
+regress: 17/18 checks match the manifest, 5293 assertions passed, wall 2722 s (jobs 2)
+FAIL L19: exit 1; counts 146/1 != expected 147/0 (log /tmp/g0_regress_tv0wpe1c/logs/L19.log)
+regress all: 17/18 units match
+deep_exit=1

@@ -245,3 +245,12 @@ Gate tier 6 units, 5m18s / 5m16s, 1006 assertions; L13 margin 20 ms, 3 of 3 at 1
 
 ## L28b — prompt (Sonnet 5.5: one test runner, named check)
 Test-only, test/art. Establish with evidence whether, in the nocors s9 arrival state on the current working-tree build, the arrival picture is actually shown (slot layer in the page, data-g0-slot="loaded", non-zero opacity, pixels differ from the no-picture page). If shown: fix the audit so a slot's `load` finding is judged by the slot layer's own outcome and a failed CORS request from another loader of the same URL is reported as a separate `info` row that never fails the run; do not edit the baseline by hand, regenerate nothing: the run must give 0 new against the existing baseline. If not shown: change nothing, report FAIL with the evidence (it is then an app regression for an Opus fix). Verify also that a seeded real failure (slot URL 404) still produces a new finding.
+
+### L28b — results (own check PASS)
+Picture is shown in the nocors s9 arrival state (layer data-g0-slot="loaded", opacity 1, 99.6% of pixels differ from the no-picture page). Audit fixed: a slot is judged by its own outcome; another loader's failed CORS request to the same URL is an `info` row; a dead picture URL is now a `load` finding (seeded 404 caught). Own full run: 420 states, 85 findings, 0 new.
+
+### Batch 10 gate (lead, 2026-12-03): PASSED — count 27 → 30 (L28, L29b, L30)
+- Full suite: 16/17 on the first run; the one fail (`art`) was a test fault fixed by L28b. No src/ change since.
+- `art` rerun by lead: 420 states, 85 findings, baseline 85, matched 85, new 0, info 26, 242 s. PASS.
+- Deep tier (`regress --all`): 17/18, 5293 assertions, 2722 s. One miss: L19 146/1, "universe mouse tick #1: focus inside the screen, never body" read BODY for 1 of 43 frames. Rerun alone 3 of 3 at 147/0. L28 did not touch the universe screen. Treated as a flake under parallel load, not hidden: first task of batch 11 is to find out whether that one frame is real.
+- Lead error recorded: two earlier reruns hung because the lead wrapped `run_art.py` in `flock /tmp/gate0.lock` while the audit takes the same lock itself. Rule: never wrap `art` or `regress` in the shared lock.
