@@ -1,0 +1,5 @@
+== hide
+plain-reduced: D=18000 baseline lines [990, 4414, 7822, 11246] next [18238]
+hide: 5 runs, worst line diff 6 ms, worst advance diff 6 ms
+L23 check (index.html, hide): 69 checks, 0 failed
+exit 0

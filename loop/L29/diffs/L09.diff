@@ -1,0 +1,23 @@
+--- loop/L09/check.py	2026-11-12 19:25:33.807250966 +0900
++++ test/regress/checks/L09/check.py	2026-11-16 12:20:09.470449724 +0900
+@@ -15,15 +15,18 @@
+ while hidden, the effect timeline (dust/star) holds its place while hidden and does not jump on return,
+ after return nothing moves on for >= 1000 ms (500 reduced) unless the effect drives it, next() == 1.
+ """
++import os as _os  # regress: page/tree/output come from test/regress/run.py
++G0_ROOT = _os.environ.get('G0_ROOT', '')
++G0_OUT = _os.environ.get('G0_OUT') or __import__('tempfile').mkdtemp(prefix='g0_regress_')
+ import json, os, sys, time, re
+ from playwright.sync_api import sync_playwright
+ 
+ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+-PAGE = os.path.join(ROOT, "test", "mind", "index.html")
++PAGE = os.path.join(G0_ROOT, "test", "mind", "index.html")
+ if "--page" in sys.argv:
+     PAGE = os.path.abspath(sys.argv[sys.argv.index("--page") + 1])
+ URL = "file://" + PAGE
+-OUT = os.path.dirname(os.path.abspath(__file__))
++OUT = G0_OUT
+ AWAY = 30000
+ TOL = 5
+ HEAVY_TEXT = "오늘 회의에서 했던 말이 계속 마음에 걸려요."

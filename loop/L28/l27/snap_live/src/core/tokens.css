@@ -1,0 +1,29 @@
+/* Gate 0 tokens — the only colours in the app (handoff section 3), plus black/white alpha. */
+:root {
+  --bg: #1B1A3A;      /* 메인 배경 다크 네이비 */
+  --card: #26254D;    /* 카드/보조 배경 */
+  --text2: #C9B6E4;   /* 보조 텍스트 라벤더 */
+  --gold: #F4C95D;    /* 포인트 골드 */
+  --cream: #FBF9F6;   /* 밝은 화면용 크림 */
+
+  /* Type: Korean storybook serif for reading, a Latin display face for signage. */
+  --font-ko: "Gowun Batang", "Nanum Myeongjo", "Noto Serif KR", "Noto Serif CJK KR", "AppleMyungjo", "Batang", serif;
+  --font-sign: "Josefin Sans", "Futura", "Century Gothic", "Gowun Batang", sans-serif;
+
+  --fs-xs: 0.8125rem;   /* 13px  labels, tags */
+  --fs-sm: 0.9375rem;   /* 15px  secondary */
+  --fs-md: 1.0625rem;   /* 17px  body */
+  --fs-lg: 1.25rem;     /* 20px  lead lines */
+  --fs-xl: 1.5rem;      /* 24px  titles */
+  --fs-sign: 1.75rem;   /* 28px  signage */
+
+  --lh: 1.5;
+  --measure: 85%;
+  --pad: 20px;          /* side padding, never under 16px */
+  --tap: 48px;          /* touch target */
+  --radius: 14px;
+  --scrim: rgba(0, 0, 0, 0.5);   /* 40 to 60% black behind text on images */
+  --line: rgba(251, 249, 246, 0.14);
+  --fade: 700ms;
+  --ease: cubic-bezier(0.33, 0, 0.2, 1);
+}

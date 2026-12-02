@@ -1,0 +1,24 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/index.html",
+ "wall": 161.2,
+ "results": [
+  {
+   "name": "L12",
+   "id": "L12",
+   "what": "focus on screen change",
+   "expect": {
+    "passed": 507,
+    "failed": 0
+   },
+   "got": {
+    "passed": 507,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 161.2,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/alone_L12/L12.log"
+  }
+ ]
+}

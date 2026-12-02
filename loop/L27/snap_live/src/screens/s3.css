@@ -1,0 +1,162 @@
+/* Gate 0 — S3 GATE 0 TERMINAL. */
+.g0-screen.s3 {
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 40px;
+}
+
+.g0-screen.s3 > .s3-box {
+  width: calc((100% + 2 * var(--pad)) * 0.85);
+  max-width: calc((100% + 2 * var(--pad)) * 0.85);
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ---- departure-board sign */
+.s3-sign {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 0 auto 34px;
+}
+.s3-row { display: flex; gap: 4px; }
+.s3-tile {
+  position: relative;
+  width: min(38px, 9.4vw);
+  height: min(54px, 13.4vw);
+  border-radius: 5px;
+  /* a darker navy: the background token under 30% black, opaque so a falling flap hides the tile */
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), var(--bg);
+  box-shadow: inset 0 0 0 1px rgba(201, 182, 228, 0.14), 0 3px 0 rgba(0, 0, 0, 0.35);
+  perspective: 200px;
+  overflow: hidden;
+  font-size: min(34px, 8.6vw);
+  color: var(--cream);
+}
+.s3-row--small .s3-tile {
+  width: min(32px, 8.4vw);
+  height: min(44px, 11.4vw);
+  font-size: min(27px, 7vw);
+  color: var(--gold);
+}
+.s3-tile::after { /* the hinge line across the middle */
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 50%;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 3;
+}
+.s3-tile--blank { background: none; box-shadow: none; width: min(14px, 3.4vw); }
+.s3-tile--blank::after { display: none; }
+.s3-ch, .s3-flap > span {
+  position: absolute;
+  left: 0; right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sign);
+  font-weight: 400;
+  font-size: inherit;
+  line-height: 1;
+  color: inherit;
+  letter-spacing: 0;
+}
+.s3-ch { top: 0; bottom: 0; }
+.s3-flap {
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: 50%;
+  overflow: hidden;
+  transform-origin: 50% 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), var(--bg);
+  z-index: 2;
+  backface-visibility: hidden;
+}
+.s3-flap > span { top: 0; height: 200%; }
+.s3-flap.s3-go { animation: s3-flapdown 0.16s ease-in forwards; }
+@keyframes s3-flapdown { to { transform: rotateX(-90deg); } }
+.s3-glow { filter: drop-shadow(0 0 14px rgba(244, 201, 93, 0.28)); }
+
+/* ---- announcement lines */
+.s3-say {
+  margin: 0;
+  font-size: var(--fs-md);
+  color: var(--cream);
+  opacity: 0;
+  transition: opacity 1.6s ease;
+}
+.s3-say--sub { color: var(--text2); font-size: var(--fs-sm); margin-bottom: 14px; }
+.s3-say.s3-on { opacity: 1; }
+
+/* ---- small gold lights leading to the door */
+.s3-lights {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+  margin: 26px 0 18px;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+.s3-lights.s3-on { opacity: 1; }
+.s3-lights i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold);
+  opacity: 0.22;
+  box-shadow: 0 0 6px rgba(244, 201, 93, 0.28);
+}
+.s3-lights.s3-on i { animation: s3-runway 3.2s ease-in-out infinite; }
+.s3-lights i:nth-child(2) { animation-delay: 0.32s; }
+.s3-lights i:nth-child(3) { animation-delay: 0.64s; }
+.s3-lights i:nth-child(4) { animation-delay: 0.96s; }
+.s3-lights i:nth-child(5) { animation-delay: 1.28s; }
+@keyframes s3-runway {
+  0%, 100% { opacity: 0.18; transform: scale(0.85); }
+  30% { opacity: 0.95; transform: scale(1.15); }
+  60% { opacity: 0.3; transform: scale(0.9); }
+}
+
+/* ---- the door button (core primary button), hidden until the lights arrive */
+.g0-btn.s3-door {
+  min-width: 180px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1.2s ease, background-color 0.4s var(--ease);
+}
+.g0-btn.s3-door.s3-on {
+  opacity: 1;
+  pointer-events: auto;
+  animation: s3-doorglow 4s ease-in-out infinite 1.2s;
+}
+@keyframes s3-doorglow { 50% { box-shadow: 0 0 34px 6px rgba(244, 201, 93, 0.28); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .s3-flap { display: none; }
+  .s3-lights.s3-on i { animation: none; opacity: 0.6; }
+  .g0-btn.s3-door.s3-on { animation: none; }
+}
+
+/* ---- over her terminal picture (root.g0-onpic, set only once the file has loaded; core.css has the
+   shared 42% layer and 30% backings): each announcement line on its own soft backing, cream; the door on
+   its backed pill, its gold glow kept outside the dark halo so the edge stays readable. */
+.g0-onpic .s3-say {
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: rgba(0, 0, 0, 0.3);
+  box-shadow: 0 0 14px 8px rgba(0, 0, 0, 0.3);
+  border-radius: 999px;
+}
+.g0-onpic .s3-say--sub { color: var(--cream); }
+.g0-onpic .g0-btn.s3-door.s3-on { animation-name: s3-doorglow-pic; }
+@keyframes s3-doorglow-pic {
+  0%, 100% { box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3), 0 0 34px 6px rgba(244, 201, 93, 0); }
+  50% { box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3), 0 0 34px 6px rgba(244, 201, 93, 0.28); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .g0-onpic .g0-btn.s3-door.s3-on { animation: none; }
+}

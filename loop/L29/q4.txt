@@ -1,0 +1,6 @@
+merged exit 0 376s ::  L27:merged ok 39.3s 6/0 (expected 6/0) 
+seed_s7tag9 exit 1 530s ::  L16 FAIL 182.1s 1699/34 (expected 1733/0) exit 1; counts 1699/34 != expected 1733/0
+L16 exit 0 309s ::  L16 ok 181.2s 1733/0 (expected 1733/0) 
+seed_s9 exit 1 671s ::  L17 FAIL 248.7s 169/54 (expected 223/0) exit 1; counts 169/54 != expected 223/0
+L13 exit 1 697s ::  L13 FAIL 657.2s 1080/2 (expected 1082/0) exit 1; counts 1080/2 != expected 1082/0
+done

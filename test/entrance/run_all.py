@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Entrance verification driver. Builds with build.py, wraps dist/index.html in a temporary shell
-(test/entrance/preview.html), copies the prototype next to it, serves the app folder, and runs run.py
-for every case in parallel (real time). Then: side-by-side sheets (app vs prototype), copy compare,
-colour scan, and a summary in results/summary.json.
-Usage: python3 test/entrance/run_all.py
+"""Entrance verification driver. Builds the working tree with build.py into a temporary folder (dist/ is
+never written), wraps the build in a temporary shell (test/entrance/preview.html), copies the prototype next
+to it, serves the app folder, and runs run.py for every case in parallel (real time). Then: side-by-side
+sheets (app vs prototype), copy compare, colour scan, and a summary in results/summary.json.
+Usage: python3 test/entrance/run_all.py [--page BUILT_FRAGMENT]   (--page: use that build; nothing is built)
 """
 import functools
 import http.server
@@ -11,6 +11,7 @@ import json
 import shutil
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from pathlib import Path
@@ -37,12 +38,18 @@ def serve(root):
 
 
 def main():
-    r = subprocess.run([sys.executable, str(APP / "build.py")], capture_output=True, text=True)
-    print(r.stdout.strip())
-    if r.returncode:
-        print(r.stderr)
-        sys.exit(1)
-    frag = (APP / "dist" / "index.html").read_text(encoding="utf-8")
+    if "--page" in sys.argv:
+        frag = Path(sys.argv[sys.argv.index("--page") + 1]).read_text(encoding="utf-8")
+    else:  # build into a temporary folder (until L29 this rewrote dist/index.html as a side effect)
+        tmp = Path(tempfile.mkdtemp(prefix="g0_entrance_"))
+        r = subprocess.run([sys.executable, str(APP / "build.py"), "--out", str(tmp / "index.html")],
+                           capture_output=True, text=True)
+        print(r.stdout.strip())
+        if r.returncode:
+            print(r.stderr)
+            sys.exit(1)
+        frag = (tmp / "index.html").read_text(encoding="utf-8")
+        shutil.rmtree(tmp, ignore_errors=True)
     (HERE / "preview.html").write_text(SHELL.format(frag=frag), encoding="utf-8")
     # preview.html is the build itself, so its markup shell is shell.html as build.py inlines it (no hand copy).
     sys.path.insert(0, str(HERE.parent))

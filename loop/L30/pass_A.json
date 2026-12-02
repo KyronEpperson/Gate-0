@@ -1,0 +1,4072 @@
+{
+ "pass": "A",
+ "cfg": {
+  "nights": 12,
+  "k": 12,
+  "three": "standin",
+  "cpu": 1,
+  "dpr": 1,
+  "windows": false,
+  "seed": null
+ },
+ "complete": true,
+ "nights": [
+  {
+   "path": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 1,
+   "journalBefore": 0,
+   "journalAfter": 1,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "comet",
+    "summary": "",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 12.2,
+   "night": 1,
+   "type": "plain",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 203,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 12,
+     "contexts": {
+      "2d": 13
+     },
+     "audio": 0,
+     "timers": 282,
+     "listenersByOwner": {
+      "core/core.js": 51,
+      "core/fx.js": 8,
+      "screens/profile.js": 9,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 4,
+      "screens/s5.js": 12,
+      "screens/s6.js": 3,
+      "screens/s7.js": 7,
+      "screens/s9.js": 11,
+      "screens/home.js": 6
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 1970,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 1,
+      "disposed": 0
+     },
+     "ShaderMaterial": {
+      "made": 1,
+      "disposed": 0
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 61
+    },
+    "weak": {
+     "detached": {
+      "total": 5,
+      "keys": {
+       "compositionstart | screens/profile.js @screens/profile.js:67": 1,
+       "compositionend | screens/profile.js @screens/profile.js:68": 1,
+       "keydown | screens/profile.js @screens/profile.js:69": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:82": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:121": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3252460,
+    "elements": {
+     "total": 22,
+     "detached": 6,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       5
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 1,
+   "journalAfter": 2,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "train",
+    "summary": "",
+    "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 11.0,
+   "night": 2,
+   "type": "hopeful",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 398,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 22,
+     "contexts": {
+      "2d": 23
+     },
+     "audio": 0,
+     "timers": 404,
+     "listenersByOwner": {
+      "core/core.js": 73,
+      "core/fx.js": 8,
+      "screens/profile.js": 9,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 8,
+      "screens/s5.js": 24,
+      "screens/s6.js": 3,
+      "screens/s7.js": 14,
+      "screens/s9.js": 22,
+      "screens/home.js": 12
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2006,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 1,
+      "disposed": 0
+     },
+     "ShaderMaterial": {
+      "made": 1,
+      "disposed": 0
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 5,
+      "keys": {
+       "compositionstart | screens/profile.js @screens/profile.js:67": 1,
+       "compositionend | screens/profile.js @screens/profile.js:68": 1,
+       "keydown | screens/profile.js @screens/profile.js:69": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:82": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:121": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3309068,
+    "elements": {
+     "total": 17,
+     "detached": 6,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       5
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 2,
+   "journalAfter": 3,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "mist",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+    "actionDone": false,
+    "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 16.1,
+   "night": 3,
+   "type": "heavy",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 600,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 37,
+     "contexts": {
+      "2d": 38
+     },
+     "audio": 0,
+     "timers": 560,
+     "listenersByOwner": {
+      "core/core.js": 103,
+      "core/fx.js": 8,
+      "screens/profile.js": 12,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 12,
+      "screens/s5.js": 42,
+      "screens/s6.js": 3,
+      "screens/s7.js": 21,
+      "screens/s9.js": 33,
+      "screens/home.js": 24,
+      "screens/universe.js": 3
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2008,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 2,
+      "disposed": 1
+     },
+     "ShaderMaterial": {
+      "made": 2,
+      "disposed": 1
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 5,
+      "keys": {
+       "compositionstart | screens/profile.js @screens/profile.js:67": 1,
+       "compositionend | screens/profile.js @screens/profile.js:68": 1,
+       "keydown | screens/profile.js @screens/profile.js:69": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:82": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:121": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3467836,
+    "elements": {
+     "total": 23,
+     "detached": 6,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       5
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 1,
+   "journalBefore": 3,
+   "journalAfter": 4,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "liner",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+    "actionDone": false,
+    "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 14.4,
+   "night": 4,
+   "type": "wish",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 959,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 51,
+     "contexts": {
+      "2d": 52
+     },
+     "audio": 0,
+     "timers": 709,
+     "listenersByOwner": {
+      "core/core.js": 138,
+      "core/fx.js": 8,
+      "screens/profile.js": 46,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 16,
+      "screens/s5.js": 68,
+      "screens/s6.js": 22,
+      "screens/s7.js": 28,
+      "screens/s9.js": 44,
+      "screens/home.js": 30,
+      "screens/universe.js": 3
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 1987,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 2,
+      "disposed": 1
+     },
+     "ShaderMaterial": {
+      "made": 2,
+      "disposed": 1
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3522744,
+    "elements": {
+     "total": 31,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 4,
+   "journalAfter": 5,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "mist",
+    "summary": "",
+    "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 11.0,
+   "night": 5,
+   "type": "plain",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 1149,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 61,
+     "contexts": {
+      "2d": 62
+     },
+     "audio": 0,
+     "timers": 843,
+     "listenersByOwner": {
+      "core/core.js": 166,
+      "core/fx.js": 8,
+      "screens/profile.js": 51,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 20,
+      "screens/s5.js": 80,
+      "screens/s6.js": 22,
+      "screens/s7.js": 35,
+      "screens/s9.js": 55,
+      "screens/home.js": 42,
+      "screens/universe.js": 3
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 1966,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 2,
+      "disposed": 1
+     },
+     "ShaderMaterial": {
+      "made": 2,
+      "disposed": 1
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3560776,
+    "elements": {
+     "total": 28,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 5,
+   "journalAfter": 6,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "elevator",
+    "summary": "",
+    "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+    "actionDone": false,
+    "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 11.0,
+   "night": 6,
+   "type": "hopeful",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 1339,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 71,
+     "contexts": {
+      "2d": 72
+     },
+     "audio": 0,
+     "timers": 964,
+     "listenersByOwner": {
+      "core/core.js": 188,
+      "core/fx.js": 8,
+      "screens/profile.js": 51,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 24,
+      "screens/s5.js": 92,
+      "screens/s6.js": 22,
+      "screens/s7.js": 42,
+      "screens/s9.js": 66,
+      "screens/home.js": 48,
+      "screens/universe.js": 3
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 1989,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 2,
+      "disposed": 1
+     },
+     "ShaderMaterial": {
+      "made": 2,
+      "disposed": 1
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3568304,
+    "elements": {
+     "total": 32,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 6,
+   "journalAfter": 7,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "liner",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+    "actionDone": false,
+    "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 16.2,
+   "night": 7,
+   "type": "heavy",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 1542,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 86,
+     "contexts": {
+      "2d": 87
+     },
+     "audio": 0,
+     "timers": 1119,
+     "listenersByOwner": {
+      "core/core.js": 218,
+      "core/fx.js": 8,
+      "screens/profile.js": 54,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 28,
+      "screens/s5.js": 110,
+      "screens/s6.js": 22,
+      "screens/s7.js": 49,
+      "screens/s9.js": 77,
+      "screens/home.js": 60,
+      "screens/universe.js": 10
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 1988,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 3,
+      "disposed": 2
+     },
+     "ShaderMaterial": {
+      "made": 3,
+      "disposed": 2
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3599856,
+    "elements": {
+     "total": 29,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 7,
+   "journalAfter": 8,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "mist",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+    "actionDone": false,
+    "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 13.7,
+   "night": 8,
+   "type": "wish",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 1756,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 100,
+     "contexts": {
+      "2d": 101
+     },
+     "audio": 0,
+     "timers": 1261,
+     "listenersByOwner": {
+      "core/core.js": 242,
+      "core/fx.js": 8,
+      "screens/profile.js": 54,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 32,
+      "screens/s5.js": 136,
+      "screens/s6.js": 22,
+      "screens/s7.js": 56,
+      "screens/s9.js": 88,
+      "screens/home.js": 66,
+      "screens/universe.js": 10
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 1975,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 3,
+      "disposed": 2
+     },
+     "ShaderMaterial": {
+      "made": 3,
+      "disposed": 2
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3603688,
+    "elements": {
+     "total": 32,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 8,
+   "journalAfter": 9,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "comet",
+    "summary": "",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 10.8,
+   "night": 9,
+   "type": "plain",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 1945,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 110,
+     "contexts": {
+      "2d": 111
+     },
+     "audio": 0,
+     "timers": 1392,
+     "listenersByOwner": {
+      "core/core.js": 270,
+      "core/fx.js": 8,
+      "screens/profile.js": 59,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 36,
+      "screens/s5.js": 148,
+      "screens/s6.js": 22,
+      "screens/s7.js": 63,
+      "screens/s9.js": 99,
+      "screens/home.js": 78,
+      "screens/universe.js": 10
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2002,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 3,
+      "disposed": 2
+     },
+     "ShaderMaterial": {
+      "made": 3,
+      "disposed": 2
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3780276,
+    "elements": {
+     "total": 29,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 9,
+   "journalAfter": 10,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 10.9,
+   "night": 10,
+   "type": "hopeful",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 2136,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 120,
+     "contexts": {
+      "2d": 121
+     },
+     "audio": 0,
+     "timers": 1516,
+     "listenersByOwner": {
+      "core/core.js": 292,
+      "core/fx.js": 8,
+      "screens/profile.js": 59,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 40,
+      "screens/s5.js": 160,
+      "screens/s6.js": 22,
+      "screens/s7.js": 70,
+      "screens/s9.js": 110,
+      "screens/home.js": 84,
+      "screens/universe.js": 10
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2012,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 3,
+      "disposed": 2
+     },
+     "ShaderMaterial": {
+      "made": 3,
+      "disposed": 2
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 61
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3781300,
+    "elements": {
+     "total": 29,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 10,
+   "journalAfter": 11,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+    "actionDone": false,
+    "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 16.3,
+   "night": 11,
+   "type": "heavy",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 2343,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 135,
+     "contexts": {
+      "2d": 136
+     },
+     "audio": 0,
+     "timers": 1672,
+     "listenersByOwner": {
+      "core/core.js": 322,
+      "core/fx.js": 8,
+      "screens/profile.js": 62,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 44,
+      "screens/s5.js": 178,
+      "screens/s6.js": 22,
+      "screens/s7.js": 77,
+      "screens/s9.js": 121,
+      "screens/home.js": 96,
+      "screens/universe.js": 21
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 1981,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 4,
+      "disposed": 3
+     },
+     "ShaderMaterial": {
+      "made": 4,
+      "disposed": 3
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3815540,
+    "elements": {
+     "total": 32,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 11,
+   "journalAfter": 12,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "elevator",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 책상 위 한 곳만 정리해보세요",
+    "actionDone": false,
+    "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 13.5,
+   "night": 12,
+   "type": "wish",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 13,
+    "timers": {
+     "total": 1,
+     "byOwner": {
+      "screens/s9.js via core/core.js (3000ms)": 1
+     }
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 2,
+     "byClass": {
+      "(no class)": 1,
+      "g0-stars-canvas": 1
+     }
+    },
+    "domElements": 49,
+    "storageChars": 2544,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "elevator",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 책상 위 한 곳만 정리해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 149,
+     "contexts": {
+      "2d": 150
+     },
+     "audio": 0,
+     "timers": 1814,
+     "listenersByOwner": {
+      "core/core.js": 346,
+      "core/fx.js": 8,
+      "screens/profile.js": 62,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 48,
+      "screens/s5.js": 204,
+      "screens/s6.js": 22,
+      "screens/s7.js": 84,
+      "screens/s9.js": 132,
+      "screens/home.js": 102,
+      "screens/universe.js": 21
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 1982,
+     "starfield": "gl",
+     "three": true,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 1,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": {
+     "WebGLRenderer": {
+      "made": 1,
+      "disposed": 0
+     },
+     "BufferGeometry": {
+      "made": 4,
+      "disposed": 3
+     },
+     "ShaderMaterial": {
+      "made": 4,
+      "disposed": 3
+     }
+    },
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 3,
+      "attached": 2,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d attached | core/fx.js @core/fx.js:118": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3820680,
+    "elements": {
+     "total": 29,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "windows": [],
+ "longTasks": [
+  {
+   "start": 10342,
+   "dur": 252,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 10597,
+   "dur": 58,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 22973,
+   "dur": 58,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 40941,
+   "dur": 52,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 56651,
+   "dur": 56,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 69336,
+   "dur": 57,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 81734,
+   "dur": 56,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 99715,
+   "dur": 51,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 114805,
+   "dur": 57,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 127482,
+   "dur": 59,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 139772,
+   "dur": 55,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 157736,
+   "dur": 84,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 172713,
+   "dur": 60,
+   "scr": "s9",
+   "win": null
+  }
+ ],
+ "console": [],
+ "pageerrors": [],
+ "notes": [
+  "night 2: visited universe, back to home by button 'BUTTON 홈으로'",
+  "night 4: visited profile, back to home by button 'BUTTON 홈으로'",
+  "night 6: visited universe, back to home by button 'BUTTON 홈으로'",
+  "night 8: visited profile, back to home by button 'BUTTON 홈으로'",
+  "night 10: visited universe, back to home by button 'BUTTON 홈으로'",
+  "night 12: visited profile, back to home by button 'BUTTON 홈으로'"
+ ],
+ "fails": [],
+ "seconds": 176.1,
+ "ranges": [
+  [
+   2043,
+   2045,
+   "assets/manifest.json"
+  ],
+  [
+   2046,
+   3295,
+   "core/core.js"
+  ],
+  [
+   3296,
+   3514,
+   "core/copy.js"
+  ],
+  [
+   3515,
+   4182,
+   "core/fx.js"
+  ],
+  [
+   4183,
+   4336,
+   "core/mail-config.js"
+  ],
+  [
+   4337,
+   4467,
+   "content/affirmations.js"
+  ],
+  [
+   4468,
+   4577,
+   "screens/s1.js"
+  ],
+  [
+   4578,
+   4610,
+   "screens/s2.js"
+  ],
+  [
+   4611,
+   4761,
+   "screens/s3.js"
+  ],
+  [
+   4762,
+   4861,
+   "screens/s4.js"
+  ],
+  [
+   4862,
+   5882,
+   "screens/s5.js"
+  ],
+  [
+   5883,
+   6049,
+   "screens/s6.js"
+  ],
+  [
+   6050,
+   6864,
+   "screens/s7.js"
+  ],
+  [
+   6865,
+   7495,
+   "screens/s8.js"
+  ],
+  [
+   7496,
+   8237,
+   "screens/s9.js"
+  ],
+  [
+   8238,
+   8318,
+   "screens/home.js"
+  ],
+  [
+   8319,
+   8530,
+   "screens/universe.js"
+  ],
+  [
+   8531,
+   8844,
+   "screens/profile.js"
+  ],
+  [
+   8845,
+   8847,
+   "boot"
+  ]
+ ]
+}

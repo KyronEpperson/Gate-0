@@ -4626,19 +4626,6 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
   var live = null;
 
-  // Calls onLoad once if the slot's file really loads within 4 s; on an error or a later load, never
-  // (the screen keeps its no-picture look). Timer started at mount, so it belongs to this screen.
-  var PIC_WAIT = 4000;
-  function whenPicture(slotId, onLoad) {
-    var url = G.assets && G.assets.url ? G.assets.url(slotId, "image") : null;
-    if (!url || typeof Image !== "function") return;
-    var over = false, img = new Image();
-    at(PIC_WAIT, function () { over = true; });
-    img.onload = function () { if (over) return; over = true; onLoad(); };
-    img.onerror = function () { over = true; };
-    img.src = url;
-  }
-
   G.screen("s3", {
     mount: function (root) {
       var ui = G.ui, copy = G.copy.s3;
@@ -4648,15 +4635,15 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       ui.hold(root); // flaps, fades, lights and glow count only while the page is shown
       root.classList.add("s3");
 
-      // Her illustration (none yet): full-bleed under the core scrim. Until her file has really loaded
-      // (our own preload; error, or no load within 4 s: never) the screen stays exactly as it is with no
-      // file: stars and text at full strength. On load: the slot, the picture look, then the stars rest.
-      whenPicture("terminal", function () {
-        if (live !== state || state.gone) return;
-        var slot = ui.imageSlot("terminal");
-        if (!slot) return;
+      // Her illustration (none yet): full-bleed under the core scrim. The core's slot layer loads the file;
+      // it goes into the page only once the file has really loaded within the core's 4 s (layer.loaded, not
+      // late). On an error or a later load the screen stays exactly as it is with no file: stars and text at
+      // full strength. On load: the slot, the picture look, then the stars rest.
+      var slot = ui.imageSlot("terminal");
+      if (slot) slot.loaded.then(function (r) {
+        if (r.late || live !== state || state.gone) return;
         root.insertBefore(slot, root.firstChild);
-        root.classList.add("s3-has-img", "g0-onpic");
+        root.classList.add("g0-onpic");
         // Once the picture has faded in over them, the stars behind it can rest.
         at(900, function () {
           if (live === state && G.fx && G.fx.stars) { G.fx.stars(false); state.starsOff = true; }
@@ -4781,6 +4768,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       var ui = G.ui, copy = G.copy.s4;
       var chosen = false;
       root.classList.add("s4");
+      ui.hold(root); // its entrance fade counts only while the page is shown
 
       // A choice registers at once: the chosen card lights gold and the others dim and stop taking taps;
       // after a short beat (so the light is seen before the screen fades) the flow goes on to S5.
@@ -6653,7 +6641,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       // canvas still shows it (only reading it back is blocked), and img.__g0tainted sends this card to the
       // CSS flip instead of WebGL. If that fails too, the face keeps its stars. Nothing here throws.
       function loadSlot(slotId, onLoad) {
-        var url = G.assets && G.assets.url ? G.assets.url(slotId) : null;
+        var url = G.assets && G.assets.url ? G.assets.url(slotId, "image") : null;
         if (!url) return;
         var cross = /^https?:/i.test(url) && url.indexOf(location.origin) !== 0;
         function attempt(cors) {
@@ -7236,29 +7224,17 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
   /* ---------------------------------------------------------------- sound */
   // The looping "wormhole" sound through Gate0.audio (silent without a file). It is paused while the page
-  // is away and played on from the same point on return. The core handle offers only stop(), so when it
-  // has no pause()/resume() of its own, the element it makes is captured during that one synchronous call.
+  // is away and played on from the same point on return, through the core handle's pause() / resume().
   function startSound() {
-    var h = null, el = null, A = window.Audio;
-    if (!G.audio || !G.audio.play) return { h: null, el: null };
-    try {
-      if (typeof A === "function") {
-        var Spy = function (u) { var a = new A(u); el = a; return a; };
-        Spy.prototype = A.prototype;
-        window.Audio = Spy;
-      }
-      h = G.audio.play("wormhole", { loop: true });
-    } catch (e) { h = null; } finally {
-      if (typeof A === "function") window.Audio = A;
-    }
-    return { h: h, el: el };
+    if (!G.audio || !G.audio.play) return null;
+    try { return G.audio.play("wormhole", { loop: true }); } catch (e) { return null; }
   }
 
   /* ---------------------------------------------------------------- screen */
   G.screen("s8", {
     mount: function (root, ctx) {
       var ui = G.ui, C = G.copy;
-      var st = { dead: false, raf: 0, last: 0, t: 0, r: null, cv: null, done: false, audio: null, el: null,
+      var st = { dead: false, raf: 0, last: 0, t: 0, r: null, cv: null, done: false, audio: null,
         soundHeld: false, starsOff: false, shown: [false, false, false, false], gone: [false, false, false, false] };
       this._st = st;
       root.classList.add("s8");
@@ -7270,9 +7246,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       if (reduced) root.classList.add("is-still");
 
       // Her wormhole image, when the slot has a file: a backdrop behind the effect, with its scrim.
-      // (assets.url("wormhole") also answers with the sound file, which shares the id: ask images only.)
-      var mf = G.assets && G.assets.manifest, hasImg = !!(mf && mf.images && mf.images.wormhole);
-      var slot = hasImg && ui.imageSlot ? ui.imageSlot("wormhole") : null;
+      // (The sound shares the id "wormhole"; ui.imageSlot looks among the pictures only.)
+      var slot = ui.imageSlot ? ui.imageSlot("wormhole") : null;
       if (slot) { root.appendChild(slot); root.classList.add("has-slot"); }
       var fx = ui.el("div", "s8-fx");
       fx.setAttribute("aria-hidden", "true");
@@ -7298,8 +7273,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       ui.hold(root);
 
       // Sound slot: silent until she supplies a file. The core stops it on leaving.
-      var snd = startSound();
-      st.audio = snd.h; st.el = snd.el;
+      st.audio = startSound();
 
       function release(cv) {
         try { if (cv.release) cv.release(); else if (cv.parentNode) cv.parentNode.removeChild(cv); } catch (e) { /* ignore */ }
@@ -7442,17 +7416,16 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         }
       });
       function soundHold(on) {
-        var h = st.audio, el = st.el;
-        if (!h || h.playing === false) return;
+        var h = st.audio;
+        if (!h || h.playing === false || typeof h.pause !== "function") return;
         try {
           if (on) {
             if (st.soundHeld) return;
-            if (typeof h.pause === "function") { h.pause(); st.soundHeld = true; }
-            else if (el && !el.paused) { el.pause(); st.soundHeld = true; }
+            h.pause(); st.soundHeld = true;
           } else if (st.soundHeld) {
             st.soundHeld = false;
             if (st.done) return;
-            var p = typeof h.resume === "function" ? h.resume() : el ? el.play() : null;
+            var p = typeof h.resume === "function" ? h.resume() : null;
             if (p && p.catch) p.catch(function () { /* stays silent */ });
           }
         } catch (e) { /* sound is optional */ }
@@ -7846,12 +7819,14 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     });
     function whenShown(fn) { if (st.away) st.waiting.push(fn); else fn(); }
 
-    // Her arrival picture. The backdrop goes in only once the file has really loaded (own preload) while
-    // the arrival line is still showing; an error, or no load within 4 s, keeps the no-picture look (stars
-    // at full strength, no dark layer). Inserted later, below, once the stage exists.
+    // Her arrival picture. The backdrop goes in only once the file has really loaded (the core's slot
+    // layer: layer.loaded, not late) while the arrival line is still showing; an error, or no load within
+    // the core's 4 s, keeps the no-picture look (stars at full strength, no dark layer). Set up below,
+    // once the stage exists.
     var backdrop = null;
     var artUrl = G.assets && G.assets.url ? G.assets.url("arrival", "image") : null;
-    // the share card and wallpaper: their own (CORS) load from the start; they never wait for it
+    // the share card and wallpaper: their own (CORS) load from the start; they never wait for it. Kept
+    // private: the canvas needs the decoded picture, loaded with crossOrigin, which the slot layer does not give.
     st.art = null;
     if (artUrl) loadImage(artUrl).then(function (img) {
       if (!st.alive || !img) return;
@@ -7870,22 +7845,15 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     sr.setAttribute("aria-atomic", "false");
     sr.setAttribute("aria-relevant", "additions");
     root.appendChild(sr);
-    if (artUrl && typeof Image === "function") {
-      var picOver = false, probe = new Image();
-      ui.later(function () { picOver = true; }, 4000, { pausable: true });
-      probe.onload = function () {
-        if (picOver || !st.alive) return;
-        picOver = true;
-        if (at > 0) return; // the arrival line has gone: its backdrop is not shown any more
-        backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
-        if (!backdrop) return;
-        backdrop.classList.add("s9-backdrop");
-        root.insertBefore(backdrop, stage);
-        root.classList.add("g0-onpic");
-      };
-      probe.onerror = function () { picOver = true; };
-      probe.src = artUrl;
-    }
+    var slot = ui.imageSlot ? ui.imageSlot("arrival") : null;
+    if (slot) slot.loaded.then(function (r) {
+      if (r.late || !st.alive) return;
+      if (at > 0) return; // the arrival line has gone: its backdrop is not shown any more
+      backdrop = slot;
+      backdrop.classList.add("s9-backdrop");
+      root.insertBefore(backdrop, stage);
+      root.classList.add("g0-onpic");
+    });
     function speak(text) {
       text = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
       if (text && st.alive) sr.appendChild(ui.el("p", null, text));
@@ -8243,8 +8211,6 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   "use strict";
   var G = window.Gate0;
   var NEW_TRIP = "오늘 밤의 여행"; // not in the handoff — QUESTIONS.md
-  var PIC_WAIT = 4000;
-  var live = null; // ends the current visit's picture wait on unmount
 
   G.screen("home", {
     mount: function (root) {
@@ -8265,25 +8231,15 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         return b;
       };
 
-      // Her picture (none yet): only once the file has really loaded (own preload; an error or no load
-      // within 4 s keeps the no-picture look). Then the slot goes in under everything, with the picture look.
-      var alive = true;
-      live = function () { alive = false; };
-      var url = G.assets && G.assets.url ? G.assets.url("home", "image") : null;
-      if (url && typeof Image === "function") {
-        var over = false, probe = new Image();
-        ui.later(function () { over = true; }, PIC_WAIT, { pausable: true });
-        probe.onload = function () {
-          if (over || !alive) return;
-          over = true;
-          var slot = ui.imageSlot("home");
-          if (!slot) return;
-          root.insertBefore(slot, root.firstChild);
-          root.classList.add("g0-onpic");
-        };
-        probe.onerror = function () { over = true; };
-        probe.src = url;
-      }
+      // Her picture (none yet): the core's slot layer loads it; only once the file has really loaded within
+      // the core's 4 s (layer.loaded, not late) does the slot go in under everything, with the picture look.
+      // An error or a later load keeps the no-picture look. The layer is inert after unmount.
+      var slot = ui.imageSlot("home");
+      if (slot) slot.loaded.then(function (r) {
+        if (r.late) return;
+        root.insertBefore(slot, root.firstChild);
+        root.classList.add("g0-onpic");
+      });
 
       var top = ui.el("header", "home__top");
       top.appendChild(ui.el("p", "g0-sign home__sign g0-backed", copy.brand.app));
@@ -8311,7 +8267,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
       root.appendChild(nav);
     },
-    unmount: function () { if (live) live(); live = null; }
+    unmount: function () {}
   });
 })();
 

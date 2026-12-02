@@ -1,0 +1,10 @@
+regress: 1 checks on /home/claude/gate0_app/loop/L29/seed/s7tag9.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29/rlogs/seed_s7tag9
+  L16            FAIL  182.1s     1699/34  (expected 1733/0) exit 1; counts 1699/34 != expected 1733/0
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L16            s7 card text sizes      1733/0       1699/34   182.1  FAIL exit 1; counts 1699/34 != expected 1733/0
+
+regress: 0/1 checks match the manifest, 1699 assertions passed, wall 182 s (jobs 2)
+FAIL L16: exit 1; counts 1699/34 != expected 1733/0 (log /home/claude/gate0_app/loop/L29/rlogs/seed_s7tag9/L16.log)

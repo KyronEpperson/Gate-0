@@ -1,0 +1,31 @@
+--- loop/L17/check.py	2026-11-12 22:06:18.245691214 +0900
++++ test/regress/checks/L17/check.py	2026-11-16 12:20:09.473407165 +0900
+@@ -20,13 +20,16 @@
+    each text once, in reading order (label, then text); controls never; closing lines one by one.
+ D. Repeat input: double click / double Enter on 계속 (each step), on 받기, on 건너뛰기, on 홈으로: one action each.
+ """
++import os as _os  # regress: page/tree/output come from test/regress/run.py
++G0_ROOT = _os.environ.get('G0_ROOT', '')
++G0_OUT = _os.environ.get('G0_OUT') or __import__('tempfile').mkdtemp(prefix='g0_regress_')
+ import functools, http.server, json, os, sys, threading
+ from playwright.sync_api import sync_playwright
+ 
+ HERE = os.path.dirname(os.path.abspath(__file__))
+-APP = os.path.abspath(os.path.join(HERE, "..", ".."))
+-BEFORE = "--before" in sys.argv
+-HARNESS = "loop/L17/harness_before.html" if BEFORE else "test/arrival/index.html"
++APP = G0_ROOT  # regress: the page's own tree
++BEFORE = False
++HARNESS = "test/arrival/index.html"
+ AWAY = 30000
+ TOL = 3          # timer beats
+ TOL_FRAME = 40   # beats tied to a frame (is-in comes two frames after the build; speech starts at is-in)
+@@ -325,7 +328,7 @@
+     except Exception as e:             # a case that cannot go on is a failure, with the checks so far kept
+         import traceback; traceback.print_exc()
+         ok("check ran to the end", False, repr(e)[:300])
+-    out = os.path.join(HERE, "check_results_before.json" if BEFORE else "check_results.json")
++    out = os.path.join(G0_OUT, "check_results.json")
+     json.dump({"results": results, "summary": SUMMARY}, open(out, "w"), ensure_ascii=False, indent=1)
+     print(f"\n{len(results)} checks, {len(fails)} failed; hide cases {SUMMARY.get('hide_cases')}")
+     sys.exit(1 if fails else 0)

@@ -1,0 +1,4 @@
+node --check s1.js OK
+node --check s2.js OK
+node --check s3.js OK
+node --check home.js OK

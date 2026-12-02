@@ -1,0 +1,2 @@
+built /home/claude/gate0_app/loop/batch10/art/page.html: 364,814 bytes (356.3 KB)
+audit: /home/claude/gate0_app/test/art/audit.py --page /home/claude/gate0_app/loop/batch10/art/page.html --work /home/claude/gate0_app/loop/batch10/art/work --jobs 2

@@ -1,0 +1,117 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L27/index.html  seed 20261112  2026-11-16 11:15
+states measured: 105 (21 states x sizes 320x568, 360x740, 390x844, 414x896, 844x390)
+issues: 1 (from 4 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== src/screens/s9.css  (1 issues, top score 22.4)
+   1. [fold] score 22.4  div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text
+      text: "계속"
+      worst: s9 step-3-future-self+long @ 320x568: {"top": 1526, "bottom": 1570, "viewportBottom": 568}
+      where (1 states, sizes 320x568, 360x740, 390x844, 414x896): s9 step-3-future-self+long @ 320x568,360x740,390x844,414x896
+
+== coverage: every state at every size (screenshot, findings)
+  s3 sign-mid-flap                     320x568    0  shots/s3_sign-mid-flap__320x568.jpg
+  s3 ready                             320x568    0  shots/s3_ready__320x568.jpg
+  s9 step-1-arrival                    320x568    0  shots/s9_step-1-arrival__320x568.jpg
+  s9 step-2-affirmation                320x568    0  shots/s9_step-2-affirmation__320x568.jpg
+  s9 preview-share                     320x568    0  shots/s9_preview-share__320x568.jpg
+  s9 preview-wallpaper                 320x568    0  shots/s9_preview-wallpaper__320x568.jpg
+  s9 step-3-future-self                320x568    0  shots/s9_step-3-future-self__320x568.jpg
+  s9 step-4-small-move                 320x568    0  shots/s9_step-4-small-move__320x568.jpg
+  s9 step-5-email                      320x568    0  shots/s9_step-5-email__320x568.jpg
+  s9 step-6-closing                    320x568    0  shots/s9_step-6-closing__320x568.jpg
+  s9 step-3-future-self+long           320x568    1  shots/s9_step-3-future-self+long__320x568.jpg
+  s9 step-5-email+long                 320x568    0  shots/s9_step-5-email+long__320x568.jpg
+  s9 email-note-invalid                320x568    0  shots/s9_email-note-invalid__320x568.jpg
+  s9 email-note-sent                   320x568    0  shots/s9_email-note-sent__320x568.jpg
+  s9 email-note-pending                320x568    0  shots/s9_email-note-pending__320x568.jpg
+  s9 email-note-error                  320x568    0  shots/s9_email-note-error__320x568.jpg
+  s9 email-note-invalid+long           320x568    0  shots/s9_email-note-invalid+long__320x568.jpg
+  s9 email-note-sent+long              320x568    0  shots/s9_email-note-sent+long__320x568.jpg
+  s9 email-note-pending+long           320x568    0  shots/s9_email-note-pending+long__320x568.jpg
+  s9 email-note-error+long             320x568    0  shots/s9_email-note-error+long__320x568.jpg
+  home                                 320x568    0  shots/home__320x568.jpg
+  s3 sign-mid-flap                     360x740    0  shots/s3_sign-mid-flap__360x740.jpg
+  s3 ready                             360x740    0  shots/s3_ready__360x740.jpg
+  s9 step-1-arrival                    360x740    0  shots/s9_step-1-arrival__360x740.jpg
+  s9 step-2-affirmation                360x740    0  shots/s9_step-2-affirmation__360x740.jpg
+  s9 preview-share                     360x740    0  shots/s9_preview-share__360x740.jpg
+  s9 preview-wallpaper                 360x740    0  shots/s9_preview-wallpaper__360x740.jpg
+  s9 step-3-future-self                360x740    0  shots/s9_step-3-future-self__360x740.jpg
+  s9 step-4-small-move                 360x740    0  shots/s9_step-4-small-move__360x740.jpg
+  s9 step-5-email                      360x740    0  shots/s9_step-5-email__360x740.jpg
+  s9 step-6-closing                    360x740    0  shots/s9_step-6-closing__360x740.jpg
+  s9 step-3-future-self+long           360x740    1  shots/s9_step-3-future-self+long__360x740.jpg
+  s9 step-5-email+long                 360x740    0  shots/s9_step-5-email+long__360x740.jpg
+  s9 email-note-invalid                360x740    0  shots/s9_email-note-invalid__360x740.jpg
+  s9 email-note-sent                   360x740    0  shots/s9_email-note-sent__360x740.jpg
+  s9 email-note-pending                360x740    0  shots/s9_email-note-pending__360x740.jpg
+  s9 email-note-error                  360x740    0  shots/s9_email-note-error__360x740.jpg
+  s9 email-note-invalid+long           360x740    0  shots/s9_email-note-invalid+long__360x740.jpg
+  s9 email-note-sent+long              360x740    0  shots/s9_email-note-sent+long__360x740.jpg
+  s9 email-note-pending+long           360x740    0  shots/s9_email-note-pending+long__360x740.jpg
+  s9 email-note-error+long             360x740    0  shots/s9_email-note-error+long__360x740.jpg
+  home                                 360x740    0  shots/home__360x740.jpg
+  s3 sign-mid-flap                     390x844    0  shots/s3_sign-mid-flap__390x844.jpg
+  s3 ready                             390x844    0  shots/s3_ready__390x844.jpg
+  s9 step-1-arrival                    390x844    0  shots/s9_step-1-arrival__390x844.jpg
+  s9 step-2-affirmation                390x844    0  shots/s9_step-2-affirmation__390x844.jpg
+  s9 preview-share                     390x844    0  shots/s9_preview-share__390x844.jpg
+  s9 preview-wallpaper                 390x844    0  shots/s9_preview-wallpaper__390x844.jpg
+  s9 step-3-future-self                390x844    0  shots/s9_step-3-future-self__390x844.jpg
+  s9 step-4-small-move                 390x844    0  shots/s9_step-4-small-move__390x844.jpg
+  s9 step-5-email                      390x844    0  shots/s9_step-5-email__390x844.jpg
+  s9 step-6-closing                    390x844    0  shots/s9_step-6-closing__390x844.jpg
+  s9 step-3-future-self+long           390x844    1  shots/s9_step-3-future-self+long__390x844.jpg
+  s9 step-5-email+long                 390x844    0  shots/s9_step-5-email+long__390x844.jpg
+  s9 email-note-invalid                390x844    0  shots/s9_email-note-invalid__390x844.jpg
+  s9 email-note-sent                   390x844    0  shots/s9_email-note-sent__390x844.jpg
+  s9 email-note-pending                390x844    0  shots/s9_email-note-pending__390x844.jpg
+  s9 email-note-error                  390x844    0  shots/s9_email-note-error__390x844.jpg
+  s9 email-note-invalid+long           390x844    0  shots/s9_email-note-invalid+long__390x844.jpg
+  s9 email-note-sent+long              390x844    0  shots/s9_email-note-sent+long__390x844.jpg
+  s9 email-note-pending+long           390x844    0  shots/s9_email-note-pending+long__390x844.jpg
+  s9 email-note-error+long             390x844    0  shots/s9_email-note-error+long__390x844.jpg
+  home                                 390x844    0  shots/home__390x844.jpg
+  s3 sign-mid-flap                     414x896    0  shots/s3_sign-mid-flap__414x896.jpg
+  s3 ready                             414x896    0  shots/s3_ready__414x896.jpg
+  s9 step-1-arrival                    414x896    0  shots/s9_step-1-arrival__414x896.jpg
+  s9 step-2-affirmation                414x896    0  shots/s9_step-2-affirmation__414x896.jpg
+  s9 preview-share                     414x896    0  shots/s9_preview-share__414x896.jpg
+  s9 preview-wallpaper                 414x896    0  shots/s9_preview-wallpaper__414x896.jpg
+  s9 step-3-future-self                414x896    0  shots/s9_step-3-future-self__414x896.jpg
+  s9 step-4-small-move                 414x896    0  shots/s9_step-4-small-move__414x896.jpg
+  s9 step-5-email                      414x896    0  shots/s9_step-5-email__414x896.jpg
+  s9 step-6-closing                    414x896    0  shots/s9_step-6-closing__414x896.jpg
+  s9 step-3-future-self+long           414x896    1  shots/s9_step-3-future-self+long__414x896.jpg
+  s9 step-5-email+long                 414x896    0  shots/s9_step-5-email+long__414x896.jpg
+  s9 email-note-invalid                414x896    0  shots/s9_email-note-invalid__414x896.jpg
+  s9 email-note-sent                   414x896    0  shots/s9_email-note-sent__414x896.jpg
+  s9 email-note-pending                414x896    0  shots/s9_email-note-pending__414x896.jpg
+  s9 email-note-error                  414x896    0  shots/s9_email-note-error__414x896.jpg
+  s9 email-note-invalid+long           414x896    0  shots/s9_email-note-invalid+long__414x896.jpg
+  s9 email-note-sent+long              414x896    0  shots/s9_email-note-sent+long__414x896.jpg
+  s9 email-note-pending+long           414x896    0  shots/s9_email-note-pending+long__414x896.jpg
+  s9 email-note-error+long             414x896    0  shots/s9_email-note-error+long__414x896.jpg
+  home                                 414x896    0  shots/home__414x896.jpg
+  s3 sign-mid-flap                     844x390    0  shots/s3_sign-mid-flap__844x390.jpg
+  s3 ready                             844x390    0  shots/s3_ready__844x390.jpg
+  s9 step-1-arrival                    844x390    0  shots/s9_step-1-arrival__844x390.jpg
+  s9 step-2-affirmation                844x390    0  shots/s9_step-2-affirmation__844x390.jpg
+  s9 preview-share                     844x390    0  shots/s9_preview-share__844x390.jpg
+  s9 preview-wallpaper                 844x390    0  shots/s9_preview-wallpaper__844x390.jpg
+  s9 step-3-future-self                844x390    0  shots/s9_step-3-future-self__844x390.jpg
+  s9 step-4-small-move                 844x390    0  shots/s9_step-4-small-move__844x390.jpg
+  s9 step-5-email                      844x390    0  shots/s9_step-5-email__844x390.jpg
+  s9 step-6-closing                    844x390    0  shots/s9_step-6-closing__844x390.jpg
+  s9 step-3-future-self+long           844x390    0  shots/s9_step-3-future-self+long__844x390.jpg
+  s9 step-5-email+long                 844x390    0  shots/s9_step-5-email+long__844x390.jpg
+  s9 email-note-invalid                844x390    0  shots/s9_email-note-invalid__844x390.jpg
+  s9 email-note-sent                   844x390    0  shots/s9_email-note-sent__844x390.jpg
+  s9 email-note-pending                844x390    0  shots/s9_email-note-pending__844x390.jpg
+  s9 email-note-error                  844x390    0  shots/s9_email-note-error__844x390.jpg
+  s9 email-note-invalid+long           844x390    0  shots/s9_email-note-invalid+long__844x390.jpg
+  s9 email-note-sent+long              844x390    0  shots/s9_email-note-sent+long__844x390.jpg
+  s9 email-note-pending+long           844x390    0  shots/s9_email-note-pending+long__844x390.jpg
+  s9 email-note-error+long             844x390    0  shots/s9_email-note-error+long__844x390.jpg
+  home                                 844x390    0  shots/home__844x390.jpg

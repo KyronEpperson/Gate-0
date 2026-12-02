@@ -1,0 +1,8 @@
+l13 exit=0
+l16 exit=0
+l17 exit=0
+ride exit=0
+entrance exit=0
+arrival exit=0
+l11 exit=0
+DONE

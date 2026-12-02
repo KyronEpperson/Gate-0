@@ -1,0 +1,48 @@
+--- loop/L29/L24_check.before.py	2026-11-16 12:11:20.063538935 +0900
++++ loop/L24/check.py	2026-11-16 12:12:43.066944931 +0900
+@@ -667,7 +667,7 @@
+ 
+ 
+ def test_leave_hide(p, url):
+-    print("[1] hidden during the leave fade: the next screen mounts while away", flush=True)
++    print("[1] hidden during the leave fade: the next screen mounts only after the return, once", flush=True)
+     note = "(the faked clock also fires rAF while 'hidden', which a real hidden tab would not)"
+     # baseline: s3 mount -> sign
+     r = Run(p, url)
+@@ -705,17 +705,29 @@
+             print(f"  info {label}: while hidden 30 s: {a} {st}; 300 ms after return: {b} {note}", flush=True)
+             r.close()
+             continue
+-        sec = [x for x in a if x["n"] == "opacity"]
+-        check(st is not None and sec and all(x["s"] == "paused" and (x["t"] or 0) <= 40 for x in sec),
+-              f"{label}: mounted while away, its entrance fade paused near 0 through 30 s + 400 ms ({a}, {st}) {note}")
++        # L29: since L25 the core holds the leave fade while away, so the next screen mounts only after the
++        # return, once (was: "mounts while away, its fade paused near 0").
++        check(st is None and not a, f"{label}: not mounted while away through 30 s + 400 ms ({a}, {st}) {note}")
++        t = 0
++        while not r.ev("(q) => !!document.querySelector(q)", q) and t < 3000:
++            r.tick(STEP)
++            t += STEP
++        mount_at = r.ev(f"(__l24.mount['{nxt}'] || [null])[0]")
++        r.tick(STEP)
++        a0 = [x for x in r.ev(ANIMS, q) if x["n"] == "opacity"]
++        r.pg.wait_for_timeout(300)
++        b = r.ev(ANIMS, q)
+         sb = [x for x in b if x["n"] == "opacity"]
+-        check(sb and all(x["s"] in ("running", "finished") and (x["t"] or 0) >= 150 for x in sb), f"{label}: fade plays from the start after the return ({b})")
++        check(r.ev(f"(__l24.mount['{nxt}'] || []).length") == 1 and mount_at is not None and mount_at >= back_at
++              and a0 and all(x["s"] == "running" and (x["t"] or 0) <= 40 for x in a0)
++              and all(x["s"] in ("running", "finished") and (x["t"] or 0) >= 150 for x in sb),
++              f"{label}: mounts only after the return, once ({t} ms of clock after it), its fade then plays from the start ({a0} -> {b})")
+         if nxt == "s3":
+-            check(st["s3"] is None and st["flaps"] == 0, f"{label}: no sign step and no flap while away ({st})")
++            check(st is None, f"{label}: no sign step and no flap while away (s3 not mounted: {st})")
+             while r.ev("__l24.s3.sign") is None:
+                 r.tick(STEP)
+-            got = round(r.ev("__l24.s3.sign") - back_at)
+-            check(abs(got - base_sign) <= 2 * STEP, f"{label}: sign lights {got} ms after the return (baseline mount->sign {base_sign})")
++            got = round(r.ev("__l24.s3.sign") - mount_at)  # L29: from its (post-return) mount, as the baseline
++            check(abs(got - base_sign) <= 2 * STEP, f"{label}: sign lights {got} ms after its mount (baseline mount->sign {base_sign})")
+         check(not r.errors, f"{label}: no page errors {r.errors[:2]}")
+         r.close()
+ 

@@ -1,0 +1,12 @@
+regress: 2 checks on /home/claude/gate0_app/loop/L29/index.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29/rlogs/r1
+  L15            FAIL    0.1s           -  (expected 84/0) exit 1; no count line
+  L19            ok     63.6s       147/0  (expected 147/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L15            s5 focus per step         84/0             -     0.1  FAIL exit 1; no count line
+L19            records focus, fold      147/0         147/0    63.6  PASS
+
+regress: 1/2 checks match the manifest, 147 assertions passed, wall 64 s (jobs 2)
+FAIL L15: exit 1; no count line (log /home/claude/gate0_app/loop/L29/rlogs/r1/L15.log)

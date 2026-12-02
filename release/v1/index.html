@@ -293,28 +293,31 @@ white-space: nowrap;
 }
 .g0-debug {
 position: absolute;
-top: max(6px, env(safe-area-inset-top));
-left: 6px;
+left: 4px;
+right: 4px;
+bottom: env(safe-area-inset-bottom, 0px);
 z-index: 10;
 display: flex;
-align-items: flex-start;
+align-items: center;
 gap: 4px;
-max-width: min(72%, 280px);
-padding: 4px 4px 4px 8px;
-border: 1px solid var(--line);
-border-radius: 8px;
-background: rgba(0, 0, 0, 0.55);
+height: 13px;
+padding: 0 0 0 5px;
+border-radius: 4px;
+background: rgba(0, 0, 0, 0.5);
 color: var(--text2);
 pointer-events: none;
 }
 .g0-debug__text {
+flex: 1 1 auto;
+min-width: 0;
 margin: 0;
-padding: 2px 0;
-font-family: var(--font-sign);
-font-size: var(--fs-xs);
-line-height: 1.35;
-white-space: pre-wrap;
-word-break: break-all;
+padding: 0;
+font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+font-size: 9px;
+line-height: 13px;
+white-space: pre;
+overflow: hidden;
+text-overflow: ellipsis;
 user-select: text;
 -webkit-user-select: text;
 }
@@ -322,19 +325,19 @@ user-select: text;
 appearance: none;
 -webkit-appearance: none;
 flex: none;
-min-width: var(--tap);
-min-height: var(--tap);
+height: 13px;
 padding: 0 6px;
-font: inherit;
-font-family: var(--font-sign);
-font-size: var(--fs-xs);
+font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+font-size: 9px;
+line-height: 11px;
 color: var(--gold);
 background: none;
 border: 1px solid var(--line);
-border-radius: 6px;
+border-radius: 4px;
 cursor: pointer;
 pointer-events: auto;
 }
+.g0-held, .g0-held * { animation-play-state: paused !important; }
 .g0-wayout {
 margin: auto auto 0;
 text-align: center;
@@ -787,6 +790,11 @@ font-size: 14px;
 }
 .g0r-skip.g0-btn:hover,
 .g0r-skip.g0-btn:focus-visible { opacity: 1; }
+@media (max-width: 359px) {
+.g0r-s6 .g0r-step { gap: 14px; }
+.g0r-s6 .g0r-wrap { padding-top: 12px; padding-bottom: 20px; }
+.g0r-s6 .g0r-body { margin-top: 3vh; margin-top: 3svh; }
+}
 /* screens/s7.css */
 .g0-screen.s7 {
 position: absolute;
@@ -845,9 +853,8 @@ transition: opacity 1100ms var(--ease, ease), transform 1400ms var(--ease, ease)
 .s7-card.is-flipped:focus-visible .s7-front {
 box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold) 70%, transparent), 0 10px 28px rgba(0, 0, 0, 0.35);
 }
-.g0-screen.s7.s7-held *,
-.g0-screen.s7.s7-held *::before,
-.g0-screen.s7.s7-held *::after { animation-play-state: paused !important; }
+.g0-screen.s7.g0-held *::before,
+.g0-screen.s7.g0-held *::after { animation-play-state: paused !important; }
 .s7-shadow {
 position: absolute;
 left: 8%;
@@ -1309,7 +1316,6 @@ color: var(--gold); font-size: 15px; text-decoration: underline; text-underline-
 position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
 overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
 }
-.s9-held, .s9-held * { animation-play-state: paused !important; }
 /* screens/home.css */
 .g0-screen.home {
 justify-content: space-between;
@@ -1484,6 +1490,17 @@ text-wrap: balance;
 .g0r-universe .g0r-wrap > * { animation: g0r-in .6s ease-out both; }
 .g0r-universe .g0r-wrap > :nth-child(2) { animation-delay: .08s; }
 .g0r-universe .g0r-wrap > :nth-child(3) { animation-delay: .16s; }
+@media (max-width: 359px) {
+.g0r-universe .g0r-wrap { padding-top: 4px; gap: 18px; }
+.g0r-universe .g0r-head { gap: 0; }
+.g0r-universe .g0r-summary { padding: 16px 16px 12px; }
+.g0r-universe .g0r-summary::before { inset: 6px; }
+.g0r-universe .g0r-summary__head { padding-bottom: 6px; }
+.g0r-universe .g0r-stat { padding: 8px 0; }
+.g0r-universe .g0r-empty-text { margin: 0; }
+.g0r-universe .g0r-closing { margin-top: 6px; }
+.g0r-universe .g0r-actions { margin-top: 0; }
+}
 /* screens/profile.css */
 .g0r {
 --g0r-serif: var(--font-ko, "Gowun Batang", "Nanum Myeongjo", serif);
@@ -1671,6 +1688,30 @@ caret-color: var(--bg);
 .g0r-profile .g0r-wrap > *,
 .g0r-fade,
 .g0r-universe .g0r-wrap > * { animation: g0r-fade .3s linear both !important; }
+}
+.g0r.g0r-more {
+-webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) calc(100% - 56px), rgba(0, 0, 0, .12) 100%);
+mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) calc(100% - 56px), rgba(0, 0, 0, .12) 100%);
+}
+.g0r [data-g0r-focus]:focus,
+.g0r [data-g0r-focus]:focus-visible { outline: none; }
+@media (max-width: 359px) {
+.g0r-profile .g0r-wrap { padding-top: 4px; gap: 14px; }
+.g0r-profile .g0r-actions { flex-direction: row; gap: 8px; margin-top: 0; }
+.g0r-profile .g0r-actions .g0-btn { flex: 1 1 0; min-height: 44px; }
+.g0r-profile .g0r-sheet { padding-bottom: 8px; }
+.g0r-profile .g0r-card { padding: 16px 16px 14px; }
+.g0r-profile .g0r-card::before { inset: 6px; }
+.g0r-profile .g0r-card__kicker { margin-bottom: 4px; padding-top: 0; }
+.g0r-profile .g0r-card__name { font-size: 24px; }
+.g0r-profile .g0r-card__year { margin-top: 0; }
+.g0r-profile .g0r-card__rule { margin: 8px auto; }
+.g0r-profile .g0r-card__identity { font-size: 16px; }
+.g0r-profile .g0r-qa { padding: 0 16px; }
+.g0r-profile .g0r-qa__q { margin: 6px 0 0; }
+.g0r-profile .g0r-qa__a { padding-bottom: 6px; font-size: 15px; }
+.g0r-profile .g0r-sheet--edit { padding: 18px 16px 18px; }
+.g0r-profile .g0r-empty { margin-top: 56px; }
 }
 </style>
 <div class="g0-stage">
@@ -1876,14 +1917,102 @@ function nowMs() { return window.performance ? performance.now() : Date.now(); }
 var win = typeof window !== "undefined" ? window : null;
 var pageAway = !!(doc && doc.hidden);
 var live = [];
-function pageHide() { pageAway = true; live.slice().forEach(function (x) { x.away(); }); }
-function pageBack() { pageAway = false; live.slice().forEach(function (x) { x.back(); }); }
+var holds = [];
+var awayFns = [];
+function each(list, name) { list.slice().forEach(function (x) { try { x[name](); } catch (e) { report(e, "away"); } }); }
+function tell(list, v) { list.slice().forEach(function (fn) { try { fn(v); } catch (e) { report(e, "away"); } }); }
+function pageHide() {
+var was = pageAway;
+pageAway = true;
+each(live, "away");
+each(holds, "away");
+if (!was) tell(awayFns, true);
+}
+function pageBack() {
+var was = pageAway;
+pageAway = false;
+each(live, "back");
+each(holds, "back");
+if (was) tell(awayFns, false);
+}
 on(doc, "visibilitychange", function () { if (doc.hidden) pageHide(); else pageBack(); });
 on(doc, "freeze", pageHide);
 on(doc, "resume", function () { if (!doc.hidden) pageBack(); });
 on(win, "pagehide", pageHide);
 on(win, "pageshow", pageBack);
 on(win, "focus", pageBack);
+["pointerdown", "touchstart", "keydown"].forEach(function (t) {
+on(doc, t, function (ev) { if (pageAway && ev && ev.isTrusted === true) pageBack(); }, { capture: true, passive: true });
+});
+function register(s, list, item, stop) {
+var gone = false;
+var release = function () {
+if (gone) return;
+gone = true;
+var i = list.indexOf(item);
+if (i >= 0) list.splice(i, 1);
+var k = s.cleanups.indexOf(release);
+if (k >= 0) s.cleanups.splice(k, 1);
+if (stop) { try { stop(); } catch (e) { report(e, "away"); } }
+};
+list.push(item);
+s.cleanups.push(release);
+return release;
+}
+ui.away = function () { return pageAway; };
+ui.onAway = function (fn) {
+if (typeof fn !== "function") return function () {};
+return register(scope, awayFns, fn, null);
+};
+ui.hold = function (root) {
+var noop = function () {};
+try {
+if (!root || typeof root !== "object" || !root.classList) return noop;
+var useApi = typeof root.getAnimations === "function";
+var paused = [], held = false, mo = null;
+var sweep = function () {
+if (!held || !useApi) return;
+var list;
+try { list = root.getAnimations({ subtree: true }); } catch (e) { return; }
+list.forEach(function (a) {
+if (a.playState === "running" && paused.indexOf(a) < 0) {
+try { a.pause(); paused.push(a); } catch (e) {   }
+}
+});
+};
+var onStart = function () { sweep(); };
+var EVTS = ["transitionrun", "transitionstart", "animationstart"];
+var item = {
+away: function () {
+if (!held) {
+held = true;
+if (!useApi) { try { root.classList.add("g0-held"); } catch (e) {   } return; }
+EVTS.forEach(function (t) { on(root, t, onStart, true); });
+try {
+if (typeof MutationObserver === "function") {
+mo = new MutationObserver(sweep);
+mo.observe(root, { subtree: true, childList: true, attributes: true });
+}
+} catch (e) { mo = null; }
+}
+sweep();
+},
+back: function () {
+if (!held) return;
+held = false;
+try { root.classList.remove("g0-held"); } catch (e) {   }
+EVTS.forEach(function (t) { off(root, t, onStart, true); });
+if (mo) { try { mo.disconnect(); } catch (e) {   } mo = null; }
+var list = paused;
+paused = [];
+list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) {   } });
+}
+};
+var release = register(scope, holds, item, item.back);
+if (pageAway) item.away();
+return release;
+} catch (e) { report(e, "hold"); return noop; }
+};
 function pausable(s, fn, ms) {
 var left = ms, startedAt = 0, t = null, done = false;
 var me = { away: away, back: back };
@@ -2425,6 +2554,14 @@ if (!s.errors.length) lines.push("errors none");
 s.errors.forEach(function (x) { lines.push("! " + (x.message.length > 80 ? x.message.slice(0, 79) + "…" : x.message) + " (" + (x.screen || "-") + ")"); });
 return lines.join("\n");
 }
+function snapshotLine(s) {
+var parts = ["screen " + (s.screen || "-") + " " + (s.sinceMountMs == null ? "-" : (s.sinceMountMs / 1000).toFixed(1) + "s")];
+s.errors.slice().reverse().forEach(function (x) { parts.push("! " + x.message + " (" + (x.screen || "-") + ")"); });
+parts.push("stars " + (s.starfield || "-"), "THREE " + (s.three ? "yes" : "no"),
+s.viewport.width + "×" + s.viewport.height + "@" + s.dpr, "reduced " + (s.reducedMotion ? "on" : "off"));
+if (!s.errors.length) parts.push("errors none");
+return parts.join(" · ").replace(/\s+/g, " ");
+}
 var debugView = null;
 function makeDebugView() {
 var box = ui.el("div", "g0-debug");
@@ -2437,6 +2574,7 @@ copyBtn.tabIndex = -1;
 copyBtn.addEventListener("click", function (ev) {
 ev.stopPropagation();
 view.render();
+var full = snapshotText(snapshot());
 try {
 var range = document.createRange();
 range.selectNodeContents(pre);
@@ -2446,7 +2584,7 @@ sel.addRange(range);
 } catch (e) {   }
 try {
 if (navigator.clipboard && navigator.clipboard.writeText) {
-navigator.clipboard.writeText(pre.textContent).then(null, function () {   });
+navigator.clipboard.writeText(full).then(null, function () {   });
 }
 } catch (e) {   }
 });
@@ -2456,7 +2594,7 @@ var timer = 0;
 var view = {
 node: box,
 render: function () {
-var t = snapshotText(snapshot());
+var t = snapshotLine(snapshot());
 if (pre.textContent !== t && !(window.getSelection && String(window.getSelection()).length &&
 box.contains(window.getSelection().anchorNode))) pre.textContent = t;
 },
@@ -3335,6 +3473,39 @@ url.searchParams.set("id", id);
 url.searchParams.delete("c");
 return { url: url, u: u, id: id };
 }
+function giveUpClock(fn, ms) {
+var ui = G.ui, h = null, watch = null, stopped = false, scope = null, screen = null;
+function plain() { h = setTimeout(fn, ms); }
+if (ui && typeof ui.later === "function") {
+try {
+scope = typeof G._scope === "function" ? G._scope() : null;
+screen = typeof G.current === "function" ? G.current() : null;
+h = ui.later(fn, ms, { pausable: true });
+} catch (e) { h = null; }
+}
+if (h == null) plain();
+else {
+var gone = function () {
+if (scope && typeof scope === "object" && "dead" in scope) return !!scope.dead;
+return typeof G.current === "function" && G.current() !== screen;
+};
+var check = function () {
+watch = null;
+if (stopped) return;
+if (gone()) { h = null; plain(); return; }
+watch = setTimeout(check, 1000);
+};
+watch = setTimeout(check, 1000);
+}
+return function stop() {
+stopped = true;
+if (watch) { clearTimeout(watch); watch = null; }
+if (h == null) return;
+if (typeof h === "object") { try { if (ui && ui.cancel) ui.cancel(h); else if (h.cancel) h.cancel(); } catch (e) {} }
+else clearTimeout(h);
+h = null;
+};
+}
 function cleanMsg(m) {
 return str(m).replace(/<[^>]*>/g, "").replace(/^\d+\s*-\s*/, "").slice(0, 200);
 }
@@ -3344,7 +3515,7 @@ var done = false, timer = null, script = null, cb = null;
 function finish(res) {
 if (done) return;
 done = true;
-if (timer) clearTimeout(timer);
+if (timer) { timer(); timer = null; }
 if (cb) { try { delete window[cb]; } catch (e) { window[cb] = undefined; } }
 if (script && script.parentNode) { try { script.parentNode.removeChild(script); } catch (e) {} }
 resolve(res);
@@ -3376,7 +3547,7 @@ else if (/already subscribed/i.test(str(msg))) finish({ status: "sent", already:
 else finish({ status: "error", reason: cleanMsg(msg) || "mailchimp" });
 };
 url.searchParams.set("c", cb);
-timer = setTimeout(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
+timer = giveUpClock(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
 script = document.createElement("script");
 script.async = true;
 script.onerror = function () { finish({ status: "error", reason: "network" }); };
@@ -3700,14 +3871,13 @@ hold.start();
 }
 var reduced = ui.reduced();
 var hold = (function () {
-var left = reduced ? HOLD_REDUCED_MS : HOLD_MS;
-var back = reduced ? BACK_REDUCED_MS : BACK_MS;
-var timer = null, armedAt = 0, armedFor = 0, advanced = false;
+var full = reduced ? HOLD_REDUCED_MS : HOLD_MS;
+var left = full, back = reduced ? BACK_REDUCED_MS : BACK_MS;
+var timer = null, armedAt = 0, advanced = false;
 function now() { return window.performance ? performance.now() : Date.now(); }
-function hidden() { return !!document.hidden; }
 function arm(ms) {
 disarm();
-armedAt = now(); armedFor = ms;
+armedAt = now();
 timer = ui.later(advance, ms);
 }
 function disarm() {
@@ -3722,23 +3892,12 @@ advanced = true;
 try { G.next(); } catch (e) { if (window.console) console.error("[Gate0] s4", e); }
 if (G.current() === "s4") G.go("s5");
 }
-function away() { if (chosen && !advanced) disarm(); }
-function returned() {
+ui.onAway(function (away) {
 if (!chosen || advanced) return;
-if (timer != null && now() - armedAt <= armedFor + 50) return;
-if (timer != null) { ui.cancel(timer); timer = null; left = 0; }
-arm(Math.min(reduced ? HOLD_REDUCED_MS : HOLD_MS, Math.max(left, back)));
-}
-function onVis() { if (hidden()) away(); else returned(); }
-function onResume() { if (!hidden()) returned(); }
-function onHide() { away(); }
-var subs = [[document, "visibilitychange", onVis], [document, "resume", onResume],
-[document, "freeze", onHide], [window, "pagehide", onHide],
-[window, "pageshow", returned], [window, "focus", returned],
-[document, "pointerdown", returned]];
-subs.forEach(function (x) { x[0].addEventListener(x[1], x[2]); });
-G._onUnmount(function () { subs.forEach(function (x) { x[0].removeEventListener(x[1], x[2]); }); });
-return { start: function () { if (!hidden()) arm(left); } };
+if (away) disarm();
+else arm(Math.min(full, Math.max(left, back)));
+});
+return { start: function () { if (!ui.away()) arm(left); } };
 })();
 var box = ui.el("div", "s4-box");
 var title = ui.el("h1", "g0-title s4-title", copy.title);
@@ -4676,9 +4835,13 @@ identity: existing ? existing.identity : "",
 createdAt: existing ? existing.createdAt : null,
 returnTo: ctx && ctx.params && ctx.params.returnTo
 };
+st.more = G._records.watchMore ? G._records.watchMore(root) : null;
 render(true);
 },
-unmount: function () { st = null; }
+unmount: function () {
+if (st && st.more) st.more.stop();
+st = null;
+}
 });
 function leave() {
 if (!st) return;
@@ -4718,7 +4881,7 @@ body.appendChild(t);
 collect = function () { if (st) st.answers[i] = t.value; };
 actions.appendChild(G.ui.button(UI.next, function () { go(i + 1); }, "primary"));
 if (i > 0) actions.appendChild(G.ui.button(UI.back, function () { go(i - 1); }, "text"));
-focusLater(t);
+place(first, t, q);
 } else if (st.step === 5) {
 var inputs = {};
 var order = [["name", 20, null], ["year", 12, "numeric"], ["identity", 60, null]];
@@ -4742,11 +4905,14 @@ st.name = inputs.name.value; st.year = inputs.year.value; st.identity = inputs.i
 };
 actions.appendChild(G.ui.button(UI.save, save, "primary"));
 actions.appendChild(G.ui.button(UI.back, function () { go(4); }, "text"));
-focusLater(inputs.name);
+place(first, inputs.name, top.firstChild);
 } else {
 var p = R.loadProfile();
-if (p) body.appendChild(R.card(p));
-actions.appendChild(G.ui.button(UI.go, leave, "primary"));
+var cardNode = p ? R.card(p) : null;
+if (cardNode) body.appendChild(cardNode);
+var goBtn = G.ui.button(UI.go, leave, "primary");
+actions.appendChild(goBtn);
+if (!first) st.focusAfter = cardNode || goBtn;
 }
 wrap.appendChild(actions);
 if (st.step < 6) {
@@ -4754,6 +4920,16 @@ var skip = G.ui.button(G.copy.s1.skip, leave, "text");
 skip.classList.add("g0r-skip");
 wrap.appendChild(skip);
 }
+if (!first) {
+root.scrollTop = 0;
+var target = st.focusAfter;
+st.focusAfter = null;
+if (target) R.focusQuiet(target);
+}
+}
+function place(first, fieldNode, textNode) {
+if (first) { focusLater(fieldNode); return; }
+st.focusAfter = G._records.inputMode() === "touch" ? textNode : fieldNode;
 }
 function save() {
 collect();
@@ -5265,45 +5441,21 @@ target.addEventListener(type, fn, !!capture);
 st.listeners.push([type, fn, target, !!capture]);
 }
 function beat(fn, ms) { return ui.later(fn, ms, { pausable: true }); }
-st.away = !!document.hidden;
-var heldAnims = [];
-function holdAnims() {
-if (!root.getAnimations) { root.classList.add("s7-held"); return; }
-root.getAnimations({ subtree: true }).forEach(function (a) {
-if (a.playState === "running") { try { a.pause(); heldAnims.push(a); } catch (e) {   } }
-});
-}
-function releaseAnims() {
-root.classList.remove("s7-held");
-var list = heldAnims;
-heldAnims = [];
-list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) {   } });
-}
+st.away = ui.away();
 function nowMs() { return window.performance ? performance.now() : Date.now(); }
-function goAway() {
+ui.onAway(function (away) {
 if (st.dead) return;
+if (away) {
 if (st.tl && !st.away) st.tl.step(nowMs());
 st.away = true;
-holdAnims();
-}
-function comeBack() {
-if (st.dead || !st.away) return;
+} else if (st.away) {
 st.away = false;
 if (st.tl) st.tl.last = nowMs();
-releaseAnims();
 }
-listen(document, "visibilitychange", function () { if (document.hidden) goAway(); else comeBack(); });
-listen(document, "freeze", goAway);
-listen(document, "resume", function () { if (!document.hidden) comeBack(); });
-listen(window, "pagehide", goAway);
-listen(window, "pageshow", comeBack);
-listen(window, "focus", comeBack);
-function shownProof(ev) {
-if (st.away && ev.isTrusted) { try { window.dispatchEvent(new Event("focus")); } catch (e) { comeBack(); } }
-}
+});
 st.keys = false;
-listen(document, "keydown", function (ev) { st.keys = true; shownProof(ev); }, true);
-listen(document, "pointerdown", function (ev) { st.keys = false; shownProof(ev); }, true);
+listen(document, "keydown", function () { st.keys = true; }, true);
+listen(document, "pointerdown", function () { st.keys = false; }, true);
 function timeline() {
 var tl = { t: 0, last: nowMs() };
 tl.step = function (now) {
@@ -5476,7 +5628,7 @@ if (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar") { ev.preventD
 board.addEventListener("keydown", function (ev) {
 if (ev.repeat && (ev.key === "Enter" || ev.key === " ")) ev.preventDefault();
 });
-if (st.away) holdAnims();
+ui.hold(root);
 root.__s7 = st;
 },
 unmount: function () {
@@ -6250,7 +6402,7 @@ var state = null;
 function mount(root) {
 var ui = G.ui, s = G.session || (G.session = {});
 var P = pool();
-var st = state = { alive: true, urls: [], root: root, cards: {}, away: false, held: [], waiting: [], offs: [] };
+var st = state = { alive: true, urls: [], root: root, cards: {}, away: false, waiting: [] };
 root.classList.add("s9");
 root.__s9 = st;
 if (G.fx && G.fx.stars) G.fx.stars(true);
@@ -6267,46 +6419,16 @@ if (typeof s.actionAccepted !== "boolean") s.actionAccepted = false;
 var reduced = ui.reduced();
 var slow = function (ms) { return reduced ? Math.round(ms * 0.5) : ms; };
 var beat = function (fn, ms) { return ui.later(fn, ms, { pausable: true }); };
-var doc = document;
-function on(t, type, fn, opt) {
-if (!t || !t.addEventListener) return;
-t.addEventListener(type, fn, opt);
-st.offs.push(function () { t.removeEventListener(type, fn, opt); });
-}
-function hold() {
+st.away = ui.away();
+ui.hold(root);
+ui.onAway(function (away) {
 if (!st.alive) return;
-st.away = true;
-root.classList.add("s9-held");
-if (!root.getAnimations) return;
-try {
-root.getAnimations({ subtree: true }).forEach(function (a) {
-if (a.playState !== "running") return;
-a.pause();
-if (st.held.indexOf(a) < 0) st.held.push(a);
-});
-} catch (e) {   }
-}
-function release() {
-if (!st.alive) return;
-st.away = false;
-root.classList.remove("s9-held");
-var h = st.held; st.held = [];
-h.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) {   } });
+st.away = away;
+if (away) return;
 var w = st.waiting; st.waiting = [];
 w.forEach(function (fn) { try { fn(); } catch (e) {   } });
-}
+});
 function whenShown(fn) { if (st.away) st.waiting.push(fn); else fn(); }
-on(doc, "visibilitychange", function () { if (doc.hidden) hold(); else release(); });
-on(doc, "freeze", hold);
-on(doc, "resume", function () { if (!doc.hidden) release(); });
-on(window, "pagehide", hold);
-on(window, "pageshow", release);
-on(window, "focus", release);
-var proveShown = function (e) {
-if (st.away && e.isTrusted) { try { window.dispatchEvent(new Event("focus")); } catch (x) { release(); } }
-};
-on(doc, "pointerdown", proveShown, true);
-on(doc, "keydown", proveShown, true);
 var backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
 if (backdrop) { backdrop.classList.add("s9-backdrop"); root.appendChild(backdrop); }
 var stage = ui.el("div", "s9-stage");
@@ -6593,8 +6715,7 @@ show(0);
 function unmount() {
 if (!state) return;
 state.alive = false;
-state.offs.forEach(function (off) { try { off(); } catch (e) {   } });
-state.offs = []; state.waiting = []; state.held = [];
+state.waiting = [];
 state.urls.forEach(function (u) { try { URL.revokeObjectURL(u); } catch (e) {} });
 state = null;
 }
@@ -6653,9 +6774,13 @@ G.screen("universe", {
 mount: function (root) {
 root.classList.add("g0r", "g0r-universe");
 st = { root: root };
+if (G._records && G._records.watchMore) st.more = G._records.watchMore(root);
 render();
 },
-unmount: function () { st = null; }
+unmount: function () {
+if (st && st.more) st.more.stop();
+st = null;
+}
 });
 function readJournal() {
 var j = G.store.get("journal", []);
@@ -6797,6 +6922,10 @@ box.addEventListener("change", function () {
 setDone(x.i, box.checked);
 x.e.actionDone = box.checked;
 if (st && st.doneNode) st.doneNode.textContent = String(summarize(readJournal(), new Date()).done);
+if (document.activeElement !== box) {
+if (G._records && G._records.focusQuiet) G._records.focusQuiet(box);
+else { try { box.focus({ preventScroll: true }); } catch (e) {} }
+}
 });
 row.appendChild(box);
 row.appendChild(lab);
@@ -6881,19 +7010,129 @@ if (p.identity) box.appendChild(el("p", "g0r-card__identity", p.identity));
 box.setAttribute("aria-label", [c.title, p.name, p.year, p.identity].filter(Boolean).join(", "));
 return box;
 }
+var lastInput = null;
+(function () {
+var d = typeof document !== "undefined" ? document : null;
+if (!d || !d.addEventListener) return;
+try {
+d.addEventListener("keydown", function (ev) {
+if (ev && !/^(Shift|Control|Alt|Meta|CapsLock)$/.test(ev.key || "")) lastInput = "key";
+}, true);
+d.addEventListener("pointerdown", function (ev) {
+lastInput = ev && (ev.pointerType === "touch" || ev.pointerType === "pen") ? "touch" : "mouse";
+}, { capture: true, passive: true });
+d.addEventListener("touchstart", function () { lastInput = "touch"; }, { capture: true, passive: true });
+} catch (e) {}
+})();
+function coarse() {
+try { return !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches); } catch (e) { return false; }
+}
+function inputMode() {
+if (lastInput === "key") return "key";
+if (lastInput === "touch" || coarse()) return "touch";
+return "mouse";
+}
+function focusQuiet(node) {
+if (!node || !node.focus) return false;
+var added = false;
+if (!node.hasAttribute("tabindex") && !/^(BUTTON|INPUT|TEXTAREA|SELECT|A)$/.test(node.tagName)) {
+node.setAttribute("tabindex", "-1");
+node.setAttribute("data-g0r-focus", "");
+added = true;
+}
+if (added) {
+var drop = function () {
+node.removeEventListener("blur", drop);
+if (node.getAttribute("data-g0r-focus") != null) { node.removeAttribute("tabindex"); node.removeAttribute("data-g0r-focus"); }
+};
+node.addEventListener("blur", drop);
+}
+try { node.focus({ preventScroll: true, focusVisible: false }); } catch (e) { try { node.focus(); } catch (e2) {} }
+return document.activeElement === node;
+}
+function watchMore(root) {
+var ro = null, mo = null, raf = 0, dead = false;
+function measure() {
+raf = 0;
+if (dead) return;
+var wrap = root.firstElementChild;
+var more = false;
+if (wrap && root.scrollHeight > root.clientHeight + 1) {
+var edge = root.getBoundingClientRect().bottom;
+var kids = wrap.children, low = -Infinity;
+for (var i = 0; i < kids.length; i++) {
+var r = kids[i].getBoundingClientRect();
+if (r.height > 0 && r.bottom > low) low = r.bottom;
+}
+more = low > edge + 1;
+}
+root.classList.toggle("g0r-more", more);
+}
+function update() {
+if (dead) return;
+if (raf) return;
+raf = window.requestAnimationFrame ? requestAnimationFrame(measure) : (setTimeout(measure, 16), 1);
+}
+function observe() {
+if (!ro) return;
+ro.disconnect();
+ro.observe(root);
+if (root.firstElementChild) ro.observe(root.firstElementChild);
+}
+root.addEventListener("scroll", update, { passive: true });
+root.addEventListener("animationend", update);
+window.addEventListener("resize", update);
+if (window.ResizeObserver) ro = new ResizeObserver(update);
+if (window.MutationObserver) {
+mo = new MutationObserver(function () { observe(); update(); });
+mo.observe(root, { childList: true });
+}
+observe();
+update();
+return {
+update: update,
+stop: function () {
+dead = true;
+root.removeEventListener("scroll", update);
+root.removeEventListener("animationend", update);
+window.removeEventListener("resize", update);
+if (ro) ro.disconnect();
+if (mo) mo.disconnect();
+if (raf && window.cancelAnimationFrame) cancelAnimationFrame(raf);
+root.classList.remove("g0r-more");
+}
+};
+}
 G._records = {
 UI: UI, el: el, str: str, field: field, card: card,
-loadProfile: loadProfile, saveProfile: saveProfile, isEmptyProfile: isEmptyProfile
+loadProfile: loadProfile, saveProfile: saveProfile, isEmptyProfile: isEmptyProfile,
+inputMode: inputMode, focusQuiet: focusQuiet, watchMore: watchMore
 };
 var state = null;
 G.screen("profile", {
 mount: function (root, ctx) {
 root.classList.add("g0r", "g0r-profile");
-state = { root: root, editing: false };
+state = { root: root, editing: false, more: watchMore(root) };
 render();
 },
-unmount: function () { state = null; }
+unmount: function () {
+if (state && state.more) state.more.stop();
+state = null;
+}
 });
+function refocus(how, ev) {
+if (!state) return;
+var root = state.root;
+root.scrollTop = 0;
+if (how === "edit") {
+var byKey = inputMode() === "key" && !(ev && ev.detail > 0);
+var first = root.querySelector("#g0r-p-name");
+if (byKey && first && focusQuiet(first)) return;
+focusQuiet(root.querySelector(".g0r-sheet--edit .g0r-title"));
+return;
+}
+if (!focusQuiet(root.querySelector(".g0r-card"))) focusQuiet(root.querySelector(".g0r-title") || root);
+}
 function render() {
 if (!state) return;
 var root = state.root;
@@ -6926,7 +7165,7 @@ qa.appendChild(a);
 sheet.appendChild(qa);
 wrap.appendChild(sheet);
 var actions = el("div", "g0r-actions");
-actions.appendChild(G.ui.button(UI.edit, function () { state.editing = true; render(); }, "primary"));
+actions.appendChild(G.ui.button(UI.edit, function (ev) { state.editing = true; render(); refocus("edit", ev); }, "primary"));
 actions.appendChild(G.ui.button(UI.home, function () { G.go("home"); }, "text"));
 wrap.appendChild(actions);
 return;
@@ -6960,8 +7199,9 @@ answers: answers.map(function (t) { return t.value; }), createdAt: p.createdAt
 });
 state.editing = false;
 render();
+refocus("card");
 }, "primary"));
-row2.appendChild(G.ui.button(UI.cancel, function () { state.editing = false; render(); }, "text"));
+row2.appendChild(G.ui.button(UI.cancel, function () { state.editing = false; render(); refocus("card"); }, "text"));
 wrap.appendChild(row2);
 }
 })();

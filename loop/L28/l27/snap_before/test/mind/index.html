@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>S5 test</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="../../src/core/tokens.css">
+<link rel="stylesheet" href="../../src/core/core.css">
+<link rel="stylesheet" href="../../src/screens/s5.css">
+<style>
+  #harness { position: fixed; left: 4px; bottom: 4px; z-index: 99; font: 11px monospace; color: #C9B6E4; opacity: .55; pointer-events: none; }
+</style>
+<script id="g0-three" async src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+<!-- g0-shell: generated from src/core/shell.html by test/make_harness.py; do not edit -->
+<div class="g0-stage">
+  <main class="g0-frame" data-g0-frame data-stars="2d" data-plain data-current="s1" lang="ko">
+    <div class="g0-layer g0-stars2d" aria-hidden="true"><canvas data-g0-stars2d></canvas></div>
+    <div class="g0-layer g0-starsgl" data-g0-starsgl aria-hidden="true"></div>
+    <div class="g0-screens" data-g0-screens></div>
+    <div class="g0-layer g0-announce"><p class="g0-sr" data-g0-announce aria-live="polite" aria-atomic="true"></p></div>
+    <div class="g0-layer g0-grain" aria-hidden="true"></div>
+  </main>
+</div>
+<!-- /g0-shell -->
+<div id="harness"></div>
+<script src="../../src/core/core.js"></script>
+<script src="../../src/core/copy.js"></script>
+<script src="../../src/core/fx.js"></script>
+<script src="../../src/screens/s5.js"></script>
+<script>
+(function () {
+  // Test harness only: mounts s5 for ?night=plain|hopeful|heavy|wish (optional &cat=love|career|self|other).
+  var q = new URLSearchParams(location.search);
+  var G = window.Gate0;
+  window.__s5 = { next: 0, safety: [] };
+  // Record G.next instead of leaving s5 (the following screens belong to other workers).
+  G.next = function () { window.__s5.next++; document.getElementById("harness").textContent = "next() called"; };
+  // Wrap the safety hook to prove s5 waits for it (resolves after a short delay).
+  var real = G.safety.check;
+  G.safety.check = function (t) {
+    window.__s5.safety.push({ len: t.length, at: performance.now() });
+    return new Promise(function (r) { setTimeout(function () { r(real(t)); }, 250); });
+  };
+  G.newNight();
+  G.session.night = q.get("night") || "heavy";
+  G.fx.stars(true);
+  G.go("s5");
+  document.getElementById("harness").textContent = "s5 · " + G.session.night + (G.ui.reduced() ? " · reduced" : "");
+  if (q.get("cat")) {
+    var b = document.querySelector('.s5-cat[data-cat="' + q.get("cat") + '"]');
+    if (b) b.click();
+  }
+})();
+</script>
+</body>
+</html>

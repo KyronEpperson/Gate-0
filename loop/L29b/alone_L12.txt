@@ -1,0 +1,10 @@
+regress: 1 checks on /home/claude/gate0_app/loop/L29/index.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29b/alone_L12
+  L12            ok    161.2s       507/0  (expected 507/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L12            focus on screen change   507/0         507/0   161.2  PASS
+
+regress: 1/1 checks match the manifest, 507 assertions passed, wall 161 s (jobs 2)
+regress only: 1/1 units match

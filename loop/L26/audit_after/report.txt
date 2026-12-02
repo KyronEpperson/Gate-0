@@ -1,0 +1,414 @@
+Gate 0 art audit  (loop/L22/head = commit 0c9c37d)  2026-11-16 10:52
+this invocation: 12 scenario run(s), 16 reused; locked work 58 s, lock wait 325 s, wall 385 s
+states measured: 196 over 14 variants x sizes 320x568, 390x844; scenarios not driven: 0
+text boxes checked: 98, over a picture: 60, not matched across renders: 0; CSS slots measured: 0; canvas draws: 258; s9 canvases: 0; fallback states: 28
+Score = severity x size weight (320: 0.85) + spread over states and variants. Owner = file likely to need the fix.
+Contrast = 2nd-percentile worst pixel behind the text (text hidden, same frame); layer = 1 - share of the picture that reaches the screen (white vs black picture renders).
+
+page sizes: none 341 KB, bright 341 KB, dark 341 KB, white 341 KB, black 341 KB, wide 341 KB, tall 341 KB, small 341 KB, large 341 KB, embed 1364 KB, cors 341 KB, nocors 341 KB, missing 341 KB, slow 341 KB
+
+== ranked findings
+   1. score  51.0  [crop] s7  s7-front canvas (ride-*)  -> fix in src/screens/s7.js
+      note: subject box cut by the cover fit
+      worst: wide s7 face-down @ 320x568: {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}
+      where (14 findings; variants wide; sizes 320x568, 390x844): wide: s7 face-down @ 320,390; wide: s7 revealed-comet @ 320,390; wide: s7 revealed-elevator @ 320,390; wide: s7 revealed-ferry @ 320,390; wide: s7 revealed-liner @ 320,390; (+2 more)
+      crop: loop/L22/shots/crops/s7_face-down__320x568__crop__6d81804c.png
+   2. score  51.0  [crop] s7  s7-back canvas (card-back)  -> fix in src/screens/s7.js
+      note: subject box cut by the cover fit
+      worst: wide s7 face-down @ 320x568: {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}
+      where (14 findings; variants wide; sizes 320x568, 390x844): wide: s7 face-down @ 320,390; wide: s7 revealed-comet @ 320,390; wide: s7 revealed-elevator @ 320,390; wide: s7 revealed-ferry @ 320,390; wide: s7 revealed-liner @ 320,390; (+2 more)
+      crop: loop/L22/shots/crops/s7_face-down__320x568__crop__6d81804c.png
+
+== by screen file
+-- src/screens/s3.*  (0 issues)
+-- src/screens/s7.*  (2 issues)
+   #1   [crop] s7-front canvas (ride-*) (src/screens/s7.js): {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}
+   #2   [crop] s7-back canvas (card-back) (src/screens/s7.js): {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}
+-- src/screens/s8.*  (0 issues)
+-- src/screens/s9.*  (0 issues)
+-- src/screens/home.*  (0 issues)
+
+== pass evidence: s9 canvases (variant size kind: arrival drawn / readable / toBlob bytes)
+== pass evidence: s7 card (variant size state: back slot / front slot drawn)
+   bright    320x568  s7 face-down           back card-back; front ride-train
+   bright    320x568  s7 revealed-comet      back card-back; front ride-comet
+   bright    320x568  s7 revealed-elevator   back card-back; front ride-elevator
+   bright    320x568  s7 revealed-ferry      back card-back; front ride-ferry
+   bright    320x568  s7 revealed-liner      back card-back; front ride-liner
+   bright    320x568  s7 revealed-mist       back card-back; front ride-mist
+   bright    320x568  s7 revealed-train      back card-back; front ride-train
+   bright    390x844  s7 face-down           back card-back; front ride-train
+   bright    390x844  s7 revealed-comet      back card-back; front ride-comet
+   bright    390x844  s7 revealed-elevator   back card-back; front ride-elevator
+   bright    390x844  s7 revealed-ferry      back card-back; front ride-ferry
+   bright    390x844  s7 revealed-liner      back card-back; front ride-liner
+   bright    390x844  s7 revealed-mist       back card-back; front ride-mist
+   bright    390x844  s7 revealed-train      back card-back; front ride-train
+   cors      320x568  s7 face-down           back card-back; front ride-train
+   cors      320x568  s7 revealed-comet      back card-back; front ride-comet
+   cors      320x568  s7 revealed-elevator   back card-back; front ride-elevator
+   cors      320x568  s7 revealed-ferry      back card-back; front ride-ferry
+   cors      320x568  s7 revealed-liner      back card-back; front ride-liner
+   cors      320x568  s7 revealed-mist       back card-back; front ride-mist
+   cors      320x568  s7 revealed-train      back card-back; front ride-train
+   cors      390x844  s7 face-down           back card-back; front ride-train
+   cors      390x844  s7 revealed-comet      back card-back; front ride-comet
+   cors      390x844  s7 revealed-elevator   back card-back; front ride-elevator
+   cors      390x844  s7 revealed-ferry      back card-back; front ride-ferry
+   cors      390x844  s7 revealed-liner      back card-back; front ride-liner
+   cors      390x844  s7 revealed-mist       back card-back; front ride-mist
+   cors      390x844  s7 revealed-train      back card-back; front ride-train
+   dark      320x568  s7 face-down           back card-back; front ride-train
+   dark      320x568  s7 revealed-comet      back card-back; front ride-comet
+   dark      320x568  s7 revealed-elevator   back card-back; front ride-elevator
+   dark      320x568  s7 revealed-ferry      back card-back; front ride-ferry
+   dark      320x568  s7 revealed-liner      back card-back; front ride-liner
+   dark      320x568  s7 revealed-mist       back card-back; front ride-mist
+   dark      320x568  s7 revealed-train      back card-back; front ride-train
+   dark      390x844  s7 face-down           back card-back; front ride-train
+   dark      390x844  s7 revealed-comet      back card-back; front ride-comet
+   dark      390x844  s7 revealed-elevator   back card-back; front ride-elevator
+   dark      390x844  s7 revealed-ferry      back card-back; front ride-ferry
+   dark      390x844  s7 revealed-liner      back card-back; front ride-liner
+   dark      390x844  s7 revealed-mist       back card-back; front ride-mist
+   dark      390x844  s7 revealed-train      back card-back; front ride-train
+   embed     320x568  s7 face-down           back card-back; front ride-train
+   embed     320x568  s7 revealed-comet      back card-back; front ride-comet
+   embed     320x568  s7 revealed-elevator   back card-back; front ride-elevator
+   embed     320x568  s7 revealed-ferry      back card-back; front ride-ferry
+   embed     320x568  s7 revealed-liner      back card-back; front ride-liner
+   embed     320x568  s7 revealed-mist       back card-back; front ride-mist
+   embed     320x568  s7 revealed-train      back card-back; front ride-train
+   embed     390x844  s7 face-down           back card-back; front ride-train
+   embed     390x844  s7 revealed-comet      back card-back; front ride-comet
+   embed     390x844  s7 revealed-elevator   back card-back; front ride-elevator
+   embed     390x844  s7 revealed-ferry      back card-back; front ride-ferry
+   embed     390x844  s7 revealed-liner      back card-back; front ride-liner
+   embed     390x844  s7 revealed-mist       back card-back; front ride-mist
+   embed     390x844  s7 revealed-train      back card-back; front ride-train
+   large     320x568  s7 face-down           back card-back; front ride-train
+   large     320x568  s7 revealed-comet      back card-back; front ride-comet
+   large     320x568  s7 revealed-elevator   back card-back; front ride-elevator
+   large     320x568  s7 revealed-ferry      back card-back; front ride-ferry
+   large     320x568  s7 revealed-liner      back card-back; front ride-liner
+   large     320x568  s7 revealed-mist       back card-back; front ride-mist
+   large     320x568  s7 revealed-train      back card-back; front ride-train
+   large     390x844  s7 face-down           back card-back; front ride-train
+   large     390x844  s7 revealed-comet      back card-back; front ride-comet
+   large     390x844  s7 revealed-elevator   back card-back; front ride-elevator
+   large     390x844  s7 revealed-ferry      back card-back; front ride-ferry
+   large     390x844  s7 revealed-liner      back card-back; front ride-liner
+   large     390x844  s7 revealed-mist       back card-back; front ride-mist
+   large     390x844  s7 revealed-train      back card-back; front ride-train
+   missing   320x568  s7 face-down           back None; front None
+   missing   320x568  s7 revealed-comet      back None; front None
+   missing   320x568  s7 revealed-elevator   back None; front None
+   missing   320x568  s7 revealed-ferry      back None; front None
+   missing   320x568  s7 revealed-liner      back None; front None
+   missing   320x568  s7 revealed-mist       back None; front None
+   missing   320x568  s7 revealed-train      back None; front None
+   missing   390x844  s7 face-down           back None; front None
+   missing   390x844  s7 revealed-comet      back None; front None
+   missing   390x844  s7 revealed-elevator   back None; front None
+   missing   390x844  s7 revealed-ferry      back None; front None
+   missing   390x844  s7 revealed-liner      back None; front None
+   missing   390x844  s7 revealed-mist       back None; front None
+   missing   390x844  s7 revealed-train      back None; front None
+   nocors    320x568  s7 face-down           back card-back; front ride-train
+   nocors    320x568  s7 revealed-comet      back card-back; front ride-comet
+   nocors    320x568  s7 revealed-elevator   back card-back; front ride-elevator
+   nocors    320x568  s7 revealed-ferry      back card-back; front ride-ferry
+   nocors    320x568  s7 revealed-liner      back card-back; front ride-liner
+   nocors    320x568  s7 revealed-mist       back card-back; front ride-mist
+   nocors    320x568  s7 revealed-train      back card-back; front ride-train
+   nocors    390x844  s7 face-down           back card-back; front ride-train
+   nocors    390x844  s7 revealed-comet      back card-back; front ride-comet
+   nocors    390x844  s7 revealed-elevator   back card-back; front ride-elevator
+   nocors    390x844  s7 revealed-ferry      back card-back; front ride-ferry
+   nocors    390x844  s7 revealed-liner      back card-back; front ride-liner
+   nocors    390x844  s7 revealed-mist       back card-back; front ride-mist
+   nocors    390x844  s7 revealed-train      back card-back; front ride-train
+   none      320x568  s7 face-down           back None; front None
+   none      320x568  s7 revealed-comet      back None; front None
+   none      320x568  s7 revealed-elevator   back None; front None
+   none      320x568  s7 revealed-ferry      back None; front None
+   none      320x568  s7 revealed-liner      back None; front None
+   none      320x568  s7 revealed-mist       back None; front None
+   none      320x568  s7 revealed-train      back None; front None
+   none      390x844  s7 face-down           back None; front None
+   none      390x844  s7 revealed-comet      back None; front None
+   none      390x844  s7 revealed-elevator   back None; front None
+   none      390x844  s7 revealed-ferry      back None; front None
+   none      390x844  s7 revealed-liner      back None; front None
+   none      390x844  s7 revealed-mist       back None; front None
+   none      390x844  s7 revealed-train      back None; front None
+   slow      320x568  s7 face-down           back None; front None
+   slow      320x568  s7 revealed-comet      back None; front None
+   slow      320x568  s7 revealed-elevator   back card-back; front None
+   slow      320x568  s7 revealed-ferry      back None; front None
+   slow      320x568  s7 revealed-liner      back card-back; front None
+   slow      320x568  s7 revealed-mist       back card-back; front None
+   slow      320x568  s7 revealed-train      back None; front None
+   slow      390x844  s7 face-down           back None; front None
+   slow      390x844  s7 revealed-comet      back None; front None
+   slow      390x844  s7 revealed-elevator   back card-back; front None
+   slow      390x844  s7 revealed-ferry      back None; front None
+   slow      390x844  s7 revealed-liner      back card-back; front None
+   slow      390x844  s7 revealed-mist       back card-back; front None
+   slow      390x844  s7 revealed-train      back None; front None
+   small     320x568  s7 face-down           back card-back; front ride-train
+   small     320x568  s7 revealed-comet      back card-back; front ride-comet
+   small     320x568  s7 revealed-elevator   back card-back; front ride-elevator
+   small     320x568  s7 revealed-ferry      back card-back; front ride-ferry
+   small     320x568  s7 revealed-liner      back card-back; front ride-liner
+   small     320x568  s7 revealed-mist       back card-back; front ride-mist
+   small     320x568  s7 revealed-train      back card-back; front ride-train
+   small     390x844  s7 face-down           back card-back; front ride-train
+   small     390x844  s7 revealed-comet      back card-back; front ride-comet
+   small     390x844  s7 revealed-elevator   back card-back; front ride-elevator
+   small     390x844  s7 revealed-ferry      back card-back; front ride-ferry
+   small     390x844  s7 revealed-liner      back card-back; front ride-liner
+   small     390x844  s7 revealed-mist       back card-back; front ride-mist
+   small     390x844  s7 revealed-train      back card-back; front ride-train
+   tall      320x568  s7 face-down           back card-back; front ride-train
+   tall      320x568  s7 revealed-comet      back card-back; front ride-comet
+   tall      320x568  s7 revealed-elevator   back card-back; front ride-elevator
+   tall      320x568  s7 revealed-ferry      back card-back; front ride-ferry
+   tall      320x568  s7 revealed-liner      back card-back; front ride-liner
+   tall      320x568  s7 revealed-mist       back card-back; front ride-mist
+   tall      320x568  s7 revealed-train      back card-back; front ride-train
+   tall      390x844  s7 face-down           back card-back; front ride-train
+   tall      390x844  s7 revealed-comet      back card-back; front ride-comet
+   tall      390x844  s7 revealed-elevator   back card-back; front ride-elevator
+   tall      390x844  s7 revealed-ferry      back card-back; front ride-ferry
+   tall      390x844  s7 revealed-liner      back card-back; front ride-liner
+   tall      390x844  s7 revealed-mist       back card-back; front ride-mist
+   tall      390x844  s7 revealed-train      back card-back; front ride-train
+   wide      320x568  s7 face-down           back card-back; front ride-train
+   wide      320x568  s7 revealed-comet      back card-back; front ride-comet
+   wide      320x568  s7 revealed-elevator   back card-back; front ride-elevator
+   wide      320x568  s7 revealed-ferry      back card-back; front ride-ferry
+   wide      320x568  s7 revealed-liner      back card-back; front ride-liner
+   wide      320x568  s7 revealed-mist       back card-back; front ride-mist
+   wide      320x568  s7 revealed-train      back card-back; front ride-train
+   wide      390x844  s7 face-down           back card-back; front ride-train
+   wide      390x844  s7 revealed-comet      back card-back; front ride-comet
+   wide      390x844  s7 revealed-elevator   back card-back; front ride-elevator
+   wide      390x844  s7 revealed-ferry      back card-back; front ride-ferry
+   wide      390x844  s7 revealed-liner      back card-back; front ride-liner
+   wide      390x844  s7 revealed-mist       back card-back; front ride-mist
+   wide      390x844  s7 revealed-train      back card-back; front ride-train
+
+== slow (3 s) files: was each file still loading when the screenshot was taken?
+   s7 face-down @ 320x568: card-back pending
+   s7 revealed-comet @ 320x568: card-back pending, ride-comet pending
+   s7 revealed-elevator @ 320x568: card-back arrived, ride-elevator pending
+   s7 revealed-ferry @ 320x568: card-back pending, ride-ferry pending
+   s7 revealed-liner @ 320x568: card-back arrived, ride-liner pending
+   s7 revealed-mist @ 320x568: card-back arrived, ride-mist pending
+   s7 revealed-train @ 320x568: card-back pending, ride-train pending
+   s7 face-down @ 390x844: card-back pending
+   s7 revealed-comet @ 390x844: card-back pending, ride-comet pending
+   s7 revealed-elevator @ 390x844: card-back arrived, ride-elevator pending
+   s7 revealed-ferry @ 390x844: card-back pending, ride-ferry pending
+   s7 revealed-liner @ 390x844: card-back arrived, ride-liner pending
+   s7 revealed-mist @ 390x844: card-back arrived, ride-mist pending
+   s7 revealed-train @ 390x844: card-back pending, ride-train pending
+
+== coverage (variant, state, size -> screenshot)
+  black     s7 face-down               320x568  loop/L22/shots/black/s7_face-down__320x568.png
+  black     s7 face-down               390x844  loop/L22/shots/black/s7_face-down__390x844.png
+  black     s7 revealed-comet          320x568  loop/L22/shots/black/s7_revealed-comet__320x568.png
+  black     s7 revealed-comet          390x844  loop/L22/shots/black/s7_revealed-comet__390x844.png
+  black     s7 revealed-elevator       320x568  loop/L22/shots/black/s7_revealed-elevator__320x568.png
+  black     s7 revealed-elevator       390x844  loop/L22/shots/black/s7_revealed-elevator__390x844.png
+  black     s7 revealed-ferry          320x568  loop/L22/shots/black/s7_revealed-ferry__320x568.png
+  black     s7 revealed-ferry          390x844  loop/L22/shots/black/s7_revealed-ferry__390x844.png
+  black     s7 revealed-liner          320x568  loop/L22/shots/black/s7_revealed-liner__320x568.png
+  black     s7 revealed-liner          390x844  loop/L22/shots/black/s7_revealed-liner__390x844.png
+  black     s7 revealed-mist           320x568  loop/L22/shots/black/s7_revealed-mist__320x568.png
+  black     s7 revealed-mist           390x844  loop/L22/shots/black/s7_revealed-mist__390x844.png
+  black     s7 revealed-train          320x568  loop/L22/shots/black/s7_revealed-train__320x568.png
+  black     s7 revealed-train          390x844  loop/L22/shots/black/s7_revealed-train__390x844.png
+  bright    s7 face-down               320x568  loop/L22/shots/bright/s7_face-down__320x568.png
+  bright    s7 face-down               390x844  loop/L22/shots/bright/s7_face-down__390x844.png
+  bright    s7 revealed-comet          320x568  loop/L22/shots/bright/s7_revealed-comet__320x568.png
+  bright    s7 revealed-comet          390x844  loop/L22/shots/bright/s7_revealed-comet__390x844.png
+  bright    s7 revealed-elevator       320x568  loop/L22/shots/bright/s7_revealed-elevator__320x568.png
+  bright    s7 revealed-elevator       390x844  loop/L22/shots/bright/s7_revealed-elevator__390x844.png
+  bright    s7 revealed-ferry          320x568  loop/L22/shots/bright/s7_revealed-ferry__320x568.png
+  bright    s7 revealed-ferry          390x844  loop/L22/shots/bright/s7_revealed-ferry__390x844.png
+  bright    s7 revealed-liner          320x568  loop/L22/shots/bright/s7_revealed-liner__320x568.png
+  bright    s7 revealed-liner          390x844  loop/L22/shots/bright/s7_revealed-liner__390x844.png
+  bright    s7 revealed-mist           320x568  loop/L22/shots/bright/s7_revealed-mist__320x568.png
+  bright    s7 revealed-mist           390x844  loop/L22/shots/bright/s7_revealed-mist__390x844.png
+  bright    s7 revealed-train          320x568  loop/L22/shots/bright/s7_revealed-train__320x568.png
+  bright    s7 revealed-train          390x844  loop/L22/shots/bright/s7_revealed-train__390x844.png
+  cors      s7 face-down               320x568  loop/L22/shots/cors/s7_face-down__320x568.png
+  cors      s7 face-down               390x844  loop/L22/shots/cors/s7_face-down__390x844.png
+  cors      s7 revealed-comet          320x568  loop/L22/shots/cors/s7_revealed-comet__320x568.png
+  cors      s7 revealed-comet          390x844  loop/L22/shots/cors/s7_revealed-comet__390x844.png
+  cors      s7 revealed-elevator       320x568  loop/L22/shots/cors/s7_revealed-elevator__320x568.png
+  cors      s7 revealed-elevator       390x844  loop/L22/shots/cors/s7_revealed-elevator__390x844.png
+  cors      s7 revealed-ferry          320x568  loop/L22/shots/cors/s7_revealed-ferry__320x568.png
+  cors      s7 revealed-ferry          390x844  loop/L22/shots/cors/s7_revealed-ferry__390x844.png
+  cors      s7 revealed-liner          320x568  loop/L22/shots/cors/s7_revealed-liner__320x568.png
+  cors      s7 revealed-liner          390x844  loop/L22/shots/cors/s7_revealed-liner__390x844.png
+  cors      s7 revealed-mist           320x568  loop/L22/shots/cors/s7_revealed-mist__320x568.png
+  cors      s7 revealed-mist           390x844  loop/L22/shots/cors/s7_revealed-mist__390x844.png
+  cors      s7 revealed-train          320x568  loop/L22/shots/cors/s7_revealed-train__320x568.png
+  cors      s7 revealed-train          390x844  loop/L22/shots/cors/s7_revealed-train__390x844.png
+  dark      s7 face-down               320x568  loop/L22/shots/dark/s7_face-down__320x568.png
+  dark      s7 face-down               390x844  loop/L22/shots/dark/s7_face-down__390x844.png
+  dark      s7 revealed-comet          320x568  loop/L22/shots/dark/s7_revealed-comet__320x568.png
+  dark      s7 revealed-comet          390x844  loop/L22/shots/dark/s7_revealed-comet__390x844.png
+  dark      s7 revealed-elevator       320x568  loop/L22/shots/dark/s7_revealed-elevator__320x568.png
+  dark      s7 revealed-elevator       390x844  loop/L22/shots/dark/s7_revealed-elevator__390x844.png
+  dark      s7 revealed-ferry          320x568  loop/L22/shots/dark/s7_revealed-ferry__320x568.png
+  dark      s7 revealed-ferry          390x844  loop/L22/shots/dark/s7_revealed-ferry__390x844.png
+  dark      s7 revealed-liner          320x568  loop/L22/shots/dark/s7_revealed-liner__320x568.png
+  dark      s7 revealed-liner          390x844  loop/L22/shots/dark/s7_revealed-liner__390x844.png
+  dark      s7 revealed-mist           320x568  loop/L22/shots/dark/s7_revealed-mist__320x568.png
+  dark      s7 revealed-mist           390x844  loop/L22/shots/dark/s7_revealed-mist__390x844.png
+  dark      s7 revealed-train          320x568  loop/L22/shots/dark/s7_revealed-train__320x568.png
+  dark      s7 revealed-train          390x844  loop/L22/shots/dark/s7_revealed-train__390x844.png
+  embed     s7 face-down               320x568  loop/L22/shots/embed/s7_face-down__320x568.png
+  embed     s7 face-down               390x844  loop/L22/shots/embed/s7_face-down__390x844.png
+  embed     s7 revealed-comet          320x568  loop/L22/shots/embed/s7_revealed-comet__320x568.png
+  embed     s7 revealed-comet          390x844  loop/L22/shots/embed/s7_revealed-comet__390x844.png
+  embed     s7 revealed-elevator       320x568  loop/L22/shots/embed/s7_revealed-elevator__320x568.png
+  embed     s7 revealed-elevator       390x844  loop/L22/shots/embed/s7_revealed-elevator__390x844.png
+  embed     s7 revealed-ferry          320x568  loop/L22/shots/embed/s7_revealed-ferry__320x568.png
+  embed     s7 revealed-ferry          390x844  loop/L22/shots/embed/s7_revealed-ferry__390x844.png
+  embed     s7 revealed-liner          320x568  loop/L22/shots/embed/s7_revealed-liner__320x568.png
+  embed     s7 revealed-liner          390x844  loop/L22/shots/embed/s7_revealed-liner__390x844.png
+  embed     s7 revealed-mist           320x568  loop/L22/shots/embed/s7_revealed-mist__320x568.png
+  embed     s7 revealed-mist           390x844  loop/L22/shots/embed/s7_revealed-mist__390x844.png
+  embed     s7 revealed-train          320x568  loop/L22/shots/embed/s7_revealed-train__320x568.png
+  embed     s7 revealed-train          390x844  loop/L22/shots/embed/s7_revealed-train__390x844.png
+  large     s7 face-down               320x568  loop/L22/shots/large/s7_face-down__320x568.png
+  large     s7 face-down               390x844  loop/L22/shots/large/s7_face-down__390x844.png
+  large     s7 revealed-comet          320x568  loop/L22/shots/large/s7_revealed-comet__320x568.png
+  large     s7 revealed-comet          390x844  loop/L22/shots/large/s7_revealed-comet__390x844.png
+  large     s7 revealed-elevator       320x568  loop/L22/shots/large/s7_revealed-elevator__320x568.png
+  large     s7 revealed-elevator       390x844  loop/L22/shots/large/s7_revealed-elevator__390x844.png
+  large     s7 revealed-ferry          320x568  loop/L22/shots/large/s7_revealed-ferry__320x568.png
+  large     s7 revealed-ferry          390x844  loop/L22/shots/large/s7_revealed-ferry__390x844.png
+  large     s7 revealed-liner          320x568  loop/L22/shots/large/s7_revealed-liner__320x568.png
+  large     s7 revealed-liner          390x844  loop/L22/shots/large/s7_revealed-liner__390x844.png
+  large     s7 revealed-mist           320x568  loop/L22/shots/large/s7_revealed-mist__320x568.png
+  large     s7 revealed-mist           390x844  loop/L22/shots/large/s7_revealed-mist__390x844.png
+  large     s7 revealed-train          320x568  loop/L22/shots/large/s7_revealed-train__320x568.png
+  large     s7 revealed-train          390x844  loop/L22/shots/large/s7_revealed-train__390x844.png
+  missing   s7 face-down               320x568  loop/L22/shots/missing/s7_face-down__320x568.png
+  missing   s7 face-down               390x844  loop/L22/shots/missing/s7_face-down__390x844.png
+  missing   s7 revealed-comet          320x568  loop/L22/shots/missing/s7_revealed-comet__320x568.png
+  missing   s7 revealed-comet          390x844  loop/L22/shots/missing/s7_revealed-comet__390x844.png
+  missing   s7 revealed-elevator       320x568  loop/L22/shots/missing/s7_revealed-elevator__320x568.png
+  missing   s7 revealed-elevator       390x844  loop/L22/shots/missing/s7_revealed-elevator__390x844.png
+  missing   s7 revealed-ferry          320x568  loop/L22/shots/missing/s7_revealed-ferry__320x568.png
+  missing   s7 revealed-ferry          390x844  loop/L22/shots/missing/s7_revealed-ferry__390x844.png
+  missing   s7 revealed-liner          320x568  loop/L22/shots/missing/s7_revealed-liner__320x568.png
+  missing   s7 revealed-liner          390x844  loop/L22/shots/missing/s7_revealed-liner__390x844.png
+  missing   s7 revealed-mist           320x568  loop/L22/shots/missing/s7_revealed-mist__320x568.png
+  missing   s7 revealed-mist           390x844  loop/L22/shots/missing/s7_revealed-mist__390x844.png
+  missing   s7 revealed-train          320x568  loop/L22/shots/missing/s7_revealed-train__320x568.png
+  missing   s7 revealed-train          390x844  loop/L22/shots/missing/s7_revealed-train__390x844.png
+  nocors    s7 face-down               320x568  loop/L22/shots/nocors/s7_face-down__320x568.png
+  nocors    s7 face-down               390x844  loop/L22/shots/nocors/s7_face-down__390x844.png
+  nocors    s7 revealed-comet          320x568  loop/L22/shots/nocors/s7_revealed-comet__320x568.png
+  nocors    s7 revealed-comet          390x844  loop/L22/shots/nocors/s7_revealed-comet__390x844.png
+  nocors    s7 revealed-elevator       320x568  loop/L22/shots/nocors/s7_revealed-elevator__320x568.png
+  nocors    s7 revealed-elevator       390x844  loop/L22/shots/nocors/s7_revealed-elevator__390x844.png
+  nocors    s7 revealed-ferry          320x568  loop/L22/shots/nocors/s7_revealed-ferry__320x568.png
+  nocors    s7 revealed-ferry          390x844  loop/L22/shots/nocors/s7_revealed-ferry__390x844.png
+  nocors    s7 revealed-liner          320x568  loop/L22/shots/nocors/s7_revealed-liner__320x568.png
+  nocors    s7 revealed-liner          390x844  loop/L22/shots/nocors/s7_revealed-liner__390x844.png
+  nocors    s7 revealed-mist           320x568  loop/L22/shots/nocors/s7_revealed-mist__320x568.png
+  nocors    s7 revealed-mist           390x844  loop/L22/shots/nocors/s7_revealed-mist__390x844.png
+  nocors    s7 revealed-train          320x568  loop/L22/shots/nocors/s7_revealed-train__320x568.png
+  nocors    s7 revealed-train          390x844  loop/L22/shots/nocors/s7_revealed-train__390x844.png
+  none      s7 face-down               320x568  loop/L22/shots/none/s7_face-down__320x568.png
+  none      s7 face-down               390x844  loop/L22/shots/none/s7_face-down__390x844.png
+  none      s7 revealed-comet          320x568  loop/L22/shots/none/s7_revealed-comet__320x568.png
+  none      s7 revealed-comet          390x844  loop/L22/shots/none/s7_revealed-comet__390x844.png
+  none      s7 revealed-elevator       320x568  loop/L22/shots/none/s7_revealed-elevator__320x568.png
+  none      s7 revealed-elevator       390x844  loop/L22/shots/none/s7_revealed-elevator__390x844.png
+  none      s7 revealed-ferry          320x568  loop/L22/shots/none/s7_revealed-ferry__320x568.png
+  none      s7 revealed-ferry          390x844  loop/L22/shots/none/s7_revealed-ferry__390x844.png
+  none      s7 revealed-liner          320x568  loop/L22/shots/none/s7_revealed-liner__320x568.png
+  none      s7 revealed-liner          390x844  loop/L22/shots/none/s7_revealed-liner__390x844.png
+  none      s7 revealed-mist           320x568  loop/L22/shots/none/s7_revealed-mist__320x568.png
+  none      s7 revealed-mist           390x844  loop/L22/shots/none/s7_revealed-mist__390x844.png
+  none      s7 revealed-train          320x568  loop/L22/shots/none/s7_revealed-train__320x568.png
+  none      s7 revealed-train          390x844  loop/L22/shots/none/s7_revealed-train__390x844.png
+  slow      s7 face-down               320x568  loop/L22/shots/slow/s7_face-down__320x568.png
+  slow      s7 face-down               390x844  loop/L22/shots/slow/s7_face-down__390x844.png
+  slow      s7 revealed-comet          320x568  loop/L22/shots/slow/s7_revealed-comet__320x568.png
+  slow      s7 revealed-comet          390x844  loop/L22/shots/slow/s7_revealed-comet__390x844.png
+  slow      s7 revealed-elevator       320x568  loop/L22/shots/slow/s7_revealed-elevator__320x568.png
+  slow      s7 revealed-elevator       390x844  loop/L22/shots/slow/s7_revealed-elevator__390x844.png
+  slow      s7 revealed-ferry          320x568  loop/L22/shots/slow/s7_revealed-ferry__320x568.png
+  slow      s7 revealed-ferry          390x844  loop/L22/shots/slow/s7_revealed-ferry__390x844.png
+  slow      s7 revealed-liner          320x568  loop/L22/shots/slow/s7_revealed-liner__320x568.png
+  slow      s7 revealed-liner          390x844  loop/L22/shots/slow/s7_revealed-liner__390x844.png
+  slow      s7 revealed-mist           320x568  loop/L22/shots/slow/s7_revealed-mist__320x568.png
+  slow      s7 revealed-mist           390x844  loop/L22/shots/slow/s7_revealed-mist__390x844.png
+  slow      s7 revealed-train          320x568  loop/L22/shots/slow/s7_revealed-train__320x568.png
+  slow      s7 revealed-train          390x844  loop/L22/shots/slow/s7_revealed-train__390x844.png
+  small     s7 face-down               320x568  loop/L22/shots/small/s7_face-down__320x568.png
+  small     s7 face-down               390x844  loop/L22/shots/small/s7_face-down__390x844.png
+  small     s7 revealed-comet          320x568  loop/L22/shots/small/s7_revealed-comet__320x568.png
+  small     s7 revealed-comet          390x844  loop/L22/shots/small/s7_revealed-comet__390x844.png
+  small     s7 revealed-elevator       320x568  loop/L22/shots/small/s7_revealed-elevator__320x568.png
+  small     s7 revealed-elevator       390x844  loop/L22/shots/small/s7_revealed-elevator__390x844.png
+  small     s7 revealed-ferry          320x568  loop/L22/shots/small/s7_revealed-ferry__320x568.png
+  small     s7 revealed-ferry          390x844  loop/L22/shots/small/s7_revealed-ferry__390x844.png
+  small     s7 revealed-liner          320x568  loop/L22/shots/small/s7_revealed-liner__320x568.png
+  small     s7 revealed-liner          390x844  loop/L22/shots/small/s7_revealed-liner__390x844.png
+  small     s7 revealed-mist           320x568  loop/L22/shots/small/s7_revealed-mist__320x568.png
+  small     s7 revealed-mist           390x844  loop/L22/shots/small/s7_revealed-mist__390x844.png
+  small     s7 revealed-train          320x568  loop/L22/shots/small/s7_revealed-train__320x568.png
+  small     s7 revealed-train          390x844  loop/L22/shots/small/s7_revealed-train__390x844.png
+  tall      s7 face-down               320x568  loop/L22/shots/tall/s7_face-down__320x568.png
+  tall      s7 face-down               390x844  loop/L22/shots/tall/s7_face-down__390x844.png
+  tall      s7 revealed-comet          320x568  loop/L22/shots/tall/s7_revealed-comet__320x568.png
+  tall      s7 revealed-comet          390x844  loop/L22/shots/tall/s7_revealed-comet__390x844.png
+  tall      s7 revealed-elevator       320x568  loop/L22/shots/tall/s7_revealed-elevator__320x568.png
+  tall      s7 revealed-elevator       390x844  loop/L22/shots/tall/s7_revealed-elevator__390x844.png
+  tall      s7 revealed-ferry          320x568  loop/L22/shots/tall/s7_revealed-ferry__320x568.png
+  tall      s7 revealed-ferry          390x844  loop/L22/shots/tall/s7_revealed-ferry__390x844.png
+  tall      s7 revealed-liner          320x568  loop/L22/shots/tall/s7_revealed-liner__320x568.png
+  tall      s7 revealed-liner          390x844  loop/L22/shots/tall/s7_revealed-liner__390x844.png
+  tall      s7 revealed-mist           320x568  loop/L22/shots/tall/s7_revealed-mist__320x568.png
+  tall      s7 revealed-mist           390x844  loop/L22/shots/tall/s7_revealed-mist__390x844.png
+  tall      s7 revealed-train          320x568  loop/L22/shots/tall/s7_revealed-train__320x568.png
+  tall      s7 revealed-train          390x844  loop/L22/shots/tall/s7_revealed-train__390x844.png
+  white     s7 face-down               320x568  loop/L22/shots/white/s7_face-down__320x568.png
+  white     s7 face-down               390x844  loop/L22/shots/white/s7_face-down__390x844.png
+  white     s7 revealed-comet          320x568  loop/L22/shots/white/s7_revealed-comet__320x568.png
+  white     s7 revealed-comet          390x844  loop/L22/shots/white/s7_revealed-comet__390x844.png
+  white     s7 revealed-elevator       320x568  loop/L22/shots/white/s7_revealed-elevator__320x568.png
+  white     s7 revealed-elevator       390x844  loop/L22/shots/white/s7_revealed-elevator__390x844.png
+  white     s7 revealed-ferry          320x568  loop/L22/shots/white/s7_revealed-ferry__320x568.png
+  white     s7 revealed-ferry          390x844  loop/L22/shots/white/s7_revealed-ferry__390x844.png
+  white     s7 revealed-liner          320x568  loop/L22/shots/white/s7_revealed-liner__320x568.png
+  white     s7 revealed-liner          390x844  loop/L22/shots/white/s7_revealed-liner__390x844.png
+  white     s7 revealed-mist           320x568  loop/L22/shots/white/s7_revealed-mist__320x568.png
+  white     s7 revealed-mist           390x844  loop/L22/shots/white/s7_revealed-mist__390x844.png
+  white     s7 revealed-train          320x568  loop/L22/shots/white/s7_revealed-train__320x568.png
+  white     s7 revealed-train          390x844  loop/L22/shots/white/s7_revealed-train__390x844.png
+  wide      s7 face-down               320x568  loop/L22/shots/wide/s7_face-down__320x568.png
+  wide      s7 face-down               390x844  loop/L22/shots/wide/s7_face-down__390x844.png
+  wide      s7 revealed-comet          320x568  loop/L22/shots/wide/s7_revealed-comet__320x568.png
+  wide      s7 revealed-comet          390x844  loop/L22/shots/wide/s7_revealed-comet__390x844.png
+  wide      s7 revealed-elevator       320x568  loop/L22/shots/wide/s7_revealed-elevator__320x568.png
+  wide      s7 revealed-elevator       390x844  loop/L22/shots/wide/s7_revealed-elevator__390x844.png
+  wide      s7 revealed-ferry          320x568  loop/L22/shots/wide/s7_revealed-ferry__320x568.png
+  wide      s7 revealed-ferry          390x844  loop/L22/shots/wide/s7_revealed-ferry__390x844.png
+  wide      s7 revealed-liner          320x568  loop/L22/shots/wide/s7_revealed-liner__320x568.png
+  wide      s7 revealed-liner          390x844  loop/L22/shots/wide/s7_revealed-liner__390x844.png
+  wide      s7 revealed-mist           320x568  loop/L22/shots/wide/s7_revealed-mist__320x568.png
+  wide      s7 revealed-mist           390x844  loop/L22/shots/wide/s7_revealed-mist__390x844.png
+  wide      s7 revealed-train          320x568  loop/L22/shots/wide/s7_revealed-train__320x568.png
+  wide      s7 revealed-train          390x844  loop/L22/shots/wide/s7_revealed-train__390x844.png

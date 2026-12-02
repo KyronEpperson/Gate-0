@@ -1,0 +1,22 @@
+== layout
+  ok   layout 320x568: 4 lines >= 12px, within 85% width, inside the screen
+  ok   layout 320x568: no page errors []
+  ok   layout 320x568 slot: 4 lines >= 12px, within 85% width, inside the screen, over the 40-60% scrim
+  ok   layout 320x568 slot: no page errors []
+  ok   layout 360x740: 4 lines >= 12px, within 85% width, inside the screen
+  ok   layout 360x740: no page errors []
+  ok   layout 360x740 slot: 4 lines >= 12px, within 85% width, inside the screen, over the 40-60% scrim
+  ok   layout 360x740 slot: no page errors []
+  ok   layout 390x844: 4 lines >= 12px, within 85% width, inside the screen
+  ok   layout 390x844: no page errors []
+  ok   layout 390x844 slot: 4 lines >= 12px, within 85% width, inside the screen, over the 40-60% scrim
+  ok   layout 390x844 slot: no page errors []
+  ok   layout 414x896: 4 lines >= 12px, within 85% width, inside the screen
+  ok   layout 414x896: no page errors []
+  ok   layout 414x896 slot: 4 lines >= 12px, within 85% width, inside the screen, over the 40-60% scrim
+  ok   layout 414x896 slot: no page errors []
+  ok   layout 844x390: 4 lines >= 12px, within 85% width, inside the screen
+  ok   layout 844x390: no page errors []
+  ok   layout 844x390 slot: 4 lines >= 12px, within 85% width, inside the screen, over the 40-60% scrim
+  ok   layout 844x390 slot: no page errors []
+L23 check (index.html, layout): 20 checks, 0 failed

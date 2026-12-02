@@ -1,0 +1,8 @@
+PASS  node --check core.js
+PASS  node l25_test.js core.js
+    l25_test: 56 passed, 0 failed
+PASS  node timers_test.js core.js
+    timers_test: 340 passed, 0 failed
+PASS  python3 l25_browser.py --page index.html --shots shots
+    [l25] PASS  20/20 L25 browser checks
+L25 check: PASS

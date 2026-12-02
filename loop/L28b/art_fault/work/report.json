@@ -1,0 +1,169 @@
+{
+ "groups": [
+  {
+   "owner": "src/core/core.js",
+   "check": "load",
+   "screen": "s9",
+   "sel": "arrival slot",
+   "text": "",
+   "note": "",
+   "sev": 90,
+   "worst": {
+    "check": "load",
+    "sev": 90,
+    "variant": "nocors",
+    "size": "390x844",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.js",
+    "sel": "arrival slot",
+    "text": "",
+    "numbers": {
+     "status": "failed net::ERR_FAILED",
+     "decoded": null,
+     "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png",
+     "slotLayer": "absent"
+    },
+    "crop": "shots/crops/s9_step-1-arrival__390x844__load__9efe931d.png",
+    "note": ""
+   },
+   "variants": [
+    "nocors"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 94.0,
+   "n": 1
+  },
+  {
+   "owner": "src/core/core.js",
+   "check": "load",
+   "screen": "s9",
+   "sel": "gone-404 slot",
+   "text": "",
+   "note": "",
+   "sev": 90,
+   "worst": {
+    "check": "load",
+    "sev": 90,
+    "variant": "nocors",
+    "size": "390x844",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.js",
+    "sel": "gone-404 slot",
+    "text": "",
+    "numbers": {
+     "status": "failed net::ERR_BLOCKED_BY_ORB",
+     "decoded": null,
+     "url": "http://127.0.0.1:8771/nocors/art/bright/gone-404.png",
+     "slotLayer": "absent"
+    },
+    "crop": "shots/crops/s9_step-1-arrival__390x844__load__9efe931d.png",
+    "note": ""
+   },
+   "variants": [
+    "nocors"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 94.0,
+   "n": 1
+  }
+ ],
+ "failures": [],
+ "text": {
+  "boxes": 0,
+  "over": 0,
+  "unsynced": 0
+ },
+ "stats": {
+  "slots": 0,
+  "draws": 0,
+  "cards": 2,
+  "fallback": 0,
+  "staleRaw": [],
+  "infos": []
+ },
+ "pageSizes": {
+  "nocors": 365638
+ },
+ "head": "page /home/claude/gate0_app/loop/L28b/seed_404.html",
+ "staleRaw": [],
+ "timing": {
+  "locked": 3.259526491165161,
+  "wait": 9.298324584960938e-05,
+  "skipped": 0,
+  "ran": 1,
+  "wallS": 4
+ },
+ "info": [],
+ "coverage": [
+  [
+   "nocors",
+   "s9 preview-share",
+   "390x844",
+   "shots/nocors/s9_preview-share__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/nocors/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/nocors/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/nocors/s9_step-2-affirmation__390x844.png"
+  ]
+ ],
+ "findings": [
+  {
+   "check": "load",
+   "variant": "nocors",
+   "size": "390x844",
+   "state": "s9 step-1-arrival",
+   "screen": "s9",
+   "owner": "src/core/core.js",
+   "sel": "arrival slot",
+   "text": "",
+   "numbers": {
+    "status": "failed net::ERR_FAILED",
+    "decoded": null,
+    "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png",
+    "slotLayer": "absent"
+   }
+  },
+  {
+   "check": "load",
+   "variant": "nocors",
+   "size": "390x844",
+   "state": "s9 step-1-arrival",
+   "screen": "s9",
+   "owner": "src/core/core.js",
+   "sel": "gone-404 slot",
+   "text": "",
+   "numbers": {
+    "status": "failed net::ERR_BLOCKED_BY_ORB",
+    "decoded": null,
+    "url": "http://127.0.0.1:8771/nocors/art/bright/gone-404.png",
+    "slotLayer": "absent"
+   }
+  }
+ ]
+}

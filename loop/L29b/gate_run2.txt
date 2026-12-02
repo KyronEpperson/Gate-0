@@ -1,0 +1,28 @@
+regress: 7 checks on /home/claude/gate0_app/loop/L29/index.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29b/gate_2
+  L24            ok    186.4s       181/0  (expected 181/0) 
+  L12            ok    215.6s       507/0  (expected 507/0) 
+  L15            ok     34.6s        84/0  (expected 84/0) 
+  L11            ok     94.4s        79/0  (expected 79/0) 
+  L27:4          ok     28.6s         8/0  (expected 8/0) 
+  L19            ok     63.9s       147/0  (expected 147/0) 
+  L27:merged     FAIL   38.9s         5/1  (expected 6/0) exit 1; counts 5/1 != expected 6/0
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L11            s9 journal entry          79/0          79/0    94.4  PASS
+L12            focus on screen change   507/0         507/0   215.6  PASS
+L15            s5 focus per step         84/0          84/0    34.6  PASS
+L19            records focus, fold      147/0         147/0    63.9  PASS
+L24            entrance and home        181/0         181/0   186.4  PASS
+L27:merged     text over pictures         6/0           5/1    38.9  FAIL exit 1; counts 5/1 != expected 6/0
+L27:4          text over pictures         8/0           8/0    28.6  PASS
+
+regress: 6/7 checks match the manifest, 1011 assertions passed, wall 353 s (jobs 2)
+FAIL L27:merged: exit 1; counts 5/1 != expected 6/0 (log /home/claude/gate0_app/loop/L29b/gate_2/L27-merged.log)
+regress gate: 6/7 units match (11 deep skipped, use --all)
+
+real	5m53.153s
+user	1m12.124s
+sys	0m18.528s
+exit_flock_python 1

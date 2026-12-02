@@ -1,0 +1,26 @@
+=== A 18:31:41 waiting for lock
+=== A 18:37:19 exit 0
+  [A] night 12 wish    s4 > s5 > s7 > s8 > s9 > home (13.5s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 14 heap 3.8MB journal 12
+[A] wrote /home/claude/gate0_app/loop/L30/pass_A.json (176.1 s, complete=True)
+wrote /home/claude/gate0_app/loop/L30/report.txt
+=== seed-listener 18:37:19 waiting for lock
+=== seed-listener 18:43:46 exit 0
+  [seed-listener] night  4 wish    s4 > s5 > s6 > s7 > s8 > s9 > home (14.4s) win/doc listeners 11/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 33 heap 3.5MB journal 4
+[seed-listener] wrote /home/claude/gate0_app/loop/L30/pass_seed-listener.json (60.1 s, complete=True)
+wrote /home/claude/gate0_app/loop/L30/report.txt
+=== seed-canvas 18:43:46 waiting for lock
+=== seed-canvas 18:48:55 exit 0
+  [seed-canvas] night  4 wish    s4 > s5 > s6 > s7 > s8 > s9 > home (14.3s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 6 ctx 19 detached 59 heap 3.5MB journal 4
+[seed-canvas] wrote /home/claude/gate0_app/loop/L30/pass_seed-canvas.json (60.1 s, complete=True)
+wrote /home/claude/gate0_app/loop/L30/report.txt
+=== B 18:48:55 waiting for lock
+=== B 18:58:59 exit 0
+  [B] night 12 wish    s4 > s5 > s7 > s8 > s9 > home (25.9s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 2 detached 14 heap 3.9MB journal 12
+[B] wrote /home/claude/gate0_app/loop/L30/pass_B.json (338.0 s, complete=True)
+wrote /home/claude/gate0_app/loop/L30/report.txt
+wrote /home/claude/gate0_app/loop/L30/report.txt
+check exit 0
+  ok   node --check instrument.js 
+  ok   node --check three_count.js 
+L30 check: PASS
+ALLDONE

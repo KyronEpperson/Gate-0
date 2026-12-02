@@ -1,0 +1,58 @@
+--- loop/L16/check.py	2026-11-12 21:42:31.326123004 +0900
++++ test/regress/checks/L16/check.py	2026-11-16 12:39:03.909278775 +0900
+@@ -27,6 +27,9 @@
+     off once finished. (CSS animation time does not follow the stepped clock exactly, so the end is read from
+     the animation's timing and forced with Animation.finish().)
+ """
++import os as _os  # regress: page/tree/output come from test/regress/run.py
++G0_ROOT = _os.environ.get('G0_ROOT', '')
++G0_OUT = _os.environ.get('G0_OUT') or __import__('tempfile').mkdtemp(prefix='g0_regress_')
+ import json
+ import os
+ import re
+@@ -34,13 +37,15 @@
+ from pathlib import Path
+ 
+ HERE = Path(__file__).resolve().parent
+-APP = HERE.parent.parent
++APP = HERE.parents[3]
+ sys.path.insert(0, str(APP / "test"))
+ from full_flow import serve, page_for, CDN  # noqa: E402  (read only)
+ from playwright.sync_api import sync_playwright  # noqa: E402
+ 
+-BEFORE = "--before" in sys.argv
+-SHOTS = "--no-shots" not in sys.argv and not BEFORE
++BEFORE = False
++SHOTS = "--shots" in sys.argv
++PAGE = Path(sys.argv[sys.argv.index("--page") + 1]).resolve()
++APP = Path(G0_ROOT)
+ RIDES = ["train", "ferry", "comet", "liner", "mist", "elevator"]
+ PORTRAIT = [(320, 568), (360, 740), (390, 844), (414, 896)]
+ LAND = (844, 390)
+@@ -193,7 +198,7 @@
+ 
+ 
+ def run():
+-    page_path = make_before() if BEFORE else HERE / "index.html"
++    page_path = PAGE
+     root, url_path, body, _ = page_for(page_path)
+     httpd = serve(APP, (url_path, body))
+     base = f"http://127.0.0.1:{httpd.server_address[1]}"
+@@ -275,7 +280,7 @@
+                           + f" live={[e['text'][:14] for e in live if e['t'] >= t_mount - 1]}")
+                     if SHOTS and (w, h) in [(320, 568), (390, 844), LAND]:
+                         pg.wait_for_timeout(1300)   # let the real-time CSS transitions finish for the picture
+-                        pg.screenshot(path=str(HERE / f"s7_{ride}{'_art' if art else ''}_{w}x{h}.png"))
++                        pg.screenshot(path=str(Path(G0_OUT) / f"s7_{ride}{'_art' if art else ''}_{w}x{h}.png"))
+                     pg.evaluate("() => Gate0.go('home')")
+                     pg.clock.run_for(600)
+                     pg.evaluate("() => { window.__live = []; if (window.__urlOrig) Gate0.assets.url = window.__urlOrig; }")
+@@ -285,7 +290,7 @@
+             br.close()
+             httpd.shutdown()
+     name = "check_results_before.json" if BEFORE else "check_results.json"
+-    (HERE / name).write_text(json.dumps({"page": str(page_path), "passed": PASSES, "failed": len(FAILS),
++    (Path(G0_OUT) / name).write_text(json.dumps({"page": str(page_path), "passed": PASSES, "failed": len(FAILS),
+                                          "fails": FAILS, "cases": RESULTS}, ensure_ascii=False, indent=1),
+                              encoding="utf-8")
+     print(f"\nL16 check ({'BEFORE: old s7' if BEFORE else 'new s7'}): {PASSES + len(FAILS)} checks, {len(FAILS)} failed")

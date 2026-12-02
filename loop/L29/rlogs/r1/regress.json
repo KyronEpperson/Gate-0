@@ -1,0 +1,42 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/index.html",
+ "wall": 63.6,
+ "results": [
+  {
+   "name": "L15",
+   "id": "L15",
+   "what": "s5 focus per step",
+   "expect": {
+    "passed": 84,
+    "failed": 0
+   },
+   "got": null,
+   "exit": 1,
+   "seconds": 0.1,
+   "ok": false,
+   "problems": [
+    "exit 1",
+    "no count line"
+   ],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/r1/L15.log"
+  },
+  {
+   "name": "L19",
+   "id": "L19",
+   "what": "records focus, fold",
+   "expect": {
+    "passed": 147,
+    "failed": 0
+   },
+   "got": {
+    "passed": 147,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 63.6,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/r1/L19.log"
+  }
+ ]
+}

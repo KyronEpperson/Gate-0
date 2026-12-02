@@ -1,0 +1,7992 @@
+{
+ "pass": "B",
+ "cfg": {
+  "nights": 12,
+  "k": 8,
+  "three": "blocked",
+  "cpu": 4,
+  "dpr": 2,
+  "windows": true,
+  "seed": null
+ },
+ "complete": true,
+ "nights": [
+  {
+   "path": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 1,
+   "journalBefore": 0,
+   "journalAfter": 1,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "comet",
+    "summary": "",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 24.3,
+   "night": 1,
+   "type": "plain",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 203,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 10,
+     "contexts": {
+      "2d": 11
+     },
+     "audio": 0,
+     "timers": 268,
+     "listenersByOwner": {
+      "core/core.js": 51,
+      "core/fx.js": 6,
+      "screens/profile.js": 9,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 4,
+      "screens/s5.js": 12,
+      "screens/s6.js": 3,
+      "screens/s7.js": 7,
+      "screens/s9.js": 11,
+      "screens/home.js": 6
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2995,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 61
+    },
+    "weak": {
+     "detached": {
+      "total": 5,
+      "keys": {
+       "compositionstart | screens/profile.js @screens/profile.js:67": 1,
+       "compositionend | screens/profile.js @screens/profile.js:68": 1,
+       "keydown | screens/profile.js @screens/profile.js:69": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:82": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:121": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3401436,
+    "elements": {
+     "total": 15,
+     "detached": 6,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       5
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 1,
+   "journalAfter": 2,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "train",
+    "summary": "",
+    "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 22.8,
+   "night": 2,
+   "type": "hopeful",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 398,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 19,
+     "contexts": {
+      "2d": 20
+     },
+     "audio": 0,
+     "timers": 367,
+     "listenersByOwner": {
+      "core/core.js": 73,
+      "core/fx.js": 6,
+      "screens/profile.js": 9,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 8,
+      "screens/s5.js": 24,
+      "screens/s6.js": 3,
+      "screens/s7.js": 14,
+      "screens/s9.js": 22,
+      "screens/home.js": 12
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 3061,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 5,
+      "keys": {
+       "compositionstart | screens/profile.js @screens/profile.js:67": 1,
+       "compositionend | screens/profile.js @screens/profile.js:68": 1,
+       "keydown | screens/profile.js @screens/profile.js:69": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:82": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:121": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3534748,
+    "elements": {
+     "total": 16,
+     "detached": 6,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       5
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 2,
+   "journalAfter": 3,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "mist",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+    "actionDone": false,
+    "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 36.5,
+   "night": 3,
+   "type": "heavy",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 600,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 32,
+     "contexts": {
+      "2d": 33
+     },
+     "audio": 0,
+     "timers": 490,
+     "listenersByOwner": {
+      "core/core.js": 103,
+      "core/fx.js": 6,
+      "screens/profile.js": 12,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 12,
+      "screens/s5.js": 42,
+      "screens/s6.js": 3,
+      "screens/s7.js": 21,
+      "screens/s9.js": 33,
+      "screens/home.js": 24,
+      "screens/universe.js": 3
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2614,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 61
+    },
+    "weak": {
+     "detached": {
+      "total": 5,
+      "keys": {
+       "compositionstart | screens/profile.js @screens/profile.js:67": 1,
+       "compositionend | screens/profile.js @screens/profile.js:68": 1,
+       "keydown | screens/profile.js @screens/profile.js:69": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:82": 1,
+       "click | screens/s6.js via core/core.js @screens/s6.js:121": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3607648,
+    "elements": {
+     "total": 16,
+     "detached": 6,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       5
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 1,
+   "journalBefore": 3,
+   "journalAfter": 4,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "liner",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+    "actionDone": false,
+    "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 28.9,
+   "night": 4,
+   "type": "wish",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 952,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 45,
+     "contexts": {
+      "2d": 46
+     },
+     "audio": 0,
+     "timers": 607,
+     "listenersByOwner": {
+      "core/core.js": 138,
+      "core/fx.js": 6,
+      "screens/profile.js": 46,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 16,
+      "screens/s5.js": 68,
+      "screens/s6.js": 22,
+      "screens/s7.js": 28,
+      "screens/s9.js": 44,
+      "screens/home.js": 30,
+      "screens/universe.js": 3
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2711,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 61
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3657340,
+    "elements": {
+     "total": 24,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 4,
+   "journalAfter": 5,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "mist",
+    "summary": "",
+    "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 17.8,
+   "night": 5,
+   "type": "plain",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 1142,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 54,
+     "contexts": {
+      "2d": 55
+     },
+     "audio": 0,
+     "timers": 715,
+     "listenersByOwner": {
+      "core/core.js": 166,
+      "core/fx.js": 6,
+      "screens/profile.js": 51,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 20,
+      "screens/s5.js": 80,
+      "screens/s6.js": 22,
+      "screens/s7.js": 35,
+      "screens/s9.js": 55,
+      "screens/home.js": 42,
+      "screens/universe.js": 3
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2771,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 61
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3753244,
+    "elements": {
+     "total": 25,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 5,
+   "journalAfter": 6,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "elevator",
+    "summary": "",
+    "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+    "actionDone": false,
+    "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 17.7,
+   "night": 6,
+   "type": "hopeful",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 1332,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 63,
+     "contexts": {
+      "2d": 64
+     },
+     "audio": 0,
+     "timers": 812,
+     "listenersByOwner": {
+      "core/core.js": 188,
+      "core/fx.js": 6,
+      "screens/profile.js": 51,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 24,
+      "screens/s5.js": 92,
+      "screens/s6.js": 22,
+      "screens/s7.js": 42,
+      "screens/s9.js": 66,
+      "screens/home.js": 48,
+      "screens/universe.js": 3
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 3206,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 60
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3759240,
+    "elements": {
+     "total": 25,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 6,
+   "journalAfter": 7,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "liner",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+    "actionDone": false,
+    "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 26.4,
+   "night": 7,
+   "type": "heavy",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 1535,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 76,
+     "contexts": {
+      "2d": 77
+     },
+     "audio": 0,
+     "timers": 938,
+     "listenersByOwner": {
+      "core/core.js": 218,
+      "core/fx.js": 6,
+      "screens/profile.js": 54,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 28,
+      "screens/s5.js": 111,
+      "screens/s6.js": 22,
+      "screens/s7.js": 49,
+      "screens/s9.js": 77,
+      "screens/home.js": 60,
+      "screens/universe.js": 10
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2563,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 64
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3729564,
+    "elements": {
+     "total": 25,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 7,
+   "journalAfter": 8,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "mist",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+    "actionDone": false,
+    "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 22.2,
+   "night": 8,
+   "type": "wish",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 1749,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 89,
+     "contexts": {
+      "2d": 90
+     },
+     "audio": 0,
+     "timers": 1048,
+     "listenersByOwner": {
+      "core/core.js": 242,
+      "core/fx.js": 6,
+      "screens/profile.js": 54,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 32,
+      "screens/s5.js": 137,
+      "screens/s6.js": 22,
+      "screens/s7.js": 56,
+      "screens/s9.js": 88,
+      "screens/home.js": 66,
+      "screens/universe.js": 10
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2696,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 61
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3732100,
+    "elements": {
+     "total": 25,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 8,
+   "journalAfter": 9,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "plain",
+    "wishCategory": null,
+    "ride": "comet",
+    "summary": "",
+    "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+    "actionDone": false,
+    "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 22.8,
+   "night": 9,
+   "type": "plain",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 1938,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 98,
+     "contexts": {
+      "2d": 99
+     },
+     "audio": 0,
+     "timers": 1157,
+     "listenersByOwner": {
+      "core/core.js": 270,
+      "core/fx.js": 6,
+      "screens/profile.js": 59,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 36,
+      "screens/s5.js": 149,
+      "screens/s6.js": 22,
+      "screens/s7.js": 63,
+      "screens/s9.js": 99,
+      "screens/home.js": 78,
+      "screens/universe.js": 10
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 3034,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 61
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3877452,
+    "elements": {
+     "total": 25,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 9,
+   "journalAfter": 10,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "hopeful",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "",
+    "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+    "actionDone": false,
+    "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 23.5,
+   "night": 10,
+   "type": "hopeful",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 2129,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 107,
+     "contexts": {
+      "2d": 108
+     },
+     "audio": 0,
+     "timers": 1255,
+     "listenersByOwner": {
+      "core/core.js": 292,
+      "core/fx.js": 6,
+      "screens/profile.js": 59,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 40,
+      "screens/s5.js": 161,
+      "screens/s6.js": 22,
+      "screens/s7.js": 70,
+      "screens/s9.js": 110,
+      "screens/home.js": 84,
+      "screens/universe.js": 10
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2733,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 62
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3910236,
+    "elements": {
+     "total": 25,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 10,
+   "journalAfter": 11,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "heavy",
+    "wishCategory": null,
+    "ride": "ferry",
+    "summary": "오늘 회의에서 했던 말이 계속 마음에",
+    "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+    "actionDone": false,
+    "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 38.0,
+   "night": 11,
+   "type": "heavy",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 2336,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 120,
+     "contexts": {
+      "2d": 121
+     },
+     "audio": 0,
+     "timers": 1374,
+     "listenersByOwner": {
+      "core/core.js": 322,
+      "core/fx.js": 6,
+      "screens/profile.js": 62,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 44,
+      "screens/s5.js": 180,
+      "screens/s6.js": 22,
+      "screens/s7.js": 77,
+      "screens/s9.js": 121,
+      "screens/home.js": 96,
+      "screens/universe.js": 21
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 2819,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 61
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3884528,
+    "elements": {
+     "total": 25,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "path": [
+    "s4",
+    "s5",
+    "s7",
+    "s8",
+    "s9",
+    "home"
+   ],
+   "s6": 0,
+   "journalBefore": 11,
+   "journalAfter": 12,
+   "entry": {
+    "date": "2026-11-12",
+    "night": "wish",
+    "wishCategory": "love",
+    "ride": "elevator",
+    "summary": "그 사람과 다시 편하게 웃으며 이야기",
+    "action": "내일, 책상 위 한 곳만 정리해보세요",
+    "actionDone": false,
+    "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+   },
+   "sessionAtS4": {
+    "night": null,
+    "wishCategory": null,
+    "text": "",
+    "ride": null,
+    "affirmation": null,
+    "futureNote": null,
+    "action": null,
+    "actionAccepted": false,
+    "email": null
+   },
+   "seconds": 25.9,
+   "night": 12,
+   "type": "wish",
+   "rest": {
+    "win": {
+     "total": 7,
+     "byType": {
+      "error": 1,
+      "unhandledrejection": 1,
+      "pagehide": 1,
+      "pageshow": 1,
+      "focus": 1,
+      "hashchange": 1,
+      "resize": 1
+     },
+     "byOwner": {
+      "core/core.js": 6,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "error | core/core.js @core/core.js:76": 1,
+      "unhandledrejection | core/core.js @core/core.js:76": 1,
+      "pagehide | core/core.js @core/core.js:76": 1,
+      "pageshow | core/core.js @core/core.js:76": 1,
+      "focus | core/core.js @core/core.js:76": 1,
+      "hashchange | core/core.js @core/core.js:76": 1,
+      "resize | core/fx.js @core/fx.js:503": 1
+     }
+    },
+    "doc": {
+     "total": 20,
+     "byType": {
+      "visibilitychange": 2,
+      "freeze": 1,
+      "resume": 1,
+      "pointerdown": 4,
+      "touchstart": 4,
+      "keydown": 4,
+      "keyup": 1,
+      "mousedown": 1,
+      "focusin": 1,
+      "DOMContentLoaded": 1
+     },
+     "byOwner": {
+      "core/core.js": 16,
+      "screens/profile.js": 3,
+      "core/fx.js": 1
+     },
+     "keys": {
+      "visibilitychange | core/core.js @core/core.js:76": 1,
+      "freeze | core/core.js @core/core.js:76": 1,
+      "resume | core/core.js @core/core.js:76": 1,
+      "pointerdown | core/core.js @core/core.js:76": 3,
+      "touchstart | core/core.js @core/core.js:76": 3,
+      "keydown | core/core.js @core/core.js:76": 3,
+      "keyup | core/core.js @core/core.js:76": 1,
+      "mousedown | core/core.js @core/core.js:76": 1,
+      "focusin | core/core.js @core/core.js:76": 1,
+      "keydown | screens/profile.js @screens/profile.js:99": 1,
+      "pointerdown | screens/profile.js @screens/profile.js:102": 1,
+      "touchstart | screens/profile.js @screens/profile.js:105": 1,
+      "DOMContentLoaded | core/core.js @core/core.js:76": 1,
+      "visibilitychange | core/fx.js @core/fx.js:489": 1
+     }
+    },
+    "nodeLive": 11,
+    "timers": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "intervals": {
+     "total": 0,
+     "byOwner": {}
+    },
+    "rafPending": {
+     "total": 1,
+     "byOwner": {
+      "core/fx.js": 1
+     }
+    },
+    "anim": {
+     "total": 0,
+     "byKey": {}
+    },
+    "harness": {
+     "window __playwright_global_listeners_check__": 1,
+     "window mousemove": 1,
+     "window pointerdown": 1,
+     "window pointerup": 1,
+     "window touchstart": 1,
+     "window touchend": 1,
+     "window touchcancel": 1,
+     "window mousedown": 1,
+     "window mouseup": 1,
+     "window click": 1,
+     "window auxclick": 1,
+     "window dblclick": 1,
+     "window contextmenu": 1
+    },
+    "canvasDom": {
+     "total": 1,
+     "byClass": {
+      "(no class)": 1
+     }
+    },
+    "domElements": 48,
+    "storageChars": 2537,
+    "journal": [
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "train",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "지금은 아무것도 하지 않고 쉬어도 됩니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "liner",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "mist",
+      "summary": "",
+      "action": "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "elevator",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "내일의 가능성은 벌써 당신 쪽으로 열려 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "liner",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 집 밖으로 나가 5분만 걸어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "mist",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요",
+      "actionDone": false,
+      "affirmation": "당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "plain",
+      "wishCategory": null,
+      "ride": "comet",
+      "summary": "",
+      "action": "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      "actionDone": false,
+      "affirmation": "당신은 지금 이대로 편안히 쉬어도 되는 사람입니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "hopeful",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "",
+      "action": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+      "actionDone": false,
+      "affirmation": "당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "heavy",
+      "wishCategory": null,
+      "ride": "ferry",
+      "summary": "오늘 회의에서 했던 말이 계속 마음에",
+      "action": "내일, 좋아하는 노래 한 곡을 끝까지 들어보세요",
+      "actionDone": false,
+      "affirmation": "오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다."
+     },
+     {
+      "date": "2026-11-12",
+      "night": "wish",
+      "wishCategory": "love",
+      "ride": "elevator",
+      "summary": "그 사람과 다시 편하게 웃으며 이야기",
+      "action": "내일, 책상 위 한 곳만 정리해보세요",
+      "actionDone": false,
+      "affirmation": "당신이 품은 마음은 결코 헛되지 않습니다."
+     }
+    ],
+    "urls": {
+     "made": 0,
+     "outstanding": 0,
+     "byOwner": {}
+    },
+    "made": {
+     "canvas": 133,
+     "contexts": {
+      "2d": 134
+     },
+     "audio": 0,
+     "timers": 1487,
+     "listenersByOwner": {
+      "core/core.js": 346,
+      "core/fx.js": 6,
+      "screens/profile.js": 62,
+      "screens/s1.js": 5,
+      "(no app frame)": 13,
+      "screens/s2.js": 2,
+      "screens/s3.js": 2,
+      "screens/s4.js": 48,
+      "screens/s5.js": 206,
+      "screens/s6.js": 22,
+      "screens/s7.js": 84,
+      "screens/s9.js": 132,
+      "screens/home.js": 102,
+      "screens/universe.js": 21
+     }
+    },
+    "snapshot": {
+     "screen": "home",
+     "sinceMountMs": 3026,
+     "starfield": "2d",
+     "three": false,
+     "viewport": {
+      "width": 390,
+      "height": 844
+     },
+     "dpr": 2,
+     "reducedMotion": false,
+     "errors": []
+    },
+    "three": null,
+    "screen": "home",
+    "rafPerSec": {
+     "core/fx.js": 62
+    },
+    "weak": {
+     "detached": {
+      "total": 1,
+      "keys": {
+       "click | screens/s6.js via core/core.js @screens/s6.js:113": 1
+      }
+     },
+     "other": {
+      "total": 1,
+      "keys": {
+       "MediaQueryList change | core/fx.js": 1
+      }
+     },
+     "ctx": {
+      "alive": 2,
+      "attached": 1,
+      "detached": 1,
+      "keys": {
+       "2d attached | core/fx.js @core/fx.js:483": 1,
+       "2d detached | screens/s7.js @screens/s7.js:55": 1
+      },
+      "lostWebgl": 0,
+      "webglMade": 0
+     },
+     "observers": {
+      "total": 1,
+      "keys": {
+       "MutationObserver | core/core.js @core/core.js:1001": 1
+      },
+      "harness": 1
+     },
+     "audioAlive": 0
+    },
+    "heapUsed": 3863032,
+    "elements": {
+     "total": 25,
+     "detached": 14,
+     "roots": [
+      [
+       "section[data-screen=s6].g0-screen.g0r",
+       13
+      ],
+      [
+       "canvas",
+       1
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "windows": [
+  {
+   "name": "s7 flip",
+   "frames": 96,
+   "avg": 30.9,
+   "max": 66.6,
+   "top": [
+    66.6,
+    50,
+    50,
+    50,
+    50
+   ],
+   "p95": 50,
+   "over50": 1,
+   "scriptAvg": 5,
+   "scriptMax": 41.7,
+   "cb": {
+    "core/fx.js": {
+     "n": 98,
+     "total": 340.90000000060536,
+     "max": 11.600000000093132
+    },
+    "screens/s7.js": {
+     "n": 94,
+     "total": 145.39999999827705,
+     "max": 41
+    }
+   },
+   "longTasks": [
+    {
+     "start": 4975,
+     "dur": 57,
+     "scr": "s7",
+     "win": "s7 flip"
+    }
+   ],
+   "night": 1,
+   "nightType": "plain",
+   "realMs": 3013
+  },
+  {
+   "name": "s8 tunnel",
+   "frames": 122,
+   "avg": 35.5,
+   "max": 66.7,
+   "top": [
+    66.7,
+    50.1,
+    50.1,
+    50.1,
+    50.1
+   ],
+   "p95": 50.1,
+   "over50": 7,
+   "scriptAvg": 1.2,
+   "scriptMax": 6.8,
+   "cb": {
+    "screens/s8.js": {
+     "n": 124,
+     "total": 145.5000000006985,
+     "max": 6.800000000046566
+    }
+   },
+   "longTasks": [
+    {
+     "start": 15415,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 16079,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 16480,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 16948,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 17000,
+     "dur": 60,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    }
+   ],
+   "night": 1,
+   "nightType": "plain",
+   "realMs": 4417
+  },
+  {
+   "name": "s7 flip",
+   "frames": 89,
+   "avg": 33.3,
+   "max": 83.3,
+   "top": [
+    83.3,
+    66.7,
+    50.1,
+    50,
+    50
+   ],
+   "p95": 50,
+   "over50": 3,
+   "scriptAvg": 5.7,
+   "scriptMax": 42,
+   "cb": {
+    "core/fx.js": {
+     "n": 91,
+     "total": 357.9000000008382,
+     "max": 12.400000000139698
+    },
+    "screens/s7.js": {
+     "n": 87,
+     "total": 156.49999999883585,
+     "max": 39.0999999998603
+    }
+   },
+   "longTasks": [
+    {
+     "start": 28979,
+     "dur": 69,
+     "scr": "s7",
+     "win": "s7 flip"
+    },
+    {
+     "start": 29145,
+     "dur": 55,
+     "scr": "s7",
+     "win": "s7 flip"
+    }
+   ],
+   "night": 2,
+   "nightType": "hopeful",
+   "realMs": 3012
+  },
+  {
+   "name": "s8 tunnel",
+   "frames": 106,
+   "avg": 40.1,
+   "max": 83.5,
+   "top": [
+    83.5,
+    83.4,
+    83.4,
+    83.4,
+    66.7
+   ],
+   "p95": 66.7,
+   "over50": 17,
+   "scriptAvg": 1.5,
+   "scriptMax": 7.2,
+   "cb": {
+    "screens/s8.js": {
+     "n": 108,
+     "total": 167.19999999925494,
+     "max": 7.199999999953434
+    }
+   },
+   "longTasks": [
+    {
+     "start": 37579,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 37847,
+     "dur": 72,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 37919,
+     "dur": 70,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 38725,
+     "dur": 55,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 39627,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 39723,
+     "dur": 57,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 39827,
+     "dur": 55,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 39883,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40208,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40400,
+     "dur": 68,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40468,
+     "dur": 75,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40545,
+     "dur": 64,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40613,
+     "dur": 58,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40673,
+     "dur": 58,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40731,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40786,
+     "dur": 56,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40842,
+     "dur": 83,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 40969,
+     "dur": 67,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 41037,
+     "dur": 77,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 41115,
+     "dur": 56,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 41172,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 41224,
+     "dur": 60,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    }
+   ],
+   "night": 2,
+   "nightType": "hopeful",
+   "realMs": 4342
+  },
+  {
+   "name": "s5 dust",
+   "frames": 289,
+   "avg": 20.6,
+   "max": 233.4,
+   "top": [
+    233.4,
+    50,
+    50,
+    49.9,
+    33.4
+   ],
+   "p95": 33.4,
+   "over50": 1,
+   "scriptAvg": 4.7,
+   "scriptMax": 214.7,
+   "cb": {
+    "core/fx.js": {
+     "n": 291,
+     "total": 956.1999999994878,
+     "max": 14.200000000186265
+    },
+    "screens/s5.js": {
+     "n": 291,
+     "total": 397.19999999855645,
+     "max": 210.5
+    }
+   },
+   "longTasks": [
+    {
+     "start": 54807,
+     "dur": 242,
+     "scr": "s5",
+     "win": "s5 dust"
+    }
+   ],
+   "night": 3,
+   "nightType": "heavy",
+   "realMs": 6013
+  },
+  {
+   "name": "s7 flip",
+   "frames": 90,
+   "avg": 33,
+   "max": 83.3,
+   "top": [
+    83.3,
+    50.1,
+    50.1,
+    50.1,
+    50
+   ],
+   "p95": 50,
+   "over50": 4,
+   "scriptAvg": 5.5,
+   "scriptMax": 47.9,
+   "cb": {
+    "core/fx.js": {
+     "n": 92,
+     "total": 324.5999999998603,
+     "max": 15.5
+    },
+    "screens/s7.js": {
+     "n": 89,
+     "total": 179.09999999962747,
+     "max": 43.89999999990687
+    }
+   },
+   "longTasks": [
+    {
+     "start": 62338,
+     "dur": 76,
+     "scr": "s7",
+     "win": "s7 flip"
+    },
+    {
+     "start": 63059,
+     "dur": 50,
+     "scr": "s7",
+     "win": "s7 flip"
+    }
+   ],
+   "night": 3,
+   "nightType": "heavy",
+   "realMs": 3026
+  },
+  {
+   "name": "s8 tunnel",
+   "frames": 188,
+   "avg": 35,
+   "max": 66.7,
+   "top": [
+    66.7,
+    66.6,
+    66.6,
+    50.1,
+    50.1
+   ],
+   "p95": 50,
+   "over50": 9,
+   "scriptAvg": 1.8,
+   "scriptMax": 6.1,
+   "cb": {
+    "screens/s8.js": {
+     "n": 190,
+     "total": 340.4000000008382,
+     "max": 6.100000000093132
+    }
+   },
+   "longTasks": [
+    {
+     "start": 73487,
+     "dur": 55,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 75957,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 76009,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 76158,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 76297,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 76433,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 76811,
+     "dur": 59,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 76874,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 76926,
+     "dur": 56,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 77070,
+     "dur": 56,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 77175,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 77267,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 77319,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 77417,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 77510,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 77873,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 78020,
+     "dur": 56,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 78212,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    }
+   ],
+   "night": 3,
+   "nightType": "heavy",
+   "realMs": 6663
+  },
+  {
+   "name": "s7 flip",
+   "frames": 89,
+   "avg": 33.3,
+   "max": 66.7,
+   "top": [
+    66.7,
+    66.6,
+    50.1,
+    50,
+    50
+   ],
+   "p95": 50,
+   "over50": 3,
+   "scriptAvg": 5.5,
+   "scriptMax": 33,
+   "cb": {
+    "core/fx.js": {
+     "n": 91,
+     "total": 371.7000000013504,
+     "max": 12
+    },
+    "screens/s7.js": {
+     "n": 86,
+     "total": 132.90000000037253,
+     "max": 28.899999999906868
+    }
+   },
+   "longTasks": [
+    {
+     "start": 99957,
+     "dur": 63,
+     "scr": "s7",
+     "win": "s7 flip"
+    }
+   ],
+   "night": 4,
+   "nightType": "wish",
+   "realMs": 3015
+  },
+  {
+   "name": "s8 tunnel",
+   "frames": 99,
+   "avg": 42.3,
+   "max": 83.3,
+   "top": [
+    83.3,
+    66.8,
+    66.7,
+    66.7,
+    66.6
+   ],
+   "p95": 66.6,
+   "over50": 16,
+   "scriptAvg": 2.3,
+   "scriptMax": 6.4,
+   "cb": {
+    "screens/s8.js": {
+     "n": 101,
+     "total": 234.49999999813735,
+     "max": 6.399999999906868
+    }
+   },
+   "longTasks": [
+    {
+     "start": 108598,
+     "dur": 72,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 109244,
+     "dur": 73,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 109320,
+     "dur": 75,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 109952,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110050,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110152,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110202,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110254,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110305,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110356,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110414,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110517,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110572,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110911,
+     "dur": 55,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 110967,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111023,
+     "dur": 58,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111127,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111177,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111231,
+     "dur": 55,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111427,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111523,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111624,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111719,
+     "dur": 76,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111796,
+     "dur": 55,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111901,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 111954,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    }
+   ],
+   "night": 4,
+   "nightType": "wish",
+   "realMs": 4293
+  },
+  {
+   "name": "s7 flip",
+   "frames": 87,
+   "avg": 33.5,
+   "max": 66.6,
+   "top": [
+    66.6,
+    66.6,
+    50.1,
+    50.1,
+    50
+   ],
+   "p95": 50,
+   "over50": 4,
+   "scriptAvg": 6.1,
+   "scriptMax": 41.9,
+   "cb": {
+    "core/fx.js": {
+     "n": 89,
+     "total": 387.00000000046566,
+     "max": 19.9000000001397
+    },
+    "screens/s7.js": {
+     "n": 79,
+     "total": 158.30000000004657,
+     "max": 37.699999999953434
+    }
+   },
+   "longTasks": [
+    {
+     "start": 219617,
+     "dur": 54,
+     "scr": "s7",
+     "win": "s7 flip"
+    },
+    {
+     "start": 220198,
+     "dur": 69,
+     "scr": "s7",
+     "win": "s7 flip"
+    },
+    {
+     "start": 220518,
+     "dur": 52,
+     "scr": "s7",
+     "win": "s7 flip"
+    },
+    {
+     "start": 220572,
+     "dur": 50,
+     "scr": "s7",
+     "win": "s7 flip"
+    },
+    {
+     "start": 220768,
+     "dur": 54,
+     "scr": "s7",
+     "win": "s7 flip"
+    }
+   ],
+   "night": 9,
+   "nightType": "plain",
+   "realMs": 3012
+  },
+  {
+   "name": "s8 tunnel",
+   "frames": 129,
+   "avg": 34.4,
+   "max": 66.7,
+   "top": [
+    66.7,
+    66.6,
+    66.6,
+    66.6,
+    50.1
+   ],
+   "p95": 50.1,
+   "over50": 7,
+   "scriptAvg": 1.4,
+   "scriptMax": 6.3,
+   "cb": {
+    "screens/s8.js": {
+     "n": 131,
+     "total": 178.79999999841675,
+     "max": 6.300000000046566
+    }
+   },
+   "longTasks": [
+    {
+     "start": 231343,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 231395,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 231534,
+     "dur": 60,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 231595,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 231648,
+     "dur": 57,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 231755,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 231807,
+     "dur": 61,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 231868,
+     "dur": 55,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 232056,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 232109,
+     "dur": 55,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 232171,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 232481,
+     "dur": 57,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 232539,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    }
+   ],
+   "night": 9,
+   "nightType": "plain",
+   "realMs": 4506
+  },
+  {
+   "name": "s7 flip",
+   "frames": 104,
+   "avg": 28.5,
+   "max": 66.8,
+   "top": [
+    66.8,
+    50,
+    50,
+    50,
+    50
+   ],
+   "p95": 49.9,
+   "over50": 1,
+   "scriptAvg": 4.9,
+   "scriptMax": 43.6,
+   "cb": {
+    "core/fx.js": {
+     "n": 106,
+     "total": 364.50000000046566,
+     "max": 8.199999999953434
+    },
+    "screens/s7.js": {
+     "n": 99,
+     "total": 159.5999999998603,
+     "max": 40.5999999998603
+    }
+   },
+   "longTasks": [
+    {
+     "start": 245714,
+     "dur": 70,
+     "scr": "s7",
+     "win": "s7 flip"
+    }
+   ],
+   "night": 10,
+   "nightType": "hopeful",
+   "realMs": 3010
+  },
+  {
+   "name": "s8 tunnel",
+   "frames": 126,
+   "avg": 35.2,
+   "max": 66.7,
+   "top": [
+    66.7,
+    50.1,
+    50.1,
+    50,
+    50
+   ],
+   "p95": 50,
+   "over50": 3,
+   "scriptAvg": 1.4,
+   "scriptMax": 11.6,
+   "cb": {
+    "screens/s8.js": {
+     "n": 128,
+     "total": 173.6000000005588,
+     "max": 11.600000000093132
+    }
+   },
+   "longTasks": [
+    {
+     "start": 253623,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 256107,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 256544,
+     "dur": 64,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 257135,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    }
+   ],
+   "night": 10,
+   "nightType": "hopeful",
+   "realMs": 4529
+  },
+  {
+   "name": "s5 dust",
+   "frames": 359,
+   "avg": 16.7,
+   "max": 16.8,
+   "top": [
+    16.8,
+    16.8,
+    16.8,
+    16.8,
+    16.8
+   ],
+   "p95": 16.8,
+   "over50": 0,
+   "scriptAvg": 3,
+   "scriptMax": 10.4,
+   "cb": {
+    "core/fx.js": {
+     "n": 361,
+     "total": 1089.400000001071,
+     "max": 10.399999999906868
+    }
+   },
+   "longTasks": [],
+   "night": 11,
+   "nightType": "heavy",
+   "realMs": 6016
+  },
+  {
+   "name": "s7 flip",
+   "frames": 88,
+   "avg": 33.3,
+   "max": 66.6,
+   "top": [
+    66.6,
+    50.1,
+    50.1,
+    50.1,
+    50.1
+   ],
+   "p95": 50.1,
+   "over50": 6,
+   "scriptAvg": 5.7,
+   "scriptMax": 32.5,
+   "cb": {
+    "core/fx.js": {
+     "n": 90,
+     "total": 373.89999999827705,
+     "max": 18.199999999953434
+    },
+    "screens/s7.js": {
+     "n": 89,
+     "total": 137.10000000009313,
+     "max": 31.699999999953434
+    }
+   },
+   "longTasks": [],
+   "night": 11,
+   "nightType": "heavy",
+   "realMs": 3028
+  },
+  {
+   "name": "s8 tunnel",
+   "frames": 178,
+   "avg": 37.5,
+   "max": 66.7,
+   "top": [
+    66.7,
+    66.7,
+    66.6,
+    66.6,
+    66.6
+   ],
+   "p95": 50.1,
+   "over50": 10,
+   "scriptAvg": 2,
+   "scriptMax": 7.2,
+   "cb": {
+    "screens/s8.js": {
+     "n": 180,
+     "total": 357.40000000060536,
+     "max": 7.199999999953434
+    }
+   },
+   "longTasks": [
+    {
+     "start": 292903,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 293964,
+     "dur": 61,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 294027,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 294081,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 294135,
+     "dur": 66,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 294406,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 294576,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 295043,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 295420,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 295555,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 295741,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 295795,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 295848,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 295898,
+     "dur": 60,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 295959,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 296018,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 296423,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    }
+   ],
+   "night": 11,
+   "nightType": "heavy",
+   "realMs": 6735
+  },
+  {
+   "name": "s7 flip",
+   "frames": 94,
+   "avg": 31.4,
+   "max": 66.7,
+   "top": [
+    66.7,
+    50,
+    50,
+    50,
+    50
+   ],
+   "p95": 50,
+   "over50": 1,
+   "scriptAvg": 5.5,
+   "scriptMax": 39.2,
+   "cb": {
+    "core/fx.js": {
+     "n": 96,
+     "total": 369.4999999993015,
+     "max": 8.5
+    },
+    "screens/s7.js": {
+     "n": 93,
+     "total": 159.5999999998603,
+     "max": 35.89999999990687
+    }
+   },
+   "longTasks": [
+    {
+     "start": 315515,
+     "dur": 57,
+     "scr": "s7",
+     "win": "s7 flip"
+    }
+   ],
+   "night": 12,
+   "nightType": "wish",
+   "realMs": 3012
+  },
+  {
+   "name": "s8 tunnel",
+   "frames": 101,
+   "avg": 41.4,
+   "max": 66.7,
+   "top": [
+    66.7,
+    66.7,
+    66.7,
+    66.7,
+    66.7
+   ],
+   "p95": 66.6,
+   "over50": 15,
+   "scriptAvg": 2.5,
+   "scriptMax": 6.6,
+   "cb": {
+    "screens/s8.js": {
+     "n": 103,
+     "total": 253.9000000001397,
+     "max": 6.599999999860302
+    }
+   },
+   "longTasks": [
+    {
+     "start": 324832,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 324884,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 324938,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 324993,
+     "dur": 56,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325049,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325148,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325200,
+     "dur": 56,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325256,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325451,
+     "dur": 66,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325605,
+     "dur": 53,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325768,
+     "dur": 64,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325882,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325937,
+     "dur": 54,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 325992,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 326175,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 326398,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 326449,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 326647,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 326700,
+     "dur": 51,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 326754,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 327017,
+     "dur": 52,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    },
+    {
+     "start": 327279,
+     "dur": 50,
+     "scr": "s8",
+     "win": "s8 tunnel"
+    }
+   ],
+   "night": 12,
+   "nightType": "wish",
+   "realMs": 4244
+  }
+ ],
+ "longTasks": [
+  {
+   "start": 193,
+   "dur": 62,
+   "scr": "s1",
+   "win": null
+  },
+  {
+   "start": 4975,
+   "dur": 57,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 8736,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 8825,
+   "dur": 56,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 15415,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 16079,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 16480,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 16948,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 17000,
+   "dur": 60,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 17329,
+   "dur": 64,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 17394,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 17486,
+   "dur": 80,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 17567,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 18012,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 18846,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 21654,
+   "dur": 62,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 21721,
+   "dur": 263,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 28126,
+   "dur": 52,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 28979,
+   "dur": 69,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 29145,
+   "dur": 55,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 32949,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 37579,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 37847,
+   "dur": 72,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 37919,
+   "dur": 70,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 38725,
+   "dur": 55,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 39627,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 39723,
+   "dur": 57,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 39827,
+   "dur": 55,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 39883,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40208,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40400,
+   "dur": 68,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40468,
+   "dur": 75,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40545,
+   "dur": 64,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40613,
+   "dur": 58,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40673,
+   "dur": 58,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40731,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40786,
+   "dur": 56,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40842,
+   "dur": 83,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 40969,
+   "dur": 67,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 41037,
+   "dur": 77,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 41115,
+   "dur": 56,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 41172,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 41224,
+   "dur": 60,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 41334,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 41434,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 41493,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 41819,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 41871,
+   "dur": 84,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 41956,
+   "dur": 78,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 42035,
+   "dur": 70,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 42148,
+   "dur": 63,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 42212,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 42348,
+   "dur": 64,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 42559,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 42637,
+   "dur": 81,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 42798,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 42899,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 42960,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 43017,
+   "dur": 70,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 43087,
+   "dur": 66,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 43154,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 43438,
+   "dur": 69,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 46617,
+   "dur": 235,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 53739,
+   "dur": 53,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 53794,
+   "dur": 64,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 54807,
+   "dur": 242,
+   "scr": "s5",
+   "win": "s5 dust"
+  },
+  {
+   "start": 61485,
+   "dur": 53,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 62338,
+   "dur": 76,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 63059,
+   "dur": 50,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 71087,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 73487,
+   "dur": 55,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 75957,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 76009,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 76158,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 76297,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 76433,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 76811,
+   "dur": 59,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 76874,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 76926,
+   "dur": 56,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 77070,
+   "dur": 56,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 77175,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 77267,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 77319,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 77417,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 77510,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 77873,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 78020,
+   "dur": 56,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 78212,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 79780,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 79880,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 79936,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80167,
+   "dur": 71,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80317,
+   "dur": 65,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80382,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80479,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80534,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80628,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80680,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80734,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80786,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80882,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 80979,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 81499,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 82218,
+   "dur": 60,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 86169,
+   "dur": 302,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 92420,
+   "dur": 60,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 92633,
+   "dur": 128,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 98712,
+   "dur": 52,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 99093,
+   "dur": 50,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 99957,
+   "dur": 63,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 108598,
+   "dur": 72,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 109244,
+   "dur": 73,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 109320,
+   "dur": 75,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 109952,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110050,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110152,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110202,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110254,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110305,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110356,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110414,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110517,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110572,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110911,
+   "dur": 55,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 110967,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111023,
+   "dur": 58,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111127,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111177,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111231,
+   "dur": 55,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111427,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111523,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111624,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111719,
+   "dur": 76,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111796,
+   "dur": 55,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111901,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 111954,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 112057,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112115,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112166,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112216,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112267,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112326,
+   "dur": 74,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112446,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112501,
+   "dur": 66,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112568,
+   "dur": 73,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112778,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112832,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 112975,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 113028,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 113083,
+   "dur": 64,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 113147,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 113238,
+   "dur": 62,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 113413,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 113466,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 117126,
+   "dur": 285,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 124345,
+   "dur": 56,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 124474,
+   "dur": 70,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 125482,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 130247,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 130617,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 130673,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 130728,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 130891,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 130943,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131092,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131190,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131295,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131395,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131451,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131552,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131612,
+   "dur": 77,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131767,
+   "dur": 81,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131848,
+   "dur": 68,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 131917,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 132161,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 132295,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 132353,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 132453,
+   "dur": 56,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 132651,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 132709,
+   "dur": 68,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 132778,
+   "dur": 82,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 132861,
+   "dur": 64,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133044,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133098,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133148,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133381,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133435,
+   "dur": 60,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133495,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133553,
+   "dur": 63,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133617,
+   "dur": 61,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133679,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133734,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133788,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133887,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 133942,
+   "dur": 65,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 134094,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 134230,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 134556,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 134964,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 135058,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 137996,
+   "dur": 244,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 144073,
+   "dur": 51,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 144433,
+   "dur": 60,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 144556,
+   "dur": 102,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 145582,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 148800,
+   "dur": 66,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 149257,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 151939,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 152124,
+   "dur": 63,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 152236,
+   "dur": 69,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 152307,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 152361,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 152459,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 152654,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 152756,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 152815,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 153048,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 153102,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 153244,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 153416,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 153588,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 153892,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 154156,
+   "dur": 68,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 154225,
+   "dur": 76,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 154383,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 157834,
+   "dur": 311,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 164931,
+   "dur": 62,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 165571,
+   "dur": 179,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 167857,
+   "dur": 55,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 167961,
+   "dur": 73,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 168404,
+   "dur": 52,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 175139,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 177267,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 177564,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 177652,
+   "dur": 72,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 177724,
+   "dur": 56,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 177821,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 178124,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 178224,
+   "dur": 73,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 178342,
+   "dur": 118,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 178462,
+   "dur": 69,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 178531,
+   "dur": 63,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 178596,
+   "dur": 81,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 178847,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 178903,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179006,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179059,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179112,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179209,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179261,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179313,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179366,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179466,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179571,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179628,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179689,
+   "dur": 56,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179789,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179842,
+   "dur": 65,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179908,
+   "dur": 67,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 179976,
+   "dur": 62,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180038,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180090,
+   "dur": 65,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180156,
+   "dur": 79,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180235,
+   "dur": 64,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180344,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180437,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180680,
+   "dur": 63,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180744,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180846,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 180979,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 181034,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 181182,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 181502,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 181608,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 181745,
+   "dur": 56,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 181872,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 181931,
+   "dur": 61,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 181993,
+   "dur": 77,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 182074,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 182271,
+   "dur": 71,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 182343,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 182402,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 187230,
+   "dur": 291,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 193668,
+   "dur": 60,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 193910,
+   "dur": 183,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 197791,
+   "dur": 61,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 197892,
+   "dur": 91,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 197988,
+   "dur": 59,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 202657,
+   "dur": 67,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 203129,
+   "dur": 60,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 204524,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 204824,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 204884,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 204941,
+   "dur": 62,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205274,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205334,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205483,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205537,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205641,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205696,
+   "dur": 56,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205753,
+   "dur": 56,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205811,
+   "dur": 64,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205877,
+   "dur": 81,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 205958,
+   "dur": 91,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 206050,
+   "dur": 84,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 206136,
+   "dur": 70,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 206206,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 206450,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 206552,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 206652,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 206711,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 206770,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 206830,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 207239,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 207535,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 207587,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 207638,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 207982,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 208033,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 208780,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 211782,
+   "dur": 322,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 218758,
+   "dur": 61,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 218921,
+   "dur": 57,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 219347,
+   "dur": 81,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 219431,
+   "dur": 58,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 219492,
+   "dur": 62,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 219617,
+   "dur": 54,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 220198,
+   "dur": 69,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 220518,
+   "dur": 52,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 220572,
+   "dur": 50,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 220768,
+   "dur": 54,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 224061,
+   "dur": 61,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 227439,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 227566,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 228071,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 228128,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 231343,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 231395,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 231534,
+   "dur": 60,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 231595,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 231648,
+   "dur": 57,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 231755,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 231807,
+   "dur": 61,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 231868,
+   "dur": 55,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 232056,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 232109,
+   "dur": 55,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 232171,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 232481,
+   "dur": 57,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 232539,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 232772,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 232826,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 237421,
+   "dur": 301,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 244841,
+   "dur": 52,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 245714,
+   "dur": 70,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 253623,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 256107,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 256544,
+   "dur": 64,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 257135,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 257930,
+   "dur": 64,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 257995,
+   "dur": 64,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 258060,
+   "dur": 73,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 258134,
+   "dur": 76,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 258210,
+   "dur": 69,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 258281,
+   "dur": 78,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 258360,
+   "dur": 59,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 258420,
+   "dur": 67,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 258488,
+   "dur": 65,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 258554,
+   "dur": 70,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 258944,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 259676,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 259733,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 259996,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 263059,
+   "dur": 353,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 276181,
+   "dur": 61,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 276750,
+   "dur": 182,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 278835,
+   "dur": 55,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 292903,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 293964,
+   "dur": 61,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 294027,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 294081,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 294135,
+   "dur": 66,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 294406,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 294576,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 295043,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 295420,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 295555,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 295741,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 295795,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 295848,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 295898,
+   "dur": 60,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 295959,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 296018,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 296423,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 296709,
+   "dur": 56,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 296847,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 296950,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297008,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297062,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297162,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297213,
+   "dur": 70,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297285,
+   "dur": 80,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297365,
+   "dur": 65,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297431,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297487,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297584,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297728,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297784,
+   "dur": 80,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 297865,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298029,
+   "dur": 57,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298180,
+   "dur": 53,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298234,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298286,
+   "dur": 72,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298359,
+   "dur": 76,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298440,
+   "dur": 93,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298534,
+   "dur": 94,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298628,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298680,
+   "dur": 70,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298751,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298848,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 298985,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299087,
+   "dur": 56,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299148,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299203,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299256,
+   "dur": 55,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299316,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299420,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299474,
+   "dur": 66,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299540,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299714,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 299941,
+   "dur": 66,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 300007,
+   "dur": 58,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 304168,
+   "dur": 284,
+   "scr": "s9",
+   "win": null
+  },
+  {
+   "start": 310424,
+   "dur": 61,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 310680,
+   "dur": 178,
+   "scr": "s5",
+   "win": null
+  },
+  {
+   "start": 314630,
+   "dur": 73,
+   "scr": "s7",
+   "win": null
+  },
+  {
+   "start": 315515,
+   "dur": 57,
+   "scr": "s7",
+   "win": "s7 flip"
+  },
+  {
+   "start": 324832,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 324884,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 324938,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 324993,
+   "dur": 56,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325049,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325148,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325200,
+   "dur": 56,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325256,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325451,
+   "dur": 66,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325605,
+   "dur": 53,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325768,
+   "dur": 64,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325882,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325937,
+   "dur": 54,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 325992,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 326175,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 326398,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 326449,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 326647,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 326700,
+   "dur": 51,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 326754,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 327017,
+   "dur": 52,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 327279,
+   "dur": 50,
+   "scr": "s8",
+   "win": "s8 tunnel"
+  },
+  {
+   "start": 327638,
+   "dur": 51,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 327835,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 328240,
+   "dur": 54,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 328295,
+   "dur": 50,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 329344,
+   "dur": 52,
+   "scr": "s8",
+   "win": null
+  },
+  {
+   "start": 332229,
+   "dur": 278,
+   "scr": "s9",
+   "win": null
+  }
+ ],
+ "console": [
+  {
+   "night": 0,
+   "type": "warning",
+   "text": "[Gate0 fx] 3D off for this session: three.js script failed to load (error or 404)"
+  }
+ ],
+ "pageerrors": [],
+ "notes": [
+  "night 2: visited universe, back to home by button 'BUTTON 홈으로'",
+  "night 4: visited profile, back to home by button 'BUTTON 홈으로'",
+  "night 6: visited universe, back to home by button 'BUTTON 홈으로'",
+  "night 8: visited profile, back to home by button 'BUTTON 홈으로'",
+  "night 10: visited universe, back to home by button 'BUTTON 홈으로'",
+  "night 12: visited profile, back to home by button 'BUTTON 홈으로'"
+ ],
+ "fails": [],
+ "seconds": 338.0,
+ "ranges": [
+  [
+   2043,
+   2045,
+   "assets/manifest.json"
+  ],
+  [
+   2046,
+   3295,
+   "core/core.js"
+  ],
+  [
+   3296,
+   3514,
+   "core/copy.js"
+  ],
+  [
+   3515,
+   4182,
+   "core/fx.js"
+  ],
+  [
+   4183,
+   4336,
+   "core/mail-config.js"
+  ],
+  [
+   4337,
+   4467,
+   "content/affirmations.js"
+  ],
+  [
+   4468,
+   4577,
+   "screens/s1.js"
+  ],
+  [
+   4578,
+   4610,
+   "screens/s2.js"
+  ],
+  [
+   4611,
+   4761,
+   "screens/s3.js"
+  ],
+  [
+   4762,
+   4861,
+   "screens/s4.js"
+  ],
+  [
+   4862,
+   5882,
+   "screens/s5.js"
+  ],
+  [
+   5883,
+   6049,
+   "screens/s6.js"
+  ],
+  [
+   6050,
+   6864,
+   "screens/s7.js"
+  ],
+  [
+   6865,
+   7495,
+   "screens/s8.js"
+  ],
+  [
+   7496,
+   8237,
+   "screens/s9.js"
+  ],
+  [
+   8238,
+   8318,
+   "screens/home.js"
+  ],
+  [
+   8319,
+   8530,
+   "screens/universe.js"
+  ],
+  [
+   8531,
+   8844,
+   "screens/profile.js"
+  ],
+  [
+   8845,
+   8847,
+   "boot"
+  ]
+ ]
+}

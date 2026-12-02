@@ -1,0 +1,51 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L24/index_before.html  seed 20261112  2026-11-16 07:56
+states measured: 45 (9 states x sizes 320x568, 360x740, 390x844, 414x896, 844x390)
+issues: 0 (from 0 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== coverage: every state at every size (screenshot, findings)
+  s1 first-frame                       320x568    0  shots/s1_first-frame__320x568.jpg
+  s1 mid-monologue                     320x568    0  shots/s1_mid-monologue__320x568.jpg
+  s1 all-lines                         320x568    0  shots/s1_all-lines__320x568.jpg
+  s2 greeting-1                        320x568    0  shots/s2_greeting-1__320x568.jpg
+  s2 greeting-2                        320x568    0  shots/s2_greeting-2__320x568.jpg
+  s2 greeting-3                        320x568    0  shots/s2_greeting-3__320x568.jpg
+  s3 sign-mid-flap                     320x568    0  shots/s3_sign-mid-flap__320x568.jpg
+  s3 ready                             320x568    0  shots/s3_ready__320x568.jpg
+  home                                 320x568    0  shots/home__320x568.jpg
+  s1 first-frame                       360x740    0  shots/s1_first-frame__360x740.jpg
+  s1 mid-monologue                     360x740    0  shots/s1_mid-monologue__360x740.jpg
+  s1 all-lines                         360x740    0  shots/s1_all-lines__360x740.jpg
+  s2 greeting-1                        360x740    0  shots/s2_greeting-1__360x740.jpg
+  s2 greeting-2                        360x740    0  shots/s2_greeting-2__360x740.jpg
+  s2 greeting-3                        360x740    0  shots/s2_greeting-3__360x740.jpg
+  s3 sign-mid-flap                     360x740    0  shots/s3_sign-mid-flap__360x740.jpg
+  s3 ready                             360x740    0  shots/s3_ready__360x740.jpg
+  home                                 360x740    0  shots/home__360x740.jpg
+  s1 first-frame                       390x844    0  shots/s1_first-frame__390x844.jpg
+  s1 mid-monologue                     390x844    0  shots/s1_mid-monologue__390x844.jpg
+  s1 all-lines                         390x844    0  shots/s1_all-lines__390x844.jpg
+  s2 greeting-1                        390x844    0  shots/s2_greeting-1__390x844.jpg
+  s2 greeting-2                        390x844    0  shots/s2_greeting-2__390x844.jpg
+  s2 greeting-3                        390x844    0  shots/s2_greeting-3__390x844.jpg
+  s3 sign-mid-flap                     390x844    0  shots/s3_sign-mid-flap__390x844.jpg
+  s3 ready                             390x844    0  shots/s3_ready__390x844.jpg
+  home                                 390x844    0  shots/home__390x844.jpg
+  s1 first-frame                       414x896    0  shots/s1_first-frame__414x896.jpg
+  s1 mid-monologue                     414x896    0  shots/s1_mid-monologue__414x896.jpg
+  s1 all-lines                         414x896    0  shots/s1_all-lines__414x896.jpg
+  s2 greeting-1                        414x896    0  shots/s2_greeting-1__414x896.jpg
+  s2 greeting-2                        414x896    0  shots/s2_greeting-2__414x896.jpg
+  s2 greeting-3                        414x896    0  shots/s2_greeting-3__414x896.jpg
+  s3 sign-mid-flap                     414x896    0  shots/s3_sign-mid-flap__414x896.jpg
+  s3 ready                             414x896    0  shots/s3_ready__414x896.jpg
+  home                                 414x896    0  shots/home__414x896.jpg
+  s1 first-frame                       844x390    0  shots/s1_first-frame__844x390.jpg
+  s1 mid-monologue                     844x390    0  shots/s1_mid-monologue__844x390.jpg
+  s1 all-lines                         844x390    0  shots/s1_all-lines__844x390.jpg
+  s2 greeting-1                        844x390    0  shots/s2_greeting-1__844x390.jpg
+  s2 greeting-2                        844x390    0  shots/s2_greeting-2__844x390.jpg
+  s2 greeting-3                        844x390    0  shots/s2_greeting-3__844x390.jpg
+  s3 sign-mid-flap                     844x390    0  shots/s3_sign-mid-flap__844x390.jpg
+  s3 ready                             844x390    0  shots/s3_ready__844x390.jpg
+  home                                 844x390    0  shots/home__844x390.jpg

@@ -1,0 +1,130 @@
+{
+ "tag": "proto_reduced_390",
+ "errors": [],
+ "checks": {
+  "first_frame": {
+   "dtMs": 2.899999998509884,
+   "skipText": "건너뛰기",
+   "skipEffectiveOpacity": 1,
+   "skipRect": [
+    147,
+    782,
+    96,
+    44
+   ],
+   "sections": null,
+   "shownLines": 0
+  },
+  "first_screen": "s1",
+  "fit": {
+   "fontPx": 14.7,
+   "boxW": 332,
+   "frameW": 390,
+   "boxRatio": 0.851,
+   "widestLine": 332,
+   "wrapped": 0,
+   "wrapMode": false,
+   "lines": 10
+  },
+  "monologue": [
+   {
+    "t": 3,
+    "readAtMs": 3006,
+    "shotStartMs": 3009,
+    "shotEndMs": 3086,
+    "lines": 1,
+    "skip": {
+     "ok": true,
+     "opacity": 1,
+     "rect": [
+      147,
+      782,
+      96,
+      44
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   },
+   {
+    "t": 8,
+    "readAtMs": 8010,
+    "shotStartMs": 8014,
+    "shotEndMs": 8138,
+    "lines": 3,
+    "skip": {
+     "ok": true,
+     "opacity": 1,
+     "rect": [
+      147,
+      782,
+      96,
+      44
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   },
+   {
+    "t": 14,
+    "readAtMs": 14006,
+    "shotStartMs": 14015,
+    "shotEndMs": 14090,
+    "lines": 5,
+    "skip": {
+     "ok": true,
+     "opacity": 1,
+     "rect": [
+      147,
+      782,
+      96,
+      44
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   },
+   {
+    "t": 22,
+    "readAtMs": 22007,
+    "shotStartMs": 22014,
+    "shotEndMs": 22084,
+    "lines": 8,
+    "skip": {
+     "ok": true,
+     "opacity": 1,
+     "rect": [
+      147,
+      782,
+      96,
+      44
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   },
+   {
+    "t": 31,
+    "readAtMs": 31009,
+    "shotStartMs": 31013,
+    "shotEndMs": 31076,
+    "lines": 10,
+    "skip": {
+     "ok": true,
+     "opacity": 1,
+     "rect": [
+      147,
+      782,
+      96,
+      44
+     ],
+     "text": "건너뛰기"
+    },
+    "screen": "s1"
+   }
+  ]
+ },
+ "times": {
+  "s1_to_s2_ms": 33470
+ }
+}

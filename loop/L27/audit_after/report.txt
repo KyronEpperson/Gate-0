@@ -1,0 +1,223 @@
+Gate 0 art audit  (loop/L22/head = commit 0c9c37d)  2026-11-16 10:54
+this invocation: 60 scenario run(s), 0 reused; locked work 76 s, lock wait 0 s, wall 78 s
+states measured: 120 over 10 variants x sizes 320x568, 390x844; scenarios not driven: 0
+text boxes checked: 72, over a picture: 22, not matched across renders: 0; CSS slots measured: 30; canvas draws: 48; s9 canvases: 32; fallback states: 24
+Score = severity x size weight (320: 0.85) + spread over states and variants. Owner = file likely to need the fix.
+Contrast = 2nd-percentile worst pixel behind the text (text hidden, same frame); layer = 1 - share of the picture that reaches the screen (white vs black picture renders).
+
+page sizes: none 346 KB, bright 346 KB, dark 346 KB, white 346 KB, black 346 KB, missing 346 KB, slow 346 KB, embed 1369 KB, cors 346 KB, nocors 346 KB
+
+== ranked findings
+   1. score  94.0  [load] s9  arrival slot  -> fix in src/core/core.js
+      worst: nocors s9 step-1-arrival @ 390x844: {"status": "failed net::ERR_FAILED", "decoded": [1200, 1600], "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png"}
+      where (1 findings; variants nocors; sizes 390x844): nocors: s9 step-1-arrival @ 390
+      crop: loop/L22/shots/crops/s9_step-1-arrival__390x844__load__9efe931d.png
+   2. score  84.0  [card-no-art] s9  share canvas  -> fix in src/screens/s9.js
+      worst: slow s9 preview-share @ 320x568: {"drawnWithArrival": false, "mode": "slow"}
+      where (2 findings; variants slow; sizes 320x568, 390x844): slow: s9 preview-share @ 320,390
+      crop: loop/L22/shots/crops/s9_preview-share__320x568__card__a0adeb1b.png
+   3. score  84.0  [card-no-art] s9  wallpaper canvas  -> fix in src/screens/s9.js
+      worst: slow s9 preview-wallpaper @ 320x568: {"drawnWithArrival": false, "mode": "slow"}
+      where (2 findings; variants slow; sizes 320x568, 390x844): slow: s9 preview-wallpaper @ 320,390
+      crop: loop/L22/shots/crops/s9_preview-wallpaper__320x568__card__7f7802ae.png
+   4. score  58.0  [brand-contrast] s9  share canvas brand mark  -> fix in src/screens/s9.js
+      text: "GATE 0 mark (--text2 at 85%) on the 50% scrim"
+      worst: bright s9 preview-share @ 320x568: {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+      where (6 findings; variants bright, cors, embed; sizes 320x568, 390x844): bright: s9 preview-share @ 320,390; cors: s9 preview-share @ 320,390; embed: s9 preview-share @ 320,390
+      crop: loop/L22/shots/bright/s9_preview-share__320x568__canvas-share.png
+   5. score  58.0  [brand-contrast] s9  wallpaper canvas brand mark  -> fix in src/screens/s9.js
+      text: "GATE 0 mark (--text2 at 85%) on the 50% scrim"
+      worst: bright s9 preview-wallpaper @ 320x568: {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+      where (6 findings; variants bright, cors, embed; sizes 320x568, 390x844): bright: s9 preview-wallpaper @ 320,390; cors: s9 preview-wallpaper @ 320,390; embed: s9 preview-wallpaper @ 320,390
+      crop: loop/L22/shots/bright/s9_preview-wallpaper__320x568__canvas-wallpaper.png
+
+== by screen file
+-- src/screens/s3.*  (0 issues)
+-- src/screens/s7.*  (0 issues)
+-- src/screens/s8.*  (0 issues)
+-- src/screens/s9.*  (5 issues)
+   #1   [load] arrival slot (src/core/core.js): {"status": "failed net::ERR_FAILED", "decoded": [1200, 1600], "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png"}
+   #2   [card-no-art] share canvas (src/screens/s9.js): {"drawnWithArrival": false, "mode": "slow"}
+   #3   [card-no-art] wallpaper canvas (src/screens/s9.js): {"drawnWithArrival": false, "mode": "slow"}
+   #4   [brand-contrast] share canvas brand mark (src/screens/s9.js): {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+   #5   [brand-contrast] wallpaper canvas brand mark (src/screens/s9.js): {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+-- src/screens/home.*  (0 issues)
+
+== pass evidence: s9 canvases (variant size kind: arrival drawn / readable / toBlob bytes)
+   black     320x568  share     arrival drawn; readable; blob 725942 B; errors 0
+   black     320x568  wallpaper arrival drawn; readable; blob 895564 B; errors 0
+   black     390x844  share     arrival drawn; readable; blob 725942 B; errors 0
+   black     390x844  wallpaper arrival drawn; readable; blob 895564 B; errors 0
+   bright    320x568  share     arrival drawn; readable; blob 898276 B; errors 0
+   bright    320x568  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   bright    390x844  share     arrival drawn; readable; blob 898276 B; errors 0
+   bright    390x844  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   cors      320x568  share     arrival drawn; readable; blob 898276 B; errors 0
+   cors      320x568  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   cors      390x844  share     arrival drawn; readable; blob 898276 B; errors 0
+   cors      390x844  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   dark      320x568  share     arrival drawn; readable; blob 856851 B; errors 0
+   dark      320x568  wallpaper arrival drawn; readable; blob 1236990 B; errors 0
+   dark      390x844  share     arrival drawn; readable; blob 856851 B; errors 0
+   dark      390x844  wallpaper arrival drawn; readable; blob 1236990 B; errors 0
+   embed     320x568  share     arrival drawn; readable; blob 898276 B; errors 0
+   embed     320x568  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   embed     390x844  share     arrival drawn; readable; blob 898276 B; errors 0
+   embed     390x844  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   missing   320x568  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   missing   320x568  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+   missing   390x844  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   missing   390x844  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+   nocors    320x568  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   nocors    320x568  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+   nocors    390x844  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   nocors    390x844  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+   none      320x568  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   none      320x568  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+   none      390x844  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   none      390x844  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+   slow      320x568  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   slow      320x568  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+   slow      390x844  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   slow      390x844  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+   white     320x568  share     arrival drawn; readable; blob 750369 B; errors 0
+   white     320x568  wallpaper arrival drawn; readable; blob 921263 B; errors 0
+   white     390x844  share     arrival drawn; readable; blob 750369 B; errors 0
+   white     390x844  wallpaper arrival drawn; readable; blob 921263 B; errors 0
+== pass evidence: s7 card (variant size state: back slot / front slot drawn)
+
+== slow (3 s) files: was each file still loading when the screenshot was taken?
+   home @ 320x568: no slot on screen
+   s3 ready @ 320x568: no slot on screen
+   s9 preview-share @ 320x568: no slot on screen
+   s9 preview-wallpaper @ 320x568: no slot on screen
+   s9 step-1-arrival @ 320x568: no slot on screen
+   s9 step-2-affirmation @ 320x568: no slot on screen
+   home @ 390x844: no slot on screen
+   s3 ready @ 390x844: no slot on screen
+   s9 preview-share @ 390x844: no slot on screen
+   s9 preview-wallpaper @ 390x844: no slot on screen
+   s9 step-1-arrival @ 390x844: no slot on screen
+   s9 step-2-affirmation @ 390x844: no slot on screen
+
+== coverage (variant, state, size -> screenshot)
+  black     home                       320x568  loop/L22/shots/black/home__320x568.png
+  black     home                       390x844  loop/L22/shots/black/home__390x844.png
+  black     s3 ready                   320x568  loop/L22/shots/black/s3_ready__320x568.png
+  black     s3 ready                   390x844  loop/L22/shots/black/s3_ready__390x844.png
+  black     s9 preview-share           320x568  loop/L22/shots/black/s9_preview-share__320x568.png
+  black     s9 preview-share           390x844  loop/L22/shots/black/s9_preview-share__390x844.png
+  black     s9 preview-wallpaper       320x568  loop/L22/shots/black/s9_preview-wallpaper__320x568.png
+  black     s9 preview-wallpaper       390x844  loop/L22/shots/black/s9_preview-wallpaper__390x844.png
+  black     s9 step-1-arrival          320x568  loop/L22/shots/black/s9_step-1-arrival__320x568.png
+  black     s9 step-1-arrival          390x844  loop/L22/shots/black/s9_step-1-arrival__390x844.png
+  black     s9 step-2-affirmation      320x568  loop/L22/shots/black/s9_step-2-affirmation__320x568.png
+  black     s9 step-2-affirmation      390x844  loop/L22/shots/black/s9_step-2-affirmation__390x844.png
+  bright    home                       320x568  loop/L22/shots/bright/home__320x568.png
+  bright    home                       390x844  loop/L22/shots/bright/home__390x844.png
+  bright    s3 ready                   320x568  loop/L22/shots/bright/s3_ready__320x568.png
+  bright    s3 ready                   390x844  loop/L22/shots/bright/s3_ready__390x844.png
+  bright    s9 preview-share           320x568  loop/L22/shots/bright/s9_preview-share__320x568.png
+  bright    s9 preview-share           390x844  loop/L22/shots/bright/s9_preview-share__390x844.png
+  bright    s9 preview-wallpaper       320x568  loop/L22/shots/bright/s9_preview-wallpaper__320x568.png
+  bright    s9 preview-wallpaper       390x844  loop/L22/shots/bright/s9_preview-wallpaper__390x844.png
+  bright    s9 step-1-arrival          320x568  loop/L22/shots/bright/s9_step-1-arrival__320x568.png
+  bright    s9 step-1-arrival          390x844  loop/L22/shots/bright/s9_step-1-arrival__390x844.png
+  bright    s9 step-2-affirmation      320x568  loop/L22/shots/bright/s9_step-2-affirmation__320x568.png
+  bright    s9 step-2-affirmation      390x844  loop/L22/shots/bright/s9_step-2-affirmation__390x844.png
+  cors      home                       320x568  loop/L22/shots/cors/home__320x568.png
+  cors      home                       390x844  loop/L22/shots/cors/home__390x844.png
+  cors      s3 ready                   320x568  loop/L22/shots/cors/s3_ready__320x568.png
+  cors      s3 ready                   390x844  loop/L22/shots/cors/s3_ready__390x844.png
+  cors      s9 preview-share           320x568  loop/L22/shots/cors/s9_preview-share__320x568.png
+  cors      s9 preview-share           390x844  loop/L22/shots/cors/s9_preview-share__390x844.png
+  cors      s9 preview-wallpaper       320x568  loop/L22/shots/cors/s9_preview-wallpaper__320x568.png
+  cors      s9 preview-wallpaper       390x844  loop/L22/shots/cors/s9_preview-wallpaper__390x844.png
+  cors      s9 step-1-arrival          320x568  loop/L22/shots/cors/s9_step-1-arrival__320x568.png
+  cors      s9 step-1-arrival          390x844  loop/L22/shots/cors/s9_step-1-arrival__390x844.png
+  cors      s9 step-2-affirmation      320x568  loop/L22/shots/cors/s9_step-2-affirmation__320x568.png
+  cors      s9 step-2-affirmation      390x844  loop/L22/shots/cors/s9_step-2-affirmation__390x844.png
+  dark      home                       320x568  loop/L22/shots/dark/home__320x568.png
+  dark      home                       390x844  loop/L22/shots/dark/home__390x844.png
+  dark      s3 ready                   320x568  loop/L22/shots/dark/s3_ready__320x568.png
+  dark      s3 ready                   390x844  loop/L22/shots/dark/s3_ready__390x844.png
+  dark      s9 preview-share           320x568  loop/L22/shots/dark/s9_preview-share__320x568.png
+  dark      s9 preview-share           390x844  loop/L22/shots/dark/s9_preview-share__390x844.png
+  dark      s9 preview-wallpaper       320x568  loop/L22/shots/dark/s9_preview-wallpaper__320x568.png
+  dark      s9 preview-wallpaper       390x844  loop/L22/shots/dark/s9_preview-wallpaper__390x844.png
+  dark      s9 step-1-arrival          320x568  loop/L22/shots/dark/s9_step-1-arrival__320x568.png
+  dark      s9 step-1-arrival          390x844  loop/L22/shots/dark/s9_step-1-arrival__390x844.png
+  dark      s9 step-2-affirmation      320x568  loop/L22/shots/dark/s9_step-2-affirmation__320x568.png
+  dark      s9 step-2-affirmation      390x844  loop/L22/shots/dark/s9_step-2-affirmation__390x844.png
+  embed     home                       320x568  loop/L22/shots/embed/home__320x568.png
+  embed     home                       390x844  loop/L22/shots/embed/home__390x844.png
+  embed     s3 ready                   320x568  loop/L22/shots/embed/s3_ready__320x568.png
+  embed     s3 ready                   390x844  loop/L22/shots/embed/s3_ready__390x844.png
+  embed     s9 preview-share           320x568  loop/L22/shots/embed/s9_preview-share__320x568.png
+  embed     s9 preview-share           390x844  loop/L22/shots/embed/s9_preview-share__390x844.png
+  embed     s9 preview-wallpaper       320x568  loop/L22/shots/embed/s9_preview-wallpaper__320x568.png
+  embed     s9 preview-wallpaper       390x844  loop/L22/shots/embed/s9_preview-wallpaper__390x844.png
+  embed     s9 step-1-arrival          320x568  loop/L22/shots/embed/s9_step-1-arrival__320x568.png
+  embed     s9 step-1-arrival          390x844  loop/L22/shots/embed/s9_step-1-arrival__390x844.png
+  embed     s9 step-2-affirmation      320x568  loop/L22/shots/embed/s9_step-2-affirmation__320x568.png
+  embed     s9 step-2-affirmation      390x844  loop/L22/shots/embed/s9_step-2-affirmation__390x844.png
+  missing   home                       320x568  loop/L22/shots/missing/home__320x568.png
+  missing   home                       390x844  loop/L22/shots/missing/home__390x844.png
+  missing   s3 ready                   320x568  loop/L22/shots/missing/s3_ready__320x568.png
+  missing   s3 ready                   390x844  loop/L22/shots/missing/s3_ready__390x844.png
+  missing   s9 preview-share           320x568  loop/L22/shots/missing/s9_preview-share__320x568.png
+  missing   s9 preview-share           390x844  loop/L22/shots/missing/s9_preview-share__390x844.png
+  missing   s9 preview-wallpaper       320x568  loop/L22/shots/missing/s9_preview-wallpaper__320x568.png
+  missing   s9 preview-wallpaper       390x844  loop/L22/shots/missing/s9_preview-wallpaper__390x844.png
+  missing   s9 step-1-arrival          320x568  loop/L22/shots/missing/s9_step-1-arrival__320x568.png
+  missing   s9 step-1-arrival          390x844  loop/L22/shots/missing/s9_step-1-arrival__390x844.png
+  missing   s9 step-2-affirmation      320x568  loop/L22/shots/missing/s9_step-2-affirmation__320x568.png
+  missing   s9 step-2-affirmation      390x844  loop/L22/shots/missing/s9_step-2-affirmation__390x844.png
+  nocors    home                       320x568  loop/L22/shots/nocors/home__320x568.png
+  nocors    home                       390x844  loop/L22/shots/nocors/home__390x844.png
+  nocors    s3 ready                   320x568  loop/L22/shots/nocors/s3_ready__320x568.png
+  nocors    s3 ready                   390x844  loop/L22/shots/nocors/s3_ready__390x844.png
+  nocors    s9 preview-share           320x568  loop/L22/shots/nocors/s9_preview-share__320x568.png
+  nocors    s9 preview-share           390x844  loop/L22/shots/nocors/s9_preview-share__390x844.png
+  nocors    s9 preview-wallpaper       320x568  loop/L22/shots/nocors/s9_preview-wallpaper__320x568.png
+  nocors    s9 preview-wallpaper       390x844  loop/L22/shots/nocors/s9_preview-wallpaper__390x844.png
+  nocors    s9 step-1-arrival          320x568  loop/L22/shots/nocors/s9_step-1-arrival__320x568.png
+  nocors    s9 step-1-arrival          390x844  loop/L22/shots/nocors/s9_step-1-arrival__390x844.png
+  nocors    s9 step-2-affirmation      320x568  loop/L22/shots/nocors/s9_step-2-affirmation__320x568.png
+  nocors    s9 step-2-affirmation      390x844  loop/L22/shots/nocors/s9_step-2-affirmation__390x844.png
+  none      home                       320x568  loop/L22/shots/none/home__320x568.png
+  none      home                       390x844  loop/L22/shots/none/home__390x844.png
+  none      s3 ready                   320x568  loop/L22/shots/none/s3_ready__320x568.png
+  none      s3 ready                   390x844  loop/L22/shots/none/s3_ready__390x844.png
+  none      s9 preview-share           320x568  loop/L22/shots/none/s9_preview-share__320x568.png
+  none      s9 preview-share           390x844  loop/L22/shots/none/s9_preview-share__390x844.png
+  none      s9 preview-wallpaper       320x568  loop/L22/shots/none/s9_preview-wallpaper__320x568.png
+  none      s9 preview-wallpaper       390x844  loop/L22/shots/none/s9_preview-wallpaper__390x844.png
+  none      s9 step-1-arrival          320x568  loop/L22/shots/none/s9_step-1-arrival__320x568.png
+  none      s9 step-1-arrival          390x844  loop/L22/shots/none/s9_step-1-arrival__390x844.png
+  none      s9 step-2-affirmation      320x568  loop/L22/shots/none/s9_step-2-affirmation__320x568.png
+  none      s9 step-2-affirmation      390x844  loop/L22/shots/none/s9_step-2-affirmation__390x844.png
+  slow      home                       320x568  loop/L22/shots/slow/home__320x568.png
+  slow      home                       390x844  loop/L22/shots/slow/home__390x844.png
+  slow      s3 ready                   320x568  loop/L22/shots/slow/s3_ready__320x568.png
+  slow      s3 ready                   390x844  loop/L22/shots/slow/s3_ready__390x844.png
+  slow      s9 preview-share           320x568  loop/L22/shots/slow/s9_preview-share__320x568.png
+  slow      s9 preview-share           390x844  loop/L22/shots/slow/s9_preview-share__390x844.png
+  slow      s9 preview-wallpaper       320x568  loop/L22/shots/slow/s9_preview-wallpaper__320x568.png
+  slow      s9 preview-wallpaper       390x844  loop/L22/shots/slow/s9_preview-wallpaper__390x844.png
+  slow      s9 step-1-arrival          320x568  loop/L22/shots/slow/s9_step-1-arrival__320x568.png
+  slow      s9 step-1-arrival          390x844  loop/L22/shots/slow/s9_step-1-arrival__390x844.png
+  slow      s9 step-2-affirmation      320x568  loop/L22/shots/slow/s9_step-2-affirmation__320x568.png
+  slow      s9 step-2-affirmation      390x844  loop/L22/shots/slow/s9_step-2-affirmation__390x844.png
+  white     home                       320x568  loop/L22/shots/white/home__320x568.png
+  white     home                       390x844  loop/L22/shots/white/home__390x844.png
+  white     s3 ready                   320x568  loop/L22/shots/white/s3_ready__320x568.png
+  white     s3 ready                   390x844  loop/L22/shots/white/s3_ready__390x844.png
+  white     s9 preview-share           320x568  loop/L22/shots/white/s9_preview-share__320x568.png
+  white     s9 preview-share           390x844  loop/L22/shots/white/s9_preview-share__390x844.png
+  white     s9 preview-wallpaper       320x568  loop/L22/shots/white/s9_preview-wallpaper__320x568.png
+  white     s9 preview-wallpaper       390x844  loop/L22/shots/white/s9_preview-wallpaper__390x844.png
+  white     s9 step-1-arrival          320x568  loop/L22/shots/white/s9_step-1-arrival__320x568.png
+  white     s9 step-1-arrival          390x844  loop/L22/shots/white/s9_step-1-arrival__390x844.png
+  white     s9 step-2-affirmation      320x568  loop/L22/shots/white/s9_step-2-affirmation__320x568.png
+  white     s9 step-2-affirmation      390x844  loop/L22/shots/white/s9_step-2-affirmation__390x844.png

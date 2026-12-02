@@ -1,0 +1,979 @@
+{
+ "groups": [
+  {
+   "owner": "src/core/core.js",
+   "check": "load",
+   "screen": "s9",
+   "sel": "arrival slot",
+   "text": "",
+   "note": "",
+   "sev": 90,
+   "worst": {
+    "check": "load",
+    "sev": 90,
+    "variant": "nocors",
+    "size": "390x844",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.js",
+    "sel": "arrival slot",
+    "text": "",
+    "numbers": {
+     "status": "failed net::ERR_FAILED",
+     "decoded": [
+      1200,
+      1600
+     ],
+     "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png"
+    },
+    "crop": "shots/crops/s9_step-1-arrival__390x844__load__9efe931d.png",
+    "note": ""
+   },
+   "variants": [
+    "nocors"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 94.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "card-no-art",
+   "screen": "s9",
+   "sel": "share canvas",
+   "text": "",
+   "note": "",
+   "sev": 80,
+   "worst": {
+    "check": "card-no-art",
+    "sev": 80,
+    "variant": "slow",
+    "size": "320x568",
+    "state": "s9 preview-share",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "share canvas",
+    "text": "",
+    "numbers": {
+     "drawnWithArrival": false,
+     "mode": "slow"
+    },
+    "crop": "shots/crops/s9_preview-share__320x568__card__a0adeb1b.png",
+    "note": ""
+   },
+   "variants": [
+    "slow"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-share"
+   ],
+   "score": 84.0,
+   "n": 2
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "card-no-art",
+   "screen": "s9",
+   "sel": "wallpaper canvas",
+   "text": "",
+   "note": "",
+   "sev": 80,
+   "worst": {
+    "check": "card-no-art",
+    "sev": 80,
+    "variant": "slow",
+    "size": "320x568",
+    "state": "s9 preview-wallpaper",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "wallpaper canvas",
+    "text": "",
+    "numbers": {
+     "drawnWithArrival": false,
+     "mode": "slow"
+    },
+    "crop": "shots/crops/s9_preview-wallpaper__320x568__card__7f7802ae.png",
+    "note": ""
+   },
+   "variants": [
+    "slow"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-wallpaper"
+   ],
+   "score": 84.0,
+   "n": 2
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "note": "",
+   "sev": 50,
+   "worst": {
+    "check": "brand-contrast",
+    "sev": 50,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s9 preview-share",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "share canvas brand mark",
+    "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+    "numbers": {
+     "contrastP98": 1.94,
+     "behindP98": [
+      127,
+      127,
+      127
+     ]
+    },
+    "crop": "shots/bright/s9_preview-share__320x568__canvas-share.png",
+    "note": ""
+   },
+   "variants": [
+    "bright",
+    "cors",
+    "embed"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-share"
+   ],
+   "score": 58.0,
+   "n": 6
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "note": "",
+   "sev": 50,
+   "worst": {
+    "check": "brand-contrast",
+    "sev": 50,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s9 preview-wallpaper",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "wallpaper canvas brand mark",
+    "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+    "numbers": {
+     "contrastP98": 1.94,
+     "behindP98": [
+      127,
+      127,
+      127
+     ]
+    },
+    "crop": "shots/bright/s9_preview-wallpaper__320x568__canvas-wallpaper.png",
+    "note": ""
+   },
+   "variants": [
+    "bright",
+    "cors",
+    "embed"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-wallpaper"
+   ],
+   "score": 58.0,
+   "n": 6
+  }
+ ],
+ "failures": [],
+ "text": {
+  "boxes": 72,
+  "over": 22,
+  "unsynced": 0
+ },
+ "stats": {
+  "slots": 30,
+  "draws": 48,
+  "cards": 32,
+  "fallback": 24,
+  "slowStates": [
+   "home @ 320x568: no slot on screen",
+   "s3 ready @ 320x568: no slot on screen",
+   "s9 preview-share @ 320x568: no slot on screen",
+   "s9 preview-wallpaper @ 320x568: no slot on screen",
+   "s9 step-1-arrival @ 320x568: no slot on screen",
+   "s9 step-2-affirmation @ 320x568: no slot on screen",
+   "home @ 390x844: no slot on screen",
+   "s3 ready @ 390x844: no slot on screen",
+   "s9 preview-share @ 390x844: no slot on screen",
+   "s9 preview-wallpaper @ 390x844: no slot on screen",
+   "s9 step-1-arrival @ 390x844: no slot on screen",
+   "s9 step-2-affirmation @ 390x844: no slot on screen"
+  ],
+  "staleRaw": []
+ },
+ "pageSizes": {
+  "none": 354044,
+  "bright": 354285,
+  "dark": 354263,
+  "white": 354274,
+  "black": 354274,
+  "missing": 354296,
+  "slow": 354340,
+  "embed": 1402008,
+  "cors": 354582,
+  "nocors": 354604
+ },
+ "head": "0c9c37d",
+ "staleRaw": [],
+ "timing": {
+  "locked": 76.41735482215881,
+  "wait": 0.0002579689025878906,
+  "skipped": 0,
+  "ran": 60,
+  "wallS": 78
+ },
+ "coverage": [
+  [
+   "black",
+   "home",
+   "320x568",
+   "shots/black/home__320x568.png"
+  ],
+  [
+   "black",
+   "home",
+   "390x844",
+   "shots/black/home__390x844.png"
+  ],
+  [
+   "black",
+   "s3 ready",
+   "320x568",
+   "shots/black/s3_ready__320x568.png"
+  ],
+  [
+   "black",
+   "s3 ready",
+   "390x844",
+   "shots/black/s3_ready__390x844.png"
+  ],
+  [
+   "black",
+   "s9 preview-share",
+   "320x568",
+   "shots/black/s9_preview-share__320x568.png"
+  ],
+  [
+   "black",
+   "s9 preview-share",
+   "390x844",
+   "shots/black/s9_preview-share__390x844.png"
+  ],
+  [
+   "black",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/black/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "black",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/black/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "black",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/black/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "black",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/black/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "black",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/black/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "black",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/black/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "bright",
+   "home",
+   "320x568",
+   "shots/bright/home__320x568.png"
+  ],
+  [
+   "bright",
+   "home",
+   "390x844",
+   "shots/bright/home__390x844.png"
+  ],
+  [
+   "bright",
+   "s3 ready",
+   "320x568",
+   "shots/bright/s3_ready__320x568.png"
+  ],
+  [
+   "bright",
+   "s3 ready",
+   "390x844",
+   "shots/bright/s3_ready__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 preview-share",
+   "320x568",
+   "shots/bright/s9_preview-share__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 preview-share",
+   "390x844",
+   "shots/bright/s9_preview-share__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/bright/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/bright/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/bright/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/bright/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/bright/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/bright/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "cors",
+   "home",
+   "320x568",
+   "shots/cors/home__320x568.png"
+  ],
+  [
+   "cors",
+   "home",
+   "390x844",
+   "shots/cors/home__390x844.png"
+  ],
+  [
+   "cors",
+   "s3 ready",
+   "320x568",
+   "shots/cors/s3_ready__320x568.png"
+  ],
+  [
+   "cors",
+   "s3 ready",
+   "390x844",
+   "shots/cors/s3_ready__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 preview-share",
+   "320x568",
+   "shots/cors/s9_preview-share__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 preview-share",
+   "390x844",
+   "shots/cors/s9_preview-share__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/cors/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/cors/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/cors/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/cors/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/cors/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/cors/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "dark",
+   "home",
+   "320x568",
+   "shots/dark/home__320x568.png"
+  ],
+  [
+   "dark",
+   "home",
+   "390x844",
+   "shots/dark/home__390x844.png"
+  ],
+  [
+   "dark",
+   "s3 ready",
+   "320x568",
+   "shots/dark/s3_ready__320x568.png"
+  ],
+  [
+   "dark",
+   "s3 ready",
+   "390x844",
+   "shots/dark/s3_ready__390x844.png"
+  ],
+  [
+   "dark",
+   "s9 preview-share",
+   "320x568",
+   "shots/dark/s9_preview-share__320x568.png"
+  ],
+  [
+   "dark",
+   "s9 preview-share",
+   "390x844",
+   "shots/dark/s9_preview-share__390x844.png"
+  ],
+  [
+   "dark",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/dark/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "dark",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/dark/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "dark",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/dark/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "dark",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/dark/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "dark",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/dark/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "dark",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/dark/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "embed",
+   "home",
+   "320x568",
+   "shots/embed/home__320x568.png"
+  ],
+  [
+   "embed",
+   "home",
+   "390x844",
+   "shots/embed/home__390x844.png"
+  ],
+  [
+   "embed",
+   "s3 ready",
+   "320x568",
+   "shots/embed/s3_ready__320x568.png"
+  ],
+  [
+   "embed",
+   "s3 ready",
+   "390x844",
+   "shots/embed/s3_ready__390x844.png"
+  ],
+  [
+   "embed",
+   "s9 preview-share",
+   "320x568",
+   "shots/embed/s9_preview-share__320x568.png"
+  ],
+  [
+   "embed",
+   "s9 preview-share",
+   "390x844",
+   "shots/embed/s9_preview-share__390x844.png"
+  ],
+  [
+   "embed",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/embed/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "embed",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/embed/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "embed",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/embed/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "embed",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/embed/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "embed",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/embed/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "embed",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/embed/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "missing",
+   "home",
+   "320x568",
+   "shots/missing/home__320x568.png"
+  ],
+  [
+   "missing",
+   "home",
+   "390x844",
+   "shots/missing/home__390x844.png"
+  ],
+  [
+   "missing",
+   "s3 ready",
+   "320x568",
+   "shots/missing/s3_ready__320x568.png"
+  ],
+  [
+   "missing",
+   "s3 ready",
+   "390x844",
+   "shots/missing/s3_ready__390x844.png"
+  ],
+  [
+   "missing",
+   "s9 preview-share",
+   "320x568",
+   "shots/missing/s9_preview-share__320x568.png"
+  ],
+  [
+   "missing",
+   "s9 preview-share",
+   "390x844",
+   "shots/missing/s9_preview-share__390x844.png"
+  ],
+  [
+   "missing",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/missing/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "missing",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/missing/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "missing",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/missing/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "missing",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/missing/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "missing",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/missing/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "missing",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/missing/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "nocors",
+   "home",
+   "320x568",
+   "shots/nocors/home__320x568.png"
+  ],
+  [
+   "nocors",
+   "home",
+   "390x844",
+   "shots/nocors/home__390x844.png"
+  ],
+  [
+   "nocors",
+   "s3 ready",
+   "320x568",
+   "shots/nocors/s3_ready__320x568.png"
+  ],
+  [
+   "nocors",
+   "s3 ready",
+   "390x844",
+   "shots/nocors/s3_ready__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-share",
+   "320x568",
+   "shots/nocors/s9_preview-share__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-share",
+   "390x844",
+   "shots/nocors/s9_preview-share__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/nocors/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/nocors/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/nocors/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/nocors/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/nocors/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/nocors/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "none",
+   "home",
+   "320x568",
+   "shots/none/home__320x568.png"
+  ],
+  [
+   "none",
+   "home",
+   "390x844",
+   "shots/none/home__390x844.png"
+  ],
+  [
+   "none",
+   "s3 ready",
+   "320x568",
+   "shots/none/s3_ready__320x568.png"
+  ],
+  [
+   "none",
+   "s3 ready",
+   "390x844",
+   "shots/none/s3_ready__390x844.png"
+  ],
+  [
+   "none",
+   "s9 preview-share",
+   "320x568",
+   "shots/none/s9_preview-share__320x568.png"
+  ],
+  [
+   "none",
+   "s9 preview-share",
+   "390x844",
+   "shots/none/s9_preview-share__390x844.png"
+  ],
+  [
+   "none",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/none/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "none",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/none/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "none",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/none/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "none",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/none/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "none",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/none/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "none",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/none/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "slow",
+   "home",
+   "320x568",
+   "shots/slow/home__320x568.png"
+  ],
+  [
+   "slow",
+   "home",
+   "390x844",
+   "shots/slow/home__390x844.png"
+  ],
+  [
+   "slow",
+   "s3 ready",
+   "320x568",
+   "shots/slow/s3_ready__320x568.png"
+  ],
+  [
+   "slow",
+   "s3 ready",
+   "390x844",
+   "shots/slow/s3_ready__390x844.png"
+  ],
+  [
+   "slow",
+   "s9 preview-share",
+   "320x568",
+   "shots/slow/s9_preview-share__320x568.png"
+  ],
+  [
+   "slow",
+   "s9 preview-share",
+   "390x844",
+   "shots/slow/s9_preview-share__390x844.png"
+  ],
+  [
+   "slow",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/slow/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "slow",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/slow/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "slow",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/slow/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "slow",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/slow/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "slow",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/slow/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "slow",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/slow/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "white",
+   "home",
+   "320x568",
+   "shots/white/home__320x568.png"
+  ],
+  [
+   "white",
+   "home",
+   "390x844",
+   "shots/white/home__390x844.png"
+  ],
+  [
+   "white",
+   "s3 ready",
+   "320x568",
+   "shots/white/s3_ready__320x568.png"
+  ],
+  [
+   "white",
+   "s3 ready",
+   "390x844",
+   "shots/white/s3_ready__390x844.png"
+  ],
+  [
+   "white",
+   "s9 preview-share",
+   "320x568",
+   "shots/white/s9_preview-share__320x568.png"
+  ],
+  [
+   "white",
+   "s9 preview-share",
+   "390x844",
+   "shots/white/s9_preview-share__390x844.png"
+  ],
+  [
+   "white",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/white/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "white",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/white/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "white",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/white/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "white",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/white/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "white",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/white/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "white",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/white/s9_step-2-affirmation__390x844.png"
+  ]
+ ]
+}

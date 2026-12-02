@@ -1,0 +1,42 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/index.html",
+ "wall": 320.1,
+ "results": [
+  {
+   "name": "L09",
+   "id": "L09",
+   "what": "s5 beats hold",
+   "expect": {
+    "passed": 171,
+    "failed": 0
+   },
+   "got": {
+    "passed": 171,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 320.1,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/r2/L09.log"
+  },
+  {
+   "name": "L11",
+   "id": "L11",
+   "what": "s9 journal entry",
+   "expect": {
+    "passed": 79,
+    "failed": 0
+   },
+   "got": {
+    "passed": 79,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 94.8,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/r2/L11.log"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+$ /usr/local/bin/python3 checks/L12/check.py --page /home/claude/gate0_app/loop/L29/index.html
+L12 check: 507 passed, 0 failed

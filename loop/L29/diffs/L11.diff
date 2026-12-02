@@ -1,0 +1,31 @@
+--- loop/L11/check.py	2026-11-12 19:06:33.742841441 +0900
++++ test/regress/checks/L11/check.py	2026-11-16 12:20:09.470988728 +0900
+@@ -11,14 +11,25 @@
+    then exactly one more.
+ D. A normally completed night: one entry, identical to the pre-L11 rule (action = session.action,
+    affirmation = session.affirmation, actionDone false), unchanged by the closing step."""
++import os as _os  # regress: page/tree/output come from test/regress/run.py
++G0_ROOT = _os.environ.get('G0_ROOT', '')
++G0_OUT = _os.environ.get('G0_OUT') or __import__('tempfile').mkdtemp(prefix='g0_regress_')
+ import json, re, sys
+ from pathlib import Path
+ from playwright.sync_api import sync_playwright
+ 
+ HERE = Path(__file__).resolve().parent
+-SHOTS = HERE / "shots"; SHOTS.mkdir(exist_ok=True)
+-ARR = "http://localhost:8765/test/arrival/index.html?"
+-UNI = "http://localhost:8765/loop/L11/universe.html"
++SHOTS = Path(G0_OUT) / "shots"; SHOTS.mkdir(parents=True, exist_ok=True)
++import functools, http.server, shutil, threading
++(Path(G0_ROOT) / "fix" / "L11").mkdir(parents=True, exist_ok=True)
++shutil.copy(HERE / "universe.html", Path(G0_ROOT) / "fix" / "L11" / "universe.html")
++class _Q(http.server.SimpleHTTPRequestHandler):
++    def log_message(self, *a):
++        pass
++_SRV = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(_Q, directory=G0_ROOT))
++threading.Thread(target=_SRV.serve_forever, daemon=True).start()
++ARR = f"http://localhost:{_SRV.server_address[1]}/test/arrival/index.html?"
++UNI = f"http://localhost:{_SRV.server_address[1]}/fix/L11/universe.html"
+ KEYS = ["date", "night", "wishCategory", "ride", "summary", "action", "actionDone", "affirmation"]
+ TEXT = "오늘은 회의가 길어서 조금 지쳤지만 저녁은 맛있었다"
+ 

@@ -1,0 +1,24 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/index.html",
+ "wall": 39.3,
+ "results": [
+  {
+   "name": "L27:merged",
+   "id": "L27",
+   "what": "text over pictures",
+   "expect": {
+    "passed": 6,
+    "failed": 0
+   },
+   "got": {
+    "passed": 6,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 39.3,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/merged/L27-merged.log"
+  }
+ ]
+}

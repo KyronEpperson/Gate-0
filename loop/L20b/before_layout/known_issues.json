@@ -1,0 +1,7581 @@
+{
+ "meta": {
+  "page": "/home/claude/gate0_app/loop/L20/index.html",
+  "seed": 20261112,
+  "sizes": [
+   "320x568",
+   "360x740",
+   "390x844",
+   "414x896",
+   "844x390"
+  ],
+  "states_measured": 420,
+  "written": "2026-11-13 15:50",
+  "match": "screen, state, size, kind, selector (numbers kept for the WORSE check)"
+ },
+ "issues": [
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1334,
+    "bottom": 1382.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1390.1,
+    "bottom": 1438.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "편안해요",
+   "numbers": {
+    "top": 1146,
+    "bottom": 1278,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 594,
+    "bottom": 726,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "작은 책방을 열었어요",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "편안해요",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "작은 책방을 열었어요",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "편안해요",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "작은 책방을 열었어요",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "편안해요",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "작은 책방을 열었어요",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1334,
+    "bottom": 1382.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1390.1,
+    "bottom": 1438.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 1146,
+    "bottom": 1278,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 594,
+    "bottom": 726,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 784,
+    "bottom": 832.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 840.1,
+    "bottom": 888.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 745,
+    "bottom": 793.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 801.1,
+    "bottom": 849.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 801.1,
+    "bottom": 849.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 4771,
+    "bottom": 4819.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 4827.1,
+    "bottom": 4875.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 4061.5,
+    "bottom": 4109.6,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 4117.6,
+    "bottom": 4165.6,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 3776.5,
+    "bottom": 3824.6,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3832.6,
+    "bottom": 3880.6,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 3352,
+    "bottom": 3400.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3408.1,
+    "bottom": 3456.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "320x568",
+   "kind": "edge",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced of",
+   "numbers": {
+    "leftGap": 15,
+    "rightGap": 145.1,
+    "min": 16
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+   "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+   "numbers": {
+    "top": 488,
+    "bottom": 571,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "320x568",
+   "kind": "overlap/text-text",
+   "selector": "section.g0-screen.s4 > div.s4-box > h1.g0-title.s4-title",
+   "text": "오늘 밤은 어떤 여행인가요?",
+   "numbers": {
+    "kind": "text-text",
+    "with": "div.g0-debug > pre.g0-debug__text",
+    "withText": "screen s4 · 1.3s stars 2d · THREE no 320×568 @1 · reduced off errors n",
+    "overlapW": 90.9,
+    "overlapH": 2.1
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "360x740",
+   "kind": "edge",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 360×740 @1 · reduced of",
+   "numbers": {
+    "leftGap": 15,
+    "rightGap": 185.1,
+    "min": 16
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "360x740",
+   "kind": "overlap/text-text",
+   "selector": "section.g0-screen.s4 > div.s4-box > h1.g0-title.s4-title",
+   "text": "오늘 밤은 어떤 여행인가요?",
+   "numbers": {
+    "kind": "text-text",
+    "with": "div.g0-debug > pre.g0-debug__text",
+    "withText": "screen s4 · 1.3s stars 2d · THREE no 360×740 @1 · reduced off errors n",
+    "overlapW": 47.8,
+    "overlapH": 19
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "390x844",
+   "kind": "edge",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 390×844 @1 · reduced of",
+   "numbers": {
+    "leftGap": 15,
+    "rightGap": 215.1,
+    "min": 16
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "390x844",
+   "kind": "overlap/text-text",
+   "selector": "section.g0-screen.s4 > div.s4-box > h1.g0-title.s4-title",
+   "text": "오늘 밤은 어떤 여행인가요?",
+   "numbers": {
+    "kind": "text-text",
+    "with": "div.g0-debug > pre.g0-debug__text",
+    "withText": "screen s4 · 1.3s stars 2d · THREE no 390×844 @1 · reduced off errors n",
+    "overlapW": 32.8,
+    "overlapH": 19
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "414x896",
+   "kind": "edge",
+   "selector": "div.g0-debug > pre.g0-debug__text",
+   "text": "screen s4 · 1.3s stars 2d · THREE no 414×896 @1 · reduced of",
+   "numbers": {
+    "leftGap": 15,
+    "rightGap": 239.1,
+    "min": 16
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "414x896",
+   "kind": "overlap/text-text",
+   "selector": "section.g0-screen.s4 > div.s4-box > h1.g0-title.s4-title",
+   "text": "오늘 밤은 어떤 여행인가요?",
+   "numbers": {
+    "kind": "text-text",
+    "with": "div.g0-debug > pre.g0-debug__text",
+    "withText": "screen s4 · 1.3s stars 2d · THREE no 414×896 @1 · reduced off errors n",
+    "overlapW": 20.8,
+    "overlapH": 19
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "s4 unchosen",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+   "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+   "numbers": {
+    "top": 488,
+    "bottom": 571,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s6",
+   "state": "s6 saved-card+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap.g0r-step.g0r-fade > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "계속",
+   "numbers": {
+    "top": 612.6,
+    "bottom": 660.7,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s6",
+   "state": "s6 saved-card-stored-60+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap.g0r-step.g0r-fade > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "계속",
+   "numbers": {
+    "top": 882.6,
+    "bottom": 930.7,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s6",
+   "state": "s6 saved-card-stored-60+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap.g0r-step.g0r-fade > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "계속",
+   "numbers": {
+    "top": 822.4,
+    "bottom": 870.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "s6",
+   "state": "s6 three-fields",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "section.g0-screen.g0r.g0r-s6 > div.g0r-wrap.g0r-step.g0r-fade > button.g0-btn.g0-btn--text.g0r-skip",
+   "text": "건너뛰기",
+   "numbers": {
+    "top": 532.7,
+    "bottom": 576.7,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s6",
+   "state": "s6 three-fields+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "section.g0-screen.g0r.g0r-s6 > div.g0r-wrap.g0r-step.g0r-fade > button.g0-btn.g0-btn--text.g0r-skip",
+   "text": "건너뛰기",
+   "numbers": {
+    "top": 532.7,
+    "bottom": 576.7,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s6",
+   "state": "s6 three-fields-stored-60+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "section.g0-screen.g0r.g0r-s6 > div.g0r-wrap.g0r-step.g0r-fade > button.g0-btn.g0-btn--text.g0r-skip",
+   "text": "건너뛰기",
+   "numbers": {
+    "top": 532.7,
+    "bottom": 576.7,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-error+long",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-invalid+long",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-pending+long",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 email-note-sent+long",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "도착했습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 123.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "당신은 새로운 Verse에 착륙했습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 299.1,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "당신은 새로운 Verse에 착륙했습니다.",
+   "numbers": {
+    "inkWidth": 280.1,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 87.5,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "도착했습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 123.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "당신은 새로운 Verse에 착륙했습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 299.1,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "도착했습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 123.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "당신은 새로운 Verse에 착륙했습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 299.1,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "도착했습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 123.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-1-arrival",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "당신은 새로운 Verse에 착륙했습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 299.1,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘의 확언",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 106.4,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "당신은 오늘도 충분히 애썼습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 270.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘의 확언",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 106.4,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "당신은 오늘도 충분히 애썼습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 270.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘의 확언",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 106.4,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "당신은 오늘도 충분히 애썼습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 270.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘의 확언",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 106.4,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-2-affirmation",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "당신은 오늘도 충분히 애썼습니다.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 270.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 139.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 461.3,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "inkWidth": 442.3,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 138.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 461.3,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 141.3
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 139.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 461.3,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "inkWidth": 442.3,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 122.9,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 461.3,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 101.3
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 139.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 461.3,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "inkWidth": 442.3,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 113.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 461.3,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 71.3
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 139.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 461.3,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "inkWidth": 442.3,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 106.8,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 461.3,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 47.3
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 139.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 6565.6,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 70,
+     "r": 1075.5,
+     "b": 95
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text",
+   "text": "계속",
+   "numbers": {
+    "top": 1526,
+    "bottom": 1570,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "inkWidth": 1056.5,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 330.1,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "inkWidth": 6546.6,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 2045.8,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 6565.6,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 6245.6
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1075.5,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 755.5
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "overlap/text-text",
+   "selector": "div.s9-stage > div.s9-step.s9-step--3 > p.s9-label",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "kind": "text-text",
+    "with": "section.g0-screen.s9 > div.s9-sr > p",
+    "withText": "미래의 나로부터",
+    "overlapW": 36.6,
+    "overlapH": 12
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 139.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 6565.6,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 70,
+     "r": 1075.5,
+     "b": 95
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text",
+   "text": "계속",
+   "numbers": {
+    "top": 1337,
+    "bottom": 1381,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "inkWidth": 1056.5,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 293.5,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "inkWidth": 6546.6,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 1818.5,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 6565.6,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 6205.6
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1075.5,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 715.5
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "overlap/text-text",
+   "selector": "div.s9-stage > div.s9-step.s9-step--3 > p.s9-label",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "kind": "text-text",
+    "with": "section.g0-screen.s9 > div.s9-sr > p",
+    "withText": "미래의 나로부터",
+    "overlapW": 16.6,
+    "overlapH": 12
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 139.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 6565.6,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 70,
+     "r": 1075.5,
+     "b": 95
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text",
+   "text": "계속",
+   "numbers": {
+    "top": 1181,
+    "bottom": 1225,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "inkWidth": 1056.5,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 270.9,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "inkWidth": 6546.6,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 1678.6,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 6565.6,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 6175.6
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1075.5,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 685.5
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "overlap/text-text",
+   "selector": "div.s9-stage > div.s9-step.s9-step--3 > p.s9-label",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "kind": "text-text",
+    "with": "section.g0-screen.s9 > div.s9-sr > p",
+    "withText": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보려고 해요. 오늘은",
+    "overlapW": 114.7,
+    "overlapH": 7.5
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 139.2,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 6565.6,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 70,
+     "r": 1075.5,
+     "b": 95
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text",
+   "text": "계속",
+   "numbers": {
+    "top": 1100,
+    "bottom": 1144,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "inkWidth": 1056.5,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 255.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "inkWidth": 6546.6,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 1581.3,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 6565.6,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 6151.6
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "— 하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래와함께걷는별빛여행자하늘을나는고래",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1075.5,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 661.5
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "overlap/text-text",
+   "selector": "div.s9-stage > div.s9-step.s9-step--3 > p.s9-label",
+   "text": "미래의 나로부터",
+   "numbers": {
+    "kind": "text-text",
+    "with": "section.g0-screen.s9 > div.s9-sr > p",
+    "withText": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보려고 해요. 오늘은",
+    "overlapW": 114.7,
+    "overlapH": 7.5
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일의 작은 이동",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 144.5,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 346.6,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+   "numbers": {
+    "inkWidth": 327.6,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 102.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 346.6,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 26.6
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일의 작은 이동",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 144.5,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 346.6,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "360x740",
+   "kind": "edge",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+   "numbers": {
+    "leftGap": 19,
+    "rightGap": 13.4,
+    "min": 16
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+   "numbers": {
+    "inkWidth": 327.6,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 91,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일의 작은 이동",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 144.5,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 346.6,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일의 작은 이동",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 144.5,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-4-small-move",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "내일, 떠오른 생각 하나를 메모에 적어보세요",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 346.6,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "320x568",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "320x568",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 320,
+    "pct": 394.2,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "320x568",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 320,
+    "pastBy": 960.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "360x740",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "360x740",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 360,
+    "pct": 350.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "360x740",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 360,
+    "pastBy": 920.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "390x844",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "390x844",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 390,
+    "pct": 323.4,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "390x844",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 390,
+    "pastBy": 890.4
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "아침 도착 리포트 받기",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 19,
+     "r": 182.6,
+     "b": 44
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "414x896",
+   "kind": "clipped",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "by": "div.s9-sr",
+    "axis": "x",
+    "text": {
+     "l": 19,
+     "t": 44.5,
+     "r": 1280.4,
+     "b": 69.5
+    },
+    "box": {
+     "l": 19,
+     "t": 19,
+     "r": 20,
+     "b": 20
+    }
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "414x896",
+   "kind": "measure",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "inkWidth": 1261.4,
+    "boxWidth": 1,
+    "frameWidth": 414,
+    "pct": 304.7,
+    "maxPct": 85
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-5-email+long",
+   "size": "414x896",
+   "kind": "offscreen",
+   "selector": "section.g0-screen.s9 > div.s9-sr > p",
+   "text": "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아",
+   "numbers": {
+    "textLeft": 19,
+    "textRight": 1280.4,
+    "frameLeft": 0,
+    "frameRight": 414,
+    "pastBy": 866.4
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe abandoned-partial",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 745.5,
+    "bottom": 793.6,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe abandoned-partial",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 726,
+    "bottom": 774.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe empty",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 592.5,
+    "bottom": 640.6,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 5623,
+    "bottom": 5671.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 948.5,
+    "bottom": 1018.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1148.5,
+    "bottom": 1218.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1371,
+    "bottom": 1441,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1593.5,
+    "bottom": 1663.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1793.5,
+    "bottom": 1863.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1993.5,
+    "bottom": 2063.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2216,
+    "bottom": 2286,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2438.5,
+    "bottom": 2508.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2638.5,
+    "bottom": 2708.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2838.5,
+    "bottom": 2908.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3084,
+    "bottom": 3154,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3284,
+    "bottom": 3354,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3506.5,
+    "bottom": 3576.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3729,
+    "bottom": 3799,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3929,
+    "bottom": 3999,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4129,
+    "bottom": 4199,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4351.5,
+    "bottom": 4421.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4574,
+    "bottom": 4644,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4774,
+    "bottom": 4844,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4974,
+    "bottom": 5044,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5196.5,
+    "bottom": 5266.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5419,
+    "bottom": 5489,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 526,
+    "bottom": 596,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 748.5,
+    "bottom": 818.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 5603.5,
+    "bottom": 5651.6,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1129,
+    "bottom": 1199,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1351.5,
+    "bottom": 1421.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1574,
+    "bottom": 1644,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1774,
+    "bottom": 1844,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1974,
+    "bottom": 2044,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2196.5,
+    "bottom": 2266.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2419,
+    "bottom": 2489,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2619,
+    "bottom": 2689,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2819,
+    "bottom": 2889,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3064.5,
+    "bottom": 3134.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3264.5,
+    "bottom": 3334.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3487,
+    "bottom": 3557,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3709.5,
+    "bottom": 3779.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3909.5,
+    "bottom": 3979.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4109.5,
+    "bottom": 4179.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4332,
+    "bottom": 4402,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4554.5,
+    "bottom": 4624.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4754.5,
+    "bottom": 4824.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4954.5,
+    "bottom": 5024.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5177,
+    "bottom": 5247,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5399.5,
+    "bottom": 5469.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 729,
+    "bottom": 799,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 929,
+    "bottom": 999,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 5333.5,
+    "bottom": 5381.6,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1084,
+    "bottom": 1154,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1284,
+    "bottom": 1354,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1484,
+    "bottom": 1554,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1684,
+    "bottom": 1754,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1884,
+    "bottom": 1954,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2084,
+    "bottom": 2154,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2284,
+    "bottom": 2354,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2484,
+    "bottom": 2554,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2684,
+    "bottom": 2754,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2929.5,
+    "bottom": 2999.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3129.5,
+    "bottom": 3199.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3329.5,
+    "bottom": 3399.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3529.5,
+    "bottom": 3599.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3729.5,
+    "bottom": 3799.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3929.5,
+    "bottom": 3999.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4129.5,
+    "bottom": 4199.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4329.5,
+    "bottom": 4399.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4529.5,
+    "bottom": 4599.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4729.5,
+    "bottom": 4799.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4929.5,
+    "bottom": 4999.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5129.5,
+    "bottom": 5199.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 884,
+    "bottom": 954,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 4829.5,
+    "bottom": 4877.6,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1021,
+    "bottom": 1070,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1200,
+    "bottom": 1249,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1379,
+    "bottom": 1428,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1558,
+    "bottom": 1607,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1737,
+    "bottom": 1786,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1916,
+    "bottom": 1965,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2095,
+    "bottom": 2144,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2274,
+    "bottom": 2323,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2453,
+    "bottom": 2502,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2677.5,
+    "bottom": 2726.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2856.5,
+    "bottom": 2905.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3035.5,
+    "bottom": 3084.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3214.5,
+    "bottom": 3263.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3393.5,
+    "bottom": 3442.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3572.5,
+    "bottom": 3621.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3751.5,
+    "bottom": 3800.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3930.5,
+    "bottom": 3979.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4109.5,
+    "bottom": 4158.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4288.5,
+    "bottom": 4337.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4467.5,
+    "bottom": 4516.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4646.5,
+    "bottom": 4695.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3681.5,
+    "bottom": 3729.6,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1055,
+    "bottom": 1167,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1319.5,
+    "bottom": 1431.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1584,
+    "bottom": 1696,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1848.5,
+    "bottom": 1960.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2113,
+    "bottom": 2225,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2377.5,
+    "bottom": 2489.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2642,
+    "bottom": 2754,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2906.5,
+    "bottom": 3018.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3171,
+    "bottom": 3283,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3435.5,
+    "bottom": 3547.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 526,
+    "bottom": 638,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 790.5,
+    "bottom": 902.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3410,
+    "bottom": 3458.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 993.5,
+    "bottom": 1084.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1237,
+    "bottom": 1328,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1480.5,
+    "bottom": 1571.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1724,
+    "bottom": 1815,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1967.5,
+    "bottom": 2058.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2211,
+    "bottom": 2302,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2454.5,
+    "bottom": 2545.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2698,
+    "bottom": 2789,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2941.5,
+    "bottom": 3032.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3185,
+    "bottom": 3276,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 750,
+    "bottom": 841,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3410,
+    "bottom": 3458.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 993.5,
+    "bottom": 1084.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1237,
+    "bottom": 1328,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1480.5,
+    "bottom": 1571.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1724,
+    "bottom": 1815,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1967.5,
+    "bottom": 2058.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2211,
+    "bottom": 2302,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2454.5,
+    "bottom": 2545.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2698,
+    "bottom": 2789,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2941.5,
+    "bottom": 3032.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3185,
+    "bottom": 3276,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3410,
+    "bottom": 3458.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 993.5,
+    "bottom": 1084.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1237,
+    "bottom": 1328,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1480.5,
+    "bottom": 1571.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1724,
+    "bottom": 1815,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1967.5,
+    "bottom": 2058.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2211,
+    "bottom": 2302,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2454.5,
+    "bottom": 2545.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2698,
+    "bottom": 2789,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2941.5,
+    "bottom": 3032.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3185,
+    "bottom": 3276,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe one-entry",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 730,
+    "bottom": 778.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe one-entry",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 526,
+    "bottom": 596,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe one-entry",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 710.5,
+    "bottom": 758.6,
+    "viewportBottom": 740
+   }
+  }
+ ]
+}

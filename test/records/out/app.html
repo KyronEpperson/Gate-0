@@ -293,6 +293,39 @@ body {
   inset: 0;
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6));
 }
+/* ---------- words over her picture (L27). A screen adds .g0-onpic to its root only once its picture has
+   actually loaded (its own preload); without a picture, or while it fails or is late, nothing here applies.
+   The full-screen layer is a light, even 42% so her art stays visible away from the words. Each line or
+   control that sits on it gets its own soft local backing of 30%, so behind the words the total is
+   1 - 0.58 x 0.70 = 59% black (inside her 40 to 60%): cream reads at about 5:1 on her brightest picture.
+   Backings never nest under one line (that would pass 60%). */
+.g0-onpic > .g0-slot .g0-slot__scrim {
+  background: linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42));
+}
+.g0-onpic > .g0-slot { animation: g0-pic-in 0.9s ease backwards; }
+@keyframes g0-pic-in { from { opacity: 0; } }
+.g0-onpic .g0-backed,
+.g0-onpic .g0-btn--primary,
+.g0-onpic .g0-btn--text {
+  background-color: rgba(0, 0, 0, 0.3);
+  box-shadow: 0 0 14px 8px rgba(0, 0, 0, 0.3);   /* the same 30% just past the edge, then a soft fall-off */
+  border-radius: 999px;
+}
+.g0-onpic .g0-backed { color: var(--cream); }
+.g0-onpic .g0-btn--primary,
+.g0-onpic .g0-btn--primary:hover,
+.g0-onpic .g0-btn--primary:active {
+  color: var(--cream);
+  background-color: rgba(0, 0, 0, 0.3);
+  border-color: var(--gold);                      /* gold edge on its 59% backing: about 3.6:1 */
+  box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3);   /* a wider halo: the 59% reaches past the gold edge too */
+}
+.g0-onpic .g0-btn--text,
+.g0-onpic .g0-btn--text:hover { color: var(--cream); opacity: 1; }
+/* A text control inside an already backed row uses the row's backing, never a second one. */
+.g0-onpic .g0-backed .g0-btn--text { background-color: transparent; box-shadow: none; }
+.g0-onpic .g0-btn[disabled] { opacity: 0.4; }
+
 /* Content sits above the image slot. Zero specificity (:where), so any rule a screen writes for its
    own children, even a single class, wins over this default. */
 :where(.g0-screen) > :where(:not(.g0-slot, .g0-fxcanvas)) { position: relative; z-index: 1; }
@@ -479,6 +512,10 @@ body {
   gap: 2px;
 }
 .home__dot { color: var(--text2); opacity: 0.5; }
+
+/* over her home picture (root.g0-onpic, set only once the file has loaded): the sign and the lower row sit
+   on soft backings (core.css), cream like the row's controls */
+.g0-onpic .home__dot { color: var(--cream); opacity: 1; }
 
 /* screens/universe.css */
 /* Gate 0: screen universe (My Universe). Shared pieces live in profile.css. */
@@ -915,6 +952,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
   var FLOW = ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "home"];
   var FADE_MS = 700;
+  var SLOT_WAIT_MS = 4000;  // shown time a picture slot waits for its file before it gives up (L25)
+  var SLOT_QUICK_MS = 150;  // a picture loaded within this much shown time appears with the screen, no fade
 
   /* ---------------------------------------------------------------- store */
   var memory = {};
@@ -1089,18 +1128,93 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       });
     },
 
-    // Full-bleed image layer with its dark scrim, or null when the slot has no file.
-    // The caller places it (usually root.prepend(layer)).
+    // Full-bleed image layer with its dark scrim, or null when the slot has no picture file (image
+    // slots only: never the sound that shares an id). The caller places it (usually root.prepend(layer)).
+    // L25: the picture and its scrim start hidden (inline opacity 0 on the two children; the layer itself
+    // is left to the screen) and show only once the file has loaded: at once when it loads within
+    // SLOT_QUICK_MS of shown time, else with a fade. On a load error, or SLOT_WAIT_MS of shown time
+    // without a load, the layer removes itself, gets data-g0-slot="failed", resolves layer.failed
+    // ({reason:"error"|"timeout"}; never rejects) and calls layer.onfail(reason) if the screen set it.
+    // A late load after the timeout puts the layer back where it was and fades it in
+    // (data-g0-slot="loaded", layer.loaded resolves). Nothing happens after the screen unmounts.
     imageSlot: function (slotId) {
-      var url = G.assets.url(slotId);
+      var url = G.assets.url(slotId, "image");
       if (!url) return null;
+      var s = scope;
       var layer = ui.el("div", "g0-slot");
       layer.setAttribute("data-slot", slotId);
       layer.setAttribute("aria-hidden", "true");
+      layer.setAttribute("data-g0-slot", "loading");
       var img = ui.el("div", "g0-slot__img");
       img.style.backgroundImage = "url(\"" + String(url).replace(/"/g, "%22") + "\")";
+      var scrim = ui.el("div", "g0-slot__scrim");
+      var parts = [img, scrim];
+      var fadeMs = ui.reduced() ? 250 : FADE_MS;
+      parts.forEach(function (n) {
+        n.style.opacity = "0";
+        n.style.transition = "opacity " + fadeMs + "ms ease";
+      });
       layer.appendChild(img);
-      layer.appendChild(ui.el("div", "g0-slot__scrim"));
+      layer.appendChild(scrim);
+
+      var state = "loading", failedFired = false, madeAt = shownNow(), timer = null;
+      var resolveFailed, resolveLoaded;
+      layer.failed = new Promise(function (r) { resolveFailed = r; });
+      layer.loaded = new Promise(function (r) { resolveLoaded = r; });
+      layer.onfail = null;
+      var spot = null; // where the layer was when it removed itself: { parent, next }
+
+      function show(quick) {
+        parts.forEach(function (n) {
+          if (quick) n.style.transition = "";
+          else { try { void n.offsetWidth; if (typeof getComputedStyle === "function") getComputedStyle(n).opacity; } catch (e) { /* ignore */ } }
+          n.style.opacity = "";
+        });
+      }
+      function fail(reason) {
+        if (state !== "loading" || s.dead) return;
+        state = "failed";
+        if (timer) { ui.cancel(timer); timer = null; }
+        layer.setAttribute("data-g0-slot", "failed");
+        try {
+          var parent = layer.parentNode;
+          if (parent && typeof parent.removeChild === "function") {
+            spot = { parent: parent, next: layer.nextSibling || null };
+            parent.removeChild(layer);
+          }
+        } catch (e) { report(e, "slot"); }
+        if (!failedFired) {
+          failedFired = true;
+          resolveFailed({ slot: slotId, reason: reason });
+          if (typeof layer.onfail === "function") { try { layer.onfail(reason); } catch (e) { report(e, "slot"); } }
+        }
+      }
+      function loaded() {
+        if (s.dead || state === "loaded") return;
+        var late = state === "failed";
+        state = "loaded";
+        if (timer) { ui.cancel(timer); timer = null; }
+        layer.setAttribute("data-g0-slot", "loaded");
+        if (late && spot && !layer.parentNode) {
+          try {
+            var p = spot.parent, nx = spot.next && spot.next.parentNode === p ? spot.next : null;
+            if (nx) p.insertBefore(layer, nx); else p.appendChild(layer);
+          } catch (e) { report(e, "slot"); }
+        }
+        spot = null;
+        show(!late && shownNow() - madeAt <= SLOT_QUICK_MS);
+        resolveLoaded({ slot: slotId, late: late });
+      }
+
+      var Img = typeof Image === "function" ? Image : null;
+      if (!Img) { show(true); state = "loaded"; layer.setAttribute("data-g0-slot", "loaded"); resolveLoaded({ slot: slotId, late: false }); return layer; }
+      try {
+        var probe = new Img();
+        probe.onload = function () { loaded(); };
+        probe.onerror = function () { fail("error"); };
+        probe.src = url;
+      } catch (e) { report(e, "slot"); fail("error"); return layer; }
+      timer = ui.later(function () { timer = null; fail("timeout"); }, SLOT_WAIT_MS, { pausable: true });
       return layer;
     },
 
@@ -1149,6 +1263,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   function tell(list, v) { list.slice().forEach(function (fn) { try { fn(v); } catch (e) { report(e, "away"); } }); }
   function pageHide() {
     var was = pageAway;
+    if (!was) shownBase += nowMs() - shownMark;
     pageAway = true;
     each(live, "away");
     each(holds, "away");
@@ -1156,6 +1271,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   }
   function pageBack() {
     var was = pageAway;
+    if (was) shownMark = nowMs();
     pageAway = false;
     each(live, "back");
     each(holds, "back");
@@ -1190,6 +1306,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
   ui.away = function () { return pageAway; };
 
+  // Shown time (L25): a clock that runs only while the page is not away. The navigation's leave/enter
+  // deadlines are measured on it.
+  var shownBase = 0, shownMark = nowMs();
+  function shownNow() { return pageAway ? shownBase : shownBase + (nowMs() - shownMark); }
+
   ui.onAway = function (fn) {
     if (typeof fn !== "function") return function () {};
     return register(scope, awayFns, fn, null);
@@ -1198,7 +1319,10 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   // While away, every running CSS animation and transition under root is paused (Web Animations API),
   // including ones that start while away; on return the ones it paused play on from the same point.
   // Without getAnimations, root gets the class g0-held (core.css pauses CSS animations under it).
-  ui.hold = function (root) {
+  ui.hold = function (root) { return makeHold(root, scope, true); };
+  // s: the scope that releases it (the screen's for ui.hold; the core's own for navigation fades).
+  // subtree false: only root's own animations (the core's hold on an entering section's fade).
+  function makeHold(root, s, subtree) {
     var noop = function () {};
     try {
       if (!root || typeof root !== "object" || !root.classList) return noop;
@@ -1207,7 +1331,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       var sweep = function () {
         if (!held || !useApi) return;
         var list;
-        try { list = root.getAnimations({ subtree: true }); } catch (e) { return; }
+        try { list = subtree ? root.getAnimations({ subtree: true }) : root.getAnimations(); } catch (e) { return; }
         list.forEach(function (a) {
           if (a.playState === "running" && paused.indexOf(a) < 0) {
             try { a.pause(); paused.push(a); } catch (e) { /* ignore */ }
@@ -1227,7 +1351,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
                 // A change under root while away (a class, a style, a new node) can start an animation:
                 // getAnimations() in the observer's microtask sees it before it moves.
                 mo = new MutationObserver(sweep);
-                mo.observe(root, { subtree: true, childList: true, attributes: true });
+                mo.observe(root, subtree ? { subtree: true, childList: true, attributes: true } : { attributes: true });
               }
             } catch (e) { mo = null; }
           }
@@ -1244,11 +1368,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
           list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
         }
       };
-      var release = register(scope, holds, item, item.back);
+      var release = register(s, holds, item, item.back);
       if (pageAway) item.away();
       return release;
     } catch (e) { report(e, "hold"); return noop; }
-  };
+  }
 
   function pausable(s, fn, ms) {
     var left = ms, startedAt = 0, t = null, done = false;
@@ -1303,10 +1427,14 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   // build.py inlines assets/manifest.json as window.GATE0_MANIFEST.
   G.assets = {
     manifest: window.GATE0_MANIFEST || { images: {}, audio: {} },
-    url: function (slotId) {
+    // kind "image" looks only in manifest.images, "audio" only in manifest.audio (L25: "wormhole" is both).
+    // Without kind (the v1 form, kept for existing callers): images first, then audio.
+    url: function (slotId, kind) {
       var m = G.assets.manifest || {};
-      var v = (m.images && m.images[slotId]) || (m.audio && m.audio[slotId]) || null;
-      return typeof v === "string" && v ? v : null;
+      var pick = function (t) { var v = m[t] && m[t][slotId]; return typeof v === "string" && v ? v : null; };
+      if (kind === "image") return pick("images");
+      if (kind === "audio") return pick("audio");
+      return pick("images") || pick("audio");
     }
   };
 
@@ -1316,14 +1444,24 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   ["pointerdown", "keydown", "touchstart"].forEach(function (t) {
     on(doc, t, markGesture, { capture: true, passive: true });
   });
-  var silent = { stop: function () {}, playing: false };
+  var silent = {
+    stop: function () {}, pause: function () {}, resume: function () { return undefined; },
+    playing: false, paused: false
+  };
+  try { Object.freeze(silent); } catch (e) { /* ignore */ }
 
   G.audio = {
-    // Returns a handle with stop(). Silent (no-op handle) without a file or before the first tap.
-    // Looping sounds stop automatically when the screen that started them unmounts.
+    // Returns a handle { stop(), pause(), resume(), playing, paused }. Silent (no-op handle, playing
+    // false) without a file or before the first tap. Looping sounds stop automatically when the screen
+    // that started them unmounts.
+    // L25: pause() holds the sound where it is; resume() plays on from that same point (never rewinds,
+    // never makes a new element) and returns the play() promise (rejections swallowed) or undefined; both
+    // are no-ops when stopped, not paused / not playing, or silent, and never throw. playing (read-only)
+    // is true from the start until stop() or until a one-shot sound ends, including while paused;
+    // paused (read-only) is true between pause() and resume().
     play: function (slotId, opts) {
       opts = opts || {};
-      var url = G.assets.manifest && G.assets.manifest.audio && G.assets.manifest.audio[slotId];
+      var url = G.assets.url(slotId, "audio");
       if (!url || !gestured || typeof Audio === "undefined") return silent;
       var a;
       try {
@@ -1333,14 +1471,32 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         var p = a.play();
         if (p && p.catch) p.catch(function () { /* stays silent */ });
       } catch (e) { return silent; }
+      var playing = true, paused = false;
       var handle = {
-        playing: true,
         stop: function () {
-          if (!handle.playing) return;
-          handle.playing = false;
+          if (!playing) return;
+          playing = false;
+          paused = false;
           try { a.pause(); a.src = ""; } catch (e) { /* ignore */ }
+        },
+        pause: function () {
+          if (!playing || paused) return;
+          paused = true;
+          try { a.pause(); } catch (e) { /* ignore */ }
+        },
+        resume: function () {
+          if (!playing || !paused) return undefined;
+          paused = false;
+          try {
+            var r = a.play();
+            if (r && typeof r.then === "function") return r.then(null, function () { /* stays silent */ });
+          } catch (e) { /* stays silent */ }
+          return undefined;
         }
       };
+      Object.defineProperty(handle, "playing", { enumerable: true, get: function () { return playing; } });
+      Object.defineProperty(handle, "paused", { enumerable: true, get: function () { return paused; } });
+      if (!a.loop) on(a, "ended", function () { playing = false; paused = false; });
       if (a.loop) G._onUnmount(handle.stop);
       return handle;
     }
@@ -1456,8 +1612,30 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   // Screens that need the flat navy background with stars only (no glow, no paper grain).
   // S1 is built in: the handoff requires "별만 떠 있는 순수한 다크네이비". Others can pass {plain:true}.
   var PLAIN = { s1: true };
-  var leavingUntil = 0;   // time at which every leaving screen has fully faded out
-  var pendingMount = 0;   // timer for a mount waiting on that
+  // L25: every navigation timer below runs on shown time (pausable, in the core's own never-disposed scope),
+  // and the core holds the CSS fades of the leaving screen (whole subtree, until it is removed) and of the
+  // entering screen (its own opacity fade only, for the length of that fade) while the page is away. So a
+  // page hidden mid-transition resumes the fade where it was, and the next screen never mounts unseen.
+  var leavingUntil = 0;   // shown time (shownNow) at which every leaving screen has fully faded out
+  var pendingMount = null; // pausable timer for a mount waiting on that
+  var coreScope = newScope();
+  var leaving = [];        // leaving screens: { node, timer, release }
+  function navLater(fn, ms) { return pausable(coreScope, fn, ms); }
+  function navCancel(h) { if (h && typeof h.cancel === "function") { try { h.cancel(); } catch (e) { /* ignore */ } } }
+  function dropLeaving(rec, remove) {
+    var i = leaving.indexOf(rec);
+    if (i >= 0) leaving.splice(i, 1);
+    navCancel(rec.timer);
+    rec.timer = null;
+    try { rec.release(); } catch (e) { report(e, "hold"); }
+    if (remove && rec.node.parentNode) rec.node.parentNode.removeChild(rec.node);
+  }
+  function dropEnter(entry) {
+    if (!entry) return;
+    navCancel(entry.enterTimer);
+    entry.enterTimer = null;
+    if (entry.enterRelease) { var r = entry.enterRelease; entry.enterRelease = null; try { r(); } catch (e) { report(e, "hold"); } }
+  }
 
   function now() { return window.performance ? performance.now() : Date.now(); }
 
@@ -1475,8 +1653,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     } catch (e) { return ui.reduced() ? 250 : FADE_MS; }
   }
 
-  var WATCHDOG_MS = 3000;  // a next screen not mounted by then is mounted at once
-  var watchdog = 0;
+  var WATCHDOG_MS = 3000;  // a next screen not mounted after this much shown time is mounted at once
+  var watchdog = null;
 
   function hasWayOut(section) {
     return !!section.querySelector("button:not([disabled]), a[href], input, textarea, select, [role=button]");
@@ -1511,11 +1689,12 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     var token = ++navToken;
     var prev = current;
     var errCountAtStart = errTotal;
-    if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
-    if (watchdog) { clearTimeout(watchdog); watchdog = 0; }
+    navCancel(pendingMount); pendingMount = null;
+    navCancel(watchdog); watchdog = null;
 
     // 1. Unmount the old screen now (its timers, canvases and looping sounds go), then fade it fully out.
     //    A throwing unmount is recorded and the navigation carries on.
+    if (prev) dropEnter(prev);
     if (prev && prev.mounted) {
       try { if (prev.def && prev.def.unmount) prev.def.unmount(); } catch (e) { report(e, "unmount"); }
       try {
@@ -1529,8 +1708,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
             function (n) { n.setAttribute("tabindex", "-1"); });
         }
         var ms = fadeOutMs(old);
-        leavingUntil = Math.max(leavingUntil, now() + ms);
-        setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, ms + 20);
+        leavingUntil = Math.max(leavingUntil, shownNow() + ms);
+        var rec = { node: old, timer: null, release: function () {} };
+        rec.release = makeHold(old, coreScope, true);
+        rec.timer = navLater(function () { rec.timer = null; dropLeaving(rec, true); }, ms + 20);
+        leaving.push(rec);
       } catch (e) { report(e, "unmount"); }
     }
     if (prev) disposeScope(scope);
@@ -1544,7 +1726,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     var section = document.createElement("section");
     section.className = "g0-screen" + (prev ? " g0-entering" : "");
     section.setAttribute("data-screen", id);
-    var entry = { id: id, def: def, section: section, mounted: false, mountedAt: 0 };
+    var entry = { id: id, def: def, section: section, mounted: false, mountedAt: 0, enterRelease: null, enterTimer: null };
     current = entry;
     var ctx = {
       id: id,
@@ -1557,10 +1739,11 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     };
 
     var doMount = function (forced) {
-      pendingMount = 0;
       if (token !== navToken || entry.mounted) return;
+      pendingMount = null;
       if (forced) {
         // The old screen is still fading after the deadline: take it away now so only one shows.
+        leaving.slice().forEach(function (rec) { dropLeaving(rec, true); });
         Array.prototype.slice.call(container.querySelectorAll(".g0-leaving")).forEach(function (n) {
           if (n.parentNode) n.parentNode.removeChild(n);
         });
@@ -1574,6 +1757,8 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       container.appendChild(section);
       entry.mounted = true;
       entry.mountedAt = now();
+      // The entering fade is held while away (before the class that starts it is removed).
+      if (prev) entry.enterRelease = makeHold(section, coreScope, false);
       try {
         var r = def.mount(section, ctx);
         if (r && typeof r.then === "function") {
@@ -1593,7 +1778,12 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
       if (prev) {
         // Fade in on the next frame.
         requestAnimationFrame(function () {
-          requestAnimationFrame(function () { section.classList.remove("g0-entering"); });
+          requestAnimationFrame(function () {
+            section.classList.remove("g0-entering");
+            if (current === entry && entry.enterRelease && !entry.enterTimer) {
+              entry.enterTimer = navLater(function () { entry.enterTimer = null; dropEnter(entry); }, fadeOutMs(section) + 50);
+            }
+          });
         });
       }
       if (debugView) debugView.render();
@@ -1608,20 +1798,20 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
     // 3. Watchdog: about 3 s after go, the screen must be mounted. If it is not, mount it now. If it
     //    mounted but errors have been recorded since and it shows nothing at all, give it a way on.
-    watchdog = setTimeout(function () {
-      watchdog = 0;
+    watchdog = navLater(function () {
+      watchdog = null;
       if (token !== navToken) return;
       if (!entry.mounted) {
         record("screen " + id + " not mounted after " + WATCHDOG_MS + " ms", "watchdog", true);
-        if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+        navCancel(pendingMount); pendingMount = null;
         safeMount(true);
         return;
       }
       if (errTotal > errCountAtStart && section.parentNode && !hasWayOut(section) && !section.textContent.trim()) addWayOut(entry);
     }, WATCHDOG_MS);
 
-    var wait = leavingUntil - now();
-    if (wait > 0) pendingMount = setTimeout(safeMount, wait);
+    var wait = leavingUntil - shownNow();
+    if (wait > 0) pendingMount = navLater(function () { safeMount(); }, wait);
     else safeMount();
     return section;
   }
@@ -1631,7 +1821,10 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     try {
       if (!container) container = document.querySelector("[data-g0-screens]");
       if (!container) return null;
-      if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+      navCancel(pendingMount); pendingMount = null;
+      navCancel(watchdog); watchdog = null;
+      leaving.slice().forEach(function (rec) { dropLeaving(rec, false); });
+      dropEnter(current);
       Array.prototype.slice.call(container.children).forEach(function (n) { container.removeChild(n); });
       disposeScope(scope);
       scope = newScope();
@@ -3346,30 +3539,52 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
     mount: function (root) {
       var ui = G.ui, copy = G.copy;
       root.classList.add("home");
+      ui.hold(root); // its entrance fade counts only while the page is shown
 
+      // One action per visit: a double tap or a held key never starts two things (a second G.next()
+      // would go on from s4 to s5).
+      var gone = false;
+      var act = function (fn) {
+        return function () { if (gone) return; gone = true; fn(); };
+      };
+      var onceKeys = function (b) {
+        b.addEventListener("keydown", function (ev) {
+          if (ev.repeat && (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar")) ev.preventDefault();
+        });
+        return b;
+      };
+
+      // Her picture (none yet): the core's slot layer loads it; only once the file has really loaded within
+      // the core's 4 s (layer.loaded, not late) does the slot go in under everything, with the picture look.
+      // An error or a later load keeps the no-picture look. The layer is inert after unmount.
       var slot = ui.imageSlot("home");
-      if (slot) root.appendChild(slot);
+      if (slot) slot.loaded.then(function (r) {
+        if (r.late) return;
+        root.insertBefore(slot, root.firstChild);
+        root.classList.add("g0-onpic");
+      });
 
       var top = ui.el("header", "home__top");
-      top.appendChild(ui.el("p", "g0-sign home__sign", copy.brand.app));
+      top.appendChild(ui.el("p", "g0-sign home__sign g0-backed", copy.brand.app));
       root.appendChild(top);
 
       var nav = ui.el("nav", "home__ways");
       nav.setAttribute("aria-label", copy.brand.app);
 
-      var trip = ui.button(NEW_TRIP, function () {
+      var trip = onceKeys(ui.button(NEW_TRIP, act(function () {
         G.newNight();
         G.next(); // home -> s4
-      }, "primary");
+      }), "primary"));
       trip.classList.add("home__trip");
       nav.appendChild(trip);
 
       var more = ui.el("div", "home__more");
-      var uni = ui.button(copy.universe.title, function () { G.go("universe"); }, "text");
-      var prof = ui.button(copy.futureSelf.title, function () { G.go("profile"); }, "text");
+      var uni = onceKeys(ui.button(copy.universe.title, act(function () { G.go("universe"); }), "text"));
+      var prof = onceKeys(ui.button(copy.futureSelf.title, act(function () { G.go("profile"); }), "text"));
       more.appendChild(uni);
       more.appendChild(ui.el("span", "home__dot", "·"));
       more.lastChild.setAttribute("aria-hidden", "true");
+      more.classList.add("g0-backed"); // one soft backing for the row, only over her picture (core.css)
       more.appendChild(prof);
       nav.appendChild(more);
 

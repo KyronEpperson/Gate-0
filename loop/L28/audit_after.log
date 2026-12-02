@@ -1,0 +1,453 @@
+  none          320x568  s7 face-down               texts  1 slots 0 draws 0
+  none          390x844  s7 face-down               texts  1 slots 0 draws 0
+  none          320x568  s7 revealed-train          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-train          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-ferry          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-ferry          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-comet          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-comet          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-liner          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-liner          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-mist           texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-mist           texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-elevator       texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-elevator       texts  8 slots 0 draws 0
+[wave 1/65] none 320x568 s7, none 390x844 s7: 8 s
+  bright        320x568  s7 face-down               texts  1 slots 0 draws 2
+  bright        390x844  s7 face-down               texts  1 slots 0 draws 2
+  bright        320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  bright        390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  bright        320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  bright        390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  bright        320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  bright        390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  bright        320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  bright        320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  bright        390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  bright        320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  bright        390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  bright        390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 2/65] bright 320x568 s7, bright 390x844 s7: 8 s
+  dark          320x568  s7 face-down               texts  1 slots 0 draws 2
+  dark          390x844  s7 face-down               texts  1 slots 0 draws 2
+  dark          320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  dark          390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  dark          320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  dark          390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  dark          320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  dark          390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  dark          320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  dark          320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  dark          390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  dark          320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  dark          390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  dark          390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 3/65] dark 320x568 s7, dark 390x844 s7: 8 s
+  white         320x568  s7 face-down               texts  1 slots 0 draws 2
+  white         390x844  s7 face-down               texts  1 slots 0 draws 2
+  white         320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  white         390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  white         320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  white         390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  white         320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  white         390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  white         320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  white         390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  white         320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  white         320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  white         390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  white         390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 4/65] white 320x568 s7, white 390x844 s7: 8 s
+  black         320x568  s7 face-down               texts  1 slots 0 draws 2
+  black         390x844  s7 face-down               texts  1 slots 0 draws 2
+  black         320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  black         390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  black         320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  black         390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  black         320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  black         390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  black         320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  black         390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  black         320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  black         320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  black         390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  black         390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 5/65] black 320x568 s7, black 390x844 s7: 7 s
+  missing       320x568  s7 face-down               texts  1 slots 0 draws 0
+  missing       390x844  s7 face-down               texts  1 slots 0 draws 0
+  missing       320x568  s7 revealed-train          texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-train          texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-ferry          texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-ferry          texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-comet          texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-comet          texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-liner          texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-liner          texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-mist           texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-mist           texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-elevator       texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-elevator       texts  8 slots 0 draws 0
+[wave 6/65] missing 320x568 s7, missing 390x844 s7: 7 s
+[lock] held 46 s after waiting 151 s
+  embed         320x568  s7 face-down               texts  1 slots 0 draws 2
+  embed         390x844  s7 face-down               texts  1 slots 0 draws 2
+  embed         320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 7/65] embed 320x568 s7, embed 390x844 s7: 8 s
+  cors          320x568  s7 face-down               texts  1 slots 0 draws 2
+  cors          390x844  s7 face-down               texts  1 slots 0 draws 2
+  cors          320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 8/65] cors 320x568 s7, cors 390x844 s7: 8 s
+  nocors        320x568  s7 face-down               texts  1 slots 0 draws 2
+  nocors        390x844  s7 face-down               texts  1 slots 0 draws 2
+  nocors        320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  nocors        390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  nocors        320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  nocors        390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  nocors        320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  nocors        390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  nocors        320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  nocors        390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  nocors        320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  nocors        320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  nocors        390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  nocors        390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 9/65] nocors 320x568 s7, nocors 390x844 s7: 8 s
+  wide          320x568  s7 face-down               texts  1 slots 0 draws 2
+  wide          390x844  s7 face-down               texts  1 slots 0 draws 2
+  wide          320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  wide          390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  wide          320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  wide          390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  wide          320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  wide          390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  wide          320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  wide          320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  wide          390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  wide          320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  wide          390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  wide          390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 10/65] wide 320x568 s7, wide 390x844 s7: 8 s
+  tall          320x568  s7 face-down               texts  1 slots 0 draws 2
+  tall          390x844  s7 face-down               texts  1 slots 0 draws 2
+  tall          320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  tall          390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  tall          320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  tall          390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  tall          320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  tall          390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  tall          320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  tall          390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  tall          320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  tall          390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  tall          320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  tall          390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 11/65] tall 320x568 s7, tall 390x844 s7: 7 s
+  none          320x568  s8 loading-line-1          texts  1 slots 0 draws 0
+  none          320x568  s9 step-1-arrival          texts  3 slots 0 draws 0
+  none          320x568  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  none          320x568  s9 preview-share           texts  9 slots 0 draws 0
+  none          320x568  s8 loading-line-4          texts  1 slots 0 draws 0
+  none          320x568  s9 preview-wallpaper       texts  9 slots 0 draws 0
+[wave 12/65] none 320x568 s8, none 320x568 s9: 3 s
+[lock] held 41 s
+  none          390x844  s9 step-1-arrival          texts  3 slots 0 draws 0
+  none          390x844  s8 loading-line-1          texts  1 slots 0 draws 0
+  none          390x844  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  none          390x844  s9 preview-share           texts  9 slots 0 draws 0
+  none          390x844  s9 preview-wallpaper       texts  9 slots 0 draws 0
+  none          390x844  s8 loading-line-4          texts  1 slots 0 draws 0
+[wave 13/65] none 390x844 s8, none 390x844 s9: 4 s
+  bright        320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  bright        320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  bright        320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  bright        320x568  s9 preview-share           texts  9 slots 1 draws 2
+  bright        320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  bright        320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 14/65] bright 320x568 s8, bright 320x568 s9: 3 s
+  bright        390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  bright        390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  bright        390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  bright        390x844  s9 preview-share           texts  9 slots 1 draws 2
+  bright        390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  bright        390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 15/65] bright 390x844 s8, bright 390x844 s9: 4 s
+  dark          320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  dark          320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  dark          320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  dark          320x568  s9 preview-share           texts  9 slots 1 draws 2
+  dark          320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  dark          320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 16/65] dark 320x568 s8, dark 320x568 s9: 3 s
+  dark          390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  dark          390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  dark          390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  dark          390x844  s9 preview-share           texts  9 slots 1 draws 2
+  dark          390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  dark          390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 17/65] dark 390x844 s8, dark 390x844 s9: 3 s
+  white         320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  white         320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  white         320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  white         320x568  s9 preview-share           texts  9 slots 1 draws 2
+  white         320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  white         320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 18/65] white 320x568 s8, white 320x568 s9: 3 s
+  white         390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  white         390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  white         390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  white         390x844  s9 preview-share           texts  9 slots 1 draws 2
+  white         390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  white         390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+[wave 19/65] white 390x844 s8, white 390x844 s9: 4 s
+  black         320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  black         320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  black         320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  black         320x568  s9 preview-share           texts  9 slots 1 draws 2
+  black         320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  black         320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 20/65] black 320x568 s8, black 320x568 s9: 3 s
+  black         390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  black         390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  black         390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  black         390x844  s9 preview-share           texts  9 slots 1 draws 2
+  black         390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  black         390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+[wave 21/65] black 390x844 s8, black 390x844 s9: 4 s
+  missing       320x568  s8 loading-line-1          texts  1 slots 0 draws 0
+  missing       320x568  s9 step-1-arrival          texts  3 slots 0 draws 0
+  missing       320x568  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  missing       320x568  s9 preview-share           texts  9 slots 0 draws 0
+  missing       320x568  s8 loading-line-4          texts  1 slots 0 draws 0
+  missing       320x568  s9 preview-wallpaper       texts  9 slots 0 draws 0
+[wave 22/65] missing 320x568 s8, missing 320x568 s9: 3 s
+  missing       390x844  s8 loading-line-1          texts  1 slots 0 draws 0
+  missing       390x844  s9 step-1-arrival          texts  3 slots 0 draws 0
+  missing       390x844  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  missing       390x844  s9 preview-share           texts  9 slots 0 draws 0
+  missing       390x844  s9 preview-wallpaper       texts  9 slots 0 draws 0
+  missing       390x844  s8 loading-line-4          texts  1 slots 0 draws 0
+[wave 23/65] missing 390x844 s8, missing 390x844 s9: 4 s
+  embed         320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  embed         320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  embed         320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  embed         320x568  s9 preview-share           texts  9 slots 1 draws 2
+  embed         320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  embed         320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+[wave 24/65] embed 320x568 s8, embed 320x568 s9: 3 s
+[lock] held 41 s after waiting 1081 s
+  embed         390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  embed         390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  embed         390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  embed         390x844  s9 preview-share           texts  9 slots 1 draws 2
+  embed         390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  embed         390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 25/65] embed 390x844 s8, embed 390x844 s9: 4 s
+  cors          320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  cors          320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  cors          320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  cors          320x568  s9 preview-share           texts  9 slots 1 draws 2
+  cors          320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  cors          320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 26/65] cors 320x568 s8, cors 320x568 s9: 3 s
+  cors          390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  cors          390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  cors          390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  cors          390x844  s9 preview-share           texts  9 slots 1 draws 2
+  cors          390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  cors          390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+[wave 27/65] cors 390x844 s8, cors 390x844 s9: 4 s
+  nocors        320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  nocors        320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  nocors        320x568  s9 step-2-affirmation      texts  6 slots 1 draws 0
+  nocors        320x568  s9 preview-share           texts  9 slots 1 draws 0
+  nocors        320x568  s9 preview-wallpaper       texts  9 slots 1 draws 0
+  nocors        320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+[wave 28/65] nocors 320x568 s8, nocors 320x568 s9: 4 s
+  nocors        390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  nocors        390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  nocors        390x844  s9 step-2-affirmation      texts  6 slots 1 draws 0
+  nocors        390x844  s9 preview-share           texts  9 slots 1 draws 0
+  nocors        390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  nocors        390x844  s9 preview-wallpaper       texts  9 slots 1 draws 0
+[wave 29/65] nocors 390x844 s8, nocors 390x844 s9: 3 s
+  wide          320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  wide          320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  wide          320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  wide          320x568  s9 preview-share           texts  9 slots 1 draws 2
+  wide          320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  wide          320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+[wave 30/65] wide 320x568 s8, wide 320x568 s9: 3 s
+  wide          390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  wide          390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  wide          390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  wide          390x844  s9 preview-share           texts  9 slots 1 draws 2
+  wide          390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  wide          390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 31/65] wide 390x844 s8, wide 390x844 s9: 3 s
+  tall          320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  tall          320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  tall          320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  tall          320x568  s9 preview-share           texts  9 slots 1 draws 2
+  tall          320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  tall          320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+[wave 32/65] tall 320x568 s8, tall 320x568 s9: 3 s
+  tall          390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  tall          390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  tall          390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  tall          390x844  s9 preview-share           texts  9 slots 1 draws 2
+  tall          390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  tall          390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+[wave 33/65] tall 390x844 s8, tall 390x844 s9: 3 s
+  none          320x568  home                       texts  5 slots 0 draws 0
+  none          320x568  s3 ready                   texts 16 slots 0 draws 0
+[wave 34/65] none 320x568 s3, none 320x568 home: 2 s
+  none          390x844  home                       texts  5 slots 0 draws 0
+  none          390x844  s3 ready                   texts 16 slots 0 draws 0
+[wave 35/65] none 390x844 s3, none 390x844 home: 2 s
+  bright        320x568  home                       texts  5 slots 1 draws 0
+  bright        320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 36/65] bright 320x568 s3, bright 320x568 home: 1 s
+  bright        390x844  home                       texts  5 slots 1 draws 0
+  bright        390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 37/65] bright 390x844 s3, bright 390x844 home: 2 s
+  dark          320x568  home                       texts  5 slots 1 draws 0
+  dark          320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 38/65] dark 320x568 s3, dark 320x568 home: 1 s
+  dark          390x844  home                       texts  5 slots 1 draws 0
+  dark          390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 39/65] dark 390x844 s3, dark 390x844 home: 2 s
+  white         320x568  home                       texts  5 slots 1 draws 0
+  white         320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 40/65] white 320x568 s3, white 320x568 home: 1 s
+[lock] held 40 s
+  white         390x844  home                       texts  5 slots 1 draws 0
+  white         390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 41/65] white 390x844 s3, white 390x844 home: 2 s
+  black         320x568  home                       texts  5 slots 1 draws 0
+  black         320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 42/65] black 320x568 s3, black 320x568 home: 2 s
+  black         390x844  home                       texts  5 slots 1 draws 0
+  black         390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 43/65] black 390x844 s3, black 390x844 home: 2 s
+  missing       320x568  home                       texts  5 slots 0 draws 0
+  missing       320x568  s3 ready                   texts 16 slots 0 draws 0
+[wave 44/65] missing 320x568 s3, missing 320x568 home: 2 s
+  missing       390x844  home                       texts  5 slots 0 draws 0
+  missing       390x844  s3 ready                   texts 16 slots 0 draws 0
+[wave 45/65] missing 390x844 s3, missing 390x844 home: 2 s
+  embed         320x568  home                       texts  5 slots 1 draws 0
+  embed         320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 46/65] embed 320x568 s3, embed 320x568 home: 2 s
+  embed         390x844  home                       texts  5 slots 1 draws 0
+  embed         390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 47/65] embed 390x844 s3, embed 390x844 home: 2 s
+  cors          320x568  home                       texts  5 slots 1 draws 0
+  cors          320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 48/65] cors 320x568 s3, cors 320x568 home: 1 s
+  cors          390x844  home                       texts  5 slots 1 draws 0
+  cors          390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 49/65] cors 390x844 s3, cors 390x844 home: 2 s
+  nocors        320x568  home                       texts  5 slots 1 draws 0
+  nocors        320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 50/65] nocors 320x568 s3, nocors 320x568 home: 1 s
+  nocors        390x844  home                       texts  5 slots 1 draws 0
+  nocors        390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 51/65] nocors 390x844 s3, nocors 390x844 home: 2 s
+  wide          320x568  home                       texts  5 slots 1 draws 0
+  wide          320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 52/65] wide 320x568 s3, wide 320x568 home: 1 s
+  wide          390x844  home                       texts  5 slots 1 draws 0
+  wide          390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 53/65] wide 390x844 s3, wide 390x844 home: 2 s
+  tall          320x568  home                       texts  5 slots 1 draws 0
+  tall          320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 54/65] tall 320x568 s3, tall 320x568 home: 1 s
+  tall          390x844  home                       texts  5 slots 1 draws 0
+  tall          390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 55/65] tall 390x844 s3, tall 390x844 home: 2 s
+  slow          320x568  s7 face-down               texts  1 slots 0 draws 0
+  slow          320x568  s7 revealed-train          texts  8 slots 0 draws 0
+  slow          320x568  s7 revealed-ferry          texts  8 slots 0 draws 0
+  slow          320x568  s7 revealed-comet          texts  8 slots 0 draws 0
+  slow          320x568  s7 revealed-liner          texts  8 slots 0 draws 0
+  slow          320x568  s7 revealed-mist           texts  8 slots 0 draws 1
+  slow          320x568  s7 revealed-elevator       texts  8 slots 0 draws 1
+[wave 56/65] slow 320x568 s7: 6 s
+  slow          390x844  s7 face-down               texts  1 slots 0 draws 0
+  slow          390x844  s7 revealed-train          texts  8 slots 0 draws 0
+  slow          390x844  s7 revealed-ferry          texts  8 slots 0 draws 0
+  slow          390x844  s7 revealed-comet          texts  8 slots 0 draws 0
+  slow          390x844  s7 revealed-liner          texts  8 slots 0 draws 1
+  slow          390x844  s7 revealed-mist           texts  8 slots 0 draws 1
+  slow          390x844  s7 revealed-elevator       texts  8 slots 0 draws 1
+[wave 57/65] slow 390x844 s7: 7 s
+  slow          320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  slow          320x568  s8 loading-line-4          texts  1 slots 0 draws 0
+[wave 58/65] slow 320x568 s8: 3 s
+  slow          320x568  s9 step-1-arrival          texts  3 slots 0 draws 0
+  slow          320x568  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  slow          320x568  s9 preview-share           texts  9 slots 0 draws 0
+  slow          320x568  s9 preview-wallpaper       texts  9 slots 0 draws 0
+[wave 59/65] slow 320x568 s9: 3 s
+[lock] held 41 s after waiting 579 s
+  slow          390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  slow          390x844  s8 loading-line-4          texts  1 slots 0 draws 0
+[wave 60/65] slow 390x844 s8: 3 s
+  slow          390x844  s9 step-1-arrival          texts  3 slots 0 draws 0
+  slow          390x844  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  slow          390x844  s9 preview-share           texts  9 slots 0 draws 0
+  slow          390x844  s9 preview-wallpaper       texts  9 slots 0 draws 0
+[wave 61/65] slow 390x844 s9: 3 s
+  slow          320x568  s3 ready                   texts 16 slots 0 draws 0
+[wave 62/65] slow 320x568 s3: 1 s
+  slow          320x568  home                       texts  5 slots 0 draws 0
+[wave 63/65] slow 320x568 home: 1 s
+  slow          390x844  s3 ready                   texts 16 slots 0 draws 0
+[wave 64/65] slow 390x844 s3: 2 s
+  slow          390x844  home                       texts  5 slots 0 draws 0
+[wave 65/65] slow 390x844 home: 1 s
+[lock] held 10 s
+run: 120 job(s) run, 0 reused (--resume); locked work 220 s, lock wait 1811 s
+report: /home/claude/gate0_app/loop/L28/audit_after/report.txt  (19 issues)
+  [load] s9 arrival slot: {"status": "failed net::ERR_FAILED", "decoded": [1200, 1600], "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png"}
+  [contrast] s8 p.s8-line.g0-line.g0-shown: {"layer": 0.522, "layerRange": [0.514, 0.569], "overPicturePct": 100, "fontPx": 17, "kind": "text", "picture": "bright", "contrastP2": 4.14, "contrastMin": 1.83, "color": [251, 249, 246], "alpha": 1.0
+  [card-no-art] s9 share canvas: {"drawnWithArrival": false, "mode": "slow"}
+  [card-no-art] s9 wallpaper canvas: {"drawnWithArrival": false, "mode": "slow"}
+  [brand-contrast] s9 share canvas brand mark: {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+  [brand-contrast] s9 wallpaper canvas brand mark: {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+  [crop] s7 s7-front canvas (ride-*): {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}
+  [crop] s7 s7-back canvas (card-back): {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}
+  [crop] s9 s9-share canvas (arrival): {"visible": 0.889, "lostPct": 11.1, "picture": [1800, 600], "canvas": [1080, 1350]}
+  [crop] s9 s9-wallpaper canvas (arrival): {"visible": 0.513, "lostPct": 48.7, "picture": [1800, 600], "canvas": [1170, 2532]}
+  [crop] s8 wormhole slot: {"visible": 0.513, "lostPct": 48.7, "picture": [1800, 600], "screen": [390, 844], "fit": "cover"}
+  [crop] s9 arrival slot: {"visible": 0.513, "lostPct": 48.7, "picture": [1800, 600], "screen": [390, 844], "fit": "cover"}
+  [crop] s3 terminal slot: {"visible": 0.513, "lostPct": 48.7, "picture": [1800, 600], "screen": [390, 844], "fit": "cover"}
+  [crop] home home slot: {"visible": 0.513, "lostPct": 48.7, "picture": [1800, 600], "screen": [390, 844], "fit": "cover"}
+  [layer-dark] s8 p.s8-line.g0-line.g0-shown: {"layer": 0.765, "layerRange": [0.757, 0.88], "overPicturePct": 100, "fontPx": 17, "kind": "text", "rule": "black 40-60%"}
+  [upscale] s8 wormhole slot: {"devicePxPerPicturePx@dpr2": 2.81, "picture": [1800, 600]}
+  [upscale] s9 arrival slot: {"devicePxPerPicturePx@dpr2": 2.81, "picture": [1800, 600]}
+  [upscale] s3 terminal slot: {"devicePxPerPicturePx@dpr2": 2.81, "picture": [1800, 600]}
+  [upscale] home home slot: {"devicePxPerPicturePx@dpr2": 2.81, "picture": [1800, 600]}
+findings: 19; not driven: 0

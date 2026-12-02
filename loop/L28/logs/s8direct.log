@@ -1,0 +1,4 @@
+s8direct: s8.js from /home/claude/gate0_app/src
+plain mid {'renderer': 'gl', 'lent': True, 'direct': True, 'stars': 'off'} end {'current': 's9', 'lent': False, 'back': True, 'stars': 'gl'} errors []
+heavy mid {'renderer': 'gl', 'lent': True, 'direct': True, 'stars': 'off'} end {'current': 's9', 'lent': False, 'back': True, 'stars': 'gl'} errors []
+exit 0

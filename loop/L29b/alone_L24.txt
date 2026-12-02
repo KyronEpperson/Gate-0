@@ -1,0 +1,10 @@
+regress: 1 checks on /home/claude/gate0_app/loop/L29/index.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29b/alone_L24
+  L24            ok    147.9s       181/0  (expected 181/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L24            entrance and home        181/0         181/0   147.9  PASS
+
+regress: 1/1 checks match the manifest, 181 assertions passed, wall 148 s (jobs 2)
+regress only: 1/1 units match

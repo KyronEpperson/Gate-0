@@ -1,0 +1,3 @@
+s8direct exit 0 421s
+r1 exit 1 169s
+r2 exit 0 1168s

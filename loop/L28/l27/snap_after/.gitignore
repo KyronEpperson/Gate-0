@@ -1,0 +1,6 @@
+test/**/shots/
+test/full_flow_shots/
+loop/*/shots/
+*.png
+dist/
+site/

@@ -1,0 +1,452 @@
+Gate 0 endurance report (L30) - test/endurance/run.py
+
+== pass A: 12 nights, time warp k=8, CPU x1, Three.js standin, dpr 1, seed None, complete=True, 197.4 s
+   night                 1      2      3      4      5      6      7      8      9     10     11     12
+   type              plain hopefu  heavy   wish  plain hopefu  heavy   wish  plain hopefu  heavy   wish
+   listeners on window (total)                  7      7      7      7      7      7      7      7      7      7      7      7
+   listeners on document (total)               20     20     20     20     20     20     20     20     20     20     20     20
+   listeners on detached nodes (total)          5      5      5      1      1      1      1      1      1      1      1      1
+   listeners on other targets (total)           1      1      1      1      1      1      1      1      1      1      1      1
+   listeners on live nodes (total)             13     13     13     13     13     13     13     13     13     13     13     13
+   pending timeouts (total)                     1      1      1      1      1      1      1      1      1      1      1      1
+   intervals (total)                            0      0      0      0      0      0      0      0      0      0      0      0
+   rAF pending at rest (total)                  1      1      1      1      1      1      1      1      1      1      1      1
+   rAF callbacks per s at rest (total)         60     61     60     60     61     60     61     60     60     60     61     60
+   running animations at rest (total)           0      0      0      0      0      0      0      0      0      0      0      0
+   canvas elements in DOM (total)               2      2      2      2      2      2      2      2      2      2      2      2
+   canvas contexts alive after GC (total)       3      3      3      3      3      3      3      3      3      3      3      3
+   canvas contexts alive, detached canvas       1      1      1      1      1      1      1      1      1      1      1      1
+   WebGL contexts made                          0      0      0      0      0      0      0      0      0      0      0      0
+   WebGL contexts made but not lost             0      0      0      0      0      0      0      0      0      0      0      0
+   DOM elements in document                    49     49     49     49     49     49     49     49     49     49     49     49
+   detached HTMLElements after GC (total)       6      6      6      5      5      5      5      5      5      5      5      5
+   JS heap used after GC (MB)                 3.2    3.3    3.5    3.5    3.6    3.6    3.6    3.6    3.8    3.8    3.8    3.8
+   object URLs outstanding                      0      0      0      0      0      0      0      0      0      0      0      0
+   Audio elements made (cumulative)             0      0      0      0      0      0      0      0      0      0      0      0
+   Audio elements alive                         0      0      0      0      0      0      0      0      0      0      0      0
+   observers live (total)                       1      1      1      1      1      1      1      1      1      1      1      1
+   localStorage chars (expected to grow)      203    398    600    959   1149   1339   1542   1756   1945   2136   2343   2544
+   journal entries (expected +1 per night)      1      2      3      4      5      6      7      8      9     10     11     12
+   snapshot errors                              0      0      0      0      0      0      0      0      0      0      0      0
+   Three stand-in BufferGeometry not disposed      1      1      1      1      1      1      1      1      1      1      1      1
+   Three stand-in ShaderMaterial not disposed      1      1      1      1      1      1      1      1      1      1      1      1
+   Three stand-in WebGLRenderer not disposed      1      1      1      1      1      1      1      1      1      1      1      1
+   breakdown at rest, last night (what is there, by owning script; 'via' = the core helper used):
+     window listeners:
+          1  error | core/core.js @core/core.js:76
+          1  unhandledrejection | core/core.js @core/core.js:76
+          1  pagehide | core/core.js @core/core.js:76
+          1  pageshow | core/core.js @core/core.js:76
+          1  focus | core/core.js @core/core.js:76
+          1  hashchange | core/core.js @core/core.js:76
+          1  resize | core/fx.js @core/fx.js:503
+     document listeners:
+          3  pointerdown | core/core.js @core/core.js:76
+          3  touchstart | core/core.js @core/core.js:76
+          3  keydown | core/core.js @core/core.js:76
+          1  visibilitychange | core/core.js @core/core.js:76
+          1  freeze | core/core.js @core/core.js:76
+          1  resume | core/core.js @core/core.js:76
+          1  keyup | core/core.js @core/core.js:76
+          1  mousedown | core/core.js @core/core.js:76
+          1  focusin | core/core.js @core/core.js:76
+          1  keydown | screens/profile.js @screens/profile.js:99
+          1  pointerdown | screens/profile.js @screens/profile.js:102
+          1  touchstart | screens/profile.js @screens/profile.js:105
+     pending timeouts:
+          1  screens/s9.js via core/core.js (3000ms)
+     rAF pending:
+          1  core/fx.js
+     rAF callbacks/s:
+         60  core/fx.js
+     canvases in DOM:
+          1  (no class)
+          1  g0-stars-canvas
+     contexts alive:
+          1  2d attached | core/fx.js @core/fx.js:483
+          1  2d attached | core/fx.js @core/fx.js:118
+          1  2d detached | screens/s7.js @screens/s7.js:55
+     observers:
+          1  MutationObserver | core/core.js @core/core.js:1001
+     detached-node listeners:
+          1  click | screens/s6.js via core/core.js @screens/s6.js:113
+     other-target listeners:
+          1  MediaQueryList change | core/fx.js
+     detached element roots:
+          4  section[data-screen=s6].g0-screen.g0r
+          1  canvas
+   findings (night 12 vs night 2 beyond noise, positive slope): 0
+   journal/session checks: ok
+   path s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home: nights [1]
+   path s4 > s5 > s7 > s8 > s9 > home: nights [2, 3, 5, 6, 7, 8, 9, 10, 11, 12]
+   path s4 > s5 > s6 > s7 > s8 > s9 > home: nights [4]
+   console errors/warnings: 0
+   Gate0.debug.snapshot() errors at rest: 0
+   note: night 2: visited universe, back to home by button 'BUTTON 홈으로'
+   note: night 4: visited profile, back to home by button 'BUTTON 홈으로'
+   note: night 6: visited universe, back to home by button 'BUTTON 홈으로'
+   note: night 8: visited profile, back to home by button 'BUTTON 홈으로'
+   note: night 10: visited universe, back to home by button 'BUTTON 홈으로'
+   note: night 12: visited profile, back to home by button 'BUTTON 홈으로'
+
+== pass B: 12 nights, time warp k=6, CPU x4, Three.js blocked, dpr 2, seed None, complete=True, 403.1 s
+   night                 1      2      3      4      5      6      7      8      9     10     11     12
+   type              plain hopefu  heavy   wish  plain hopefu  heavy   wish  plain hopefu  heavy   wish
+   listeners on window (total)                  7      7      7      7      7      7      7      7      7      7      7      7
+   listeners on document (total)               20     20     20     20     20     20     20     20     20     20     20     20
+   listeners on detached nodes (total)          6      6      6      2      2      1      2      1      1      2      1      2
+   listeners on other targets (total)           1      1      1      1      1      1      1      1      1      1      1      1
+   listeners on live nodes (total)             11     11     11     11     11     11     11     11     11     11     11     11
+   pending timeouts (total)                     0      0      0      0      0      0      0      0      0      0      0      0
+   intervals (total)                            0      0      0      0      0      0      0      0      0      0      0      0
+   rAF pending at rest (total)                  1      1      1      1      1      1      1      1      1      1      1      1
+   rAF callbacks per s at rest (total)         58     56     57     60     60     62     58     59     59     61     62     59
+   running animations at rest (total)           0      0      0      0      0      0      0      0      0      0      0      0
+   canvas elements in DOM (total)               1      1      1      1      1      1      1      1      1      1      1      1
+   canvas contexts alive after GC (total)       4      4      4      4      4      2      4      2      2      4      2      4
+   canvas contexts alive, detached canvas       3      3      3      3      3      1      3      1      1      3      1      3
+   WebGL contexts made                          0      0      0      0      0      0      0      0      0      0      0      0
+   WebGL contexts made but not lost             0      0      0      0      0      0      0      0      0      0      0      0
+   DOM elements in document                    48     48     48     48     48     48     48     48     48     48     48     48
+   detached HTMLElements after GC (total)      19     17     18     16     17      5     17      5      5     17      5     17
+   JS heap used after GC (MB)                 3.4    3.7    3.6    3.7    3.7    3.7    3.8    3.8    3.9    3.9    3.9    3.9
+   object URLs outstanding                      0      0      0      0      0      0      0      0      0      0      0      0
+   Audio elements made (cumulative)             0      0      0      0      0      0      0      0      0      0      0      0
+   Audio elements alive                         0      0      0      0      0      0      0      0      0      0      0      0
+   observers live (total)                       1      1      1      1      1      1      1      1      1      1      1      1
+   localStorage chars (expected to grow)      203    398    600    959   1149   1339   1542   1756   1945   2136   2343   2544
+   journal entries (expected +1 per night)      1      2      3      4      5      6      7      8      9     10     11     12
+   snapshot errors                              0      0      0      0      0      0      0      0      0      0      0      0
+   breakdown at rest, last night (what is there, by owning script; 'via' = the core helper used):
+     window listeners:
+          1  error | core/core.js @core/core.js:76
+          1  unhandledrejection | core/core.js @core/core.js:76
+          1  pagehide | core/core.js @core/core.js:76
+          1  pageshow | core/core.js @core/core.js:76
+          1  focus | core/core.js @core/core.js:76
+          1  hashchange | core/core.js @core/core.js:76
+          1  resize | core/fx.js @core/fx.js:503
+     document listeners:
+          3  pointerdown | core/core.js @core/core.js:76
+          3  touchstart | core/core.js @core/core.js:76
+          3  keydown | core/core.js @core/core.js:76
+          1  visibilitychange | core/core.js @core/core.js:76
+          1  freeze | core/core.js @core/core.js:76
+          1  resume | core/core.js @core/core.js:76
+          1  keyup | core/core.js @core/core.js:76
+          1  mousedown | core/core.js @core/core.js:76
+          1  focusin | core/core.js @core/core.js:76
+          1  keydown | screens/profile.js @screens/profile.js:99
+          1  pointerdown | screens/profile.js @screens/profile.js:102
+          1  touchstart | screens/profile.js @screens/profile.js:105
+     rAF pending:
+          1  core/fx.js
+     rAF callbacks/s:
+         59  core/fx.js
+     canvases in DOM:
+          1  (no class)
+     contexts alive:
+          2  2d detached | screens/s9.js @screens/s9.js:199
+          1  2d attached | core/fx.js @core/fx.js:483
+          1  2d detached | screens/s7.js @screens/s7.js:55
+     observers:
+          1  MutationObserver | core/core.js @core/core.js:1001
+     detached-node listeners:
+          1  click | screens/s6.js via core/core.js @screens/s6.js:113
+          1  click | screens/s9.js via core/core.js @screens/s9.js:446
+     other-target listeners:
+          1  MediaQueryList change | core/fx.js
+     detached element roots:
+         10  section[data-screen=s9].g0-screen.s9
+          4  section[data-screen=s6].g0-screen.g0r
+          3  canvas
+   findings (night 12 vs night 2 beyond noise, positive slope): 0
+   journal/session checks: ok
+   path s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home: nights [1]
+   path s4 > s5 > s7 > s8 > s9 > home: nights [2, 3, 5, 6, 7, 8, 9, 10, 11, 12]
+   path s4 > s5 > s6 > s7 > s8 > s9 > home: nights [4]
+   console errors/warnings: 1
+     warning: [Gate0 fx] 3D off for this session: three.js script failed to load (error or 404)  (nights [0])
+   Gate0.debug.snapshot() errors at rest: 0
+   frame windows (CPU x4, real time; native rAF intervals; script = time inside app rAF callbacks per frame):
+     night type    window       frames  avg   p95   max  >50ms  script avg/max  longest 5
+         1 plain   s7 flip         67  43.8  66.7 100.0    10    6.8/43.8    [100, 83.3, 66.7, 66.7, 66.7]
+           core/fx.js: 69 callbacks, avg 4.7 ms, max 8.9 ms
+           screens/s7.js: 69 callbacks, avg 2.1 ms, max 39.5 ms
+         1 plain   s8 tunnel       95  49.5  66.7  83.4    29    1.5/6.8     [83.4, 83.3, 83.3, 66.7, 66.7]
+           screens/s8.js: 97 callbacks, avg 1.5 ms, max 6.8 ms
+         2 hopeful s7 flip         62  47.8  83.3 100.0    16    7.7/56.3    [100, 99.9, 83.3, 83.3, 66.7]
+           core/fx.js: 64 callbacks, avg 5.2 ms, max 17.4 ms
+           screens/s7.js: 64 callbacks, avg 2.5 ms, max 50.8 ms
+         2 hopeful s8 tunnel       94  48.9  66.7  83.3    34    2.4/9.8     [83.3, 83.3, 66.8, 66.7, 66.7]
+           screens/s8.js: 96 callbacks, avg 2.4 ms, max 9.8 ms
+         3 heavy   s5 dust        217  27.6  50.0 166.7     2    5.1/138.7   [166.7, 50.1, 50, 50, 50]
+           core/fx.js: 219 callbacks, avg 3.6 ms, max 10.5 ms
+           screens/s5.js: 219 callbacks, avg 1.5 ms, max 137.9 ms
+         3 heavy   s7 flip         71  41.5  66.7 133.3     6    7.2/89.0    [133.3, 66.8, 66.7, 66.7, 50.1]
+           core/fx.js: 73 callbacks, avg 4.5 ms, max 16.1 ms
+           screens/s7.js: 73 callbacks, avg 2.7 ms, max 80.3 ms
+         3 heavy   s8 tunnel      152  44.5  66.7 100.0    25    2.4/9.3     [100, 83.4, 66.8, 66.8, 66.7]
+           screens/s8.js: 154 callbacks, avg 2.4 ms, max 9.3 ms
+         4 wish    s7 flip         69  42.5  66.6  83.3     6    6.7/44.4    [83.3, 66.7, 66.6, 66.6, 50.1]
+           core/fx.js: 71 callbacks, avg 4.5 ms, max 8.9 ms
+           screens/s7.js: 69 callbacks, avg 2.2 ms, max 43.1 ms
+         4 wish    s8 tunnel      100  48.5  66.7  83.4    30    2.0/7.8     [83.4, 83.3, 83.3, 83.3, 83.3]
+           screens/s8.js: 102 callbacks, avg 2.0 ms, max 7.8 ms
+         9 plain   s7 flip         72  40.7  50.1  83.3     7    6.5/51.3    [83.3, 66.7, 50.1, 50.1, 50.1]
+           core/fx.js: 74 callbacks, avg 4.4 ms, max 7.6 ms
+           screens/s7.js: 68 callbacks, avg 2.3 ms, max 47.2 ms
+         9 plain   s8 tunnel       91  50.5  83.3  83.4    32    2.4/18.8    [83.4, 83.3, 83.3, 83.3, 83.3]
+           screens/s8.js: 93 callbacks, avg 2.4 ms, max 18.8 ms
+        10 hopeful s7 flip         78  37.6  50.1  83.4     5    5.9/48.5    [83.4, 83.2, 66.7, 50.1, 50.1]
+           core/fx.js: 80 callbacks, avg 4.1 ms, max 17.1 ms
+           screens/s7.js: 77 callbacks, avg 1.9 ms, max 44.3 ms
+        10 hopeful s8 tunnel      113  39.5  66.7 116.6    16    1.4/11.3    [116.6, 83.3, 66.8, 66.7, 66.7]
+           screens/s8.js: 115 callbacks, avg 1.4 ms, max 11.3 ms
+        11 heavy   s5 dust        211  28.2  50.0 183.3     2    5.6/156.5   [183.3, 66.7, 50, 50, 50]
+           core/fx.js: 213 callbacks, avg 4.1 ms, max 29.2 ms
+           screens/s5.js: 213 callbacks, avg 1.5 ms, max 152.0 ms
+        11 heavy   s7 flip         83  35.7  66.6  83.3     9    6.4/58.1    [83.3, 66.8, 66.7, 66.7, 66.6]
+           core/fx.js: 85 callbacks, avg 4.2 ms, max 9.7 ms
+           screens/s7.js: 83 callbacks, avg 2.2 ms, max 53.6 ms
+        11 heavy   s8 tunnel      167  40.2  66.7  83.4    29    1.5/6.1     [83.4, 66.7, 66.7, 66.7, 66.7]
+           screens/s8.js: 169 callbacks, avg 1.5 ms, max 6.1 ms
+        12 wish    s7 flip         72  41.0  50.0  83.4     3    6.9/45.0    [83.4, 50.1, 50.1, 50, 50]
+           core/fx.js: 74 callbacks, avg 4.9 ms, max 24.6 ms
+           screens/s7.js: 72 callbacks, avg 2.1 ms, max 40.3 ms
+        12 wish    s8 tunnel      108  42.6  66.7  66.7    24    1.4/4.2     [66.7, 66.7, 66.7, 66.7, 66.7]
+           screens/s8.js: 110 callbacks, avg 1.4 ms, max 4.2 ms
+   long tasks over 200 ms: 17
+     281 ms on s9
+     230 ms on s4
+     342 ms on s9
+     301 ms on s9
+     319 ms on s9
+     299 ms on s9
+     269 ms on s4
+     300 ms on s9
+     278 ms on s9
+     278 ms on s9
+     283 ms on s9
+     201 ms on s9
+     278 ms on s9
+     347 ms on s9
+     296 ms on s9
+     274 ms on s9
+     274 ms on s9
+   note: night 2: visited universe, back to home by button 'BUTTON 홈으로'
+   note: night 4: visited profile, back to home by button 'BUTTON 홈으로'
+   note: night 6: visited universe, back to home by button 'BUTTON 홈으로'
+   note: night 8: visited profile, back to home by button 'BUTTON 홈으로'
+   note: night 10: visited universe, back to home by button 'BUTTON 홈으로'
+   note: night 12: visited profile, back to home by button 'BUTTON 홈으로'
+
+== pass seed-listener: 5 nights, time warp k=8, CPU x1, Three.js standin, dpr 1, seed listener, complete=True, 81.6 s
+   night                 1      2      3      4      5
+   type              plain hopefu  heavy   wish  plain
+   listeners on window (total)                  8      9     10     11     12
+   listeners on document (total)               20     20     20     20     20
+   listeners on detached nodes (total)          9     13     17     17     21
+   listeners on other targets (total)           1      1      1      1      1
+   listeners on live nodes (total)             13     13     13     13     13
+   pending timeouts (total)                     1      1      1      1      1
+   intervals (total)                            0      0      0      0      0
+   rAF pending at rest (total)                  1      1      1      1      1
+   rAF callbacks per s at rest (total)         61     61     61     60     61
+   running animations at rest (total)           0      0      0      0      0
+   canvas elements in DOM (total)               2      2      2      2      2
+   canvas contexts alive after GC (total)       3      3      3      3      3
+   canvas contexts alive, detached canvas       1      1      1      1      1
+   WebGL contexts made                          0      0      0      0      0
+   WebGL contexts made but not lost             0      0      0      0      0
+   DOM elements in document                    49     49     49     49     49
+   detached HTMLElements after GC (total)      13     20     27     33     40
+   JS heap used after GC (MB)                 3.3    3.4    3.5    3.5    3.6
+   object URLs outstanding                      0      0      0      0      0
+   Audio elements made (cumulative)             0      0      0      0      0
+   Audio elements alive                         0      0      0      0      0
+   observers live (total)                       1      1      1      1      1
+   localStorage chars (expected to grow)      209    398    604    950   1135
+   journal entries (expected +1 per night)      1      2      3      4      5
+   snapshot errors                              0      0      0      0      0
+   Three stand-in BufferGeometry not disposed      1      1      1      1      1
+   Three stand-in ShaderMaterial not disposed      1      1      1      1      1
+   Three stand-in WebGLRenderer not disposed      1      1      1      1      1
+   breakdown at rest, last night (what is there, by owning script; 'via' = the core helper used):
+     window listeners:
+          5  orientationchange | screens/s4.js @screens/s4.js:19
+          1  error | core/core.js @core/core.js:76
+          1  unhandledrejection | core/core.js @core/core.js:76
+          1  pagehide | core/core.js @core/core.js:76
+          1  pageshow | core/core.js @core/core.js:76
+          1  focus | core/core.js @core/core.js:76
+          1  hashchange | core/core.js @core/core.js:76
+          1  resize | core/fx.js @core/fx.js:503
+     document listeners:
+          3  pointerdown | core/core.js @core/core.js:76
+          3  touchstart | core/core.js @core/core.js:76
+          3  keydown | core/core.js @core/core.js:76
+          1  visibilitychange | core/core.js @core/core.js:76
+          1  freeze | core/core.js @core/core.js:76
+          1  resume | core/core.js @core/core.js:76
+          1  keyup | core/core.js @core/core.js:76
+          1  mousedown | core/core.js @core/core.js:76
+          1  focusin | core/core.js @core/core.js:76
+          1  keydown | screens/profile.js @screens/profile.js:99
+          1  pointerdown | screens/profile.js @screens/profile.js:102
+          1  touchstart | screens/profile.js @screens/profile.js:105
+     pending timeouts:
+          1  screens/s9.js via core/core.js (3000ms)
+     rAF pending:
+          1  core/fx.js
+     rAF callbacks/s:
+         61  core/fx.js
+     canvases in DOM:
+          1  (no class)
+          1  g0-stars-canvas
+     contexts alive:
+          1  2d attached | core/fx.js @core/fx.js:483
+          1  2d attached | core/fx.js @core/fx.js:118
+          1  2d detached | screens/s7.js @screens/s7.js:55
+     observers:
+          1  MutationObserver | core/core.js @core/core.js:1001
+     detached-node listeners:
+         20  click | screens/s4.js @screens/s4.js:91
+          1  click | screens/s6.js via core/core.js @screens/s6.js:113
+     other-target listeners:
+          1  MediaQueryList change | core/fx.js
+     detached element roots:
+         35  section[data-screen=s4].g0-screen.s4
+          4  section[data-screen=s6].g0-screen.g0r
+          1  canvas
+   findings (night 5 vs night 2 beyond noise, positive slope): 5
+      1. listeners on detached nodes: click | screens/s4.js @screens/s4.js:91  +12 (noise 1), slope 4.0/night, owner src/screens/s4.js
+         per night:      4      8     12     16     20
+      2. listeners on detached nodes (total)  +8 (noise 2.53), slope 2.4/night, owner see breakdown
+         per night:      9     13     17     17     21
+      3. listeners on window (total)  +3 (noise 1), slope 1.0/night, owner see breakdown
+         per night:      8      9     10     11     12
+      4. listeners on window: orientationchange | screens/s4.js @screens/s4.js:19  +3 (noise 1), slope 1.0/night, owner src/screens/s4.js
+         per night:      1      2      3      4      5
+      5. detached HTMLElements under root: section[data-screen=s4].g0-screen.s4  +21 (noise 20), slope 7.0/night, owner src/screens/s4.js
+         per night:      7     14     21     28     35
+   journal/session checks: ok
+   path s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home: nights [1]
+   path s4 > s5 > s7 > s8 > s9 > home: nights [2, 3, 5]
+   path s4 > s5 > s6 > s7 > s8 > s9 > home: nights [4]
+   console errors/warnings: 0
+   Gate0.debug.snapshot() errors at rest: 0
+   note: night 2: visited universe, back to home by button 'BUTTON 홈으로'
+   note: night 4: visited profile, back to home by button 'BUTTON 홈으로'
+
+== pass seed-canvas: 5 nights, time warp k=8, CPU x1, Three.js standin, dpr 1, seed canvas, complete=True, 81.5 s
+   night                 1      2      3      4      5
+   type              plain hopefu  heavy   wish  plain
+   listeners on window (total)                  7      7      7      7      7
+   listeners on document (total)               20     20     20     20     20
+   listeners on detached nodes (total)          6      7      8      5      6
+   listeners on other targets (total)           1      1      1      1      1
+   listeners on live nodes (total)             13     13     13     13     13
+   pending timeouts (total)                     1      1      1      1      1
+   intervals (total)                            0      0      0      0      0
+   rAF pending at rest (total)                  1      1      1      1      1
+   rAF callbacks per s at rest (total)         60     60     61     60     61
+   running animations at rest (total)           0      0      0      0      0
+   canvas elements in DOM (total)               3      4      5      6      7
+   canvas contexts alive after GC (total)       7     11     15     19     23
+   canvas contexts alive, detached canvas       4      7     10     13     16
+   WebGL contexts made                          0      0      0      0      0
+   WebGL contexts made but not lost             0      0      0      0      0
+   DOM elements in document                    50     51     52     53     54
+   detached HTMLElements after GC (total)      24     42     60     77     90
+   JS heap used after GC (MB)                 3.3    3.3    3.5    3.5    3.6
+   object URLs outstanding                      0      0      0      0      0
+   Audio elements made (cumulative)             0      0      0      0      0
+   Audio elements alive                         0      0      0      0      0
+   observers live (total)                       1      1      1      1      1
+   localStorage chars (expected to grow)      203    398    600    959   1149
+   journal entries (expected +1 per night)      1      2      3      4      5
+   snapshot errors                              0      0      0      0      0
+   Three stand-in BufferGeometry not disposed      1      1      1      1      1
+   Three stand-in ShaderMaterial not disposed      1      1      1      1      1
+   Three stand-in WebGLRenderer not disposed      1      1      1      1      1
+   breakdown at rest, last night (what is there, by owning script; 'via' = the core helper used):
+     window listeners:
+          1  error | core/core.js @core/core.js:76
+          1  unhandledrejection | core/core.js @core/core.js:76
+          1  pagehide | core/core.js @core/core.js:76
+          1  pageshow | core/core.js @core/core.js:76
+          1  focus | core/core.js @core/core.js:76
+          1  hashchange | core/core.js @core/core.js:76
+          1  resize | core/fx.js @core/fx.js:503
+     document listeners:
+          3  pointerdown | core/core.js @core/core.js:76
+          3  touchstart | core/core.js @core/core.js:76
+          3  keydown | core/core.js @core/core.js:76
+          1  visibilitychange | core/core.js @core/core.js:76
+          1  freeze | core/core.js @core/core.js:76
+          1  resume | core/core.js @core/core.js:76
+          1  keyup | core/core.js @core/core.js:76
+          1  mousedown | core/core.js @core/core.js:76
+          1  focusin | core/core.js @core/core.js:76
+          1  keydown | screens/profile.js @screens/profile.js:99
+          1  pointerdown | screens/profile.js @screens/profile.js:102
+          1  touchstart | screens/profile.js @screens/profile.js:105
+     pending timeouts:
+          1  screens/s9.js via core/core.js (3000ms)
+     rAF pending:
+          1  core/fx.js
+     rAF callbacks/s:
+         61  core/fx.js
+     canvases in DOM:
+          5  l30-seed-left
+          1  (no class)
+          1  g0-stars-canvas
+     contexts alive:
+         10  2d detached | screens/s9.js @screens/s9.js:199
+          5  2d attached | screens/s9.js @screens/s9.js:313
+          5  2d detached | screens/s9.js @screens/s9.js:313
+          1  2d attached | core/fx.js @core/fx.js:483
+          1  2d attached | core/fx.js @core/fx.js:118
+          1  2d detached | screens/s7.js @screens/s7.js:55
+     observers:
+          1  MutationObserver | core/core.js @core/core.js:1001
+     detached-node listeners:
+          5  click | screens/s9.js via core/core.js @screens/s9.js:448
+          1  click | screens/s6.js via core/core.js @screens/s6.js:113
+     other-target listeners:
+          1  MediaQueryList change | core/fx.js
+     detached element roots:
+         75  section[data-screen=s9].g0-screen.s9
+         11  canvas
+          4  section[data-screen=s6].g0-screen.g0r
+   findings (night 5 vs night 2 beyond noise, positive slope): 10
+      1. canvas contexts alive after GC (total)  +12 (noise 1), slope 4.0/night, owner see breakdown
+         per night:      7     11     15     19     23
+      2. canvas contexts alive, detached canvas  +9 (noise 1), slope 3.0/night, owner see breakdown
+         per night:      4      7     10     13     16
+      3. canvas context: 2d detached | screens/s9.js @screens/s9.js:199  +6 (noise 1), slope 2.0/night, owner src/screens/s9.js
+         per night:      2      4      6      8     10
+      4. canvas elements in DOM (total)  +3 (noise 1), slope 1.0/night, owner see breakdown
+         per night:      3      4      5      6      7
+      5. canvas in DOM: .l30-seed-left  +3 (noise 1), slope 1.0/night, owner see breakdown
+         per night:      1      2      3      4      5
+      6. canvas context: 2d attached | screens/s9.js @screens/s9.js:313  +3 (noise 1), slope 1.0/night, owner src/screens/s9.js
+         per night:      1      2      3      4      5
+      7. canvas context: 2d detached | screens/s9.js @screens/s9.js:313  +3 (noise 1), slope 1.0/night, owner src/screens/s9.js
+         per night:      1      2      3      4      5
+      8. detached HTMLElements after GC (total)  +48 (noise 20), slope 16.1/night, owner see breakdown
+         per night:     24     42     60     77     90
+      9. listeners on detached nodes: click | screens/s9.js via core/core.js @screens/s9.js:448  +3 (noise 1), slope 1.0/night, owner src/screens/s9.js
+         per night:      1      2      3      4      5
+     10. detached HTMLElements under root: section[data-screen=s9].g0-screen.s9  +43 (noise 20), slope 14.5/night, owner src/screens/s9.js
+         per night:     16     32     48     64     75
+   journal/session checks: ok
+   path s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home: nights [1]
+   path s4 > s5 > s7 > s8 > s9 > home: nights [2, 3, 5]
+   path s4 > s5 > s6 > s7 > s8 > s9 > home: nights [4]
+   console errors/warnings: 0
+   Gate0.debug.snapshot() errors at rest: 0
+   note: night 2: visited universe, back to home by button 'BUTTON 홈으로'
+   note: night 4: visited profile, back to home by button 'BUTTON 홈으로'
+

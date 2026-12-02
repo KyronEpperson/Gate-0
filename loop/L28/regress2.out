@@ -1,0 +1,3 @@
+entrance: sheets: ['side_390_s1.png', 'side_390_s2-s4.png', 'side_360_s1.png', 'side_360_s2-s4.png', 'side_390_reduced_s1.png', 'side_390_reduced_s2-s4.png'] [exit 0]
+ride: 0 failure(s) [exit 0]
+s8direct: heavy mid {'renderer': 'gl', 'lent': True, 'direct': True, 'stars': 'off'} end {'current': 's9', 'lent': False, 'back': True, 'stars': 'gl'} errors [] [exit 0]

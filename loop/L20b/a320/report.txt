@@ -1,0 +1,131 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L20b/index.html  seed 20261112  2026-11-13 18:02
+states measured: 84 (84 states x sizes 320x568)
+issues: 8 (from 58 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== src/screens/universe.css  (2 issues, top score 16.0)
+   1. [fold] score 16.0  div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary
+      text: "홈으로"
+      worst: universe one-entry @ 320x568: {"top": 636, "bottom": 684.1, "viewportBottom": 568}
+      where (4 states, sizes 320x568): universe abandoned-partial @ 320x568; universe month @ 320x568; universe month+long @ 320x568; universe one-entry @ 320x568
+   2. [fold] score 12.0  li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box
+      text: "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요"
+      worst: universe month @ 320x568: {"top": 686.5, "bottom": 756.5, "viewportBottom": 568}
+      where (2 states, sizes 320x568): universe month @ 320x568; universe month+long @ 320x568
+
+== src/screens/s4.css  (1 issues, top score 14.2)
+   3. [fold] score 14.2  div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice
+      text: "간절한 밤 정말 이루고 싶은 것이 있어요"
+      worst: s4 unchosen @ 320x568: {"top": 488, "bottom": 571, "viewportBottom": 568}
+      where (2 states, sizes 320x568): debug overlay-on-s4 @ 320x568; s4 unchosen @ 320x568
+
+== src/screens/profile.css  (3 issues, top score 13.3)
+   4. [fold] score 13.3  div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary
+      text: "저장하기"
+      worst: profile editing @ 320x568: {"top": 1286, "bottom": 1334.1, "viewportBottom": 568}
+      where (3 states, sizes 320x568): profile editing @ 320x568; profile editing+long @ 320x568; profile saved+long @ 320x568
+   5. [fold] score 13.3  div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text
+      text: "취소"
+      worst: profile editing @ 320x568: {"top": 1286, "bottom": 1334.1, "viewportBottom": 568}
+      where (3 states, sizes 320x568): profile editing @ 320x568; profile editing+long @ 320x568; profile saved+long @ 320x568
+   6. [fold] score 11.3  div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area
+      worst: profile editing @ 320x568: {"top": 570, "bottom": 702, "viewportBottom": 568}
+      where (2 states, sizes 320x568): profile editing @ 320x568; profile editing+long @ 320x568
+
+== src/screens/s6.css  (1 issues, top score 10.0)
+   7. [fold] score 10.0  div.g0r-wrap.g0r-step.g0r-fade > div.g0r-actions > button.g0-btn.g0-btn--primary
+      text: "계속"
+      worst: s6 saved-card+long @ 320x568: {"top": 575.5, "bottom": 623.6, "viewportBottom": 568}
+      where (2 states, sizes 320x568): s6 saved-card+long @ 320x568; s6 saved-card-stored-60+long @ 320x568
+
+== src/screens/s9.css  (1 issues, top score 10.0)
+   8. [fold] score 10.0  div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text
+      text: "계속"
+      worst: s9 step-3-future-self+long @ 320x568: {"top": 1526, "bottom": 1570, "viewportBottom": 568}
+      where (1 states, sizes 320x568): s9 step-3-future-self+long @ 320x568
+
+== coverage: every state at every size (screenshot, findings)
+  s1 first-frame                       320x568    0  shots/s1_first-frame__320x568.jpg
+  s1 mid-monologue                     320x568    0  shots/s1_mid-monologue__320x568.jpg
+  s1 all-lines                         320x568    0  shots/s1_all-lines__320x568.jpg
+  s2 greeting-1                        320x568    0  shots/s2_greeting-1__320x568.jpg
+  s2 greeting-2                        320x568    0  shots/s2_greeting-2__320x568.jpg
+  s2 greeting-3                        320x568    0  shots/s2_greeting-3__320x568.jpg
+  s3 sign-mid-flap                     320x568    0  shots/s3_sign-mid-flap__320x568.jpg
+  s3 ready                             320x568    0  shots/s3_ready__320x568.jpg
+  s4 unchosen                          320x568    1  shots/s4_unchosen__320x568.jpg
+  s4 chosen                            320x568    0  shots/s4_chosen__320x568.jpg
+  debug overlay-on-s4                  320x568    1  shots/debug_overlay-on-s4__320x568.jpg
+  s5 plain-beat                        320x568    0  shots/s5_plain-beat__320x568.jpg
+  s5 heavy-empty                       320x568    0  shots/s5_heavy-empty__320x568.jpg
+  s5 heavy-nudge                       320x568    0  shots/s5_heavy-nudge__320x568.jpg
+  s5 heavy-after-lines                 320x568    0  shots/s5_heavy-after-lines__320x568.jpg
+  s5 heavy-long-entry+long             320x568    0  shots/s5_heavy-long-entry+long__320x568.jpg
+  s5 heavy-after-lines+long            320x568    0  shots/s5_heavy-after-lines+long__320x568.jpg
+  s5 wish-categories                   320x568    0  shots/s5_wish-categories__320x568.jpg
+  s5 wish-write-love                   320x568    0  shots/s5_wish-write-love__320x568.jpg
+  s5 wish-write-career                 320x568    0  shots/s5_wish-write-career__320x568.jpg
+  s5 wish-write-self                   320x568    0  shots/s5_wish-write-self__320x568.jpg
+  s5 wish-write-other                  320x568    0  shots/s5_wish-write-other__320x568.jpg
+  s5 wish-after-line                   320x568    0  shots/s5_wish-after-line__320x568.jpg
+  s5 wish-write-love+long              320x568    0  shots/s5_wish-write-love+long__320x568.jpg
+  s5 wish-write-career+long            320x568    0  shots/s5_wish-write-career+long__320x568.jpg
+  s5 wish-write-self+long              320x568    0  shots/s5_wish-write-self+long__320x568.jpg
+  s5 wish-write-other+long             320x568    0  shots/s5_wish-write-other+long__320x568.jpg
+  s5 wish-after-line+long              320x568    0  shots/s5_wish-after-line+long__320x568.jpg
+  s6 question-1                        320x568    0  shots/s6_question-1__320x568.jpg
+  s6 question-2                        320x568    0  shots/s6_question-2__320x568.jpg
+  s6 question-3                        320x568    0  shots/s6_question-3__320x568.jpg
+  s6 question-4                        320x568    0  shots/s6_question-4__320x568.jpg
+  s6 question-5                        320x568    0  shots/s6_question-5__320x568.jpg
+  s6 three-fields                      320x568    0  shots/s6_three-fields__320x568.jpg
+  s6 saved-card                        320x568    0  shots/s6_saved-card__320x568.jpg
+  s6 question-1+long                   320x568    0  shots/s6_question-1+long__320x568.jpg
+  s6 question-2+long                   320x568    0  shots/s6_question-2+long__320x568.jpg
+  s6 question-3+long                   320x568    0  shots/s6_question-3+long__320x568.jpg
+  s6 question-4+long                   320x568    0  shots/s6_question-4+long__320x568.jpg
+  s6 question-5+long                   320x568    0  shots/s6_question-5+long__320x568.jpg
+  s6 three-fields+long                 320x568    0  shots/s6_three-fields+long__320x568.jpg
+  s6 saved-card+long                   320x568    1  shots/s6_saved-card+long__320x568.jpg
+  s6 three-fields-stored-60+long       320x568    0  shots/s6_three-fields-stored-60+long__320x568.jpg
+  s6 saved-card-stored-60+long         320x568    1  shots/s6_saved-card-stored-60+long__320x568.jpg
+  s7 face-down                         320x568    0  shots/s7_face-down__320x568.jpg
+  s7 revealed-train                    320x568    0  shots/s7_revealed-train__320x568.jpg
+  s7 revealed-ferry                    320x568    0  shots/s7_revealed-ferry__320x568.jpg
+  s7 revealed-comet                    320x568    0  shots/s7_revealed-comet__320x568.jpg
+  s7 revealed-liner                    320x568    0  shots/s7_revealed-liner__320x568.jpg
+  s7 revealed-mist                     320x568    0  shots/s7_revealed-mist__320x568.jpg
+  s7 revealed-elevator                 320x568    0  shots/s7_revealed-elevator__320x568.jpg
+  s8 loading-line-1                    320x568    0  shots/s8_loading-line-1__320x568.jpg
+  s8 loading-line-2                    320x568    0  shots/s8_loading-line-2__320x568.jpg
+  s8 loading-line-3                    320x568    0  shots/s8_loading-line-3__320x568.jpg
+  s8 loading-line-4                    320x568    0  shots/s8_loading-line-4__320x568.jpg
+  s9 step-1-arrival                    320x568    0  shots/s9_step-1-arrival__320x568.jpg
+  s9 step-2-affirmation                320x568    0  shots/s9_step-2-affirmation__320x568.jpg
+  s9 preview-share                     320x568    0  shots/s9_preview-share__320x568.jpg
+  s9 preview-wallpaper                 320x568    0  shots/s9_preview-wallpaper__320x568.jpg
+  s9 step-3-future-self                320x568    0  shots/s9_step-3-future-self__320x568.jpg
+  s9 step-4-small-move                 320x568    0  shots/s9_step-4-small-move__320x568.jpg
+  s9 step-5-email                      320x568    0  shots/s9_step-5-email__320x568.jpg
+  s9 step-6-closing                    320x568    0  shots/s9_step-6-closing__320x568.jpg
+  s9 step-3-future-self+long           320x568    1  shots/s9_step-3-future-self+long__320x568.jpg
+  s9 step-5-email+long                 320x568    0  shots/s9_step-5-email+long__320x568.jpg
+  s9 email-note-invalid                320x568    0  shots/s9_email-note-invalid__320x568.jpg
+  s9 email-note-sent                   320x568    0  shots/s9_email-note-sent__320x568.jpg
+  s9 email-note-pending                320x568    0  shots/s9_email-note-pending__320x568.jpg
+  s9 email-note-error                  320x568    0  shots/s9_email-note-error__320x568.jpg
+  s9 email-note-invalid+long           320x568    0  shots/s9_email-note-invalid+long__320x568.jpg
+  s9 email-note-sent+long              320x568    0  shots/s9_email-note-sent+long__320x568.jpg
+  s9 email-note-pending+long           320x568    0  shots/s9_email-note-pending+long__320x568.jpg
+  s9 email-note-error+long             320x568    0  shots/s9_email-note-error+long__320x568.jpg
+  home                                 320x568    0  shots/home__320x568.jpg
+  universe empty                       320x568    0  shots/universe_empty__320x568.jpg
+  universe one-entry                   320x568    1  shots/universe_one-entry__320x568.jpg
+  universe month                       320x568   24  shots/universe_month__320x568.jpg
+  universe abandoned-partial           320x568    1  shots/universe_abandoned-partial__320x568.jpg
+  universe month+long                  320x568   13  shots/universe_month+long__320x568.jpg
+  profile empty                        320x568    0  shots/profile_empty__320x568.jpg
+  profile saved                        320x568    0  shots/profile_saved__320x568.jpg
+  profile editing                      320x568    6  shots/profile_editing__320x568.jpg
+  profile saved+long                   320x568    2  shots/profile_saved+long__320x568.jpg
+  profile editing+long                 320x568    6  shots/profile_editing+long__320x568.jpg

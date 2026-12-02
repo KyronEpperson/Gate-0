@@ -1,0 +1,5 @@
+== hide
+heavy-normal: D=34000 baseline lines [1948, 8412, 14876, 21324] next [34540]
+hide: 5 runs, worst line diff 7 ms, worst advance diff 7 ms
+L23 check (index.html, hide): 69 checks, 0 failed
+exit 0

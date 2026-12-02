@@ -1,0 +1,20 @@
+--- loop/L24/check.py	2026-11-16 12:12:43.066944931 +0900
++++ test/regress/checks/L24/check.py	2026-11-16 12:39:03.911200807 +0900
+@@ -19,7 +19,7 @@
+ from pathlib import Path
+ 
+ HERE = Path(__file__).resolve().parent
+-APP = HERE.parent.parent
++APP = HERE.parents[3]
+ sys.path.insert(0, str(APP / "test"))
+ from full_flow import serve, page_for  # noqa: E402  (read only)
+ from playwright.sync_api import sync_playwright  # noqa: E402
+@@ -744,7 +744,7 @@
+ 
+ def main():
+     ap = argparse.ArgumentParser()
+-    ap.add_argument("--page", default=str(HERE / "index.html"))
++    ap.add_argument("--page", required=True)
+     ap.add_argument("--only", default="")
+     ap.add_argument("-v", action="store_true")
+     ap.add_argument("--src", default="", help="screen sources to grep (loop/L24/before for the .before copies)")

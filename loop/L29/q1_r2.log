@@ -1,0 +1,11 @@
+regress: 2 checks on /home/claude/gate0_app/loop/L29/index.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29/rlogs/r2
+  L11            ok     94.8s        79/0  (expected 79/0) 
+  L09            ok    320.1s       171/0  (expected 171/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L09            s5 beats hold            171/0         171/0   320.1  PASS
+L11            s9 journal entry          79/0          79/0    94.8  PASS
+
+regress: 2/2 checks match the manifest, 250 assertions passed, wall 320 s (jobs 2)

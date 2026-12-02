@@ -1,0 +1,135 @@
+  none          320x568  s7 face-down               texts  1 slots 0 draws 0
+  none          390x844  s7 face-down               texts  1 slots 0 draws 0
+  none          320x568  s7 revealed-train          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-train          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-ferry          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-ferry          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-comet          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-comet          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-liner          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-liner          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-mist           texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-elevator       texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-mist           texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-elevator       texts  8 slots 0 draws 0
+[wave 1/8] none 320x568 s7, none 390x844 s7: 9 s
+  bright        320x568  s7 face-down               texts  1 slots 0 draws 2
+  bright        390x844  s7 face-down               texts  1 slots 0 draws 2
+  bright        320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+[wave 2/8] bright 320x568 s7, bright 390x844 s7: 8 s
+  dark          320x568  s7 face-down               texts  1 slots 0 draws 2
+  dark          390x844  s7 face-down               texts  1 slots 0 draws 2
+  dark          320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+[wave 3/8] dark 320x568 s7, dark 390x844 s7: 8 s
+  white         320x568  s7 face-down               texts  1 slots 0 draws 2
+  white         390x844  s7 face-down               texts  1 slots 0 draws 2
+  white         320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+[wave 4/8] white 320x568 s7, white 390x844 s7: 8 s
+  black         320x568  s7 face-down               texts  1 slots 0 draws 2
+  black         390x844  s7 face-down               texts  1 slots 0 draws 2
+  black         320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+[wave 5/8] black 320x568 s7, black 390x844 s7: 8 s
+[lock] held 40 s
+  wide          320x568  s7 face-down               texts  1 slots 0 draws 2
+  wide          390x844  s7 face-down               texts  1 slots 0 draws 2
+  wide          320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+[wave 6/8] wide 320x568 s7, wide 390x844 s7: 7 s
+  tall          320x568  s7 face-down               texts  1 slots 0 draws 2
+  tall          390x844  s7 face-down               texts  1 slots 0 draws 2
+  tall          320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+[wave 7/8] tall 320x568 s7, tall 390x844 s7: 8 s
+  nocors        320x568  s7 face-down               texts  1 slots 0 draws 0
+  nocors        390x844  s7 face-down               texts  1 slots 0 draws 0
+  nocors        320x568  s7 revealed-train          texts  8 slots 0 draws 0
+  nocors        390x844  s7 revealed-train          texts  8 slots 0 draws 0
+  nocors        320x568  s7 revealed-ferry          texts  8 slots 0 draws 0
+  nocors        390x844  s7 revealed-ferry          texts  8 slots 0 draws 0
+  nocors        320x568  s7 revealed-comet          texts  8 slots 0 draws 0
+  nocors        390x844  s7 revealed-comet          texts  8 slots 0 draws 0
+  nocors        320x568  s7 revealed-liner          texts  8 slots 0 draws 0
+  nocors        390x844  s7 revealed-liner          texts  8 slots 0 draws 0
+  nocors        320x568  s7 revealed-mist           texts  8 slots 0 draws 0
+  nocors        320x568  s7 revealed-elevator       texts  8 slots 0 draws 0
+  nocors        390x844  s7 revealed-mist           texts  8 slots 0 draws 0
+  nocors        390x844  s7 revealed-elevator       texts  8 slots 0 draws 0
+[wave 8/8] nocors 320x568 s7, nocors 390x844 s7: 7 s
+[lock] held 22 s
+run: 16 job(s) run, 0 reused (--resume); locked work 62 s, lock wait 0 s
+report: /home/claude/gate0_app/loop/L26/audit_before/report.txt  (10 issues)
+s7 issues: 10; not driven: 0
+  [control-contrast] p.s7-ko: {"layer": 0.525, "layerRange": [0.502, 0.553], "overPicturePct": 100, "fontPx": 13, "kind": "control", "picture": "bright", "contrastP2": 2.12, "contrastMin": 2.07, "color": [201, 182, 228], "alpha": 
+  [control-contrast] p.s7-en: {"layer": 0.518, "layerRange": [0.494, 0.541], "overPicturePct": 100, "fontPx": 17, "kind": "control", "picture": "bright", "contrastP2": 3.61, "contrastMin": 3.51, "color": [251, 249, 246], "alpha": 
+  [control-contrast] p.s7-desc: {"layer": 0.561, "layerRange": [0.525, 0.588], "overPicturePct": 100, "fontPx": 12, "kind": "control", "picture": "bright", "contrastP2": 4.08, "contrastMin": 3.86, "color": [251, 249, 246], "alpha": 
+  [control-contrast] p.s7-quote: {"layer": 0.612, "layerRange": [0.584, 0.639], "overPicturePct": 100, "fontPx": 12, "kind": "control", "picture": "bright", "contrastP2": 3.29, "contrastMin": 3.15, "color": [244, 201, 93], "alpha": 1
+  [control-contrast] p.s7-tag: {"layer": 0.518, "layerRange": [0.482, 0.545], "overPicturePct": 100, "fontPx": 12, "kind": "control", "picture": "bright", "contrastP2": 2.32, "contrastMin": 1.01, "color": [244, 201, 93], "alpha": 1
+  [cors-card] s7-back canvas: {"expected": "card-back", "drawn": null, "why": "img.crossOrigin='anonymous' on a server without CORS headers"}
+  [cors-card] s7-front canvas: {"expected": "ride-train", "drawn": null, "why": "img.crossOrigin='anonymous' on a server without CORS headers"}
+  [crop] s7-back canvas (card-back): {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}
+  [crop] s7-front canvas (ride-*): {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}
+  [layer-dark] p.s7-quote: {"layer": 0.627, "layerRange": [0.6, 0.647], "overPicturePct": 100, "fontPx": 12, "kind": "control", "rule": "black 40-60%"}

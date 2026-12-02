@@ -1,0 +1,10 @@
+regress: 1 checks on /home/claude/gate0_app/loop/L29/index.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29b/alone_L16
+  L16            ok    180.9s      1733/0  (expected 1733/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L16            s7 card text sizes      1733/0        1733/0   180.9  PASS
+
+regress: 1/1 checks match the manifest, 1733 assertions passed, wall 181 s (jobs 2)
+regress only: 1/1 units match

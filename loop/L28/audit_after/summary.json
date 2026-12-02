@@ -1,0 +1,297 @@
+{
+ "groups": [
+  {
+   "check": "load",
+   "screen": "s9",
+   "sel": "arrival slot",
+   "worst": {
+    "status": "failed net::ERR_FAILED",
+    "decoded": [
+     1200,
+     1600
+    ],
+    "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png"
+   }
+  },
+  {
+   "check": "contrast",
+   "screen": "s8",
+   "sel": "p.s8-line.g0-line.g0-shown",
+   "worst": {
+    "layer": 0.522,
+    "layerRange": [
+     0.514,
+     0.569
+    ],
+    "overPicturePct": 100,
+    "fontPx": 17,
+    "kind": "text",
+    "picture": "bright",
+    "contrastP2": 4.14,
+    "contrastMin": 1.83,
+    "color": [
+     251,
+     249,
+     246
+    ],
+    "alpha": 1.0,
+    "worstBehind": [
+     190,
+     187,
+     172
+    ],
+    "shadow": true,
+    "control": null
+   }
+  },
+  {
+   "check": "card-no-art",
+   "screen": "s9",
+   "sel": "share canvas",
+   "worst": {
+    "drawnWithArrival": false,
+    "mode": "slow"
+   }
+  },
+  {
+   "check": "card-no-art",
+   "screen": "s9",
+   "sel": "wallpaper canvas",
+   "worst": {
+    "drawnWithArrival": false,
+    "mode": "slow"
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "share canvas brand mark",
+   "worst": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "wallpaper canvas brand mark",
+   "worst": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "crop",
+   "screen": "s7",
+   "sel": "s7-front canvas (ride-*)",
+   "worst": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "check": "crop",
+   "screen": "s7",
+   "sel": "s7-back canvas (card-back)",
+   "worst": {
+    "visible": 0.74,
+    "lostPct": 26.0,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     205,
+     308
+    ]
+   }
+  },
+  {
+   "check": "crop",
+   "screen": "s9",
+   "sel": "s9-share canvas (arrival)",
+   "worst": {
+    "visible": 0.889,
+    "lostPct": 11.1,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "check": "crop",
+   "screen": "s9",
+   "sel": "s9-wallpaper canvas (arrival)",
+   "worst": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "canvas": [
+     1170,
+     2532
+    ]
+   }
+  },
+  {
+   "check": "crop",
+   "screen": "s8",
+   "sel": "wormhole slot",
+   "worst": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     390,
+     844
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "check": "crop",
+   "screen": "s9",
+   "sel": "arrival slot",
+   "worst": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     390,
+     844
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "check": "crop",
+   "screen": "s3",
+   "sel": "terminal slot",
+   "worst": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     390,
+     844
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "check": "crop",
+   "screen": "home",
+   "sel": "home slot",
+   "worst": {
+    "visible": 0.513,
+    "lostPct": 48.7,
+    "picture": [
+     1800,
+     600
+    ],
+    "screen": [
+     390,
+     844
+    ],
+    "fit": "cover"
+   }
+  },
+  {
+   "check": "layer-dark",
+   "screen": "s8",
+   "sel": "p.s8-line.g0-line.g0-shown",
+   "worst": {
+    "layer": 0.765,
+    "layerRange": [
+     0.757,
+     0.88
+    ],
+    "overPicturePct": 100,
+    "fontPx": 17,
+    "kind": "text",
+    "rule": "black 40-60%"
+   }
+  },
+  {
+   "check": "upscale",
+   "screen": "s8",
+   "sel": "wormhole slot",
+   "worst": {
+    "devicePxPerPicturePx@dpr2": 2.81,
+    "picture": [
+     1800,
+     600
+    ]
+   }
+  },
+  {
+   "check": "upscale",
+   "screen": "s9",
+   "sel": "arrival slot",
+   "worst": {
+    "devicePxPerPicturePx@dpr2": 2.81,
+    "picture": [
+     1800,
+     600
+    ]
+   }
+  },
+  {
+   "check": "upscale",
+   "screen": "s3",
+   "sel": "terminal slot",
+   "worst": {
+    "devicePxPerPicturePx@dpr2": 2.81,
+    "picture": [
+     1800,
+     600
+    ]
+   }
+  },
+  {
+   "check": "upscale",
+   "screen": "home",
+   "sel": "home slot",
+   "worst": {
+    "devicePxPerPicturePx@dpr2": 2.81,
+    "picture": [
+     1800,
+     600
+    ]
+   }
+  }
+ ],
+ "failures": []
+}

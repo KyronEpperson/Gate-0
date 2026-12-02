@@ -1,0 +1,70 @@
+/* S8 — wormhole journey (handoff section 4, S8). Owner: Ride and jump worker.
+   Layers, bottom to top: her "wormhole" image (if any, with scrim) -> effect canvas -> tunnel darkening ->
+   loading lines -> blackout -> the soft opening of light. */
+.g0-screen.s8 {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  padding: 0;
+  background: var(--bg);
+}
+.g0-screen.s8.is-still { background: transparent; }  /* reduced motion: the shared still starfield shows through */
+.s8-fx {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.s8-fx canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.s8-deep, .s8-black, .s8-light {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+.s8-deep { z-index: 2; background: #000; }
+.s8-lines {
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  top: 66%;
+  display: grid;
+  justify-items: center;
+  padding: 0 max(16px, var(--pad, 20px));
+}
+.s8-line {
+  grid-area: 1 / 1;
+  max-width: var(--measure, 85%);
+  margin: 0;
+  font-family: var(--font-ko);
+  font-size: var(--fs-md);
+  line-height: var(--lh, 1.5);
+  color: var(--cream);
+  text-align: center;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-shadow: 0 0 14px rgba(0, 0, 0, 0.7), 0 0 3px rgba(0, 0, 0, 0.6);
+  opacity: 0;
+}
+.s8-black { z-index: 4; background: #000; }
+.s8-light {
+  z-index: 5;
+  overflow: hidden;   /* the glow grows inside; it must not widen the screen */
+}
+.s8-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 50%,
+      color-mix(in srgb, var(--cream) 26%, transparent) 0%,
+      color-mix(in srgb, var(--gold) 12%, transparent) 24%,
+      color-mix(in srgb, var(--text2) 6%, transparent) 46%,
+      transparent 66%);
+  transform-origin: 50% 50%;
+}

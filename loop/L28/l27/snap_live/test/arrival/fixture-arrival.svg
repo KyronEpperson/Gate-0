@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="1688" viewBox="0 0 780 1688">
+  <!-- test fixture only: stands in for her uploaded arrival illustration -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26254D"/><stop offset="1" stop-color="#C9B6E4"/></linearGradient></defs>
+  <rect width="780" height="1688" fill="url(#g)"/>
+  <circle cx="560" cy="420" r="120" fill="#F4C95D"/>
+  <path d="M0 1300 Q200 1150 390 1260 T780 1200 V1688 H0Z" fill="#1B1A3A"/>
+  <path d="M0 1420 Q260 1330 520 1420 T780 1400 V1688 H0Z" fill="#26254D"/>
+</svg>

@@ -148,3 +148,16 @@
 .g0r-universe .g0r-wrap > * { animation: g0r-in .6s ease-out both; }
 .g0r-universe .g0r-wrap > :nth-child(2) { animation-delay: .08s; }
 .g0r-universe .g0r-wrap > :nth-child(3) { animation-delay: .16s; }
+
+/* 320-wide phones (L19): the empty state fits one view with [홈으로] (390 and up unchanged). */
+@media (max-width: 359px) {
+  .g0r-universe .g0r-wrap { padding-top: 4px; gap: 18px; }
+  .g0r-universe .g0r-head { gap: 0; }
+  .g0r-universe .g0r-summary { padding: 16px 16px 12px; }
+  .g0r-universe .g0r-summary::before { inset: 6px; }
+  .g0r-universe .g0r-summary__head { padding-bottom: 6px; }
+  .g0r-universe .g0r-stat { padding: 8px 0; }
+  .g0r-universe .g0r-empty-text { margin: 0; }
+  .g0r-universe .g0r-closing { margin-top: 6px; }
+  .g0r-universe .g0r-actions { margin-top: 0; }
+}

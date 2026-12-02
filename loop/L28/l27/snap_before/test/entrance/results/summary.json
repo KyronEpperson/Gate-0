@@ -1,0 +1,2489 @@
+{
+ "cases": {
+  "app_blocked_360": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 6.099999999627471,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 0.8,
+    "skipRect": [
+     132,
+     674,
+     96,
+     48
+    ],
+    "sections": 1,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 13.6,
+    "boxW": 306,
+    "frameW": 360,
+    "boxRatio": 0.85,
+    "widestLine": 306,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "only_s1_mounted": true,
+   "foreign_visible_elements_over_s1": [],
+   "shell_layers": [
+    [
+     "g0-layer g0-stars2d",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-starsgl",
+     "auto",
+     "0",
+     "normal",
+     0
+    ],
+    [
+     "g0-screens",
+     "2",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-announce",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-grain",
+     "3",
+     "0",
+     "overlay",
+     0
+    ]
+   ],
+   "stars": [
+    "2d",
+    "2d"
+   ],
+   "frame_background": "none",
+   "plain_at_start": {
+    "dataPlain": true,
+    "frameBg": "rgb(27, 26, 58)",
+    "glowOpacity": "0",
+    "grainOpacity": "0",
+    "s1Background": "none / rgba(0, 0, 0, 0)"
+   },
+   "first_frame_pixels": {
+    "exact_1B1A3A_pct": 99.52,
+    "near_but_not_bg_pct": 0.047,
+    "corners_and_top": [
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ]
+    ]
+   },
+   "never_two_screens": true,
+   "max_visible_screens": 1,
+   "overlaps": [],
+   "transitions": [
+    {
+     "from": "s1",
+     "to": "s2",
+     "old_gone_after_ms": 500,
+     "new_mounted_after_ms": 543,
+     "new_fully_in_after_ms": 1197
+    },
+    {
+     "from": "s2",
+     "to": "s3",
+     "old_gone_after_ms": 541,
+     "new_mounted_after_ms": 640,
+     "new_fully_in_after_ms": 1309
+    },
+    {
+     "from": "s3",
+     "to": "s4",
+     "old_gone_after_ms": 499,
+     "new_mounted_after_ms": 563,
+     "new_fully_in_after_ms": 1213
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 499,
+     "new_mounted_after_ms": 557,
+     "new_fully_in_after_ms": 1199
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 521,
+     "new_mounted_after_ms": 589,
+     "new_fully_in_after_ms": 1265
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 502,
+     "new_mounted_after_ms": 590,
+     "new_fully_in_after_ms": 1247
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 495,
+     "new_mounted_after_ms": 495,
+     "new_fully_in_after_ms": 1191
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 539,
+     "new_mounted_after_ms": 558,
+     "new_fully_in_after_ms": 1218
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 493,
+     "new_mounted_after_ms": 562,
+     "new_fully_in_after_ms": 1255
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 505,
+     "new_mounted_after_ms": 550,
+     "new_fully_in_after_ms": 1200
+    }
+   ],
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3011,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      3014,
+      3194
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8012,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      8023,
+      8144
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14011,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      14013,
+      14177
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22025,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      22047,
+      22174
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31009,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      31011,
+      31112
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33141,
+    33100
+   ],
+   "text_rules_s1": "ok",
+   "text_rules_s2": "ok",
+   "text_rules_s3": "ok",
+   "text_rules_s4": "ok",
+   "s3_ready": "ready",
+   "handoff": [
+    {
+     "night": "plain",
+     "screen": "s5",
+     "ms": 528
+    },
+    {
+     "night": "hopeful",
+     "screen": "s5",
+     "ms": 454
+    },
+    {
+     "night": "heavy",
+     "screen": "s5",
+     "ms": 396
+    },
+    {
+     "night": "wish",
+     "screen": "s5",
+     "ms": 404
+    }
+   ],
+   "handoff_ok": true
+  },
+  "app_blocked_390": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 3.599999999627471,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 0.8,
+    "skipRect": [
+     147,
+     778,
+     96,
+     48
+    ],
+    "sections": 1,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 14.7,
+    "boxW": 332,
+    "frameW": 390,
+    "boxRatio": 0.851,
+    "widestLine": 332,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "only_s1_mounted": true,
+   "foreign_visible_elements_over_s1": [],
+   "shell_layers": [
+    [
+     "g0-layer g0-stars2d",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-starsgl",
+     "auto",
+     "0",
+     "normal",
+     0
+    ],
+    [
+     "g0-screens",
+     "2",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-announce",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-grain",
+     "3",
+     "0",
+     "overlay",
+     0
+    ]
+   ],
+   "stars": [
+    "2d",
+    "2d"
+   ],
+   "frame_background": "none",
+   "plain_at_start": {
+    "dataPlain": true,
+    "frameBg": "rgb(27, 26, 58)",
+    "glowOpacity": "0",
+    "grainOpacity": "0",
+    "s1Background": "none / rgba(0, 0, 0, 0)"
+   },
+   "first_frame_pixels": {
+    "exact_1B1A3A_pct": 99.54,
+    "near_but_not_bg_pct": 0.044,
+    "corners_and_top": [
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ]
+    ]
+   },
+   "never_two_screens": true,
+   "max_visible_screens": 1,
+   "overlaps": [],
+   "transitions": [
+    {
+     "from": "s1",
+     "to": "s2",
+     "old_gone_after_ms": 492,
+     "new_mounted_after_ms": 560,
+     "new_fully_in_after_ms": 1255
+    },
+    {
+     "from": "s2",
+     "to": "s3",
+     "old_gone_after_ms": 640,
+     "new_mounted_after_ms": 640,
+     "new_fully_in_after_ms": 1284
+    },
+    {
+     "from": "s3",
+     "to": "s4",
+     "old_gone_after_ms": 612,
+     "new_mounted_after_ms": 612,
+     "new_fully_in_after_ms": 1355
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 518,
+     "new_mounted_after_ms": 500,
+     "new_fully_in_after_ms": 1224
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 535,
+     "new_mounted_after_ms": 556,
+     "new_fully_in_after_ms": 1256
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 491,
+     "new_mounted_after_ms": 558,
+     "new_fully_in_after_ms": 1218
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 517,
+     "new_mounted_after_ms": 582,
+     "new_fully_in_after_ms": 1217
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 632,
+     "new_mounted_after_ms": 632,
+     "new_fully_in_after_ms": 1431
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 539,
+     "new_mounted_after_ms": 567,
+     "new_fully_in_after_ms": 1236
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 543,
+     "new_mounted_after_ms": 689,
+     "new_fully_in_after_ms": 1348
+    }
+   ],
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3014,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      3017,
+      3161
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8028,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      8031,
+      8210
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14014,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      14017,
+      14129
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22010,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      22028,
+      22149
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31015,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      31026,
+      31163
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33115,
+    33100
+   ],
+   "text_rules_s1": "ok",
+   "text_rules_s2": "ok",
+   "text_rules_s3": "ok",
+   "text_rules_s4": "ok",
+   "s3_ready": "ready",
+   "handoff": [
+    {
+     "night": "plain",
+     "screen": "s5",
+     "ms": 330
+    },
+    {
+     "night": "hopeful",
+     "screen": "s5",
+     "ms": 469
+    },
+    {
+     "night": "heavy",
+     "screen": "s5",
+     "ms": 450
+    },
+    {
+     "night": "wish",
+     "screen": "s5",
+     "ms": 405
+    }
+   ],
+   "handoff_ok": true
+  },
+  "app_blocked_390_extras": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 6.5,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 0.8,
+    "skipRect": [
+     147,
+     778,
+     96,
+     48
+    ],
+    "sections": 1,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 14.7,
+    "boxW": 332,
+    "frameW": 390,
+    "boxRatio": 0.851,
+    "widestLine": 332,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "only_s1_mounted": true,
+   "foreign_visible_elements_over_s1": [],
+   "shell_layers": [
+    [
+     "g0-layer g0-stars2d",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-starsgl",
+     "auto",
+     "0",
+     "normal",
+     0
+    ],
+    [
+     "g0-screens",
+     "2",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-announce",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-grain",
+     "3",
+     "0",
+     "overlay",
+     0
+    ]
+   ],
+   "stars": [
+    "2d",
+    "2d"
+   ],
+   "frame_background": "none",
+   "plain_at_start": {
+    "dataPlain": true,
+    "frameBg": "rgb(27, 26, 58)",
+    "glowOpacity": "0",
+    "grainOpacity": "0",
+    "s1Background": "none / rgba(0, 0, 0, 0)"
+   },
+   "first_frame_pixels": {
+    "exact_1B1A3A_pct": 99.55,
+    "near_but_not_bg_pct": 0.039,
+    "corners_and_top": [
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ]
+    ]
+   },
+   "extras": {
+    "skip": {
+     "screen": "s2",
+     "s2MountedWithin60ms": true,
+     "s1Opacity": "removed",
+     "sections_after_960ms": [
+      "s2"
+     ]
+    },
+    "greetings_seen_in_30_entries": [
+     "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?",
+     "어서 오세요. 오늘 밤도 문이 열렸어요.",
+     "여행자님, 오늘 밤도 무사히 도착하셨네요."
+    ],
+    "hidden_pause": {
+     "lines_at_8s_hidden_since_2s": 1,
+     "lines_at_9.1s_(expect_1)": 1,
+     "lines_at_9.9s_(expect_2)": 2,
+     "ok": true
+    },
+    "timers_cancelled_on_leave": {
+     "shownBefore": 1,
+     "shownAfter4s": 1,
+     "coreTimersAfterLeave": 0,
+     "screen": "s4"
+    },
+    "slot_filled": {
+     "slot": true,
+     "scrim": true,
+     "scrimBg": "linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42))",
+     "starsAttr": "off"
+    },
+    "slot_after_leave": {
+     "starsAttr": "2d",
+     "slotsLeft": 0,
+     "screen": "s4"
+    },
+    "slot_empty": {
+     "slot": false,
+     "starsAttr": "2d"
+    }
+   }
+  },
+  "app_default_360": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 4.299999998882413,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 0.8,
+    "skipRect": [
+     132,
+     674,
+     96,
+     48
+    ],
+    "sections": 1,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 13.6,
+    "boxW": 306,
+    "frameW": 360,
+    "boxRatio": 0.85,
+    "widestLine": 306,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "only_s1_mounted": true,
+   "foreign_visible_elements_over_s1": [],
+   "shell_layers": [
+    [
+     "g0-layer g0-stars2d",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-starsgl",
+     "auto",
+     "0",
+     "normal",
+     0
+    ],
+    [
+     "g0-screens",
+     "2",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-announce",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-grain",
+     "3",
+     "0",
+     "overlay",
+     0
+    ]
+   ],
+   "stars": [
+    "2d",
+    "2d"
+   ],
+   "frame_background": "none",
+   "plain_at_start": {
+    "dataPlain": true,
+    "frameBg": "rgb(27, 26, 58)",
+    "glowOpacity": "0",
+    "grainOpacity": "0",
+    "s1Background": "none / rgba(0, 0, 0, 0)"
+   },
+   "first_frame_pixels": {
+    "exact_1B1A3A_pct": 99.53,
+    "near_but_not_bg_pct": 0.045,
+    "corners_and_top": [
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ]
+    ]
+   },
+   "never_two_screens": true,
+   "max_visible_screens": 1,
+   "overlaps": [],
+   "transitions": [
+    {
+     "from": "s1",
+     "to": "s2",
+     "old_gone_after_ms": 507,
+     "new_mounted_after_ms": 545,
+     "new_fully_in_after_ms": 1223
+    },
+    {
+     "from": "s2",
+     "to": "s3",
+     "old_gone_after_ms": 495,
+     "new_mounted_after_ms": 562,
+     "new_fully_in_after_ms": 1327
+    },
+    {
+     "from": "s3",
+     "to": "s4",
+     "old_gone_after_ms": 619,
+     "new_mounted_after_ms": 619,
+     "new_fully_in_after_ms": 1378
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 552,
+     "new_mounted_after_ms": 552,
+     "new_fully_in_after_ms": 1200
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 511,
+     "new_mounted_after_ms": 568,
+     "new_fully_in_after_ms": 1279
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 498,
+     "new_mounted_after_ms": 563,
+     "new_fully_in_after_ms": 1222
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 484,
+     "new_mounted_after_ms": 559,
+     "new_fully_in_after_ms": 1418
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 496,
+     "new_mounted_after_ms": 546,
+     "new_fully_in_after_ms": 1196
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 499,
+     "new_mounted_after_ms": 580,
+     "new_fully_in_after_ms": 1277
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 505,
+     "new_mounted_after_ms": 568,
+     "new_fully_in_after_ms": 1199
+    }
+   ],
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3013,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      3026,
+      3145
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8010,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      8017,
+      8209
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14013,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      14027,
+      14195
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22027,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      22043,
+      22224
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31016,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      31022,
+      31162
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33119,
+    33100
+   ],
+   "text_rules_s1": "ok",
+   "text_rules_s2": "ok",
+   "text_rules_s3": "ok",
+   "text_rules_s4": "ok",
+   "s3_ready": "ready",
+   "handoff": [
+    {
+     "night": "plain",
+     "screen": "s5",
+     "ms": 619
+    },
+    {
+     "night": "hopeful",
+     "screen": "s5",
+     "ms": 402
+    },
+    {
+     "night": "heavy",
+     "screen": "s5",
+     "ms": 378
+    },
+    {
+     "night": "wish",
+     "screen": "s5",
+     "ms": 402
+    }
+   ],
+   "handoff_ok": true
+  },
+  "app_default_390": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 3.099999999627471,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 0.8,
+    "skipRect": [
+     147,
+     778,
+     96,
+     48
+    ],
+    "sections": 1,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 14.7,
+    "boxW": 332,
+    "frameW": 390,
+    "boxRatio": 0.851,
+    "widestLine": 332,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "only_s1_mounted": true,
+   "foreign_visible_elements_over_s1": [],
+   "shell_layers": [
+    [
+     "g0-layer g0-stars2d",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-starsgl",
+     "auto",
+     "0",
+     "normal",
+     0
+    ],
+    [
+     "g0-screens",
+     "2",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-announce",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-grain",
+     "3",
+     "0",
+     "overlay",
+     0
+    ]
+   ],
+   "stars": [
+    "2d",
+    "2d"
+   ],
+   "frame_background": "none",
+   "plain_at_start": {
+    "dataPlain": true,
+    "frameBg": "rgb(27, 26, 58)",
+    "glowOpacity": "0",
+    "grainOpacity": "0",
+    "s1Background": "none / rgba(0, 0, 0, 0)"
+   },
+   "first_frame_pixels": {
+    "exact_1B1A3A_pct": 99.54,
+    "near_but_not_bg_pct": 0.04,
+    "corners_and_top": [
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ]
+    ]
+   },
+   "never_two_screens": true,
+   "max_visible_screens": 1,
+   "overlaps": [],
+   "transitions": [
+    {
+     "from": "s1",
+     "to": "s2",
+     "old_gone_after_ms": 499,
+     "new_mounted_after_ms": 554,
+     "new_fully_in_after_ms": 1200
+    },
+    {
+     "from": "s2",
+     "to": "s3",
+     "old_gone_after_ms": 619,
+     "new_mounted_after_ms": 711,
+     "new_fully_in_after_ms": 1481
+    },
+    {
+     "from": "s3",
+     "to": "s4",
+     "old_gone_after_ms": 504,
+     "new_mounted_after_ms": 598,
+     "new_fully_in_after_ms": 1443
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 618,
+     "new_mounted_after_ms": 574,
+     "new_fully_in_after_ms": 1318
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 502,
+     "new_mounted_after_ms": 580,
+     "new_fully_in_after_ms": 1254
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 534,
+     "new_mounted_after_ms": 551,
+     "new_fully_in_after_ms": 1216
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 492,
+     "new_mounted_after_ms": 600,
+     "new_fully_in_after_ms": 1263
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 529,
+     "new_mounted_after_ms": 560,
+     "new_fully_in_after_ms": 1276
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 526,
+     "new_mounted_after_ms": 567,
+     "new_fully_in_after_ms": 1248
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 530,
+     "new_mounted_after_ms": 552,
+     "new_fully_in_after_ms": 1204
+    }
+   ],
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3012,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      3022,
+      3126
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8008,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      8011,
+      8112
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14008,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      14011,
+      14110
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22012,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      22029,
+      22212
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31029,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      31060,
+      31309
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33125,
+    33100
+   ],
+   "text_rules_s1": "ok",
+   "text_rules_s2": "ok",
+   "text_rules_s3": "ok",
+   "text_rules_s4": "ok",
+   "s3_ready": "ready",
+   "handoff": [
+    {
+     "night": "plain",
+     "screen": "s5",
+     "ms": 472
+    },
+    {
+     "night": "hopeful",
+     "screen": "s5",
+     "ms": 381
+    },
+    {
+     "night": "heavy",
+     "screen": "s5",
+     "ms": 715
+    },
+    {
+     "night": "wish",
+     "screen": "s5",
+     "ms": 394
+    }
+   ],
+   "handoff_ok": true
+  },
+  "app_reduced_360": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 3.199999999254942,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 0.8,
+    "skipRect": [
+     132,
+     674,
+     96,
+     48
+    ],
+    "sections": 1,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 13.6,
+    "boxW": 306,
+    "frameW": 360,
+    "boxRatio": 0.85,
+    "widestLine": 306,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "only_s1_mounted": true,
+   "foreign_visible_elements_over_s1": [],
+   "shell_layers": [
+    [
+     "g0-layer g0-stars2d",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-starsgl",
+     "auto",
+     "0",
+     "normal",
+     0
+    ],
+    [
+     "g0-screens",
+     "2",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-announce",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-grain",
+     "3",
+     "0",
+     "overlay",
+     0
+    ]
+   ],
+   "stars": [
+    "2d",
+    "2d"
+   ],
+   "frame_background": "none",
+   "plain_at_start": {
+    "dataPlain": true,
+    "frameBg": "rgb(27, 26, 58)",
+    "glowOpacity": "0",
+    "grainOpacity": "0",
+    "s1Background": "none / rgba(0, 0, 0, 0)"
+   },
+   "first_frame_pixels": {
+    "exact_1B1A3A_pct": 99.49,
+    "near_but_not_bg_pct": 0.036,
+    "corners_and_top": [
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ]
+    ]
+   },
+   "never_two_screens": true,
+   "max_visible_screens": 1,
+   "overlaps": [],
+   "transitions": [
+    {
+     "from": "s1",
+     "to": "s2",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 254,
+     "new_fully_in_after_ms": 500
+    },
+    {
+     "from": "s2",
+     "to": "s3",
+     "old_gone_after_ms": 226,
+     "new_mounted_after_ms": 266,
+     "new_fully_in_after_ms": 509
+    },
+    {
+     "from": "s3",
+     "to": "s4",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 255,
+     "new_fully_in_after_ms": 500
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 252,
+     "new_fully_in_after_ms": 498
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 222,
+     "new_mounted_after_ms": 238,
+     "new_fully_in_after_ms": 488
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 250,
+     "new_fully_in_after_ms": 499
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 256,
+     "new_mounted_after_ms": 256,
+     "new_fully_in_after_ms": 504
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 251,
+     "new_fully_in_after_ms": 500
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 223,
+     "new_mounted_after_ms": 257,
+     "new_fully_in_after_ms": 506
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 234,
+     "new_mounted_after_ms": 254,
+     "new_fully_in_after_ms": 504
+    }
+   ],
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3007,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      3012,
+      3083
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8005,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      8011,
+      8085
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14009,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      14013,
+      14086
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22009,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      22013,
+      22098
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31008,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      31012,
+      31082
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33117,
+    33100
+   ],
+   "text_rules_s1": "ok",
+   "text_rules_s2": "ok",
+   "text_rules_s3": "ok",
+   "text_rules_s4": "ok",
+   "s3_ready": "ready",
+   "handoff": [
+    {
+     "night": "plain",
+     "screen": "s5",
+     "ms": 162
+    },
+    {
+     "night": "hopeful",
+     "screen": "s5",
+     "ms": 185
+    },
+    {
+     "night": "heavy",
+     "screen": "s5",
+     "ms": 177
+    },
+    {
+     "night": "wish",
+     "screen": "s5",
+     "ms": 174
+    }
+   ],
+   "handoff_ok": true
+  },
+  "app_reduced_360_extras": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 3.900000000372529,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 0.8,
+    "skipRect": [
+     132,
+     674,
+     96,
+     48
+    ],
+    "sections": 1,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 13.6,
+    "boxW": 306,
+    "frameW": 360,
+    "boxRatio": 0.85,
+    "widestLine": 306,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "only_s1_mounted": true,
+   "foreign_visible_elements_over_s1": [],
+   "shell_layers": [
+    [
+     "g0-layer g0-stars2d",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-starsgl",
+     "auto",
+     "0",
+     "normal",
+     0
+    ],
+    [
+     "g0-screens",
+     "2",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-announce",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-grain",
+     "3",
+     "0",
+     "overlay",
+     0
+    ]
+   ],
+   "stars": [
+    "2d",
+    "2d"
+   ],
+   "frame_background": "none",
+   "plain_at_start": {
+    "dataPlain": true,
+    "frameBg": "rgb(27, 26, 58)",
+    "glowOpacity": "0",
+    "grainOpacity": "0",
+    "s1Background": "none / rgba(0, 0, 0, 0)"
+   },
+   "first_frame_pixels": {
+    "exact_1B1A3A_pct": 99.49,
+    "near_but_not_bg_pct": 0.036,
+    "corners_and_top": [
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ]
+    ]
+   },
+   "extras": {
+    "skip": {
+     "screen": "s2",
+     "s2MountedWithin60ms": true,
+     "s1Opacity": "removed",
+     "sections_after_960ms": [
+      "s2"
+     ]
+    },
+    "greetings_seen_in_30_entries": [
+     "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?",
+     "여행자님, 오늘 밤도 무사히 도착하셨네요.",
+     "어서 오세요. 오늘 밤도 문이 열렸어요."
+    ],
+    "hidden_pause": {
+     "lines_at_8s_hidden_since_2s": 1,
+     "lines_at_9.1s_(expect_1)": 1,
+     "lines_at_9.9s_(expect_2)": 2,
+     "ok": true
+    },
+    "timers_cancelled_on_leave": {
+     "shownBefore": 1,
+     "shownAfter4s": 1,
+     "coreTimersAfterLeave": 0,
+     "screen": "s4"
+    },
+    "slot_filled": {
+     "slot": true,
+     "scrim": true,
+     "scrimBg": "linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42))",
+     "starsAttr": "off"
+    },
+    "slot_after_leave": {
+     "starsAttr": "2d",
+     "slotsLeft": 0,
+     "screen": "s4"
+    },
+    "slot_empty": {
+     "slot": false,
+     "starsAttr": "2d"
+    }
+   }
+  },
+  "app_reduced_390": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 4.199999999254942,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 0.8,
+    "skipRect": [
+     147,
+     778,
+     96,
+     48
+    ],
+    "sections": 1,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 14.7,
+    "boxW": 332,
+    "frameW": 390,
+    "boxRatio": 0.851,
+    "widestLine": 332,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "only_s1_mounted": true,
+   "foreign_visible_elements_over_s1": [],
+   "shell_layers": [
+    [
+     "g0-layer g0-stars2d",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-starsgl",
+     "auto",
+     "0",
+     "normal",
+     0
+    ],
+    [
+     "g0-screens",
+     "2",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-announce",
+     "auto",
+     "1",
+     "normal",
+     1
+    ],
+    [
+     "g0-layer g0-grain",
+     "3",
+     "0",
+     "overlay",
+     0
+    ]
+   ],
+   "stars": [
+    "2d",
+    "2d"
+   ],
+   "frame_background": "none",
+   "plain_at_start": {
+    "dataPlain": true,
+    "frameBg": "rgb(27, 26, 58)",
+    "glowOpacity": "0",
+    "grainOpacity": "0",
+    "s1Background": "none / rgba(0, 0, 0, 0)"
+   },
+   "first_frame_pixels": {
+    "exact_1B1A3A_pct": 99.51,
+    "near_but_not_bg_pct": 0.031,
+    "corners_and_top": [
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ],
+     [
+      27,
+      26,
+      58
+     ]
+    ]
+   },
+   "never_two_screens": true,
+   "max_visible_screens": 1,
+   "overlaps": [],
+   "transitions": [
+    {
+     "from": "s1",
+     "to": "s2",
+     "old_gone_after_ms": 231,
+     "new_mounted_after_ms": 255,
+     "new_fully_in_after_ms": 514
+    },
+    {
+     "from": "s2",
+     "to": "s3",
+     "old_gone_after_ms": 227,
+     "new_mounted_after_ms": 269,
+     "new_fully_in_after_ms": 518
+    },
+    {
+     "from": "s3",
+     "to": "s4",
+     "old_gone_after_ms": 225,
+     "new_mounted_after_ms": 258,
+     "new_fully_in_after_ms": 508
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 248,
+     "new_mounted_after_ms": 248,
+     "new_fully_in_after_ms": 515
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 232,
+     "new_mounted_after_ms": 256,
+     "new_fully_in_after_ms": 517
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 250,
+     "new_fully_in_after_ms": 500
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 233,
+     "new_mounted_after_ms": 257,
+     "new_fully_in_after_ms": 507
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 234,
+     "new_mounted_after_ms": 259,
+     "new_fully_in_after_ms": 500
+    },
+    {
+     "from": "s5",
+     "to": "s4",
+     "old_gone_after_ms": 235,
+     "new_mounted_after_ms": 251,
+     "new_fully_in_after_ms": 500
+    },
+    {
+     "from": "s4",
+     "to": "s5",
+     "old_gone_after_ms": 234,
+     "new_mounted_after_ms": 253,
+     "new_fully_in_after_ms": 503
+    }
+   ],
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3007,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      3009,
+      3086
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8006,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      8010,
+      8091
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14007,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      14015,
+      14109
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22014,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      22016,
+      22101
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31010,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 0.8,
+     "shotMs": [
+      31013,
+      31127
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33110,
+    33100
+   ],
+   "text_rules_s1": "ok",
+   "text_rules_s2": "ok",
+   "text_rules_s3": "ok",
+   "text_rules_s4": "ok",
+   "s3_ready": "ready",
+   "handoff": [
+    {
+     "night": "plain",
+     "screen": "s5",
+     "ms": 188
+    },
+    {
+     "night": "hopeful",
+     "screen": "s5",
+     "ms": 178
+    },
+    {
+     "night": "heavy",
+     "screen": "s5",
+     "ms": 176
+    },
+    {
+     "night": "wish",
+     "screen": "s5",
+     "ms": 172
+    }
+   ],
+   "handoff_ok": true
+  },
+  "proto_blocked_360": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 4.900000000372529,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 1,
+    "skipRect": [
+     132,
+     678,
+     96,
+     44
+    ],
+    "sections": null,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 13.6,
+    "boxW": 306,
+    "frameW": 360,
+    "boxRatio": 0.85,
+    "widestLine": 306,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3008,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      3011,
+      3067
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8008,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      8010,
+      8076
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14006,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      14011,
+      14077
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22009,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      22011,
+      22075
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31010,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      31013,
+      31095
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33780,
+    33100
+   ]
+  },
+  "proto_blocked_390": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 22.90000000037253,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 1,
+    "skipRect": [
+     147,
+     782,
+     96,
+     44
+    ],
+    "sections": null,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 14.7,
+    "boxW": 332,
+    "frameW": 390,
+    "boxRatio": 0.851,
+    "widestLine": 332,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3008,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      3011,
+      3087
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8005,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      8008,
+      8089
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14006,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      14010,
+      14078
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22008,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      22010,
+      22091
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31010,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      31017,
+      31102
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33788,
+    33100
+   ]
+  },
+  "proto_reduced_390": {
+   "errors": [],
+   "first_screen_is_s1": true,
+   "skip_visible_first_frame": true,
+   "first_frame": {
+    "dtMs": 2.899999998509884,
+    "skipText": "건너뛰기",
+    "skipEffectiveOpacity": 1,
+    "skipRect": [
+     147,
+     782,
+     96,
+     44
+    ],
+    "sections": null,
+    "shownLines": 0
+   },
+   "fit": {
+    "fontPx": 14.7,
+    "boxW": 332,
+    "frameW": 390,
+    "boxRatio": 0.851,
+    "widestLine": 332,
+    "wrapped": 0,
+    "wrapMode": false,
+    "lines": 10
+   },
+   "monologue": [
+    {
+     "t": 3,
+     "readAtMs": 3006,
+     "lines": 1,
+     "expected": [
+      1,
+      1
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      3009,
+      3086
+     ]
+    },
+    {
+     "t": 8,
+     "readAtMs": 8010,
+     "lines": 3,
+     "expected": [
+      3,
+      3
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      8014,
+      8138
+     ]
+    },
+    {
+     "t": 14,
+     "readAtMs": 14006,
+     "lines": 5,
+     "expected": [
+      5,
+      5
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      14015,
+      14090
+     ]
+    },
+    {
+     "t": 22,
+     "readAtMs": 22007,
+     "lines": 8,
+     "expected": [
+      8,
+      8
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      22014,
+      22084
+     ]
+    },
+    {
+     "t": 31,
+     "readAtMs": 31009,
+     "lines": 10,
+     "expected": [
+      10,
+      10
+     ],
+     "skipOk": true,
+     "skipOpacity": 1,
+     "shotMs": [
+      31013,
+      31076
+     ]
+    }
+   ],
+   "monologue_pacing_ok": true,
+   "skip_visible_all_checkpoints": true,
+   "s1_to_s2_ms": [
+    33470,
+    33100
+   ]
+  }
+ },
+ "copy": {
+  "strings_checked": 159,
+  "distinct": [
+   "GATE 0 TERMINAL",
+   "Gate 0은 매일 밤 당신을 위해 열립니다.",
+   "각자 정해진 목적지로 향합니다.",
+   "간절한 밤",
+   "건너뛰기",
+   "공항의 모든 게이트에는 번호가 있고,",
+   "그냥 편안하게 쉬고 싶어요",
+   "그래서 무엇이든 될 수 있는 문.",
+   "기대되는 밤",
+   "내일의 좋은 가능성을 만나고 싶어요",
+   "당신이 만들어가는 차원이기 때문이에요.",
+   "마지막 출발 안내입니다.",
+   "모든 가능성이 다시 0에서 시작되는 곳,",
+   "무거운 밤",
+   "문 열기",
+   "어떤 항공사의 시간표에도, 어떤 지도에도 없습니다.",
+   "어서 오세요. 오늘 밤도 문이 열렸어요.",
+   "여행자님, 오늘 밤도 무사히 도착하셨네요.",
+   "오늘 밤도 입장하시겠습니까?",
+   "오늘 밤은 어떤 여행인가요?",
+   "오늘의 마음을 조금 내려놓고 싶어요",
+   "이 문 너머는 아직 정해지지 않은,",
+   "입장하기",
+   "정말 이루고 싶은 것이 있어요",
+   "존재하지 않는 문,",
+   "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?",
+   "평범한 밤",
+   "하지만 Gate 0은 다릅니다."
+  ],
+  "all_three_greetings_seen": true,
+  "mismatches": [],
+  "ok": true
+ },
+ "colours": {
+  "s1.css": {
+   "outside_tokens": []
+  },
+  "s1.js": {
+   "outside_tokens": []
+  },
+  "s2.css": {
+   "outside_tokens": []
+  },
+  "s2.js": {
+   "outside_tokens": []
+  },
+  "s3.css": {
+   "outside_tokens": []
+  },
+  "s3.js": {
+   "outside_tokens": []
+  },
+  "s4.css": {
+   "outside_tokens": []
+  },
+  "s4.js": {
+   "outside_tokens": []
+  }
+ },
+ "retyped": {
+  "s1.css": [],
+  "s1.js": [],
+  "s2.css": [],
+  "s2.js": [],
+  "s3.css": [],
+  "s3.js": [],
+  "s4.css": [],
+  "s4.js": []
+ }
+}

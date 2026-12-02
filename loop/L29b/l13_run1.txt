@@ -1,0 +1,11 @@
+regress: 1 checks on /home/claude/gate0_app/loop/L29/index.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29b/l13_1
+  L13            ok    659.8s      1082/0  (expected 1082/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L13            s7 ride holds           1082/0        1082/0   659.8  PASS
+
+regress: 1/1 checks match the manifest, 1082 assertions passed, wall 660 s (jobs 2)
+regress only: 1/1 units match
+exit 0

@@ -1,0 +1,33 @@
+[B] 12 nights, k=6, cpu x4, three=blocked, dpr=2, seed=None
+    window s7 flip: 67 frames avg 43.8 ms max 100 ms, script/frame avg 6.8 max 43.8 ms, long tasks 9
+    window s8 tunnel: 95 frames avg 49.5 ms max 83.4 ms, script/frame avg 1.5 max 6.8 ms, long tasks 44
+  [B] night  1 plain   s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home (31.2s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 4 detached 19 heap 3.4MB journal 1
+    window s7 flip: 62 frames avg 47.8 ms max 100 ms, script/frame avg 7.7 max 56.3 ms, long tasks 12
+    window s8 tunnel: 94 frames avg 48.9 ms max 83.3 ms, script/frame avg 2.4 max 9.8 ms, long tasks 44
+  [B] night  2 hopeful s4 > s5 > s7 > s8 > s9 > home (26.8s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 4 detached 17 heap 3.7MB journal 2
+    window s5 dust: 217 frames avg 27.6 ms max 166.7 ms, script/frame avg 5.1 max 138.7 ms, long tasks 3
+    window s7 flip: 71 frames avg 41.5 ms max 133.3 ms, script/frame avg 7.2 max 89 ms, long tasks 4
+    window s8 tunnel: 152 frames avg 44.5 ms max 100 ms, script/frame avg 2.4 max 9.3 ms, long tasks 34
+  [B] night  3 heavy   s4 > s5 > s7 > s8 > s9 > home (41.4s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 4 detached 18 heap 3.6MB journal 3
+    window s7 flip: 69 frames avg 42.5 ms max 83.3 ms, script/frame avg 6.7 max 44.4 ms, long tasks 5
+    window s8 tunnel: 100 frames avg 48.5 ms max 83.4 ms, script/frame avg 2 max 7.8 ms, long tasks 43
+  [B] night  4 wish    s4 > s5 > s6 > s7 > s8 > s9 > home (34.9s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 4 detached 16 heap 3.7MB journal 4
+  [B] night  5 plain   s4 > s5 > s7 > s8 > s9 > home (23.6s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 4 detached 17 heap 3.7MB journal 5
+  [B] night  6 hopeful s4 > s5 > s7 > s8 > s9 > home (23.9s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 2 detached 5 heap 3.7MB journal 6
+  [B] night  7 heavy   s4 > s5 > s7 > s8 > s9 > home (32.5s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 4 detached 17 heap 3.7MB journal 7
+  [B] night  8 wish    s4 > s5 > s7 > s8 > s9 > home (28.6s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 2 detached 5 heap 3.7MB journal 8
+    window s7 flip: 72 frames avg 40.7 ms max 83.3 ms, script/frame avg 6.5 max 51.3 ms, long tasks 3
+    window s8 tunnel: 91 frames avg 50.5 ms max 83.4 ms, script/frame avg 2.4 max 18.8 ms, long tasks 45
+  [B] night  9 plain   s4 > s5 > s7 > s8 > s9 > home (26.1s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 2 detached 5 heap 3.9MB journal 9
+    window s7 flip: 78 frames avg 37.6 ms max 83.4 ms, script/frame avg 5.9 max 48.5 ms, long tasks 6
+    window s8 tunnel: 113 frames avg 39.5 ms max 116.6 ms, script/frame avg 1.4 max 11.3 ms, long tasks 28
+  [B] night 10 hopeful s4 > s5 > s7 > s8 > s9 > home (26.3s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 4 detached 17 heap 3.9MB journal 10
+    window s5 dust: 211 frames avg 28.2 ms max 183.3 ms, script/frame avg 5.6 max 156.5 ms, long tasks 3
+    window s7 flip: 83 frames avg 35.7 ms max 83.3 ms, script/frame avg 6.4 max 58.1 ms, long tasks 10
+    window s8 tunnel: 167 frames avg 40.2 ms max 83.4 ms, script/frame avg 1.5 max 6.1 ms, long tasks 39
+  [B] night 11 heavy   s4 > s5 > s7 > s8 > s9 > home (39.9s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 2 detached 5 heap 3.9MB journal 11
+    window s7 flip: 72 frames avg 41 ms max 83.4 ms, script/frame avg 6.9 max 45 ms, long tasks 3
+    window s8 tunnel: 108 frames avg 42.6 ms max 66.7 ms, script/frame avg 1.4 max 4.2 ms, long tasks 34
+  [B] night 12 wish    s4 > s5 > s7 > s8 > s9 > home (30.6s) win/doc listeners 7/20 timers 0 raf 1 anim 0 canvas 1 ctx 4 detached 17 heap 3.9MB journal 12
+[B] wrote /home/claude/gate0_app/loop/L30/pass_B.json (403.1 s, complete=True)
+wrote /home/claude/gate0_app/loop/L30/report.txt

@@ -538,53 +538,28 @@
       }
 
       /* ---- page shown / hidden
-         Every timed beat goes through the core's pausable timers (beat below). Two things the core cannot
-         hold are held here, on the same signals the core uses: the running CSS animations and transitions
-         (paused through the Web Animations API) and the flip timeline that requestAnimationFrame drives
-         (timeline(): its time does not move while away, and the first frame after return is a zero step). */
+         Every timed beat goes through the core's pausable timers (beat below), and the running CSS animations
+         and transitions are held by the core (ui.hold(root), below). The flip timeline that
+         requestAnimationFrame drives is held here through ui.onAway (timeline(): its time does not move while
+         away, and the first frame after return is a zero step). */
       function beat(fn, ms) { return ui.later(fn, ms, { pausable: true }); }
-      st.away = !!document.hidden;
-      var heldAnims = [];
-      function holdAnims() {
-        if (!root.getAnimations) { root.classList.add("s7-held"); return; }
-        root.getAnimations({ subtree: true }).forEach(function (a) {
-          if (a.playState === "running") { try { a.pause(); heldAnims.push(a); } catch (e) { /* ignore */ } }
-        });
-      }
-      function releaseAnims() {
-        root.classList.remove("s7-held");
-        var list = heldAnims;
-        heldAnims = [];
-        list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
-      }
+      st.away = ui.away();
       function nowMs() { return window.performance ? performance.now() : Date.now(); }
-      function goAway() {
+      ui.onAway(function (away) {
         if (st.dead) return;
-        if (st.tl && !st.away) st.tl.step(nowMs());   // count the shown time up to the hide
-        st.away = true;
-        holdAnims();
-      }
-      function comeBack() {
-        if (st.dead || !st.away) return;
-        st.away = false;
-        if (st.tl) st.tl.last = nowMs();               // shown time counts again from here
-        releaseAnims();
-      }
-      listen(document, "visibilitychange", function () { if (document.hidden) goAway(); else comeBack(); });
-      listen(document, "freeze", goAway);
-      listen(document, "resume", function () { if (!document.hidden) comeBack(); });
-      listen(window, "pagehide", goAway);
-      listen(window, "pageshow", comeBack);
-      listen(window, "focus", comeBack);
-      // A real touch or key press proves the page is shown even when the browser sent no return signal.
-      // The core's pausable timers re-arm on a window focus event, so that is the signal passed on.
-      function shownProof(ev) {
-        if (st.away && ev.isTrusted) { try { window.dispatchEvent(new Event("focus")); } catch (e) { comeBack(); } }
-      }
+        if (away) {
+          if (st.tl && !st.away) st.tl.step(nowMs());   // count the shown time up to the hide
+          st.away = true;
+        } else if (st.away) {
+          st.away = false;
+          if (st.tl) st.tl.last = nowMs();               // shown time counts again from here
+        }
+      });
       // Input mode, for the board button's focus: keyboard until the next touch or click, and back.
+      // (A real touch or key press while away is a return by itself in the core.)
       st.keys = false;
-      listen(document, "keydown", function (ev) { st.keys = true; shownProof(ev); }, true);
-      listen(document, "pointerdown", function (ev) { st.keys = false; shownProof(ev); }, true);
+      listen(document, "keydown", function () { st.keys = true; }, true);
+      listen(document, "pointerdown", function () { st.keys = false; }, true);
       // Shown-time timeline for a requestAnimationFrame loop (ms since the tap, does not move while away).
       function timeline() {
         var tl = { t: 0, last: nowMs() };
@@ -772,7 +747,7 @@
       board.addEventListener("keydown", function (ev) {
         if (ev.repeat && (ev.key === "Enter" || ev.key === " ")) ev.preventDefault();
       });
-      if (st.away) holdAnims();
+      ui.hold(root);
       root.__s7 = st;   // test hook: away, keys, tl (read only)
     },
 

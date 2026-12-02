@@ -1,0 +1,40 @@
+Gate 0 art audit  (loop/L22/head = commit page /home/claude/gate0_app/loop/L28b/seed_404.html)  2026-11-19 21:32
+this invocation: 1 scenario run(s), 0 reused; locked work 3 s, lock wait 0 s, wall 4 s
+states measured: 4 over 1 variants x sizes 390x844; scenarios not driven: 0
+text boxes checked: 0, over a picture: 0, not matched across renders: 0; CSS slots measured: 0; canvas draws: 0; s9 canvases: 2; fallback states: 0
+Score = severity x size weight (320: 0.85) + spread over states and variants. Owner = file likely to need the fix.
+Contrast = 2nd-percentile worst pixel behind the text (text hidden, same frame); layer = 1 - share of the picture that reaches the screen (white vs black picture renders).
+
+page sizes: nocors 357 KB
+
+== ranked findings
+   1. score  94.0  [load] s9  arrival slot  -> fix in src/core/core.js
+      worst: nocors s9 step-1-arrival @ 390x844: {"status": "failed net::ERR_FAILED", "decoded": null, "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png", "slotLayer": "absent"}
+      where (1 findings; variants nocors; sizes 390x844): nocors: s9 step-1-arrival @ 390
+      crop: loop/L22/shots/crops/s9_step-1-arrival__390x844__load__9efe931d.png
+   2. score  94.0  [load] s9  gone-404 slot  -> fix in src/core/core.js
+      worst: nocors s9 step-1-arrival @ 390x844: {"status": "failed net::ERR_BLOCKED_BY_ORB", "decoded": null, "url": "http://127.0.0.1:8771/nocors/art/bright/gone-404.png", "slotLayer": "absent"}
+      where (1 findings; variants nocors; sizes 390x844): nocors: s9 step-1-arrival @ 390
+      crop: loop/L22/shots/crops/s9_step-1-arrival__390x844__load__9efe931d.png
+
+== info (not findings; never new, never fail the run)
+
+== by screen file
+-- src/screens/s3.*  (0 issues)
+-- src/screens/s7.*  (0 issues)
+-- src/screens/s8.*  (0 issues)
+-- src/screens/s9.*  (2 issues)
+   #1   [load] arrival slot (src/core/core.js): {"status": "failed net::ERR_FAILED", "decoded": null, "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png", "slotLayer": "absent"}
+   #2   [load] gone-404 slot (src/core/core.js): {"status": "failed net::ERR_BLOCKED_BY_ORB", "decoded": null, "url": "http://127.0.0.1:8771/nocors/art/bright/gone-404.png", "slotLayer": "absent"}
+-- src/screens/home.*  (0 issues)
+
+== pass evidence: s9 canvases (variant size kind: arrival drawn / readable / toBlob bytes)
+   nocors    390x844  share     arrival NOT drawn (stars); readable; blob 1336857 B; errors 0
+   nocors    390x844  wallpaper arrival NOT drawn (stars); readable; blob 1895260 B; errors 0
+== pass evidence: s7 card (variant size state: back slot / front slot drawn)
+
+== coverage (variant, state, size -> screenshot)
+  nocors    s9 preview-share           390x844  loop/L22/shots/nocors/s9_preview-share__390x844.png
+  nocors    s9 preview-wallpaper       390x844  loop/L22/shots/nocors/s9_preview-wallpaper__390x844.png
+  nocors    s9 step-1-arrival          390x844  loop/L22/shots/nocors/s9_step-1-arrival__390x844.png
+  nocors    s9 step-2-affirmation      390x844  loop/L22/shots/nocors/s9_step-2-affirmation__390x844.png

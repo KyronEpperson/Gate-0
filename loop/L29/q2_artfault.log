@@ -1,0 +1,47 @@
+audit: /home/claude/gate0_app/test/art/audit.py --page /home/claude/gate0_app/loop/L29/seed/art_fault.html --work /home/claude/gate0_app/loop/L29/art_fault/work --jobs 2
+  run: 140 job(s) run, 0 reused (--resume); locked work 255 s, lock wait 0 s
+  report: /home/claude/gate0_app/loop/L29/art_fault/work/report.txt  (25 issues)
+  total 262 s
+
+NEW   bright | s3 | s3 ready | 320x568 | control-contrast | src/screens/s3.css | button.g0-btn.g0-btn--primary.s3-door | "문 열기" | {"layer": 0.294, "layerRange": [0.29, 0.298], "overPicturePct": 100, "fontPx": 17, "kind": "control", "picture": "bright", "contrastP2": 1.95, "contrastMin": 1.
+NEW   bright | s3 | s3 ready | 390x844 | control-contrast | src/screens/s3.css | button.g0-btn.g0-btn--primary.s3-door | "문 열기" | {"layer": 0.294, "layerRange": [0.29, 0.298], "overPicturePct": 100, "fontPx": 17, "kind": "control", "picture": "bright", "contrastP2": 1.95, "contrastMin": 1.
+NEW   bright | s3 | s3 ready | 320x568 | contrast | src/screens/s3.css | p.s3-say.s3-say--sub.s3-on | "마지막 출발 안내입니다." | {"layer": 0.294, "layerRange": [0.29, 0.318], "overPicturePct": 100, "fontPx": 15, "kind": "text", "picture": "bright", "contrastP2": 1.91, "contrastMin": 1.54,
+NEW   dark | s3 | s3 ready | 320x568 | contrast | src/screens/s3.css | p.s3-say.s3-say--sub.s3-on | "마지막 출발 안내입니다." | {"layer": 0.294, "layerRange": [0.29, 0.318], "overPicturePct": 100, "fontPx": 15, "kind": "text", "picture": "dark", "contrastP2": 4.03, "contrastMin": 3.93, "
+NEW   bright | s3 | s3 ready | 390x844 | contrast | src/screens/s3.css | p.s3-say.s3-say--sub.s3-on | "마지막 출발 안내입니다." | {"layer": 0.294, "layerRange": [0.255, 0.318], "overPicturePct": 100, "fontPx": 15, "kind": "text", "picture": "bright", "contrastP2": 1.77, "contrastMin": 1.44
+NEW   dark | s3 | s3 ready | 390x844 | contrast | src/screens/s3.css | p.s3-say.s3-say--sub.s3-on | "마지막 출발 안내입니다." | {"layer": 0.294, "layerRange": [0.255, 0.318], "overPicturePct": 100, "fontPx": 15, "kind": "text", "picture": "dark", "contrastP2": 3.98, "contrastMin": 3.61, 
+NEW   bright | s3 | s3 ready | 320x568 | contrast | src/screens/s3.css | p.s3-say.s3-on | "오늘 밤도 입장하시겠습니까?" | {"layer": 0.294, "layerRange": [0.29, 0.318], "overPicturePct": 100, "fontPx": 17, "kind": "text", "picture": "bright", "contrastP2": 1.8, "contrastMin": 1.42, 
+NEW   dark | s3 | s3 ready | 320x568 | contrast | src/screens/s3.css | p.s3-say.s3-on | "오늘 밤도 입장하시겠습니까?" | {"layer": 0.294, "layerRange": [0.29, 0.318], "overPicturePct": 100, "fontPx": 17, "kind": "text", "picture": "dark", "contrastP2": 4.03, "contrastMin": 3.93, "
+NEW   bright | s3 | s3 ready | 390x844 | contrast | src/screens/s3.css | p.s3-say.s3-on | "오늘 밤도 입장하시겠습니까?" | {"layer": 0.294, "layerRange": [0.29, 0.318], "overPicturePct": 100, "fontPx": 17, "kind": "text", "picture": "bright", "contrastP2": 1.85, "contrastMin": 1.45,
+NEW   dark | s3 | s3 ready | 390x844 | contrast | src/screens/s3.css | p.s3-say.s3-on | "오늘 밤도 입장하시겠습니까?" | {"layer": 0.294, "layerRange": [0.29, 0.318], "overPicturePct": 100, "fontPx": 17, "kind": "text", "picture": "dark", "contrastP2": 3.98, "contrastMin": 3.93, "
+NEW   bright | home | home | 320x568 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.249, "picture": [1200, 1600], "drawn": [320, 568], "backgroundSize": "100% 100%"}
+NEW   bright | home | home | 390x844 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.384, "picture": [1200, 1600], "drawn": [390, 844], "backgroundSize": "100% 100%"}
+NEW   dark | home | home | 320x568 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.249, "picture": [1200, 1600], "drawn": [320, 568], "backgroundSize": "100% 100%"}
+NEW   dark | home | home | 390x844 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.384, "picture": [1200, 1600], "drawn": [390, 844], "backgroundSize": "100% 100%"}
+NEW   wide | home | home | 320x568 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.812, "picture": [1800, 600], "drawn": [320, 568], "backgroundSize": "100% 100%"}
+NEW   wide | home | home | 390x844 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.846, "picture": [1800, 600], "drawn": [390, 844], "backgroundSize": "100% 100%"}
+NEW   tall | home | home | 320x568 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.69, "picture": [600, 1800], "drawn": [320, 568], "backgroundSize": "100% 100%"}
+NEW   tall | home | home | 390x844 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.386, "picture": [600, 1800], "drawn": [390, 844], "backgroundSize": "100% 100%"}
+NEW   small | home | home | 320x568 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.437, "picture": [200, 200], "drawn": [320, 568], "backgroundSize": "100% 100%"}
+NEW   small | home | home | 390x844 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.538, "picture": [200, 200], "drawn": [390, 844], "backgroundSize": "100% 100%"}
+NEW   large | home | home | 320x568 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.249, "picture": [3000, 4000], "drawn": [320, 568], "backgroundSize": "100% 100%"}
+NEW   large | home | home | 390x844 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.384, "picture": [3000, 4000], "drawn": [390, 844], "backgroundSize": "100% 100%"}
+NEW   embed | home | home | 320x568 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.249, "picture": [1200, 1600], "drawn": [320, 568], "backgroundSize": "100% 100%"}
+NEW   embed | home | home | 390x844 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.384, "picture": [1200, 1600], "drawn": [390, 844], "backgroundSize": "100% 100%"}
+NEW   cors | home | home | 320x568 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.249, "picture": [1200, 1600], "drawn": [320, 568], "backgroundSize": "100% 100%"}
+NEW   cors | home | home | 390x844 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.384, "picture": [1200, 1600], "drawn": [390, 844], "backgroundSize": "100% 100%"}
+NEW   nocors | home | home | 320x568 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.249, "picture": [1200, 1600], "drawn": [320, 568], "backgroundSize": "100% 100%"}
+NEW   nocors | home | home | 390x844 | stretched | src/screens/home.css | home slot (.g0-slot__img) | {"aspectError": 0.384, "picture": [1200, 1600], "drawn": [390, 844], "backgroundSize": "100% 100%"}
+NEW   bright | s3 | s3 ready | 320x568 | layer | src/screens/s3.css | p.s3-say.s3-say--sub.s3-on | "마지막 출발 안내입니다." | {"layer": 0.294, "layerRange": [0.29, 0.318], "overPicturePct": 100, "fontPx": 15, "kind": "text", "rule": "black 40-60%"}
+NEW   bright | s3 | s3 ready | 390x844 | layer | src/screens/s3.css | p.s3-say.s3-say--sub.s3-on | "마지막 출발 안내입니다." | {"layer": 0.294, "layerRange": [0.255, 0.318], "overPicturePct": 100, "fontPx": 15, "kind": "text", "rule": "black 40-60%"}
+NEW   bright | s3 | s3 ready | 320x568 | layer | src/screens/s3.css | p.s3-say.s3-on | "오늘 밤도 입장하시겠습니까?" | {"layer": 0.294, "layerRange": [0.29, 0.318], "overPicturePct": 100, "fontPx": 17, "kind": "text", "rule": "black 40-60%"}
+NEW   bright | s3 | s3 ready | 390x844 | layer | src/screens/s3.css | p.s3-say.s3-on | "오늘 밤도 입장하시겠습니까?" | {"layer": 0.294, "layerRange": [0.29, 0.318], "overPicturePct": 100, "fontPx": 17, "kind": "text", "rule": "black 40-60%"}
+NEW   bright | s3 | s3 ready | 320x568 | layer | src/screens/s3.css | button.g0-btn.g0-btn--primary.s3-door | "문 열기" | {"layer": 0.294, "layerRange": [0.29, 0.298], "overPicturePct": 100, "fontPx": 17, "kind": "control", "rule": "black 40-60%"}
+NEW   bright | s3 | s3 ready | 390x844 | layer | src/screens/s3.css | button.g0-btn.g0-btn--primary.s3-door | "문 열기" | {"layer": 0.294, "layerRange": [0.29, 0.298], "overPicturePct": 100, "fontPx": 17, "kind": "control", "rule": "black 40-60%"}
+NEW   nocors | s9 | s9 step-1-arrival | 320x568 | load | src/core/core.js | arrival slot | {"status": "failed net::ERR_FAILED", "decoded": [1200, 1600], "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png"}
+gone (in the baseline, not seen now): 3
+  gone  wide | home | home | 320x568 | crop | src/core/core.css | home slot
+  gone  wide | home | home | 390x844 | crop | src/core/core.css | home slot
+  gone  wide | home | home | 390x844 | upscale | src/core/core.css | home slot
+
+art: 420 states, 117 findings; baseline 85, matched 82; new 35, gone 3, not driven 0; 262 s; report /home/claude/gate0_app/loop/L29/art_fault/work/report.txt
+art: FAIL

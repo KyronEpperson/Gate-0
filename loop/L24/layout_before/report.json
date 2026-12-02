@@ -1,0 +1,1234 @@
+{
+ "meta": {
+  "page": "/home/claude/gate0_app/loop/L24/index_before.html",
+  "seed": 20261112,
+  "sizes": [
+   "320x568",
+   "360x740",
+   "390x844",
+   "414x896",
+   "844x390"
+  ],
+  "when": "2026-11-16 07:56",
+  "seconds": 33
+ },
+ "failures": [],
+ "issues": [],
+ "states": [
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 7,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 first-frame",
+   "size": "320x568",
+   "shot": "shots/s1_first-frame__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 10,
+    "texts": 4,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 mid-monologue",
+   "size": "320x568",
+   "shot": "shots/s1_mid-monologue__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 17,
+    "texts": 11,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 all-lines",
+   "size": "320x568",
+   "shot": "shots/s1_all-lines__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-1",
+   "size": "320x568",
+   "shot": "shots/s2_greeting-1__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-2",
+   "size": "320x568",
+   "shot": "shots/s2_greeting-2__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-3",
+   "size": "320x568",
+   "shot": "shots/s2_greeting-3__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 33,
+    "texts": 5,
+    "controls": 0
+   },
+   "findings": [],
+   "state": "s3 sign-mid-flap",
+   "size": "320x568",
+   "shot": "shots/s3_sign-mid-flap__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 42,
+    "texts": 16,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s3 ready",
+   "size": "320x568",
+   "shot": "shots/s3_ready__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "home",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 5,
+    "controls": 3
+   },
+   "findings": [],
+   "state": "home",
+   "size": "320x568",
+   "shot": "shots/home__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 7,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 first-frame",
+   "size": "360x740",
+   "shot": "shots/s1_first-frame__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 10,
+    "texts": 4,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 mid-monologue",
+   "size": "360x740",
+   "shot": "shots/s1_mid-monologue__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 17,
+    "texts": 11,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 all-lines",
+   "size": "360x740",
+   "shot": "shots/s1_all-lines__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-1",
+   "size": "360x740",
+   "shot": "shots/s2_greeting-1__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-2",
+   "size": "360x740",
+   "shot": "shots/s2_greeting-2__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-3",
+   "size": "360x740",
+   "shot": "shots/s2_greeting-3__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 33,
+    "texts": 5,
+    "controls": 0
+   },
+   "findings": [],
+   "state": "s3 sign-mid-flap",
+   "size": "360x740",
+   "shot": "shots/s3_sign-mid-flap__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 42,
+    "texts": 16,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s3 ready",
+   "size": "360x740",
+   "shot": "shots/s3_ready__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "home",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 5,
+    "controls": 3
+   },
+   "findings": [],
+   "state": "home",
+   "size": "360x740",
+   "shot": "shots/home__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 7,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 first-frame",
+   "size": "390x844",
+   "shot": "shots/s1_first-frame__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 10,
+    "texts": 4,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 mid-monologue",
+   "size": "390x844",
+   "shot": "shots/s1_mid-monologue__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 17,
+    "texts": 11,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 all-lines",
+   "size": "390x844",
+   "shot": "shots/s1_all-lines__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-1",
+   "size": "390x844",
+   "shot": "shots/s2_greeting-1__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-2",
+   "size": "390x844",
+   "shot": "shots/s2_greeting-2__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-3",
+   "size": "390x844",
+   "shot": "shots/s2_greeting-3__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 33,
+    "texts": 5,
+    "controls": 0
+   },
+   "findings": [],
+   "state": "s3 sign-mid-flap",
+   "size": "390x844",
+   "shot": "shots/s3_sign-mid-flap__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 42,
+    "texts": 16,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s3 ready",
+   "size": "390x844",
+   "shot": "shots/s3_ready__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "home",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 5,
+    "controls": 3
+   },
+   "findings": [],
+   "state": "home",
+   "size": "390x844",
+   "shot": "shots/home__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 7,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 first-frame",
+   "size": "414x896",
+   "shot": "shots/s1_first-frame__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 10,
+    "texts": 4,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 mid-monologue",
+   "size": "414x896",
+   "shot": "shots/s1_mid-monologue__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 17,
+    "texts": 11,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 all-lines",
+   "size": "414x896",
+   "shot": "shots/s1_all-lines__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-1",
+   "size": "414x896",
+   "shot": "shots/s2_greeting-1__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-2",
+   "size": "414x896",
+   "shot": "shots/s2_greeting-2__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-3",
+   "size": "414x896",
+   "shot": "shots/s2_greeting-3__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 33,
+    "texts": 5,
+    "controls": 0
+   },
+   "findings": [],
+   "state": "s3 sign-mid-flap",
+   "size": "414x896",
+   "shot": "shots/s3_sign-mid-flap__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 42,
+    "texts": 16,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s3 ready",
+   "size": "414x896",
+   "shot": "shots/s3_ready__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "home",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 5,
+    "controls": 3
+   },
+   "findings": [],
+   "state": "home",
+   "size": "414x896",
+   "shot": "shots/home__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 7,
+    "texts": 1,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 first-frame",
+   "size": "844x390",
+   "shot": "shots/s1_first-frame__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 10,
+    "texts": 4,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 mid-monologue",
+   "size": "844x390",
+   "shot": "shots/s1_mid-monologue__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s1",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 17,
+    "texts": 11,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s1 all-lines",
+   "size": "844x390",
+   "shot": "shots/s1_all-lines__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-1",
+   "size": "844x390",
+   "shot": "shots/s2_greeting-1__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-2",
+   "size": "844x390",
+   "shot": "shots/s2_greeting-2__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s2",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 4,
+    "texts": 2,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s2 greeting-3",
+   "size": "844x390",
+   "shot": "shots/s2_greeting-3__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 411,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 33,
+    "texts": 5,
+    "controls": 0
+   },
+   "findings": [],
+   "state": "s3 sign-mid-flap",
+   "size": "844x390",
+   "shot": "shots/s3_sign-mid-flap__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s3",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 411,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 42,
+    "texts": 16,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "s3 ready",
+   "size": "844x390",
+   "shot": "shots/s3_ready__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "home",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 9,
+    "texts": 5,
+    "controls": 3
+   },
+   "findings": [],
+   "state": "home",
+   "size": "844x390",
+   "shot": "shots/home__844x390.jpg",
+   "errors": []
+  }
+ ]
+}

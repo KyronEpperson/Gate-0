@@ -1,0 +1,10 @@
+$ /usr/local/bin/python3 checks/L27/check.py --page /home/claude/gate0_app/loop/L29/index.html --only merged
+== merged: live core.js + L27 files
+PASS merged bright s3: slot in, picture look, picture and layer shown  {"slot": true, "onpic": true, "state": "loaded", "img": 1, "scrim": 1, "layer": 1} 
+PASS merged 404 s3: no slot, no picture look  {"slot": false, "onpic": false, "state": null, "img": null, "scrim": null, "layer": null} 
+PASS merged bright s9: slot in, picture look, picture and layer shown  {"slot": true, "onpic": true, "state": "loaded", "img": 1, "scrim": 1, "layer": 1} 
+PASS merged 404 s9: no slot, no picture look  {"slot": false, "onpic": false, "state": null, "img": null, "scrim": null, "layer": null} 
+FAIL merged bright home: slot in, picture look, picture and layer shown  {"slot": true, "onpic": true, "state": "loaded", "img": 1, "scrim": 1, "layer": 0.999814} 
+PASS merged 404 home: no slot, no picture look  {"slot": false, "onpic": false, "state": null, "img": null, "scrim": null, "layer": null} 
+
+L27 check: 5/6 passed

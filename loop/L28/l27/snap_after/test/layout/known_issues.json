@@ -1,0 +1,2696 @@
+{
+ "meta": {
+  "page": "/home/claude/gate0_app/loop/L20b/index.html",
+  "seed": 20261112,
+  "sizes": [
+   "320x568",
+   "360x740",
+   "390x844",
+   "414x896",
+   "844x390"
+  ],
+  "states_measured": 425,
+  "written": "2026-11-13 18:22",
+  "match": "screen, state, size, kind, selector (never text; numbers kept for the WORSE check)"
+ },
+ "issues": [
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1286,
+    "bottom": 1334.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1286,
+    "bottom": 1334.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 924,
+    "bottom": 1056,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "편안해요",
+   "numbers": {
+    "top": 1122,
+    "bottom": 1254,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 570,
+    "bottom": 702,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "작은 책방을 열었어요",
+   "numbers": {
+    "top": 747,
+    "bottom": 879,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "편안해요",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "작은 책방을 열었어요",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "편안해요",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "작은 책방을 열었어요",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "편안해요",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "작은 책방을 열었어요",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1286,
+    "bottom": 1334.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1286,
+    "bottom": 1334.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 924,
+    "bottom": 1056,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 1122,
+    "bottom": 1254,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 570,
+    "bottom": 702,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 747,
+    "bottom": 879,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "저장하기",
+   "numbers": {
+    "top": 1313,
+    "bottom": 1361.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "취소",
+   "numbers": {
+    "top": 1369.1,
+    "bottom": 1417.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 948,
+    "bottom": 1080,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 1125,
+    "bottom": 1257,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile editing+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-sheet.g0r-sheet--edit > textarea#g0r-p-aN.g0r-field.g0r-field--area",
+   "text": "오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나씩 적어 내려가 보",
+   "numbers": {
+    "top": 771,
+    "bottom": 903,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 745,
+    "bottom": 793.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 801.1,
+    "bottom": 849.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 801.1,
+    "bottom": 849.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 3498.5,
+    "bottom": 3546.6,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3498.5,
+    "bottom": 3546.6,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 4061.5,
+    "bottom": 4109.6,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 4117.6,
+    "bottom": 4165.6,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 3776.5,
+    "bottom": 3824.6,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3832.6,
+    "bottom": 3880.6,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "고치기",
+   "numbers": {
+    "top": 3352,
+    "bottom": 3400.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "profile",
+   "state": "profile saved+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--text",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3408.1,
+    "bottom": 3456.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "debug overlay-on-s4",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+   "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+   "numbers": {
+    "top": 488,
+    "bottom": 571,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s4",
+   "state": "s4 unchosen",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+   "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+   "numbers": {
+    "top": 488,
+    "bottom": 571,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s6",
+   "state": "s6 saved-card+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap.g0r-step.g0r-fade > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "계속",
+   "numbers": {
+    "top": 575.5,
+    "bottom": 623.6,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s6",
+   "state": "s6 saved-card-stored-60+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap.g0r-step.g0r-fade > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "계속",
+   "numbers": {
+    "top": 845.5,
+    "bottom": 893.6,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s6",
+   "state": "s6 saved-card-stored-60+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap.g0r-step.g0r-fade > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "계속",
+   "numbers": {
+    "top": 822.4,
+    "bottom": 870.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text",
+   "text": "계속",
+   "numbers": {
+    "top": 1526,
+    "bottom": 1570,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text",
+   "text": "계속",
+   "numbers": {
+    "top": 1337,
+    "bottom": 1381,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text",
+   "text": "계속",
+   "numbers": {
+    "top": 1181,
+    "bottom": 1225,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "s9",
+   "state": "s9 step-3-future-self+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.s9-step.s9-step--3 > div.s9-next > button.g0-btn.g0-btn--text",
+   "text": "계속",
+   "numbers": {
+    "top": 1100,
+    "bottom": 1144,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe abandoned-partial",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 651.5,
+    "bottom": 699.6,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe abandoned-partial",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 726,
+    "bottom": 774.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 5529,
+    "bottom": 5577.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1086.5,
+    "bottom": 1156.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1309,
+    "bottom": 1379,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1531.5,
+    "bottom": 1601.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1731.5,
+    "bottom": 1801.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1931.5,
+    "bottom": 2001.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2154,
+    "bottom": 2224,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2376.5,
+    "bottom": 2446.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2576.5,
+    "bottom": 2646.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2776.5,
+    "bottom": 2846.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3022,
+    "bottom": 3092,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3222,
+    "bottom": 3292,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3444.5,
+    "bottom": 3514.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3667,
+    "bottom": 3737,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3867,
+    "bottom": 3937,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4067,
+    "bottom": 4137,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4289.5,
+    "bottom": 4359.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4512,
+    "bottom": 4582,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4712,
+    "bottom": 4782,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4912,
+    "bottom": 4982,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5134.5,
+    "bottom": 5204.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5357,
+    "bottom": 5427,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 686.5,
+    "bottom": 756.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 886.5,
+    "bottom": 956.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 5603.5,
+    "bottom": 5651.6,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1129,
+    "bottom": 1199,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1351.5,
+    "bottom": 1421.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1574,
+    "bottom": 1644,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1774,
+    "bottom": 1844,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1974,
+    "bottom": 2044,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2196.5,
+    "bottom": 2266.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2419,
+    "bottom": 2489,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2619,
+    "bottom": 2689,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2819,
+    "bottom": 2889,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3064.5,
+    "bottom": 3134.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3264.5,
+    "bottom": 3334.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3487,
+    "bottom": 3557,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3709.5,
+    "bottom": 3779.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3909.5,
+    "bottom": 3979.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4109.5,
+    "bottom": 4179.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4332,
+    "bottom": 4402,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4554.5,
+    "bottom": 4624.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4754.5,
+    "bottom": 4824.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4954.5,
+    "bottom": 5024.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5177,
+    "bottom": 5247,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5399.5,
+    "bottom": 5469.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 729,
+    "bottom": 799,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 929,
+    "bottom": 999,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 5333.5,
+    "bottom": 5381.6,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1084,
+    "bottom": 1154,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1284,
+    "bottom": 1354,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1484,
+    "bottom": 1554,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1684,
+    "bottom": 1754,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1884,
+    "bottom": 1954,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2084,
+    "bottom": 2154,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2284,
+    "bottom": 2354,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2484,
+    "bottom": 2554,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2684,
+    "bottom": 2754,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2929.5,
+    "bottom": 2999.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3129.5,
+    "bottom": 3199.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3329.5,
+    "bottom": 3399.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3529.5,
+    "bottom": 3599.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3729.5,
+    "bottom": 3799.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3929.5,
+    "bottom": 3999.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4129.5,
+    "bottom": 4199.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4329.5,
+    "bottom": 4399.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4529.5,
+    "bottom": 4599.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4729.5,
+    "bottom": 4799.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4929.5,
+    "bottom": 4999.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 5129.5,
+    "bottom": 5199.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 884,
+    "bottom": 954,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 4829.5,
+    "bottom": 4877.6,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1021,
+    "bottom": 1070,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1200,
+    "bottom": 1249,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1379,
+    "bottom": 1428,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1558,
+    "bottom": 1607,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1737,
+    "bottom": 1786,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 1916,
+    "bottom": 1965,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2095,
+    "bottom": 2144,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2274,
+    "bottom": 2323,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2453,
+    "bottom": 2502,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2677.5,
+    "bottom": 2726.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 2856.5,
+    "bottom": 2905.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3035.5,
+    "bottom": 3084.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3214.5,
+    "bottom": 3263.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3393.5,
+    "bottom": 3442.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3572.5,
+    "bottom": 3621.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3751.5,
+    "bottom": 3800.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 3930.5,
+    "bottom": 3979.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4109.5,
+    "bottom": 4158.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4288.5,
+    "bottom": 4337.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4467.5,
+    "bottom": 4516.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+   "numbers": {
+    "top": 4646.5,
+    "bottom": 4695.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3587.5,
+    "bottom": 3635.6,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 993,
+    "bottom": 1105,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1257.5,
+    "bottom": 1369.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1522,
+    "bottom": 1634,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1786.5,
+    "bottom": 1898.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2051,
+    "bottom": 2163,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2315.5,
+    "bottom": 2427.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2580,
+    "bottom": 2692,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2844.5,
+    "bottom": 2956.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3109,
+    "bottom": 3221,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3373.5,
+    "bottom": 3485.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 464,
+    "bottom": 576,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 728.5,
+    "bottom": 840.5,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3410,
+    "bottom": 3458.1,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 993.5,
+    "bottom": 1084.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1237,
+    "bottom": 1328,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1480.5,
+    "bottom": 1571.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1724,
+    "bottom": 1815,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1967.5,
+    "bottom": 2058.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2211,
+    "bottom": 2302,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2454.5,
+    "bottom": 2545.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2698,
+    "bottom": 2789,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2941.5,
+    "bottom": 3032.5,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3185,
+    "bottom": 3276,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 750,
+    "bottom": 841,
+    "viewportBottom": 740
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3410,
+    "bottom": 3458.1,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 993.5,
+    "bottom": 1084.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1237,
+    "bottom": 1328,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1480.5,
+    "bottom": 1571.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1724,
+    "bottom": 1815,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1967.5,
+    "bottom": 2058.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2211,
+    "bottom": 2302,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2454.5,
+    "bottom": 2545.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2698,
+    "bottom": 2789,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2941.5,
+    "bottom": 3032.5,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "390x844",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3185,
+    "bottom": 3276,
+    "viewportBottom": 844
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 3410,
+    "bottom": 3458.1,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 993.5,
+    "bottom": 1084.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1237,
+    "bottom": 1328,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1480.5,
+    "bottom": 1571.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1724,
+    "bottom": 1815,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 1967.5,
+    "bottom": 2058.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2211,
+    "bottom": 2302,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2454.5,
+    "bottom": 2545.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2698,
+    "bottom": 2789,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 2941.5,
+    "bottom": 3032.5,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe month+long",
+   "size": "414x896",
+   "kind": "fold",
+   "selector": "li.g0r-entry > div.g0r-move > input#g0r-doneN.g0r-move__box",
+   "text": "내일의 작은 이동 오늘은 정말 길고 긴 하루였고 마음속에 하고 싶은 말이 아주 많이 쌓여 있어서 천천히 하나",
+   "numbers": {
+    "top": 3185,
+    "bottom": 3276,
+    "viewportBottom": 896
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe one-entry",
+   "size": "320x568",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 636,
+    "bottom": 684.1,
+    "viewportBottom": 568
+   }
+  },
+  {
+   "screen": "universe",
+   "state": "universe one-entry",
+   "size": "360x740",
+   "kind": "fold",
+   "selector": "div.g0r-wrap > div.g0r-actions > button.g0-btn.g0-btn--primary",
+   "text": "홈으로",
+   "numbers": {
+    "top": 710.5,
+    "bottom": 758.6,
+    "viewportBottom": 740
+   }
+  }
+ ]
+}

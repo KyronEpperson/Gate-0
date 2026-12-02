@@ -1,0 +1,262 @@
+[
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "p.g0-sign.home__sign",
+  "text": "Gate 0",
+  "fontPx": 28,
+  "layer": 0.435,
+  "bright": 1.98,
+  "dark": 9.79
+ },
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--primary.home__trip",
+  "text": "오늘 밤의 여행",
+  "fontPx": 17,
+  "layer": 0.525,
+  "bright": 2.69,
+  "dark": 10.51
+ },
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "나의 여정 기록",
+  "fontPx": 15,
+  "layer": 0.553,
+  "bright": 2.13,
+  "dark": 6.24
+ },
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "span.home__dot",
+  "text": "·",
+  "fontPx": 17,
+  "layer": 0.553,
+  "bright": 1.66,
+  "dark": 3.33
+ },
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "미래의 나",
+  "fontPx": 15,
+  "layer": 0.553,
+  "bright": 2.13,
+  "dark": 6.29
+ },
+ {
+  "state": "s3 ready",
+  "size": "320x568",
+  "sel": "p.s3-say.s3-say--sub.s3-on",
+  "text": "마지막 출발 안내입니다.",
+  "fontPx": 15,
+  "layer": 0.467,
+  "bright": 1.86,
+  "dark": 3.57
+ },
+ {
+  "state": "s3 ready",
+  "size": "320x568",
+  "sel": "p.s3-say.s3-on",
+  "text": "오늘 밤도 입장하시겠습니까?",
+  "fontPx": 17,
+  "layer": 0.478,
+  "bright": 3.42,
+  "dark": 6.57
+ },
+ {
+  "state": "s3 ready",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--primary.s3-door",
+  "text": "문 열기",
+  "fontPx": 17,
+  "layer": 0.533,
+  "bright": 2.77,
+  "dark": 10.52
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "320x568",
+  "sel": "span.s9-part",
+  "text": "도착했습니다.",
+  "fontPx": 22,
+  "layer": 0.459,
+  "bright": 3.33,
+  "dark": 6.57
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "320x568",
+  "sel": "span.s9-part",
+  "text": "당신은 새로운 Verse에 착륙했습니",
+  "fontPx": 22,
+  "layer": 0.478,
+  "bright": 3.56,
+  "dark": 6.94
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "계속",
+  "fontPx": 15,
+  "layer": 0.51,
+  "bright": 1.87,
+  "dark": 3.09
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "320x568",
+  "sel": "p",
+  "text": "도착했습니다.",
+  "fontPx": 17,
+  "layer": 0.396,
+  "bright": 2.64,
+  "dark": 14.61
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "320x568",
+  "sel": "p",
+  "text": "당신은 새로운 Verse에 착륙했습니",
+  "fontPx": 17,
+  "layer": 0.408,
+  "bright": 2.71,
+  "dark": 14.23
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "p.g0-sign.home__sign",
+  "text": "Gate 0",
+  "fontPx": 28,
+  "layer": 0.431,
+  "bright": 1.95,
+  "dark": 9.28
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--primary.home__trip",
+  "text": "오늘 밤의 여행",
+  "fontPx": 17,
+  "layer": 0.541,
+  "bright": 2.85,
+  "dark": 10.29
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "나의 여정 기록",
+  "fontPx": 15,
+  "layer": 0.557,
+  "bright": 2.19,
+  "dark": 6.13
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "span.home__dot",
+  "text": "·",
+  "fontPx": 17,
+  "layer": 0.557,
+  "bright": 1.65,
+  "dark": 3.24
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "미래의 나",
+  "fontPx": 15,
+  "layer": 0.557,
+  "bright": 2.19,
+  "dark": 6.13
+ },
+ {
+  "state": "s3 ready",
+  "size": "390x844",
+  "sel": "p.s3-say.s3-say--sub.s3-on",
+  "text": "마지막 출발 안내입니다.",
+  "fontPx": 15,
+  "layer": 0.475,
+  "bright": 1.91,
+  "dark": 3.61
+ },
+ {
+  "state": "s3 ready",
+  "size": "390x844",
+  "sel": "p.s3-say.s3-on",
+  "text": "오늘 밤도 입장하시겠습니까?",
+  "fontPx": 17,
+  "layer": 0.482,
+  "bright": 3.46,
+  "dark": 6.57
+ },
+ {
+  "state": "s3 ready",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--primary.s3-door",
+  "text": "문 열기",
+  "fontPx": 17,
+  "layer": 0.522,
+  "bright": 2.66,
+  "dark": 10.14
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "390x844",
+  "sel": "span.s9-part",
+  "text": "도착했습니다.",
+  "fontPx": 22,
+  "layer": 0.467,
+  "bright": 3.46,
+  "dark": 6.57
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "390x844",
+  "sel": "span.s9-part",
+  "text": "당신은 새로운 Verse에 착륙했습니",
+  "fontPx": 22,
+  "layer": 0.478,
+  "bright": 3.61,
+  "dark": 6.77
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "계속",
+  "fontPx": 15,
+  "layer": 0.502,
+  "bright": 1.85,
+  "dark": 2.98
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "390x844",
+  "sel": "p",
+  "text": "도착했습니다.",
+  "fontPx": 17,
+  "layer": 0.392,
+  "bright": 2.61,
+  "dark": 13.48
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "390x844",
+  "sel": "p",
+  "text": "당신은 새로운 Verse에 착륙했습니",
+  "fontPx": 17,
+  "layer": 0.4,
+  "bright": 2.68,
+  "dark": 13.48
+ }
+]

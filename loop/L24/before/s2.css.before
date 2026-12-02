@@ -1,0 +1,19 @@
+/* Gate 0 — S2 greeting. */
+.g0-screen.s2 {
+  justify-content: center;
+  align-items: center;
+}
+
+.g0-screen.s2 > .s2-box {
+  width: calc((100% + 2 * var(--pad)) * 0.85);
+  max-width: calc((100% + 2 * var(--pad)) * 0.85);
+  margin: 0 auto;
+  text-align: center;
+}
+.s2-greet {
+  margin: 0 0 44px;
+  font-size: var(--fs-lg);
+  color: var(--cream);
+}
+.s2-enter { min-width: 180px; }
+

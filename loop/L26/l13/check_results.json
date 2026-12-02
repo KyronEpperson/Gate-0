@@ -1,0 +1,5951 @@
+[
+ {
+  "name": "css/train visible throughout input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train visible throughout input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "61"
+ },
+ {
+  "name": "css/train visible throughout input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/train visible throughout input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/train visible throughout input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/train visible throughout input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/train visible throughout input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/train visible throughout input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/train visible throughout input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "css/train visible throughout input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/train visible throughout input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "train",
+   "moment": "no hide",
+   "mech": null,
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "294"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/train hide@mount+700 (before tap) via vis input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "train",
+   "moment": "before tap",
+   "mech": "vis",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "282"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/train hide@tap+900 (mid-flip) via bfcache input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "train",
+   "moment": "mid-flip",
+   "mech": "bfcache",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "278"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "train",
+   "moment": "flipped, before words",
+   "mech": "pageshow-only",
+   "input": " "
+  }
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "294"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/train hide@tap+2600 (words, before line) via focus-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "train",
+   "moment": "words, before line",
+   "mech": "focus-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "295"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/train hide@tap+3600 (line, before button) via touch-only input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "train",
+   "moment": "line, before button",
+   "mech": "touch-only",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "278"
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/ferry visible throughout input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "ferry",
+   "moment": "no hide",
+   "mech": null,
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "274"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/ferry hide@mount+700 (before tap) via bfcache input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "ferry",
+   "moment": "before tap",
+   "mech": "bfcache",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "271"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "ferry",
+   "moment": "mid-flip",
+   "mech": "pageshow-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "278"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "ferry",
+   "moment": "flipped, before words",
+   "mech": "focus-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "281"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "ferry",
+   "moment": "words, before line",
+   "mech": "touch-only",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "270"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/ferry hide@tap+3600 (line, before button) via freeze input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "ferry",
+   "moment": "line, before button",
+   "mech": "freeze",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "291"
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/comet visible throughout input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "comet",
+   "moment": "no hide",
+   "mech": null,
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "301"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=card"
+ },
+ {
+  "name": "css/comet hide@mount+700 (before tap) via pageshow-only input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "comet",
+   "moment": "before tap",
+   "mech": "pageshow-only",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "294"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/comet hide@tap+900 (mid-flip) via focus-only input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "comet",
+   "moment": "mid-flip",
+   "mech": "focus-only",
+   "input": " "
+  }
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "60"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "comet",
+   "moment": "flipped, before words",
+   "mech": "touch-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "61"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=card"
+ },
+ {
+  "name": "css/comet hide@tap+2600 (words, before line) via freeze input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "comet",
+   "moment": "words, before line",
+   "mech": "freeze",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "295"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/comet hide@tap+3600 (line, before button) via vis input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "comet",
+   "moment": "line, before button",
+   "mech": "vis",
+   "input": " "
+  }
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "281"
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/liner visible throughout input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "liner",
+   "moment": "no hide",
+   "mech": null,
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "61"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/liner hide@mount+700 (before tap) via focus-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "liner",
+   "moment": "before tap",
+   "mech": "focus-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "292"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/liner hide@tap+900 (mid-flip) via touch-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "liner",
+   "moment": "mid-flip",
+   "mech": "touch-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "291"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "liner",
+   "moment": "flipped, before words",
+   "mech": "freeze",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "275"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/liner hide@tap+2600 (words, before line) via vis input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "liner",
+   "moment": "words, before line",
+   "mech": "vis",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "280"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/liner hide@tap+3600 (line, before button) via bfcache input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "liner",
+   "moment": "line, before button",
+   "mech": "bfcache",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "60"
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/mist visible throughout input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "mist",
+   "moment": "no hide",
+   "mech": null,
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "290"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/mist hide@mount+700 (before tap) via touch-only input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "mist",
+   "moment": "before tap",
+   "mech": "touch-only",
+   "input": " "
+  }
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "272"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/mist hide@tap+900 (mid-flip) via freeze input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "mist",
+   "moment": "mid-flip",
+   "mech": "freeze",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "299"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=card"
+ },
+ {
+  "name": "css/mist hide@tap+2000 (flipped, before words) via vis input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "mist",
+   "moment": "flipped, before words",
+   "mech": "vis",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "270"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/mist hide@tap+2600 (words, before line) via bfcache input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "mist",
+   "moment": "words, before line",
+   "mech": "bfcache",
+   "input": " "
+  }
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "294"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "mist",
+   "moment": "line, before button",
+   "mech": "pageshow-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "273"
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/elevator visible throughout input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "elevator",
+   "moment": "no hide",
+   "mech": null,
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "298"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/elevator hide@mount+700 (before tap) via freeze input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "elevator",
+   "moment": "before tap",
+   "mech": "freeze",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "288"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/elevator hide@tap+900 (mid-flip) via vis input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "elevator",
+   "moment": "mid-flip",
+   "mech": "vis",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "282"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "elevator",
+   "moment": "flipped, before words",
+   "mech": "bfcache",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "292"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1099"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "css/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "elevator",
+   "moment": "words, before line",
+   "mech": "pageshow-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "271"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1100"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 1, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "css/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "css",
+   "ride": "elevator",
+   "moment": "line, before button",
+   "mech": "focus-only",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "css/comet keyboard only: Tab reaches the card as a button named by her line",
+  "ok": true,
+  "detail": "{\"focused\": true, \"role\": \"button\", \"tab\": 0, \"name\": \"오늘 당신을 데리러 올 것은...\"}"
+ },
+ {
+  "name": "css/comet keyboard only: revealed card read as text in order en, ko, desc, quote, tag",
+  "ok": true,
+  "detail": "positions=[0, 1, 2, 3, 4] ax='- paragraph: Comet Carriage\\n- paragraph: 코멧 캐리지\\n- paragraph: 별똥별을 타고, 찰나의 순간에. 당신의 소원이 향하는 곳으로 이동해요.\\n- paragraph: \"\\\\\"지금, 상상하는 그곳이 이미 가까워요.\\\\\"\"\\n- paragraph: A BOLDER ME'"
+ },
+ {
+  "name": "css/comet keyboard only: focus stays on the card after the flip",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet keyboard only: board button takes focus when it appears",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet keyboard only: Enter on the board goes on exactly once",
+  "ok": true,
+  "detail": "next calls=1 (after first press 1)"
+ },
+ {
+  "name": "css/comet keyboard only: one flip",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "css/comet keyboard only: no page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "267"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/train visible throughout input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "train",
+   "moment": "no hide",
+   "mech": null,
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "270"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1092"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1804"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/train hide@mount+700 (before tap) via vis input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "train",
+   "moment": "before tap",
+   "mech": "vis",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "264"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1803"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/train hide@tap+900 (mid-flip) via bfcache input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "train",
+   "moment": "mid-flip",
+   "mech": "bfcache",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "277"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1815"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/train hide@tap+2000 (flipped, before words) via pageshow-only input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "train",
+   "moment": "flipped, before words",
+   "mech": "pageshow-only",
+   "input": " "
+  }
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "269"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/train hide@tap+2600 (words, before line) via focus-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "train",
+   "moment": "words, before line",
+   "mech": "focus-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "271"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1093"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1809"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/train hide@tap+3600 (line, before button) via touch-only input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "train",
+   "moment": "line, before button",
+   "mech": "touch-only",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "281"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1809"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/ferry visible throughout input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "ferry",
+   "moment": "no hide",
+   "mech": null,
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "272"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1093"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1803"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/ferry hide@mount+700 (before tap) via bfcache input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "ferry",
+   "moment": "before tap",
+   "mech": "bfcache",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "266"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1094"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1814"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/ferry hide@tap+900 (mid-flip) via pageshow-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "ferry",
+   "moment": "mid-flip",
+   "mech": "pageshow-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "287"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1806"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/ferry hide@tap+2000 (flipped, before words) via focus-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "ferry",
+   "moment": "flipped, before words",
+   "mech": "focus-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "266"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1091"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/ferry hide@tap+2600 (words, before line) via touch-only input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "ferry",
+   "moment": "words, before line",
+   "mech": "touch-only",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "269"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1814"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/ferry hide@tap+3600 (line, before button) via freeze input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "ferry",
+   "moment": "line, before button",
+   "mech": "freeze",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "265"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1093"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1805"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/comet visible throughout input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "comet",
+   "moment": "no hide",
+   "mech": null,
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "272"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1809"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=card"
+ },
+ {
+  "name": "gl/comet hide@mount+700 (before tap) via pageshow-only input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "comet",
+   "moment": "before tap",
+   "mech": "pageshow-only",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "270"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1809"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/comet hide@tap+900 (mid-flip) via focus-only input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "comet",
+   "moment": "mid-flip",
+   "mech": "focus-only",
+   "input": " "
+  }
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "274"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1094"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1807"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/comet hide@tap+2000 (flipped, before words) via touch-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "comet",
+   "moment": "flipped, before words",
+   "mech": "touch-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "266"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1810"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=card"
+ },
+ {
+  "name": "gl/comet hide@tap+2600 (words, before line) via freeze input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "comet",
+   "moment": "words, before line",
+   "mech": "freeze",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "283"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1094"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/comet hide@tap+3600 (line, before button) via vis input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "comet",
+   "moment": "line, before button",
+   "mech": "vis",
+   "input": " "
+  }
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "285"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1809"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/liner visible throughout input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "liner",
+   "moment": "no hide",
+   "mech": null,
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "277"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1804"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/liner hide@mount+700 (before tap) via focus-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "liner",
+   "moment": "before tap",
+   "mech": "focus-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "270"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1094"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1809"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/liner hide@tap+900 (mid-flip) via touch-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "liner",
+   "moment": "mid-flip",
+   "mech": "touch-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "269"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1093"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1805"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/liner hide@tap+2000 (flipped, before words) via freeze input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "liner",
+   "moment": "flipped, before words",
+   "mech": "freeze",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "289"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/liner hide@tap+2600 (words, before line) via vis input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "liner",
+   "moment": "words, before line",
+   "mech": "vis",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "266"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1800"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/liner hide@tap+3600 (line, before button) via bfcache input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "liner",
+   "moment": "line, before button",
+   "mech": "bfcache",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "270"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1094"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1809"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/mist visible throughout input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "mist",
+   "moment": "no hide",
+   "mech": null,
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "287"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1815"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/mist hide@mount+700 (before tap) via touch-only input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "mist",
+   "moment": "before tap",
+   "mech": "touch-only",
+   "input": " "
+  }
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "273"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1806"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/mist hide@tap+900 (mid-flip) via freeze input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "mist",
+   "moment": "mid-flip",
+   "mech": "freeze",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "279"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1802"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=card"
+ },
+ {
+  "name": "gl/mist hide@tap+2000 (flipped, before words) via vis input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "mist",
+   "moment": "flipped, before words",
+   "mech": "vis",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "264"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1094"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1802"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/mist hide@tap+2600 (words, before line) via bfcache input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "mist",
+   "moment": "words, before line",
+   "mech": "bfcache",
+   "input": " "
+  }
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "297"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1804"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/mist hide@tap+3600 (line, before button) via pageshow-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "mist",
+   "moment": "line, before button",
+   "mech": "pageshow-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "268"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1814"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/elevator visible throughout input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "elevator",
+   "moment": "no hide",
+   "mech": null,
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "266"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1806"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/elevator hide@mount+700 (before tap) via freeze input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "elevator",
+   "moment": "before tap",
+   "mech": "freeze",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': flip timeline held",
+  "ok": true,
+  "detail": "900 -> 900"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "276"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1094"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1801"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/elevator hide@tap+900 (mid-flip) via vis input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "elevator",
+   "moment": "mid-flip",
+   "mech": "vis",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2000 -> 2000"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "266"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1094"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1801"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/elevator hide@tap+2000 (flipped, before words) via bfcache input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "elevator",
+   "moment": "flipped, before words",
+   "mech": "bfcache",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': flip timeline held",
+  "ok": true,
+  "detail": "2600 -> 2600"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "281"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1095"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1813"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "gl/elevator hide@tap+2600 (words, before line) via pageshow-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "elevator",
+   "moment": "words, before line",
+   "mech": "pageshow-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': flip timeline held",
+  "ok": true,
+  "detail": "3600 -> 3600"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "265"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': leadOn at 1100 ms shown",
+  "ok": true,
+  "detail": "1096"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': leadOff at 1600 ms shown",
+  "ok": true,
+  "detail": "1600"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': flipped at 1800 ms shown",
+  "ok": true,
+  "detail": "1802"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': words at 2200 ms shown",
+  "ok": true,
+  "detail": "2200"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': announce at 3000 ms shown",
+  "ok": true,
+  "detail": "3000"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': board at 4300 ms shown",
+  "ok": true,
+  "detail": "4300"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=elevator"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': GL path taken",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 1, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1}"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "gl/elevator hide@tap+3600 (line, before button) via focus-only input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "gl",
+   "ride": "elevator",
+   "moment": "line, before button",
+   "mech": "focus-only",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "gl/liner keyboard only: Tab reaches the card as a button named by her line",
+  "ok": true,
+  "detail": "{\"focused\": true, \"role\": \"button\", \"tab\": 0, \"name\": \"오늘 당신을 데리러 올 것은...\"}"
+ },
+ {
+  "name": "gl/liner keyboard only: revealed card read as text in order en, ko, desc, quote, tag",
+  "ok": true,
+  "detail": "positions=[0, 1, 2, 3, 4] ax='- paragraph: Drift Liner\\n- paragraph: 드리프트 라이너\\n- paragraph: 정해진 노선은 없어요. 어디로 갈지는 타봐야 알 수 있어요.\\n- paragraph: \"\\\\\"모르는 길이 더 멋진 풍경을 보여줄지 몰라요.\\\\\"\"\\n- paragraph: A FREER ME'"
+ },
+ {
+  "name": "gl/liner keyboard only: focus stays on the card after the flip",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner keyboard only: board button takes focus when it appears",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner keyboard only: Enter on the board goes on exactly once",
+  "ok": true,
+  "detail": "next calls=1 (after first press 1)"
+ },
+ {
+  "name": "gl/liner keyboard only: one flip",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "gl/liner keyboard only: no page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "269"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': leadOn at 500 ms shown",
+  "ok": true,
+  "detail": "499"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': leadOff at 100 ms shown",
+  "ok": true,
+  "detail": "100"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': flipped at 0 ms shown",
+  "ok": true,
+  "detail": "0"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': words at 700 ms shown",
+  "ok": true,
+  "detail": "700"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': announce at 1500 ms shown",
+  "ok": true,
+  "detail": "1500"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': board at 2600 ms shown",
+  "ok": true,
+  "detail": "2600"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=train"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "reduced/train hide@mount+300 (before tap) via vis input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "reduced",
+   "ride": "train",
+   "moment": "before tap",
+   "mech": "vis",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "280"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': leadOn at 500 ms shown",
+  "ok": true,
+  "detail": "500"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': leadOff at 100 ms shown",
+  "ok": true,
+  "detail": "100"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': flipped at 0 ms shown",
+  "ok": true,
+  "detail": "0"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': words at 700 ms shown",
+  "ok": true,
+  "detail": "700"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': announce at 1500 ms shown",
+  "ok": true,
+  "detail": "1500"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': board at 2600 ms shown",
+  "ok": true,
+  "detail": "2600"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=ferry"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "reduced/ferry hide@tap+50 (fading) via bfcache input='Enter': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "reduced",
+   "ride": "ferry",
+   "moment": "fading",
+   "mech": "bfcache",
+   "input": "Enter"
+  }
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "271"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': leadOn at 500 ms shown",
+  "ok": true,
+  "detail": "500"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': leadOff at 100 ms shown",
+  "ok": true,
+  "detail": "100"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': flipped at 0 ms shown",
+  "ok": true,
+  "detail": "0"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': words at 700 ms shown",
+  "ok": true,
+  "detail": "700"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': announce at 1500 ms shown",
+  "ok": true,
+  "detail": "1500"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': board at 2600 ms shown",
+  "ok": true,
+  "detail": "2600"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=comet"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "reduced/comet hide@tap+400 (before words) via pageshow-only input='mouse': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "reduced",
+   "ride": "comet",
+   "moment": "before words",
+   "mech": "pageshow-only",
+   "input": "mouse"
+  }
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "272"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': leadOn at 500 ms shown",
+  "ok": true,
+  "detail": "500"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': leadOff at 100 ms shown",
+  "ok": true,
+  "detail": "100"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': flipped at 0 ms shown",
+  "ok": true,
+  "detail": "0"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': words at 700 ms shown",
+  "ok": true,
+  "detail": "700"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': announce at 1500 ms shown",
+  "ok": true,
+  "detail": "1500"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': board at 2600 ms shown",
+  "ok": true,
+  "detail": "2600"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=liner"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': board focus yes",
+  "ok": true,
+  "detail": "focus=board"
+ },
+ {
+  "name": "reduced/liner hide@tap+1000 (words) via focus-only input=' ': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "reduced",
+   "ride": "liner",
+   "moment": "words",
+   "mech": "focus-only",
+   "input": " "
+  }
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': tap took",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': nothing new while hidden",
+  "ok": true,
+  "detail": "new=[]"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': CSS animations held",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': cardIn at 60 ms shown",
+  "ok": true,
+  "detail": "269"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': leadOn at 500 ms shown",
+  "ok": true,
+  "detail": "500"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': leadOff at 100 ms shown",
+  "ok": true,
+  "detail": "100"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': flipped at 0 ms shown",
+  "ok": true,
+  "detail": "0"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': words at 700 ms shown",
+  "ok": true,
+  "detail": "700"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': announce at 1500 ms shown",
+  "ok": true,
+  "detail": "1500"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': board at 2600 ms shown",
+  "ok": true,
+  "detail": "2600"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': one flip, one ride",
+  "ok": true,
+  "detail": "{'flipping': 0, 'gl': 0, 'flipped': 1, 'words': 1, 'board': 1, 'mount': 1} ride=mist"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': board focus no",
+  "ok": true,
+  "detail": "focus=BODY"
+ },
+ {
+  "name": "reduced/mist hide@tap+2000 (line) via touch-only input='dbl': no page errors",
+  "ok": true,
+  "detail": "",
+  "case": {
+   "path": "reduced",
+   "ride": "mist",
+   "moment": "line",
+   "mech": "touch-only",
+   "input": "dbl"
+  }
+ },
+ {
+  "name": "reduced/mist keyboard only: Tab reaches the card as a button named by her line",
+  "ok": true,
+  "detail": "{\"focused\": true, \"role\": \"button\", \"tab\": 0, \"name\": \"오늘 당신을 데리러 올 것은...\"}"
+ },
+ {
+  "name": "reduced/mist keyboard only: revealed card read as text in order en, ko, desc, quote, tag",
+  "ok": true,
+  "detail": "positions=[0, 1, 2, 3, 4] ax='- paragraph: Mist Crossing\\n- paragraph: 미스트 크로싱\\n- paragraph: 안개 속을 지나, 보이지 않는 반대편으로. 지금은 흐릿해도, 분명히 닿을 수 있어요.\\n- paragraph: \"\\\\\"보이지 않아도, 길은 이어져 있어요.\\\\\"\"\\n- paragraph: A DEEPER ME'"
+ },
+ {
+  "name": "reduced/mist keyboard only: focus stays on the card after the flip",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/mist keyboard only: board button takes focus when it appears",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/mist keyboard only: Enter on the board goes on exactly once",
+  "ok": true,
+  "detail": "next calls=1 (after first press 1)"
+ },
+ {
+  "name": "reduced/mist keyboard only: one flip",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced/mist keyboard only: no page errors",
+  "ok": true,
+  "detail": ""
+ }
+]

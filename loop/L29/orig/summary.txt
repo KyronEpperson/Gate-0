@@ -1,0 +1,5 @@
+L24 exit 0 245s :: L24 check (index.html): 181 passed, 0 failed
+L07 exit 0 772s :: s4_choice lifecycle: 40/40 passed (S5 shown 617-1597 ms after return, S4 left -3-384 ms after return)
+L15 exit 0 131s :: 84 passed, 0 failed  (loop/L29/index.html)
+L19 exit 0 228s :: 147 passed, 0 failed
+done

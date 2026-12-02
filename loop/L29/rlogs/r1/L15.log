@@ -1,0 +1,6 @@
+$ /usr/local/bin/python3 checks/L15/check.py --page /home/claude/gate0_app/loop/L29/index.html
+Traceback (most recent call last):
+  File "/home/claude/gate0_app/test/regress/checks/L15/check.py", line 20, in <module>
+    import audit  # noqa: E402  (reused, not edited: page_for + serve)
+    ^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'audit'

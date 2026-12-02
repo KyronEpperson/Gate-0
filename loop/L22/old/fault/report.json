@@ -1,0 +1,645 @@
+{
+ "groups": [
+  {
+   "owner": "src/core/core.css",
+   "check": "control-contrast",
+   "screen": "home",
+   "sel": "button.g0-btn.g0-btn--primary.home__trip",
+   "text": "오늘 밤의 여행",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "home",
+    "screen": "home",
+    "owner": "src/core/core.css",
+    "sel": "button.g0-btn.g0-btn--primary.home__trip",
+    "text": "오늘 밤의 여행",
+    "numbers": {
+     "layer": 0.541,
+     "layerRange": [
+      0.533,
+      0.545
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 2.85,
+     "contrastMin": 2.81,
+     "color": [
+      244,
+      201,
+      93
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      120,
+      120,
+      120
+     ],
+     "shadow": false,
+     "control": "button.g0-btn.g0-btn--primary.home__trip"
+    },
+    "crop": "shots/crops/home__390x844__contrast__47da21f9.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "home"
+   ],
+   "score": 96.0,
+   "n": 1
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "control-contrast",
+   "screen": "home",
+   "sel": "button.g0-btn.g0-btn--text",
+   "text": "나의 여정 기록",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "home",
+    "screen": "home",
+    "owner": "src/core/core.css",
+    "sel": "button.g0-btn.g0-btn--text",
+    "text": "나의 여정 기록",
+    "numbers": {
+     "layer": 0.557,
+     "layerRange": [
+      0.553,
+      0.561
+     ],
+     "overPicturePct": 100,
+     "fontPx": 15,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 2.19,
+     "contrastMin": 2.13,
+     "color": [
+      201,
+      182,
+      228
+     ],
+     "alpha": 0.8,
+     "worstBehind": [
+      116,
+      116,
+      116
+     ],
+     "shadow": false,
+     "control": "button.g0-btn.g0-btn--text"
+    },
+    "crop": "shots/crops/home__390x844__contrast__6c464815.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "home"
+   ],
+   "score": 96.0,
+   "n": 2
+  },
+  {
+   "owner": "src/screens/s3.css",
+   "check": "control-contrast",
+   "screen": "s3",
+   "sel": "button.g0-btn.g0-btn--primary.s3-door",
+   "text": "문 열기",
+   "note": "",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/screens/s3.css",
+    "sel": "button.g0-btn.g0-btn--primary.s3-door",
+    "text": "문 열기",
+    "numbers": {
+     "layer": 0.0,
+     "layerRange": [
+      0.0,
+      0.0
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 1.37,
+     "contrastMin": 1.1,
+     "color": [
+      244,
+      201,
+      93
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      230,
+      217,
+      147
+     ],
+     "shadow": false,
+     "control": "button.g0-btn.g0-btn--primary.s3-door"
+    },
+    "crop": "shots/crops/s3_ready__390x844__contrast__99e17b8b.png",
+    "note": ""
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 96.0,
+   "n": 1
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "contrast",
+   "screen": "home",
+   "sel": "p.g0-sign.home__sign",
+   "text": "Gate 0",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "home",
+    "screen": "home",
+    "owner": "src/core/core.css",
+    "sel": "p.g0-sign.home__sign",
+    "text": "Gate 0",
+    "numbers": {
+     "layer": 0.431,
+     "layerRange": [
+      0.424,
+      0.439
+     ],
+     "overPicturePct": 100,
+     "fontPx": 28,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 1.95,
+     "contrastMin": 1.91,
+     "color": [
+      244,
+      201,
+      93
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      149,
+      149,
+      149
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/home__390x844__contrast__ea77fbeb.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "home"
+   ],
+   "score": 92.0,
+   "n": 1
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "contrast",
+   "screen": "home",
+   "sel": "span.home__dot",
+   "text": "·",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "home",
+    "screen": "home",
+    "owner": "src/core/core.css",
+    "sel": "span.home__dot",
+    "text": "·",
+    "numbers": {
+     "layer": 0.557,
+     "layerRange": [
+      0.553,
+      0.565
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 1.65,
+     "contrastMin": 1.65,
+     "color": [
+      201,
+      182,
+      228
+     ],
+     "alpha": 0.5,
+     "worstBehind": [
+      115,
+      115,
+      115
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/home__390x844__contrast__a4e55e81.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "home"
+   ],
+   "score": 92.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s3.css",
+   "check": "contrast",
+   "screen": "s3",
+   "sel": "p.s3-say.s3-say--sub.s3-on",
+   "text": "마지막 출발 안내입니다.",
+   "note": "",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/screens/s3.css",
+    "sel": "p.s3-say.s3-say--sub.s3-on",
+    "text": "마지막 출발 안내입니다.",
+    "numbers": {
+     "layer": 0.0,
+     "layerRange": [
+      0.0,
+      0.0
+     ],
+     "overPicturePct": 100,
+     "fontPx": 15,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 1.15,
+     "contrastMin": 1.0,
+     "color": [
+      201,
+      182,
+      228
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      71,
+      216,
+      116
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/s3_ready__390x844__contrast__afd0bee2.png",
+    "note": ""
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 92.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s3.css",
+   "check": "contrast",
+   "screen": "s3",
+   "sel": "p.s3-say.s3-on",
+   "text": "오늘 밤도 입장하시겠습니까?",
+   "note": "",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/screens/s3.css",
+    "sel": "p.s3-say.s3-on",
+    "text": "오늘 밤도 입장하시겠습니까?",
+    "numbers": {
+     "layer": 0.0,
+     "layerRange": [
+      0.0,
+      0.0
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 1.05,
+     "contrastMin": 1.0,
+     "color": [
+      251,
+      249,
+      246
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      249,
+      249,
+      249
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/s3_ready__390x844__contrast__fbe7d7c6.png",
+    "note": ""
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 92.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s3.css",
+   "check": "layer",
+   "screen": "s3",
+   "sel": "p.s3-say.s3-say--sub.s3-on",
+   "text": "마지막 출발 안내입니다.",
+   "note": "no dark layer",
+   "sev": 85,
+   "worst": {
+    "check": "layer",
+    "sev": 85,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/screens/s3.css",
+    "sel": "p.s3-say.s3-say--sub.s3-on",
+    "text": "마지막 출발 안내입니다.",
+    "numbers": {
+     "layer": 0.0,
+     "layerRange": [
+      0.0,
+      0.0
+     ],
+     "overPicturePct": 100,
+     "fontPx": 15,
+     "kind": "text",
+     "rule": "black 40-60%"
+    },
+    "crop": "shots/crops/s3_ready__390x844__layer__53bd9d07.png",
+    "note": "no dark layer"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 89.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s3.css",
+   "check": "layer",
+   "screen": "s3",
+   "sel": "p.s3-say.s3-on",
+   "text": "오늘 밤도 입장하시겠습니까?",
+   "note": "no dark layer",
+   "sev": 85,
+   "worst": {
+    "check": "layer",
+    "sev": 85,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/screens/s3.css",
+    "sel": "p.s3-say.s3-on",
+    "text": "오늘 밤도 입장하시겠습니까?",
+    "numbers": {
+     "layer": 0.0,
+     "layerRange": [
+      0.0,
+      0.0
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "text",
+     "rule": "black 40-60%"
+    },
+    "crop": "shots/crops/s3_ready__390x844__layer__6841c396.png",
+    "note": "no dark layer"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 89.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s3.css",
+   "check": "layer",
+   "screen": "s3",
+   "sel": "button.g0-btn.g0-btn--primary.s3-door",
+   "text": "문 열기",
+   "note": "no dark layer",
+   "sev": 85,
+   "worst": {
+    "check": "layer",
+    "sev": 85,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/screens/s3.css",
+    "sel": "button.g0-btn.g0-btn--primary.s3-door",
+    "text": "문 열기",
+    "numbers": {
+     "layer": 0.0,
+     "layerRange": [
+      0.0,
+      0.0
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "control",
+     "rule": "black 40-60%"
+    },
+    "crop": "shots/crops/s3_ready__390x844__layer__9a457084.png",
+    "note": "no dark layer"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 89.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/home.css",
+   "check": "stretched",
+   "screen": "home",
+   "sel": "home slot (.g0-slot__img)",
+   "text": "",
+   "note": "",
+   "sev": 80,
+   "worst": {
+    "check": "stretched",
+    "sev": 80,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "home",
+    "screen": "home",
+    "owner": "src/screens/home.css",
+    "sel": "home slot (.g0-slot__img)",
+    "text": "",
+    "numbers": {
+     "aspectError": 0.384,
+     "picture": [
+      1200,
+      1600
+     ],
+     "drawn": [
+      390,
+      844
+     ],
+     "backgroundSize": "100% 100%"
+    },
+    "crop": "shots/crops/home__390x844__stretched__a103d2dc.png",
+    "note": ""
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "home"
+   ],
+   "score": 84.0,
+   "n": 1
+  }
+ ],
+ "failures": [],
+ "text": {
+  "boxes": 21,
+  "over": 8,
+  "unsynced": 0
+ },
+ "stats": {
+  "slots": 2,
+  "draws": 0,
+  "cards": 0,
+  "fallback": 0
+ },
+ "pageSizes": null,
+ "coverage": [
+  [
+   "fault-black",
+   "home",
+   "390x844",
+   "shots/fault-black/home__390x844.png"
+  ],
+  [
+   "fault-black",
+   "s3 ready",
+   "390x844",
+   "shots/fault-black/s3_ready__390x844.png"
+  ],
+  [
+   "fault-bright",
+   "home",
+   "390x844",
+   "shots/fault-bright/home__390x844.png"
+  ],
+  [
+   "fault-bright",
+   "s3 ready",
+   "390x844",
+   "shots/fault-bright/s3_ready__390x844.png"
+  ],
+  [
+   "fault-white",
+   "home",
+   "390x844",
+   "shots/fault-white/home__390x844.png"
+  ],
+  [
+   "fault-white",
+   "s3 ready",
+   "390x844",
+   "shots/fault-white/s3_ready__390x844.png"
+  ]
+ ]
+}

@@ -1,0 +1,226 @@
+$ /usr/local/bin/python3 checks/L17/check.py
+PASS baseline normal: reached home
+PASS baseline normal: no page errors
+PASS announce normal: step 1 each text once, in reading order :: said ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.'] want ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.']
+PASS announce normal: step 2 each text once, in reading order :: said ['오늘의 확언', '오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다.'] want ['오늘의 확언', '오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다.']
+PASS announce normal: step 3 each text once, in reading order :: said ['미래의 나로부터', '지금의 당신 덕분에, 나는 여기까지 올 수 있었어요.'] want ['미래의 나로부터', '지금의 당신 덕분에, 나는 여기까지 올 수 있었어요.']
+PASS announce normal: step 4 each text once, in reading order :: said ['내일의 작은 이동', '내일, 떠오른 생각 하나를 메모에 적어보세요'] want ['내일의 작은 이동', '내일, 떠오른 생각 하나를 메모에 적어보세요']
+PASS announce normal: step 6 each text once, in reading order :: said ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.'] want ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.']
+PASS announce normal: step 5 label then notice, once :: ['아침 도착 리포트 받기', '이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.']
+PASS announce normal: step 5 mail note said by its status region once :: ['준비 중', '이메일은 이 기기에 기억해 둘게요.']
+PASS announce normal: no control ever announced :: []
+PASS announce normal: no text announced twice :: []
+PASS announce normal: core says no whole-screen first line on entry (s9 speaks for itself) :: ['enter-none:', 'line:이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', 'line:눈을 감으면, 여행은 계속됩니다.']
+PASS baseline reduced: reached home
+PASS baseline reduced: no page errors
+PASS announce reduced: step 1 each text once, in reading order :: said ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.'] want ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.']
+PASS announce reduced: step 2 each text once, in reading order :: said ['오늘의 확언', '평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.'] want ['오늘의 확언', '평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.']
+PASS announce reduced: step 3 each text once, in reading order :: said ['미래의 나로부터', '걱정하지 마세요. 우리는 천천히, 그래도 분명히 나아가고 있어요.'] want ['미래의 나로부터', '걱정하지 마세요. 우리는 천천히, 그래도 분명히 나아가고 있어요.']
+PASS announce reduced: step 4 each text once, in reading order :: said ['내일의 작은 이동', '내일, 좋아하는 노래 한 곡을 끝까지 들어보세요'] want ['내일의 작은 이동', '내일, 좋아하는 노래 한 곡을 끝까지 들어보세요']
+PASS announce reduced: step 6 each text once, in reading order :: said ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.'] want ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.']
+PASS announce reduced: step 5 label then notice, once :: ['아침 도착 리포트 받기', '이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.']
+PASS announce reduced: step 5 mail note said by its status region once :: ['준비 중', '이메일은 이 기기에 기억해 둘게요.']
+PASS announce reduced: no control ever announced :: []
+PASS announce reduced: no text announced twice :: []
+PASS announce reduced: core says no whole-screen first line on entry (s9 speaks for itself) :: ['enter-none:', 'line:이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', 'line:눈을 감으면, 여행은 계속됩니다.']
+PASS aria: stage is not a live region; 계속 row hidden + inert before it appears; arrival line hidden until whole :: {'live': None, 'rowHidden': 'true', 'rowInert': True, 'arrHidden': 'true'}
+PASS aria: 계속 row and arrival line in the reading order once shown :: {'rowHidden': None, 'rowInert': False, 'arrHidden': None}
+FAIL normal step 1 hide@800 via vis: nothing new appears or is announced while hidden :: [['live', 1497, 1, ['s9', '당신은 새로운 Verse에 착륙했습니다.']], ['whole', 1497, 1, None]]
+PASS normal step 1 hide@800 via vis: CSS transitions paused and still (4 running at hide)
+FAIL normal step 1 hide@800 via vis: step 1 shown-time offsets = baseline :: off: [('live', 774, 1400), ('whole', 774, 1400), ('cont', 800, 3999)]
+PASS normal step 1 hide@800 via vis: step 2 shown-time offsets = baseline :: 6 beats, e.g. build@700, in@728, live@728, live@728, tools@2900, cont@3300
+PASS normal step 1 hide@800 via vis: reached home once :: ['home']
+PASS normal step 1 hide@800 via vis: no page errors
+PASS normal step 1 hide@2000 via page: nothing new appears or is announced while hidden :: []
+PASS normal step 1 hide@2000 via page: CSS transitions paused and still (4 running at hide)
+FAIL normal step 1 hide@2000 via page: step 1 shown-time offsets = baseline :: off: [('cont', 2000, 3999)]
+PASS normal step 1 hide@2000 via page: step 2 shown-time offsets = baseline :: 6 beats, e.g. build@700, in@718, live@718, live@718, tools@2900, cont@3300
+PASS normal step 1 hide@2000 via page: reached home once :: ['home']
+PASS normal step 1 hide@2000 via page: no page errors
+PASS normal step 1 hide@3300 via blur: nothing new appears or is announced while hidden :: []
+PASS normal step 1 hide@3300 via blur: CSS transitions paused and still (4 running at hide)
+FAIL normal step 1 hide@3300 via blur: step 1 shown-time offsets = baseline :: off: [('cont', 3300, 3999)]
+PASS normal step 1 hide@3300 via blur: step 2 shown-time offsets = baseline :: 6 beats, e.g. build@700, in@720, live@720, live@720, tools@2900, cont@3300
+PASS normal step 1 hide@3300 via blur: reached home once :: ['home']
+PASS normal step 1 hide@3300 via blur: no page errors
+FAIL normal step 2 hide@300 via freeze: nothing new appears or is announced while hidden :: [['build', 4991, 2, None]]
+FAIL normal step 2 hide@300 via freeze: CSS transitions paused and still (4 running at hide) :: gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-part 1->0; gone: opacity@s9-step 1->0
+FAIL normal step 2 hide@300 via freeze: step 2 shown-time offsets = baseline :: off: [('build', 300, 700), ('in', 300, 721), ('live', 300, 721), ('live', 300, 721), ('tools', 300, 2900), ('cont', 300, 3300)]
+PASS normal step 2 hide@300 via freeze: step 3 shown-time offsets = baseline :: 5 beats, e.g. build@700, in@721, live@721, live@721, cont@3100
+PASS normal step 2 hide@300 via freeze: reached home once :: ['home']
+PASS normal step 2 hide@300 via freeze: no page errors
+PASS normal step 2 hide@300 via freeze: journal updated on the wall clock while hidden (affirmation) :: {'date': '2026-11-19', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '', 'actionDone': False, 'affirmation': '오늘 하루를 지나온 것만으로 충분합니다.'}
+PASS normal step 2 hide@1700 via touch: nothing new appears or is announced while hidden :: []
+PASS normal step 2 hide@1700 via touch: CSS transitions paused and still (2 running at hide)
+FAIL normal step 2 hide@1700 via touch: step 2 shown-time offsets = baseline :: off: [('tools', 1700, 2900), ('cont', 1700, 3300)]
+PASS normal step 2 hide@1700 via touch: step 3 shown-time offsets = baseline :: 5 beats, e.g. build@700, in@731, live@731, live@731, cont@3100
+PASS normal step 2 hide@1700 via touch: reached home once :: ['home']
+PASS normal step 2 hide@1700 via touch: no page errors
+PASS normal step 2 hide@2950 via vis: nothing new appears or is announced while hidden :: []
+PASS normal step 2 hide@2950 via vis: CSS transitions paused and still (3 running at hide)
+FAIL normal step 2 hide@2950 via vis: step 2 shown-time offsets = baseline :: off: [('cont', 2950, 3300)]
+PASS normal step 2 hide@2950 via vis: step 3 shown-time offsets = baseline :: 5 beats, e.g. build@700, in@729, live@729, live@729, cont@3100
+PASS normal step 2 hide@2950 via vis: reached home once :: ['home']
+PASS normal step 2 hide@2950 via vis: no page errors
+FAIL normal step 3 hide@300 via page: nothing new appears or is announced while hidden :: [['build', 8531, 3, None]]
+FAIL normal step 3 hide@300 via page: CSS transitions paused and still (4 running at hide) :: gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-step 1->0; gone: opacity@s9-tools 1->0
+FAIL normal step 3 hide@300 via page: step 3 shown-time offsets = baseline :: off: [('build', 300, 700), ('in', 300, 725), ('live', 300, 725), ('live', 300, 725), ('cont', 300, 3100)]
+PASS normal step 3 hide@300 via page: step 4 shown-time offsets = baseline :: 5 beats, e.g. build@700, in@717, live@717, live@717, cont@2500
+PASS normal step 3 hide@300 via page: reached home once :: ['home']
+PASS normal step 3 hide@300 via page: no page errors
+PASS normal step 3 hide@1900 via blur: nothing new appears or is announced while hidden :: []
+PASS normal step 3 hide@1900 via blur: CSS transitions paused and still (2 running at hide)
+FAIL normal step 3 hide@1900 via blur: step 3 shown-time offsets = baseline :: off: [('cont', 1900, 3100)]
+PASS normal step 3 hide@1900 via blur: step 4 shown-time offsets = baseline :: 5 beats, e.g. build@700, in@728, live@728, live@728, cont@2500
+PASS normal step 3 hide@1900 via blur: reached home once :: ['home']
+PASS normal step 3 hide@1900 via blur: no page errors
+FAIL normal step 4 hide@300 via freeze: nothing new appears or is announced while hidden :: [['build', 11801, 4, None]]
+FAIL normal step 4 hide@300 via freeze: CSS transitions paused and still (3 running at hide) :: gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-step 1->0
+FAIL normal step 4 hide@300 via freeze: step 4 shown-time offsets = baseline :: off: [('build', 300, 700), ('in', 300, 721), ('live', 300, 721), ('live', 300, 721), ('cont', 300, 2500)]
+PASS normal step 4 hide@300 via freeze: step 5 shown-time offsets = baseline :: 8 beats, e.g. build@700, in@727, live@727, live@727, live@1500, live@1500
+PASS normal step 4 hide@300 via freeze: reached home once :: ['home']
+PASS normal step 4 hide@300 via freeze: no page errors
+PASS normal step 4 hide@300 via freeze: journal updated on the wall clock while hidden (action) :: {'date': '2026-11-19', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요', 'actionDone': False, 'affirmation': '당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다.'}
+PASS normal step 4 hide@1600 via touch: nothing new appears or is announced while hidden :: []
+PASS normal step 4 hide@1600 via touch: CSS transitions paused and still (2 running at hide)
+FAIL normal step 4 hide@1600 via touch: step 4 shown-time offsets = baseline :: off: [('cont', 1600, 2500)]
+PASS normal step 4 hide@1600 via touch: step 5 shown-time offsets = baseline :: 8 beats, e.g. build@700, in@717, live@717, live@717, live@1500, live@1500
+PASS normal step 4 hide@1600 via touch: reached home once :: ['home']
+PASS normal step 4 hide@1600 via touch: no page errors
+FAIL normal step 5 hide@300 via vis: nothing new appears or is announced while hidden :: [['build', 14521, 5, None]]
+FAIL normal step 5 hide@300 via vis: CSS transitions paused and still (3 running at hide) :: opacity@g0-btn moved 100->0; gone: opacity@s9-next 1->0; gone: opacity@s9-step 1->0
+FAIL normal step 5 hide@300 via vis: step 5 shown-time offsets = baseline :: off: [('build', 300, 700), ('in', 300, 725), ('live', 300, 725), ('live', 300, 725)]
+PASS normal step 5 hide@300 via vis: step 6 shown-time offsets = baseline :: 9 beats, e.g. build@700, line@701, line@701, in@723, live@761, line@3301
+PASS normal step 5 hide@300 via vis: reached home once :: ['home']
+PASS normal step 5 hide@300 via vis: no page errors
+PASS normal step 5 hide@1000 via page: nothing new appears or is announced while hidden :: []
+PASS normal step 5 hide@1000 via page: CSS transitions paused and still (3 running at hide)
+PASS normal step 5 hide@1000 via page: step 5 shown-time offsets = baseline :: 8 beats, e.g. build@700, in@726, live@726, live@726, live@1500, live@1500
+PASS normal step 5 hide@1000 via page: step 6 shown-time offsets = baseline :: 9 beats, e.g. build@700, line@701, line@701, in@726, live@761, line@3301
+PASS normal step 5 hide@1000 via page: reached home once :: ['home']
+PASS normal step 5 hide@1000 via page: no page errors
+PASS normal step 5 hide@1700 via blur: nothing new appears or is announced while hidden :: []
+PASS normal step 5 hide@1700 via blur: CSS transitions paused and still (3 running at hide)
+FAIL normal step 5 hide@1700 via blur: step 5 shown-time offsets = baseline :: off: [('cont', 1700, 2400)]
+PASS normal step 5 hide@1700 via blur: step 6 shown-time offsets = baseline :: 9 beats, e.g. build@700, line@701, line@701, in@729, live@761, line@3301
+PASS normal step 5 hide@1700 via blur: reached home once :: ['home']
+PASS normal step 5 hide@1700 via blur: no page errors
+FAIL normal step 6 hide@300 via freeze: nothing new appears or is announced while hidden :: [['build', 17114, 6, None]]
+FAIL normal step 6 hide@300 via freeze: CSS transitions paused and still (4 running at hide) :: gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-note 1->0; gone: opacity@s9-step 1->0
+FAIL normal step 6 hide@300 via freeze: step 6 same beats as baseline :: got [('build', ''), ('in', ''), ('line', ''), ('line', ''), ('live', 'core'), ('line', ''), ('line', ''), ('live', 'core'), ('cont', '')] want [('build', ''), ('line', ''), ('line', ''), ('in', ''), ('live', 'core'), ('line', ''), ('line', ''), ('live', 'core'), ('cont', '')]
+PASS normal step 6 hide@300 via freeze: reached home once :: ['home']
+PASS normal step 6 hide@300 via freeze: no page errors
+PASS normal step 6 hide@1700 via touch: nothing new appears or is announced while hidden :: []
+PASS normal step 6 hide@1700 via touch: CSS transitions paused and still (4 running at hide)
+PASS normal step 6 hide@1700 via touch: step 6 shown-time offsets = baseline :: 9 beats, e.g. build@700, line@701, line@701, in@728, live@761, line@3301
+PASS normal step 6 hide@1700 via touch: reached home once :: ['home']
+PASS normal step 6 hide@1700 via touch: no page errors
+PASS normal step 6 hide@4600 via vis: nothing new appears or is announced while hidden :: []
+PASS normal step 6 hide@4600 via vis: CSS transitions paused and still (6 running at hide)
+FAIL normal step 6 hide@4600 via vis: step 6 shown-time offsets = baseline :: off: [('cont', 4600, 5601)]
+PASS normal step 6 hide@4600 via vis: reached home once :: ['home']
+PASS normal step 6 hide@4600 via vis: no page errors
+PASS normal step 2 hide@800: card pre-render (400 ms) not held by hiding :: ['share', 'wallpaper']
+FAIL reduced step 1 hide@600 via page: nothing new appears or is announced while hidden :: [['live', 805, 1, ['s9', '당신은 새로운 Verse에 착륙했습니다.']], ['whole', 805, 1, None]]
+PASS reduced step 1 hide@600 via page: CSS transitions paused and still (3 running at hide)
+FAIL reduced step 1 hide@600 via page: step 1 shown-time offsets = baseline :: off: [('live', 571, 699), ('whole', 571, 699), ('cont', 600, 1999)]
+PASS reduced step 1 hide@600 via page: step 2 shown-time offsets = baseline :: 6 beats, e.g. build@350, in@380, live@380, live@380, tools@1450, cont@1650
+PASS reduced step 1 hide@600 via page: reached home once :: ['home']
+PASS reduced step 1 hide@600 via page: no page errors
+PASS reduced step 1 hide@1500 via blur: nothing new appears or is announced while hidden :: []
+PASS reduced step 1 hide@1500 via blur: CSS transitions paused and still (3 running at hide)
+FAIL reduced step 1 hide@1500 via blur: step 1 shown-time offsets = baseline :: off: [('cont', 1500, 1999)]
+PASS reduced step 1 hide@1500 via blur: step 2 shown-time offsets = baseline :: 6 beats, e.g. build@350, in@381, live@381, live@381, tools@1450, cont@1650
+PASS reduced step 1 hide@1500 via blur: reached home once :: ['home']
+PASS reduced step 1 hide@1500 via blur: no page errors
+FAIL reduced step 2 hide@200 via freeze: nothing new appears or is announced while hidden :: [['build', 2655, 2, None]]
+FAIL reduced step 2 hide@200 via freeze: CSS transitions paused and still (4 running at hide) :: gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-part 1->0; gone: opacity@s9-step 1->0
+FAIL reduced step 2 hide@200 via freeze: step 2 shown-time offsets = baseline :: off: [('build', 200, 350), ('in', 200, 369), ('live', 200, 369), ('live', 200, 369), ('tools', 200, 1450), ('cont', 200, 1650)]
+PASS reduced step 2 hide@200 via freeze: step 3 shown-time offsets = baseline :: 5 beats, e.g. build@350, in@375, live@375, live@375, cont@1550
+PASS reduced step 2 hide@200 via freeze: reached home once :: ['home']
+PASS reduced step 2 hide@200 via freeze: no page errors
+PASS reduced step 2 hide@200 via freeze: journal updated on the wall clock while hidden (affirmation) :: {'date': '2026-11-19', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '', 'actionDone': False, 'affirmation': '당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다.'}
+PASS reduced step 2 hide@1300 via touch: nothing new appears or is announced while hidden :: []
+PASS reduced step 2 hide@1300 via touch: CSS transitions paused and still (1 running at hide)
+FAIL reduced step 2 hide@1300 via touch: step 2 shown-time offsets = baseline :: off: [('tools', 1300, 1450), ('cont', 1300, 1650)]
+PASS reduced step 2 hide@1300 via touch: step 3 shown-time offsets = baseline :: 5 beats, e.g. build@350, in@367, live@367, live@367, cont@1550
+PASS reduced step 2 hide@1300 via touch: reached home once :: ['home']
+PASS reduced step 2 hide@1300 via touch: no page errors
+FAIL reduced step 3 hide@200 via vis: nothing new appears or is announced while hidden :: [['build', 4500, 3, None]]
+FAIL reduced step 3 hide@200 via vis: CSS transitions paused and still (4 running at hide) :: gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-step 1->0; gone: opacity@s9-tools 1->0
+FAIL reduced step 3 hide@200 via vis: step 3 shown-time offsets = baseline :: off: [('build', 200, 350), ('in', 200, 375), ('live', 200, 375), ('live', 200, 375), ('cont', 200, 1550)]
+PASS reduced step 3 hide@200 via vis: step 4 shown-time offsets = baseline :: 5 beats, e.g. build@350, in@370, live@370, live@370, cont@1250
+PASS reduced step 3 hide@200 via vis: reached home once :: ['home']
+PASS reduced step 3 hide@200 via vis: no page errors
+PASS reduced step 3 hide@1000 via page: nothing new appears or is announced while hidden :: []
+PASS reduced step 3 hide@1000 via page: CSS transitions paused and still (1 running at hide)
+FAIL reduced step 3 hide@1000 via page: step 3 shown-time offsets = baseline :: off: [('cont', 1000, 1550)]
+PASS reduced step 3 hide@1000 via page: step 4 shown-time offsets = baseline :: 5 beats, e.g. build@350, in@371, live@371, live@371, cont@1250
+PASS reduced step 3 hide@1000 via page: reached home once :: ['home']
+PASS reduced step 3 hide@1000 via page: no page errors
+FAIL reduced step 4 hide@200 via blur: nothing new appears or is announced while hidden :: [['build', 6282, 4, None]]
+FAIL reduced step 4 hide@200 via blur: CSS transitions paused and still (3 running at hide) :: gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-step 1->0
+FAIL reduced step 4 hide@200 via blur: step 4 shown-time offsets = baseline :: off: [('build', 200, 350), ('in', 200, 369), ('live', 200, 369), ('live', 200, 369), ('cont', 200, 1250)]
+PASS reduced step 4 hide@200 via blur: step 5 shown-time offsets = baseline :: 8 beats, e.g. build@350, in@380, live@380, live@380, live@1500, live@1500
+PASS reduced step 4 hide@200 via blur: reached home once :: ['home']
+PASS reduced step 4 hide@200 via blur: no page errors
+PASS reduced step 4 hide@200 via blur: journal updated on the wall clock while hidden (action) :: {'date': '2026-11-19', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '내일, 책상 위 한 곳만 정리해보세요', 'actionDone': False, 'affirmation': '당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다.'}
+PASS reduced step 4 hide@800 via freeze: nothing new appears or is announced while hidden :: []
+PASS reduced step 4 hide@800 via freeze: CSS transitions paused and still (1 running at hide)
+FAIL reduced step 4 hide@800 via freeze: step 4 shown-time offsets = baseline :: off: [('cont', 800, 1250)]
+PASS reduced step 4 hide@800 via freeze: step 5 shown-time offsets = baseline :: 8 beats, e.g. build@350, in@367, live@367, live@367, live@1500, live@1500
+PASS reduced step 4 hide@800 via freeze: reached home once :: ['home']
+PASS reduced step 4 hide@800 via freeze: no page errors
+FAIL reduced step 5 hide@200 via touch: nothing new appears or is announced while hidden :: [['build', 7697, 5, None]]
+FAIL reduced step 5 hide@200 via touch: CSS transitions paused and still (3 running at hide) :: gone: opacity@s9-next 1->0; gone: opacity@s9-step 1->0
+FAIL reduced step 5 hide@200 via touch: step 5 shown-time offsets = baseline :: off: [('build', 200, 350), ('in', 200, 375), ('live', 200, 375), ('live', 200, 375)]
+PASS reduced step 5 hide@200 via touch: step 6 shown-time offsets = baseline :: 9 beats, e.g. build@350, line@351, line@351, in@367, live@411, line@1651
+PASS reduced step 5 hide@200 via touch: reached home once :: ['home']
+PASS reduced step 5 hide@200 via touch: no page errors
+PASS reduced step 5 hide@1600 via vis: nothing new appears or is announced while hidden :: []
+PASS reduced step 5 hide@1600 via vis: CSS transitions paused and still (2 running at hide)
+FAIL reduced step 5 hide@1600 via vis: step 5 shown-time offsets = baseline :: off: [('cont', 1600, 1950)]
+PASS reduced step 5 hide@1600 via vis: step 6 shown-time offsets = baseline :: 9 beats, e.g. build@350, line@351, line@351, in@379, live@411, line@1651
+PASS reduced step 5 hide@1600 via vis: reached home once :: ['home']
+PASS reduced step 5 hide@1600 via vis: no page errors
+FAIL reduced step 6 hide@200 via page: nothing new appears or is announced while hidden :: [['build', 9854, 6, None]]
+FAIL reduced step 6 hide@200 via page: CSS transitions paused and still (3 running at hide) :: gone: opacity@g0-btn 1->0; gone: opacity@s9-next 1->0; gone: opacity@s9-note 1->0
+FAIL reduced step 6 hide@200 via page: step 6 same beats as baseline :: got [('build', ''), ('in', ''), ('line', ''), ('line', ''), ('live', 'core'), ('line', ''), ('line', ''), ('live', 'core'), ('cont', '')] want [('build', ''), ('line', ''), ('line', ''), ('in', ''), ('live', 'core'), ('line', ''), ('line', ''), ('live', 'core'), ('cont', '')]
+PASS reduced step 6 hide@200 via page: reached home once :: ['home']
+PASS reduced step 6 hide@200 via page: no page errors
+PASS reduced step 6 hide@2700 via blur: nothing new appears or is announced while hidden :: []
+PASS reduced step 6 hide@2700 via blur: CSS transitions paused and still (3 running at hide)
+FAIL reduced step 6 hide@2700 via blur: step 6 shown-time offsets = baseline :: off: [('cont', 2700, 3251)]
+PASS reduced step 6 hide@2700 via blur: reached home once :: ['home']
+PASS reduced step 6 hide@2700 via blur: no page errors
+PASS mail reply at 1000 (no hide): note at 1000 says sent, 계속 900 later :: [(1000, '내일 아침, 이메일로 찾아갈게요.')] cont 1900
+PASS mail no reply via vis: nothing while hidden :: []
+FAIL mail no reply via vis: timeout note at 8000 shown ms (준비 중), 계속 at 8900 :: [(3000, '준비 중이메일은 이 기기에 기억해 둘게요.')] cont 3900
+PASS mail no reply via vis: no page errors
+PASS mail no reply via freeze: nothing while hidden :: []
+FAIL mail no reply via freeze: timeout note at 8000 shown ms (준비 중), 계속 at 8900 :: [(3000, '준비 중이메일은 이 기기에 기억해 둘게요.')] cont 3900
+PASS mail no reply via freeze: no page errors
+PASS mail no reply via blur: nothing while hidden :: []
+FAIL mail no reply via blur: timeout note at 8000 shown ms (준비 중), 계속 at 8900 :: [(3000, '준비 중이메일은 이 기기에 기억해 둘게요.')] cont 3900
+PASS mail no reply via blur: no page errors
+PASS mail reply while hidden (sent) via vis: nothing shown while hidden :: []
+FAIL mail reply while hidden (sent) via vis: honoured on return (its words, not the timeout's) :: [(2000, 0, '준비 중이메일은 이 기기에 기억해 둘게요.')]
+PASS mail reply while hidden (sent) via vis: 계속 900 shown ms after return :: 900
+PASS mail reply while hidden (error) via page: nothing shown while hidden :: []
+FAIL mail reply while hidden (error) via page: honoured on return (its words, not the timeout's) :: [(2000, 0, '준비 중이메일은 이 기기에 기억해 둘게요.')]
+PASS mail reply while hidden (error) via page: 계속 900 shown ms after return :: 900
+PASS mail reply while hidden (sent) via touch: nothing shown while hidden :: []
+FAIL mail reply while hidden (sent) via touch: honoured on return (its words, not the timeout's) :: [(2000, 0, '준비 중이메일은 이 기기에 기억해 둘게요.')]
+PASS mail reply while hidden (sent) via touch: 계속 900 shown ms after return :: 900
+PASS repeat: double click on 계속 (steps 1-4) moves one step each :: [1, 2, 3, 4, 5]
+PASS repeat: double click on 받기 + two more submits send one mail :: 1
+PASS repeat: double click on step 5 계속 moves one step :: [1, 2, 3, 4, 5, 6]
+PASS repeat: double click on 홈으로 goes home once :: ['home']
+PASS repeat: journal has one entry
+PASS repeat: no page errors
+PASS repeat: Enter, Enter, Space on 계속 / double click on 건너뛰기: one step each, no mail :: [1, 2, 3, 4, 5, 6]
+PASS repeat: Enter twice on 홈으로 goes home once :: ['home']
+PASS repeat (keyboard): no page errors
+PASS repeat: skip during a pending mail reply, then the reply: one step 6, no extra 계속 :: [1, 2, 3, 4, 5, 6]
+
+223 checks, 54 failed; hide cases 28

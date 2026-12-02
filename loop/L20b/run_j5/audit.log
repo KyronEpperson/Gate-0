@@ -1,0 +1,12 @@
+[320x568] started in a worker process
+[360x740] started in a worker process
+[390x844] started in a worker process
+[414x896] started in a worker process
+[844x390] started in a worker process
+[320x568] done: 82 measurements, 1 not driven
+[360x740] done: 85 measurements, 0 not driven
+[844x390] done: 85 measurements, 0 not driven
+[390x844] done: 85 measurements, 0 not driven
+[414x896] done: 85 measurements, 0 not driven
+
+422 state measurements, 8 issues, 1 scenario(s) not driven, 295 s -> /home/claude/gate0_app/loop/L20b/run_j5/report.txt

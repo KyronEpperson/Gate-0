@@ -1,0 +1,268 @@
+make_harness: test/arrival/index.html: same
+PASS colours: src/screens/s9.css uses tokens only
+PASS colours: src/screens/s9.js uses tokens only
+PASS plain: step 1 no horizontal scroll at 390px
+PASS plain: step 2 no horizontal scroll at 390px
+PASS plain: share image size (1080, 1350)
+PASS plain: share download link (blob, filename)
+PASS plain: share press-and-hold hint
+PASS plain: wallpaper image size (1170, 2532)
+PASS plain: wallpaper download link (blob, filename)
+PASS plain: wallpaper press-and-hold hint
+PASS plain: step 3 no horizontal scroll at 390px
+PASS plain: step 4 no horizontal scroll at 390px
+PASS plain: checkbox sets actionAccepted
+PASS plain: step 5 no horizontal scroll at 390px
+PASS plain: invalid email gets a gentle note, no mail call
+PASS plain: mail note
+PASS plain: mail.subscribe got STATE/VEHICLE/ACTION
+PASS plain: email remembered
+PASS plain: step 6 no horizontal scroll at 390px
+PASS plain: home button goes to home
+PASS plain: no page errors
+PASS plain: affirmation from the plain pool
+PASS plain: future note from fallback drafts
+PASS plain: action from the small-move pool
+PASS plain: journal entry matches schema
+PASS copy: '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.' is in the handoff verbatim
+PASS copy: '오늘의 확언' is in the handoff verbatim
+PASS copy: '미래의 나로부터' is in the handoff verbatim
+PASS copy: '내일의 작은 이동' is in the handoff verbatim
+PASS copy: '내일 해볼게요' is in the handoff verbatim
+PASS copy: '아침 도착 리포트 받기' is in the handoff verbatim
+PASS copy: '준비 중' is in the handoff verbatim
+PASS copy: '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.' is in the handoff verbatim
+PASS copy: '눈을 감으면, 여행은 계속됩니다.' is in the handoff verbatim
+PASS plain: step 1 shows '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.' exactly
+PASS plain: step 2 shows '오늘의 확언' exactly
+PASS plain: step 3 shows '미래의 나로부터' exactly
+PASS plain: step 4 shows '내일의 작은 이동' exactly
+PASS plain: step 4 shows '내일 해볼게요' exactly
+PASS plain: step 5 shows '아침 도착 리포트 받기' exactly
+PASS plain: step 6 shows '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.' exactly
+PASS plain: step 6 shows '눈을 감으면, 여행은 계속됩니다.' exactly
+PASS plain: '준비 중' shown when mail is pending
+PASS plain: no 'Don't Panic'
+PASS plain: no 'Verse Jumping'
+PASS plain: no '비우기'
+PASS plain: no '치료'
+PASS plain: no '우울'
+PASS hopeful-return: step 1 no horizontal scroll at 390px
+PASS hopeful-return: step 2 no horizontal scroll at 390px
+PASS hopeful-return: step 3 no horizontal scroll at 390px
+PASS hopeful-return: step 4 no horizontal scroll at 390px
+PASS hopeful-return: checkbox sets actionAccepted
+PASS hopeful-return: step 5 no horizontal scroll at 390px
+PASS hopeful-return: step 6 no horizontal scroll at 390px
+PASS hopeful-return: home button goes to home
+PASS hopeful-return: no page errors
+PASS return visit: email prefilled
+PASS hopeful-return: affirmation from the hopeful pool
+PASS hopeful-return: future note from fallback drafts
+PASS hopeful-return: action from the small-move pool
+PASS hopeful-return: journal entry matches schema
+PASS return visit: journal now has 2 entries
+PASS return visit: skipped email -> no mail call, session.email empty
+PASS heavy: step 1 no horizontal scroll at 390px
+PASS heavy: step 2 no horizontal scroll at 390px
+PASS heavy: step 3 no horizontal scroll at 390px
+PASS heavy: step 4 no horizontal scroll at 390px
+PASS heavy: checkbox sets actionAccepted
+PASS heavy: step 5 no horizontal scroll at 390px
+PASS heavy: invalid email gets a gentle note, no mail call
+PASS heavy: mail note
+PASS heavy: mail.subscribe got STATE/VEHICLE/ACTION
+PASS heavy: email remembered
+PASS heavy: step 6 no horizontal scroll at 390px
+PASS heavy: home button goes to home
+PASS heavy: no page errors
+PASS heavy: affirmation from the heavy pool
+PASS heavy: future note from fallback drafts
+PASS heavy: action from the small-move pool
+PASS heavy: journal entry matches schema
+PASS heavy: summary is the first 20 characters
+PASS wish-love: step 1 no horizontal scroll at 390px
+PASS wish-love: step 2 no horizontal scroll at 390px
+PASS wish-love: Web Share called with PNG files
+PASS wish-love: no fallback preview when share works
+PASS wish-love: step 3 no horizontal scroll at 390px
+PASS wish-love: step 4 no horizontal scroll at 390px
+PASS wish-love: checkbox sets actionAccepted
+PASS wish-love: step 5 no horizontal scroll at 390px
+PASS wish-love: invalid email gets a gentle note, no mail call
+PASS wish-love: mail note
+PASS wish-love: mail.subscribe got STATE/VEHICLE/ACTION
+PASS wish-love: email remembered
+PASS wish-love: step 6 no horizontal scroll at 390px
+PASS wish-love: home button goes to home
+PASS wish-love: no page errors
+PASS wish-love: affirmation from the wish/love pool
+PASS wish-love: future note is one of her own answers
+PASS wish-love: action from the small-move pool
+PASS wish-love: journal entry matches schema
+PASS wish-career: step 1 no horizontal scroll at 390px
+PASS wish-career: step 2 no horizontal scroll at 390px
+PASS wish-career: step 3 no horizontal scroll at 390px
+PASS wish-career: step 4 no horizontal scroll at 390px
+PASS wish-career: checkbox sets actionAccepted
+PASS wish-career: step 5 no horizontal scroll at 390px
+PASS wish-career: invalid email gets a gentle note, no mail call
+PASS wish-career: mail note
+PASS wish-career: mail.subscribe got STATE/VEHICLE/ACTION
+PASS wish-career: email remembered
+PASS wish-career: step 6 no horizontal scroll at 390px
+PASS wish-career: home button goes to home
+PASS wish-career: no page errors
+PASS wish-career: affirmation from the wish/career pool
+PASS wish-career: future note is one of her own answers
+PASS wish-career: action from the small-move pool
+PASS wish-career: journal entry matches schema
+PASS wish-self: step 1 no horizontal scroll at 390px
+PASS wish-self: step 2 no horizontal scroll at 390px
+PASS wish-self: step 3 no horizontal scroll at 390px
+PASS wish-self: step 4 no horizontal scroll at 390px
+PASS wish-self: checkbox sets actionAccepted
+PASS wish-self: step 5 no horizontal scroll at 390px
+PASS wish-self: invalid email gets a gentle note, no mail call
+PASS wish-self: mail note
+PASS wish-self: mail.subscribe got STATE/VEHICLE/ACTION
+PASS wish-self: email remembered
+PASS wish-self: step 6 no horizontal scroll at 390px
+PASS wish-self: home button goes to home
+PASS wish-self: no page errors
+PASS wish-self: affirmation from the wish/self pool
+PASS wish-self: future note is one of her own answers
+PASS wish-self: action from the small-move pool
+PASS wish-self: journal entry matches schema
+PASS wish-other: step 1 no horizontal scroll at 390px
+PASS wish-other: step 2 no horizontal scroll at 390px
+PASS wish-other: step 3 no horizontal scroll at 390px
+PASS wish-other: step 4 no horizontal scroll at 390px
+PASS wish-other: checkbox sets actionAccepted
+PASS wish-other: step 5 no horizontal scroll at 390px
+PASS wish-other: invalid email gets a gentle note, no mail call
+PASS wish-other: mail note
+PASS wish-other: mail.subscribe got STATE/VEHICLE/ACTION
+PASS wish-other: email remembered
+PASS wish-other: step 6 no horizontal scroll at 390px
+PASS wish-other: home button goes to home
+PASS wish-other: no page errors
+PASS wish-other: affirmation from the wish/other pool
+PASS wish-other: future note is one of her own answers
+PASS wish-other: action from the small-move pool
+PASS wish-other: journal entry matches schema
+PASS reduced-slot: step 1 no horizontal scroll at 390px
+PASS reduced-slot: step 2 no horizontal scroll at 390px
+PASS reduced-slot: share image size (1080, 1350)
+PASS reduced-slot: share download link (blob, filename)
+PASS reduced-slot: share press-and-hold hint
+PASS reduced-slot: wallpaper image size (1170, 2532)
+PASS reduced-slot: wallpaper download link (blob, filename)
+PASS reduced-slot: wallpaper press-and-hold hint
+PASS reduced-slot: step 3 no horizontal scroll at 390px
+PASS reduced-slot: step 4 no horizontal scroll at 390px
+PASS reduced-slot: checkbox sets actionAccepted
+PASS reduced-slot: step 5 no horizontal scroll at 390px
+PASS reduced-slot: invalid email gets a gentle note, no mail call
+PASS reduced-slot: mail note
+PASS reduced-slot: mail.subscribe got STATE/VEHICLE/ACTION
+PASS reduced-slot: email remembered
+PASS reduced-slot: step 6 no horizontal scroll at 390px
+PASS reduced-slot: home button goes to home
+PASS reduced-slot: no page errors
+PASS reduced-slot: affirmation from the plain pool
+PASS reduced-slot: future note is one of her own answers
+PASS reduced-slot: action from the small-move pool
+PASS reduced-slot: journal entry matches schema
+PASS reduced-slot: empty text -> empty summary
+PASS copy: '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.' is in the handoff verbatim
+PASS copy: '오늘의 확언' is in the handoff verbatim
+PASS copy: '미래의 나로부터' is in the handoff verbatim
+PASS copy: '내일의 작은 이동' is in the handoff verbatim
+PASS copy: '내일 해볼게요' is in the handoff verbatim
+PASS copy: '아침 도착 리포트 받기' is in the handoff verbatim
+PASS copy: '준비 중' is in the handoff verbatim
+PASS copy: '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.' is in the handoff verbatim
+PASS copy: '눈을 감으면, 여행은 계속됩니다.' is in the handoff verbatim
+PASS reduced-slot: step 1 shows '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.' exactly
+PASS reduced-slot: step 2 shows '오늘의 확언' exactly
+PASS reduced-slot: step 3 shows '미래의 나로부터' exactly
+PASS reduced-slot: step 4 shows '내일의 작은 이동' exactly
+PASS reduced-slot: step 4 shows '내일 해볼게요' exactly
+PASS reduced-slot: step 5 shows '아침 도착 리포트 받기' exactly
+PASS reduced-slot: step 6 shows '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.' exactly
+PASS reduced-slot: step 6 shows '눈을 감으면, 여행은 계속됩니다.' exactly
+PASS reduced-slot: '준비 중' shown when mail is pending
+PASS reduced-slot: no 'Don't Panic'
+PASS reduced-slot: no 'Verse Jumping'
+PASS reduced-slot: no '비우기'
+PASS reduced-slot: no '치료'
+PASS reduced-slot: no '우울'
+PASS w360: step 1 no horizontal scroll at 360px
+PASS w360: step 2 no horizontal scroll at 360px
+PASS w360: step 3 no horizontal scroll at 360px
+PASS w360: step 4 no horizontal scroll at 360px
+PASS w360: checkbox sets actionAccepted
+PASS w360: step 5 no horizontal scroll at 360px
+PASS w360: invalid email gets a gentle note, no mail call
+PASS w360: mail note
+PASS w360: mail.subscribe got STATE/VEHICLE/ACTION
+PASS w360: email remembered
+PASS w360: step 6 no horizontal scroll at 360px
+PASS w360: home button goes to home
+PASS w360: no page errors
+PASS w360: affirmation from the wish/career pool
+PASS w360: future note is one of her own answers
+PASS w360: action from the small-move pool
+PASS w360: journal entry matches schema
+PASS copy: '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.' is in the handoff verbatim
+PASS copy: '오늘의 확언' is in the handoff verbatim
+PASS copy: '미래의 나로부터' is in the handoff verbatim
+PASS copy: '내일의 작은 이동' is in the handoff verbatim
+PASS copy: '내일 해볼게요' is in the handoff verbatim
+PASS copy: '아침 도착 리포트 받기' is in the handoff verbatim
+PASS copy: '준비 중' is in the handoff verbatim
+PASS copy: '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.' is in the handoff verbatim
+PASS copy: '눈을 감으면, 여행은 계속됩니다.' is in the handoff verbatim
+PASS w360: step 1 shows '도착했습니다. 당신은 새로운 Verse에 착륙했습니다.' exactly
+PASS w360: step 2 shows '오늘의 확언' exactly
+PASS w360: step 3 shows '미래의 나로부터' exactly
+PASS w360: step 4 shows '내일의 작은 이동' exactly
+PASS w360: step 4 shows '내일 해볼게요' exactly
+PASS w360: step 5 shows '아침 도착 리포트 받기' exactly
+PASS w360: step 6 shows '이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.' exactly
+PASS w360: step 6 shows '눈을 감으면, 여행은 계속됩니다.' exactly
+PASS w360: '준비 중' shown when mail is pending
+PASS w360: no 'Don't Panic'
+PASS w360: no 'Verse Jumping'
+PASS w360: no '비우기'
+PASS w360: no '치료'
+PASS w360: no '우울'
+PASS mail-sent: step 1 no horizontal scroll at 390px
+PASS mail-sent: step 2 no horizontal scroll at 390px
+PASS mail-sent: step 3 no horizontal scroll at 390px
+PASS mail-sent: step 4 no horizontal scroll at 390px
+PASS mail-sent: checkbox sets actionAccepted
+PASS mail-sent: step 5 no horizontal scroll at 390px
+PASS mail-sent: invalid email gets a gentle note, no mail call
+PASS mail-sent: mail note
+PASS mail-sent: mail.subscribe got STATE/VEHICLE/ACTION
+PASS mail-sent: email remembered
+PASS mail-sent: step 6 no horizontal scroll at 390px
+PASS mail-sent: home button goes to home
+PASS mail-sent: no page errors
+PASS mail-error: step 1 no horizontal scroll at 390px
+PASS mail-error: step 2 no horizontal scroll at 390px
+PASS mail-error: step 3 no horizontal scroll at 390px
+PASS mail-error: step 4 no horizontal scroll at 390px
+PASS mail-error: checkbox sets actionAccepted
+PASS mail-error: step 5 no horizontal scroll at 390px
+PASS mail-error: invalid email gets a gentle note, no mail call
+PASS mail-error: mail note
+PASS mail-error: mail.subscribe got STATE/VEHICLE/ACTION
+PASS mail-error: email remembered
+PASS mail-error: step 6 no horizontal scroll at 390px
+PASS mail-error: home button goes to home
+PASS mail-error: no page errors
+
+265/265 checks passed

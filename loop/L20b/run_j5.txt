@@ -1,0 +1,17 @@
+unit_audit: 5/5 passed
+audit: /home/claude/gate0_app/test/layout/audit.py --page /home/claude/gate0_app/loop/L20b/index.html --out /home/claude/gate0_app/loop/L20b/run_j5 --no-crops --jobs 5 --sizes 320x568,360x740,390x844,414x896,844x390
+  [390x844] done: 85 measurements, 0 not driven
+  [414x896] done: 85 measurements, 0 not driven
+  422 state measurements, 8 issues, 1 scenario(s) not driven, 295 s -> /home/claude/gate0_app/loop/L20b/run_j5/report.txt
+
+NOT DRIVEN 320x568 s1: Error: Clock.pause_at: Error: Cannot fast-forward to the past
+    at ClockController._innerFastForwardTo (eval at evaluate (:311:30), <anonymous>:201:13)
+    at ClockController.pauseAt (eval at evaluate (:31
+
+layout: 422 measurements, 206 findings; baseline 206 in scope (of 206), matched 206; new 0, worse 0, gone 0, page errors 0, not driven 1; 296 s; report /home/claude/gate0_app/loop/L20b/run_j5
+layout: FAIL
+
+real	15m29.780s
+user	0m54.320s
+sys	0m10.514s
+exit 2

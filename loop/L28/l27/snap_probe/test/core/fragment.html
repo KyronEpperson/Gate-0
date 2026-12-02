@@ -1,0 +1,2981 @@
+<title>Gate 0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Josefin+Sans:wght@300;400&display=swap">
+<style>
+/* Gate 0 tokens — the only colours in the app (handoff section 3), plus black/white alpha. */
+:root {
+  --bg: #1B1A3A;      /* 메인 배경 다크 네이비 */
+  --card: #26254D;    /* 카드/보조 배경 */
+  --text2: #C9B6E4;   /* 보조 텍스트 라벤더 */
+  --gold: #F4C95D;    /* 포인트 골드 */
+  --cream: #FBF9F6;   /* 밝은 화면용 크림 */
+
+  /* Type: Korean storybook serif for reading, a Latin display face for signage. */
+  --font-ko: "Gowun Batang", "Nanum Myeongjo", "Noto Serif KR", "Noto Serif CJK KR", "AppleMyungjo", "Batang", serif;
+  --font-sign: "Josefin Sans", "Futura", "Century Gothic", "Gowun Batang", sans-serif;
+
+  --fs-xs: 0.8125rem;   /* 13px  labels, tags */
+  --fs-sm: 0.9375rem;   /* 15px  secondary */
+  --fs-md: 1.0625rem;   /* 17px  body */
+  --fs-lg: 1.25rem;     /* 20px  lead lines */
+  --fs-xl: 1.5rem;      /* 24px  titles */
+  --fs-sign: 1.75rem;   /* 28px  signage */
+
+  --lh: 1.5;
+  --measure: 85%;
+  --pad: 20px;          /* side padding, never under 16px */
+  --tap: 48px;          /* touch target */
+  --radius: 14px;
+  --scrim: rgba(0, 0, 0, 0.5);   /* 40 to 60% black behind text on images */
+  --line: rgba(251, 249, 246, 0.14);
+  --fade: 700ms;
+  --ease: cubic-bezier(0.33, 0, 0.2, 1);
+}
+
+/* Gate 0 core styles: frame, layers, text rules, buttons, cards, image slots, transitions. */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--cream);
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-ko);
+  font-size: var(--fs-md);
+  line-height: var(--lh);
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+*, *::before, *::after { box-sizing: border-box; }
+
+/* ---------- phone frame: full-bleed on a phone, framed and centred on desktop */
+.g0-stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+.g0-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  isolation: isolate;
+}
+/* The faint glow of the shared background, as its own layer so a plain screen can turn it off. */
+.g0-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgba(201, 182, 228, 0.07), transparent 60%),
+    radial-gradient(90% 60% at 50% 110%, rgba(244, 201, 93, 0.05), transparent 70%);
+  transition: opacity 1.2s var(--ease);
+}
+/* Plain screens (S1, or any screen registered with {plain:true}): flat #1B1A3A with stars only. */
+.g0-frame[data-plain]::before,
+.g0-frame[data-plain] .g0-grain { opacity: 0; transition: none; }
+@media (min-width: 560px) and (min-height: 640px) {
+  .g0-stage {
+    background: radial-gradient(60% 60% at 50% 50%, rgba(38, 37, 77, 0.6), transparent 80%), var(--bg);
+  }
+  .g0-frame {
+    width: 390px;
+    height: min(844px, calc(100% - 48px));
+    border-radius: 36px;
+    border: 1px solid var(--line);
+    box-shadow: 0 0 0 8px rgba(0, 0, 0, 0.25), 0 30px 80px rgba(0, 0, 0, 0.45);
+  }
+}
+
+/* ---------- star layers (behind every screen) */
+.g0-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.g0-layer canvas, canvas.g0-stars-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.g0-stars2d, .g0-starsgl { transition: opacity 1.6s var(--ease); }
+.g0-frame[data-stars="gl"] .g0-stars2d { opacity: 0; }
+.g0-frame[data-stars="2d"] .g0-starsgl { opacity: 0; }
+.g0-frame[data-stars="off"] .g0-stars2d,
+.g0-frame[data-stars="off"] .g0-starsgl { opacity: 0; }
+
+/* Paper grain: a faint analogue texture over everything, never glossy. */
+.g0-grain {
+  z-index: 3;
+  transition: opacity 1.2s var(--ease);
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ---------- screens and the soft cross-fade */
+.g0-screens {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+.g0-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: max(var(--pad), env(safe-area-inset-top)) var(--pad) max(var(--pad), env(safe-area-inset-bottom));
+  overflow-x: hidden;
+  overflow-y: auto;
+  opacity: 1;
+  transition: opacity var(--fade) var(--ease);
+}
+.g0-screen.g0-entering { opacity: 0; }
+.g0-screen.g0-leaving { opacity: 0; pointer-events: none; transition-duration: 550ms; }
+.g0-fxcanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ---------- text rules (handoff 3): keep-all, 85% max width, line-height 1.5 */
+.g0-text, .g0-screen p, .g0-screen h1, .g0-screen h2, .g0-screen h3, .g0-screen li, .g0-screen label {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: var(--lh);
+}
+.g0-text {
+  max-width: var(--measure);
+  margin: 0 auto;
+  text-align: center;
+  color: var(--cream);
+}
+.g0-stanza + .g0-stanza { margin-top: 1.4em; }
+.g0-line { display: block; }
+.g0-line.g0-pending { opacity: 0; transform: translateY(4px); }
+.g0-line.g0-shown {
+  opacity: 1;
+  transform: none;
+  transition: opacity 1.4s var(--ease), transform 1.4s var(--ease);
+}
+.g0-muted { color: var(--text2); }
+.g0-gold { color: var(--gold); }
+.g0-title {
+  font-size: var(--fs-xl);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  margin: 0 auto;
+  max-width: var(--measure);
+  text-align: center;
+}
+.g0-sign {
+  font-family: var(--font-sign);
+  font-weight: 300;
+  font-size: var(--fs-sign);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-align: center;
+}
+
+/* ---------- buttons */
+.g0-btn {
+  appearance: none;
+  -webkit-appearance: none;
+  font: inherit;
+  min-height: var(--tap);
+  min-width: var(--tap);
+  border-radius: 999px;
+  cursor: pointer;
+  word-break: keep-all;
+  line-height: 1.3;
+  transition: background-color 0.4s var(--ease), color 0.4s var(--ease), border-color 0.4s var(--ease), opacity 0.4s;
+  -webkit-tap-highlight-color: transparent;
+}
+.g0-btn--primary {
+  padding: 12px 28px;
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid rgba(244, 201, 93, 0.7);
+  letter-spacing: 0.04em;
+}
+.g0-btn--primary:hover { background: rgba(244, 201, 93, 0.08); }
+.g0-btn--primary:active { background: rgba(244, 201, 93, 0.16); }
+.g0-btn--text {
+  padding: 10px 16px;
+  background: none;
+  border: none;
+  color: var(--text2);
+  opacity: 0.8;
+  font-size: var(--fs-sm);
+}
+.g0-btn--text:hover { opacity: 1; }
+.g0-btn[disabled] { opacity: 0.4; cursor: default; }
+
+/* ---------- focus states: visible on keyboard, quiet on touch */
+:focus { outline: none; }
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+.g0-btn:focus-visible { border-radius: 999px; }
+/* A heading or screen the core focuses on a screen change is not a control: never a ring, on touch or keys. */
+[data-g0-focus]:focus, [data-g0-focus]:focus-visible { outline: none; }
+/* Focus that came without a key press (a screen's own focus() after a tap, a tap on a field) shows no ring. */
+[data-g0-quiet]:focus, [data-g0-quiet]:focus-visible { outline: none; }
+
+/* ---------- cards */
+.g0-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 18px;
+  box-shadow: 0 1px 0 rgba(251, 249, 246, 0.04) inset, 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+.g0-card--choice {
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: var(--cream);
+  font: inherit;
+  cursor: pointer;
+  min-height: var(--tap);
+}
+.g0-card--choice:hover { border-color: rgba(201, 182, 228, 0.35); }
+
+/* ---------- form fields */
+.g0-input, .g0-textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--cream);
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  line-height: var(--lh);
+  word-break: keep-all;
+}
+.g0-input::placeholder, .g0-textarea::placeholder { color: rgba(201, 182, 228, 0.6); }
+.g0-input:focus-visible, .g0-textarea:focus-visible { border-color: var(--gold); outline-offset: 1px; }
+
+/* ---------- image slot: her illustration, full-bleed, under a 40 to 60% dark scrim */
+.g0-slot {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.g0-slot__img {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+.g0-slot__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6));
+}
+/* ---------- words over her picture (L27). A screen adds .g0-onpic to its root only once its picture has
+   actually loaded (its own preload); without a picture, or while it fails or is late, nothing here applies.
+   The full-screen layer is a light, even 42% so her art stays visible away from the words. Each line or
+   control that sits on it gets its own soft local backing of 30%, so behind the words the total is
+   1 - 0.58 x 0.70 = 59% black (inside her 40 to 60%): cream reads at about 5:1 on her brightest picture.
+   Backings never nest under one line (that would pass 60%). */
+.g0-onpic > .g0-slot .g0-slot__scrim {
+  background: linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42));
+}
+.g0-onpic > .g0-slot { animation: g0-pic-in 0.9s ease backwards; }
+@keyframes g0-pic-in { from { opacity: 0; } }
+.g0-onpic .g0-backed,
+.g0-onpic .g0-btn--primary,
+.g0-onpic .g0-btn--text {
+  background-color: rgba(0, 0, 0, 0.3);
+  box-shadow: 0 0 14px 8px rgba(0, 0, 0, 0.3);   /* the same 30% just past the edge, then a soft fall-off */
+  border-radius: 999px;
+}
+.g0-onpic .g0-backed { color: var(--cream); }
+.g0-onpic .g0-btn--primary,
+.g0-onpic .g0-btn--primary:hover,
+.g0-onpic .g0-btn--primary:active {
+  color: var(--cream);
+  background-color: rgba(0, 0, 0, 0.3);
+  border-color: var(--gold);                      /* gold edge on its 59% backing: about 3.6:1 */
+  box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3);   /* a wider halo: the 59% reaches past the gold edge too */
+}
+.g0-onpic .g0-btn--text,
+.g0-onpic .g0-btn--text:hover { color: var(--cream); opacity: 1; }
+/* A text control inside an already backed row uses the row's backing, never a second one. */
+.g0-onpic .g0-backed .g0-btn--text { background-color: transparent; box-shadow: none; }
+.g0-onpic .g0-btn[disabled] { opacity: 0.4; }
+
+/* Content sits above the image slot. Zero specificity (:where), so any rule a screen writes for its
+   own children, even a single class, wins over this default. */
+:where(.g0-screen) > :where(:not(.g0-slot, .g0-fxcanvas)) { position: relative; z-index: 1; }
+.g0-screen { z-index: 0; }
+
+/* ---------- placeholder for screens not built yet */
+.g0-placeholder { justify-content: center; align-items: center; }
+.g0-placeholder__box { text-align: center; }
+.g0-placeholder__id {
+  font-family: var(--font-sign);
+  letter-spacing: 0.3em;
+  color: var(--text2);
+  opacity: 0.7;
+  margin: 0 0 8px;
+}
+
+/* ---------- reduced motion: simple fades only */
+@media (prefers-reduced-motion: reduce) {
+  .g0-screen, .g0-screen.g0-leaving { transition-duration: 250ms; }
+  .g0-frame::before, .g0-grain { transition: none; }
+  .g0-line.g0-pending { transform: none; }
+  .g0-line.g0-shown { transition: opacity 0.6s linear; transform: none; }
+  .g0-stars2d, .g0-starsgl { transition: none; }
+}
+
+.g0-sr {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- #debug field diagnostic (only with location.hash "#debug"). A one-line strip on the bottom
+   edge, inside the band below every screen's text (screen bottom padding), so it covers no screen text
+   at 320-414 wide. It lets every tap through except on its own small "copy" control. */
+.g0-debug {
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  bottom: env(safe-area-inset-bottom, 0px);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 13px;
+  padding: 0 0 0 5px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.5);
+  color: var(--text2);
+  pointer-events: none;
+}
+.g0-debug__text {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 9px;
+  line-height: 13px;
+  white-space: pre;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.g0-debug__copy {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  height: 13px;
+  padding: 0 6px;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 9px;
+  line-height: 11px;
+  color: var(--gold);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+/* Gate0.ui.hold(root) fallback where getAnimations is missing: CSS animations under a held root wait. */
+.g0-held, .g0-held * { animation-play-state: paused !important; }
+/* The way-on control added to a screen that failed and offers nothing else. */
+.g0-wayout {
+  margin: auto auto 0;
+  text-align: center;
+}
+
+/* screens/home.css */
+/* Gate 0 — home */
+.g0-screen.home {
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+.home__top {
+  margin-top: 18vh;
+  margin-top: 18svh;
+}
+.home__sign {
+  margin: 0;
+  font-size: var(--fs-sign);
+  letter-spacing: 0.32em;
+  padding-left: 0.32em; /* balance the tracking so the word sits centred */
+}
+.home__ways {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+  max-width: var(--measure);
+  margin-bottom: 9vh;
+  margin-bottom: 9svh;
+}
+.home__trip { min-width: 200px; }
+.home__more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+.home__dot { color: var(--text2); opacity: 0.5; }
+
+/* over her home picture (root.g0-onpic, set only once the file has loaded): the sign and the lower row sit
+   on soft backings (core.css), cream like the row's controls */
+.g0-onpic .home__dot { color: var(--cream); opacity: 1; }
+
+</style>
+<div class="g0-stage">
+  <main class="g0-frame" data-g0-frame data-stars="2d" data-plain data-current="s1" lang="ko">
+    <div class="g0-layer g0-stars2d" aria-hidden="true"><canvas data-g0-stars2d></canvas></div>
+    <div class="g0-layer g0-starsgl" data-g0-starsgl aria-hidden="true"></div>
+    <div class="g0-screens" data-g0-screens></div>
+    <div class="g0-layer g0-announce"><p class="g0-sr" data-g0-announce aria-live="polite" aria-atomic="true"></p></div>
+    <div class="g0-layer g0-grain" aria-hidden="true"></div>
+  </main>
+</div>
+<script id="g0-three" async src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>/* assets/manifest.json */
+window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ and set its slot to the relative path (e.g. \"assets/terminal.jpg\"). null = empty slot: the screen shows stars and text only.", "images": {"terminal": null, "ride-train": null, "ride-ferry": null, "ride-comet": null, "ride-liner": null, "ride-mist": null, "ride-elevator": null, "card-back": null, "wormhole": null, "arrival": null, "home": null}, "audio": {"wormhole": null}};
+</script>
+<script>/* core/core.js */
+/* Gate 0 core — the global contract every screen is written against (ARCHITECTURE.md section 4).
+   Classic script, no imports. Load order: core.js, copy.js, fx.js, then content and screens, then boot. */
+(function () {
+  "use strict";
+  var G = (window.Gate0 = window.Gate0 || {});
+
+  /* ---------------------------------------------------------------- config */
+  // Mailchimp settings live only in src/core/mail-config.js (Records worker; docs/mailchimp_setup.md),
+  // which defines Gate0.config.mailchimp and Gate0.config.mailSend. Core never writes them; with no
+  // settings, mail.subscribe resolves {status:"pending"}.
+  G.config = G.config || {};
+
+  var FLOW = ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "home"];
+  var FADE_MS = 700;
+  var SLOT_WAIT_MS = 4000;  // shown time a picture slot waits for its file before it gives up (L25)
+  var SLOT_QUICK_MS = 150;  // a picture loaded within this much shown time appears with the screen, no fade
+
+  /* ---------------------------------------------------------------- store */
+  var memory = {};
+  var ls = null;
+  try {
+    ls = window.localStorage;
+    var probe = "gate0.__probe";
+    ls.setItem(probe, "1");
+    ls.removeItem(probe);
+  } catch (e) { ls = null; }
+
+  G.store = {
+    get: function (key, fallback) {
+      var raw = null;
+      try { raw = ls ? ls.getItem("gate0." + key) : null; } catch (e) { raw = null; }
+      if (raw == null && Object.prototype.hasOwnProperty.call(memory, key)) raw = memory[key];
+      if (raw == null) return fallback;
+      try { return JSON.parse(raw); } catch (e) { return fallback; }
+    },
+    set: function (key, value) {
+      var raw;
+      try { raw = JSON.stringify(value); } catch (e) { return false; }
+      memory[key] = raw;
+      try { if (ls) { ls.setItem("gate0." + key, raw); return true; } } catch (e) { /* in memory only */ }
+      return false;
+    }
+  };
+
+  /* ---------------------------------------------------------------- session */
+  function blankSession() {
+    return {
+      night: null, wishCategory: null, text: "", ride: null, affirmation: null,
+      futureNote: null, action: null, actionAccepted: false, email: null
+    };
+  }
+  G.session = blankSession();
+  G.newNight = function () {
+    G.session = blankSession();
+    return G.session;
+  };
+
+  /* ---------------------------------------------------------------- per-screen scope */
+  // Everything created for the mounted screen (timers, overlay canvases, looping audio, listeners)
+  // is collected here and torn down on unmount.
+  var scope = newScope();
+  function newScope() { return { timers: [], cleanups: [], dead: false }; }
+  function disposeScope(s) {
+    s.dead = true;
+    s.timers.forEach(function (t) { clearTimeout(t); });
+    s.timers.length = 0;
+    var fns = s.cleanups.splice(0);
+    fns.forEach(function (fn) { try { fn(); } catch (e) { report(e); } });
+  }
+  G._scope = function () { return scope; }; // internal: fx.js and audio register cleanups here
+  G._onUnmount = function (fn) { scope.cleanups.push(fn); };
+
+  // Event listeners guarded for a bare window/document (Node test stand-ins have no addEventListener).
+  function on(target, type, fn, opts) {
+    try {
+      if (target && typeof target.addEventListener === "function") { target.addEventListener(type, fn, opts); return true; }
+    } catch (e) { /* no events here */ }
+    return false;
+  }
+  function off(target, type, fn, opts) {
+    try { if (target && typeof target.removeEventListener === "function") target.removeEventListener(type, fn, opts); }
+    catch (e) { /* ignore */ }
+  }
+  var doc = typeof document !== "undefined" ? document : null;
+
+  /* ---------------------------------------------------------------- error record */
+  // Every error the core catches, plus window errors and unhandled rejections, is recorded here (never
+  // alerted). The last few show in the #debug overlay and in Gate0.debug.snapshot().
+  var errLog = [];
+  var errTotal = 0;
+  var ERR_KEEP = 20;
+  function errText(e) {
+    if (e == null) return "unknown";
+    if (typeof e === "string") return e;
+    var m = e.message || (e.reason && e.reason.message) || "";
+    try { m = m || String(e); } catch (x) { m = "unknown"; }
+    return m;
+  }
+  function record(e, kind, quiet) {
+    var item = {
+      message: String(errText(e)).slice(0, 240),
+      screen: current ? current.id : null,
+      kind: kind || "error",
+      at: Date.now()
+    };
+    errLog.push(item);
+    errTotal++;
+    if (errLog.length > ERR_KEEP) errLog.shift();
+    if (!quiet && window.console) { try { console.error("[Gate0]", kind || "", e); } catch (x) { /* ignore */ } }
+    if (debugView) debugView.render();
+    return item;
+  }
+  function report(e, kind) { record(e, kind); }
+
+  // Window-level errors: recorded only. The browser already logs them, so no console call here.
+  on(window, "error", function (ev) {
+    if (!ev || (ev.target && ev.target !== window)) return; // resource load errors (fonts, CDN) are not bugs
+    record(ev.error || ev.message, "window", true);
+  });
+  on(window, "unhandledrejection", function (ev) {
+    record(ev && ev.reason != null ? ev.reason : "rejected promise", "rejection", true);
+  });
+
+  /* ---------------------------------------------------------------- ui */
+  var reducedMQ = null;
+  try { reducedMQ = typeof window.matchMedia === "function" ? window.matchMedia("(prefers-reduced-motion: reduce)") : null; }
+  catch (e) { reducedMQ = null; }
+
+  var ui = {
+    el: function (tag, cls, text) {
+      var n = document.createElement(tag || "div");
+      if (cls) n.className = cls;
+      if (text != null) n.textContent = text;
+      return n;
+    },
+
+    button: function (label, onTap, kind) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "g0-btn " + (kind === "text" ? "g0-btn--text" : "g0-btn--primary");
+      b.textContent = label;
+      if (onTap) b.addEventListener("click", function (ev) { onTap(ev); });
+      return b;
+    },
+
+    // lines: a string, an array of strings, or an array of stanzas (arrays of strings).
+    text: function (lines, cls) {
+      var box = ui.el("div", "g0-text" + (cls ? " " + cls : ""));
+      toStanzas(lines).forEach(function (st) {
+        var s = ui.el("div", "g0-stanza");
+        st.forEach(function (line) { s.appendChild(ui.el("span", "g0-line", line)); });
+        box.appendChild(s);
+      });
+      return box;
+    },
+
+    // Lines appear one by one inside container. "" or a stanza boundary adds stanzaGap.
+    // Pausable by default (lines never advance while the page is hidden); opts.pausable === false opts out.
+    reveal: function (container, lines, opts) {
+      opts = opts || {};
+      var timing = opts.pausable === false ? null : { pausable: true };
+      var gap = opts.gap != null ? opts.gap : 1400;
+      var stanzaGap = opts.stanzaGap != null ? opts.stanzaGap : 2200;
+      var stanzas = toStanzas(lines);
+      var box = container.classList && container.classList.contains("g0-text")
+        ? container : container.appendChild(ui.el("div", "g0-text"));
+      var queue = [];
+      stanzas.forEach(function (st, si) {
+        var s = ui.el("div", "g0-stanza");
+        box.appendChild(s);
+        st.forEach(function (line, li) {
+          var span = ui.el("span", "g0-line g0-pending", line);
+          s.appendChild(span);
+          queue.push({ node: span, wait: queue.length === 0 ? 0 : (li === 0 && si > 0 ? stanzaGap : gap) });
+        });
+      });
+      return new Promise(function (resolve) {
+        var i = 0;
+        (function step() {
+          if (i >= queue.length) { ui.later(resolve, 900, timing); return; }
+          var item = queue[i++];
+          ui.later(function () {
+            item.node.classList.remove("g0-pending");
+            item.node.classList.add("g0-shown");
+            step();
+          }, item.wait, timing);
+        })();
+      });
+    },
+
+    // Full-bleed image layer with its dark scrim, or null when the slot has no picture file (image
+    // slots only: never the sound that shares an id). The caller places it (usually root.prepend(layer)).
+    // L25: the picture and its scrim start hidden (inline opacity 0 on the two children; the layer itself
+    // is left to the screen) and show only once the file has loaded: at once when it loads within
+    // SLOT_QUICK_MS of shown time, else with a fade. On a load error, or SLOT_WAIT_MS of shown time
+    // without a load, the layer removes itself, gets data-g0-slot="failed", resolves layer.failed
+    // ({reason:"error"|"timeout"}; never rejects) and calls layer.onfail(reason) if the screen set it.
+    // A late load after the timeout puts the layer back where it was and fades it in
+    // (data-g0-slot="loaded", layer.loaded resolves). Nothing happens after the screen unmounts.
+    imageSlot: function (slotId) {
+      var url = G.assets.url(slotId, "image");
+      if (!url) return null;
+      var s = scope;
+      var layer = ui.el("div", "g0-slot");
+      layer.setAttribute("data-slot", slotId);
+      layer.setAttribute("aria-hidden", "true");
+      layer.setAttribute("data-g0-slot", "loading");
+      var img = ui.el("div", "g0-slot__img");
+      img.style.backgroundImage = "url(\"" + String(url).replace(/"/g, "%22") + "\")";
+      var scrim = ui.el("div", "g0-slot__scrim");
+      var parts = [img, scrim];
+      var fadeMs = ui.reduced() ? 250 : FADE_MS;
+      parts.forEach(function (n) {
+        n.style.opacity = "0";
+        n.style.transition = "opacity " + fadeMs + "ms ease";
+      });
+      layer.appendChild(img);
+      layer.appendChild(scrim);
+
+      var state = "loading", failedFired = false, madeAt = shownNow(), timer = null;
+      var resolveFailed, resolveLoaded;
+      layer.failed = new Promise(function (r) { resolveFailed = r; });
+      layer.loaded = new Promise(function (r) { resolveLoaded = r; });
+      layer.onfail = null;
+      var spot = null; // where the layer was when it removed itself: { parent, next }
+
+      function show(quick) {
+        parts.forEach(function (n) {
+          if (quick) n.style.transition = "";
+          else { try { void n.offsetWidth; if (typeof getComputedStyle === "function") getComputedStyle(n).opacity; } catch (e) { /* ignore */ } }
+          n.style.opacity = "";
+        });
+      }
+      function fail(reason) {
+        if (state !== "loading" || s.dead) return;
+        state = "failed";
+        if (timer) { ui.cancel(timer); timer = null; }
+        layer.setAttribute("data-g0-slot", "failed");
+        try {
+          var parent = layer.parentNode;
+          if (parent && typeof parent.removeChild === "function") {
+            spot = { parent: parent, next: layer.nextSibling || null };
+            parent.removeChild(layer);
+          }
+        } catch (e) { report(e, "slot"); }
+        if (!failedFired) {
+          failedFired = true;
+          resolveFailed({ slot: slotId, reason: reason });
+          if (typeof layer.onfail === "function") { try { layer.onfail(reason); } catch (e) { report(e, "slot"); } }
+        }
+      }
+      function loaded() {
+        if (s.dead || state === "loaded") return;
+        var late = state === "failed";
+        state = "loaded";
+        if (timer) { ui.cancel(timer); timer = null; }
+        layer.setAttribute("data-g0-slot", "loaded");
+        if (late && spot && !layer.parentNode) {
+          try {
+            var p = spot.parent, nx = spot.next && spot.next.parentNode === p ? spot.next : null;
+            if (nx) p.insertBefore(layer, nx); else p.appendChild(layer);
+          } catch (e) { report(e, "slot"); }
+        }
+        spot = null;
+        show(!late && shownNow() - madeAt <= SLOT_QUICK_MS);
+        resolveLoaded({ slot: slotId, late: late });
+      }
+
+      var Img = typeof Image === "function" ? Image : null;
+      if (!Img) { show(true); state = "loaded"; layer.setAttribute("data-g0-slot", "loaded"); resolveLoaded({ slot: slotId, late: false }); return layer; }
+      try {
+        var probe = new Img();
+        probe.onload = function () { loaded(); };
+        probe.onerror = function () { fail("error"); };
+        probe.src = url;
+      } catch (e) { report(e, "slot"); fail("error"); return layer; }
+      timer = ui.later(function () { timer = null; fail("timeout"); }, SLOT_WAIT_MS, { pausable: true });
+      return layer;
+    },
+
+    // Timer cleared automatically on unmount. opts.pausable: the countdown stops while the page is
+    // hidden and resumes with the time that was left. Returns a handle for ui.cancel(handle); a
+    // non-pausable handle is also a plain setTimeout id (clearTimeout works on it).
+    later: function (fn, ms, opts) {
+      var s = scope;
+      if (opts && opts.pausable) return pausable(s, fn, ms || 0);
+      var t = setTimeout(function () {
+        var k = s.timers.indexOf(t);
+        if (k >= 0) s.timers.splice(k, 1);
+        if (!s.dead) { try { fn(); } catch (e) { report(e); } }
+      }, ms || 0);
+      s.timers.push(t);
+      return t;
+    },
+
+    cancel: function (handle) {
+      if (handle && typeof handle === "object" && handle.cancel) { handle.cancel(); return; }
+      clearTimeout(handle);
+      var k = scope.timers.indexOf(handle);
+      if (k >= 0) scope.timers.splice(k, 1);
+    },
+
+    reduced: function () { return !!(reducedMQ && reducedMQ.matches); }
+  };
+  G.ui = ui;
+
+  function nowMs() { return window.performance ? performance.now() : Date.now(); }
+  // Page lifecycle for pausable timers. Hide signals: visibilitychange (hidden), pagehide, freeze. Return
+  // signals: visibilitychange (visible), pageshow, focus, resume (resume only once the document is not
+  // hidden). A browser may send any one of them without the others (bfcache, phone lock, tab freeze), so
+  // the core keeps its own "away" state: every return signal re-arms all paused timers, and a timer made
+  // after a return starts at once even if document.hidden is stale. Listeners are attached once, guarded
+  // for a bare window.
+  // A trusted pointerdown, touchstart or keydown while away is also a return (some browsers send no
+  // visibility event after a lock screen); a synthetic (untrusted) one is not.
+  // The same away state drives ui.away(), ui.hold(root) and ui.onAway(fn).
+  var win = typeof window !== "undefined" ? window : null;
+  var pageAway = !!(doc && doc.hidden);
+  var live = [];     // active pausable timers: { away(), back() }
+  var holds = [];    // active holds: { away(), back() }
+  var awayFns = [];  // onAway callbacks
+  function each(list, name) { list.slice().forEach(function (x) { try { x[name](); } catch (e) { report(e, "away"); } }); }
+  function tell(list, v) { list.slice().forEach(function (fn) { try { fn(v); } catch (e) { report(e, "away"); } }); }
+  function pageHide() {
+    var was = pageAway;
+    if (!was) shownBase += nowMs() - shownMark;
+    pageAway = true;
+    each(live, "away");
+    each(holds, "away");
+    if (!was) tell(awayFns, true);
+  }
+  function pageBack() {
+    var was = pageAway;
+    if (was) shownMark = nowMs();
+    pageAway = false;
+    each(live, "back");
+    each(holds, "back");
+    if (was) tell(awayFns, false);
+  }
+  on(doc, "visibilitychange", function () { if (doc.hidden) pageHide(); else pageBack(); });
+  on(doc, "freeze", pageHide);
+  on(doc, "resume", function () { if (!doc.hidden) pageBack(); });
+  on(win, "pagehide", pageHide);
+  on(win, "pageshow", pageBack);
+  on(win, "focus", pageBack);
+  ["pointerdown", "touchstart", "keydown"].forEach(function (t) {
+    on(doc, t, function (ev) { if (pageAway && ev && ev.isTrusted === true) pageBack(); }, { capture: true, passive: true });
+  });
+
+  // Remove fn from a list and from a scope's cleanups; returned as the "release" of a registration.
+  function register(s, list, item, stop) {
+    var gone = false;
+    var release = function () {
+      if (gone) return;
+      gone = true;
+      var i = list.indexOf(item);
+      if (i >= 0) list.splice(i, 1);
+      var k = s.cleanups.indexOf(release);
+      if (k >= 0) s.cleanups.splice(k, 1);
+      if (stop) { try { stop(); } catch (e) { report(e, "away"); } }
+    };
+    list.push(item);
+    s.cleanups.push(release);
+    return release;
+  }
+
+  ui.away = function () { return pageAway; };
+
+  // Shown time (L25): a clock that runs only while the page is not away. The navigation's leave/enter
+  // deadlines are measured on it.
+  var shownBase = 0, shownMark = nowMs();
+  function shownNow() { return pageAway ? shownBase : shownBase + (nowMs() - shownMark); }
+
+  ui.onAway = function (fn) {
+    if (typeof fn !== "function") return function () {};
+    return register(scope, awayFns, fn, null);
+  };
+
+  // While away, every running CSS animation and transition under root is paused (Web Animations API),
+  // including ones that start while away; on return the ones it paused play on from the same point.
+  // Without getAnimations, root gets the class g0-held (core.css pauses CSS animations under it).
+  ui.hold = function (root) { return makeHold(root, scope, true); };
+  // s: the scope that releases it (the screen's for ui.hold; the core's own for navigation fades).
+  // subtree false: only root's own animations (the core's hold on an entering section's fade).
+  function makeHold(root, s, subtree) {
+    var noop = function () {};
+    try {
+      if (!root || typeof root !== "object" || !root.classList) return noop;
+      var useApi = typeof root.getAnimations === "function";
+      var paused = [], held = false, mo = null;
+      var sweep = function () {
+        if (!held || !useApi) return;
+        var list;
+        try { list = subtree ? root.getAnimations({ subtree: true }) : root.getAnimations(); } catch (e) { return; }
+        list.forEach(function (a) {
+          if (a.playState === "running" && paused.indexOf(a) < 0) {
+            try { a.pause(); paused.push(a); } catch (e) { /* ignore */ }
+          }
+        });
+      };
+      var onStart = function () { sweep(); };
+      var EVTS = ["transitionrun", "transitionstart", "animationstart"];
+      var item = {
+        away: function () {
+          if (!held) {
+            held = true;
+            if (!useApi) { try { root.classList.add("g0-held"); } catch (e) { /* ignore */ } return; }
+            EVTS.forEach(function (t) { on(root, t, onStart, true); });
+            try {
+              if (typeof MutationObserver === "function") {
+                // A change under root while away (a class, a style, a new node) can start an animation:
+                // getAnimations() in the observer's microtask sees it before it moves.
+                mo = new MutationObserver(sweep);
+                mo.observe(root, subtree ? { subtree: true, childList: true, attributes: true } : { attributes: true });
+              }
+            } catch (e) { mo = null; }
+          }
+          sweep();
+        },
+        back: function () {
+          if (!held) return;
+          held = false;
+          try { root.classList.remove("g0-held"); } catch (e) { /* ignore */ }
+          EVTS.forEach(function (t) { off(root, t, onStart, true); });
+          if (mo) { try { mo.disconnect(); } catch (e) { /* ignore */ } mo = null; }
+          var list = paused;
+          paused = [];
+          list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) { /* ignore */ } });
+        }
+      };
+      var release = register(s, holds, item, item.back);
+      if (pageAway) item.away();
+      return release;
+    } catch (e) { report(e, "hold"); return noop; }
+  }
+
+  function pausable(s, fn, ms) {
+    var left = ms, startedAt = 0, t = null, done = false;
+    var me = { away: away, back: back };
+    var h = { cancel: function () { stopIt(); finish(); } };
+    function finish() {
+      done = true;
+      var i = live.indexOf(me);
+      if (i >= 0) live.splice(i, 1);
+      var k = s.cleanups.indexOf(h.cancel);
+      if (k >= 0) s.cleanups.splice(k, 1);
+    }
+    function stopIt() { if (t != null) { clearTimeout(t); t = null; } }
+    function run() {
+      startedAt = nowMs();
+      t = setTimeout(function () {
+        t = null;
+        if (done) return;
+        finish();
+        if (!s.dead) { try { fn(); } catch (e) { report(e); } }
+      }, Math.max(0, left));
+    }
+    function away() {
+      if (done || t == null) return;
+      stopIt();
+      left = Math.max(0, left - (nowMs() - startedAt));
+    }
+    function back() { if (!done && t == null) run(); }
+    live.push(me);
+    s.cleanups.push(h.cancel);
+    if (!pageAway) run();
+    return h;
+  }
+
+  function toStanzas(lines) {
+    if (lines == null) return [];
+    if (typeof lines === "string") return [lines.split("\n")];
+    var out = [], cur = [];
+    lines.forEach(function (x) {
+      if (Array.isArray(x)) {
+        if (cur.length) { out.push(cur); cur = []; }
+        out.push(x.slice());
+      } else if (x === "") {
+        if (cur.length) { out.push(cur); cur = []; }
+      } else cur.push(String(x));
+    });
+    if (cur.length) out.push(cur);
+    return out;
+  }
+
+  /* ---------------------------------------------------------------- assets */
+  // build.py inlines assets/manifest.json as window.GATE0_MANIFEST.
+  G.assets = {
+    manifest: window.GATE0_MANIFEST || { images: {}, audio: {} },
+    // kind "image" looks only in manifest.images, "audio" only in manifest.audio (L25: "wormhole" is both).
+    // Without kind (the v1 form, kept for existing callers): images first, then audio.
+    url: function (slotId, kind) {
+      var m = G.assets.manifest || {};
+      var pick = function (t) { var v = m[t] && m[t][slotId]; return typeof v === "string" && v ? v : null; };
+      if (kind === "image") return pick("images");
+      if (kind === "audio") return pick("audio");
+      return pick("images") || pick("audio");
+    }
+  };
+
+  /* ---------------------------------------------------------------- audio */
+  var gestured = false;
+  function markGesture() { gestured = true; }
+  ["pointerdown", "keydown", "touchstart"].forEach(function (t) {
+    on(doc, t, markGesture, { capture: true, passive: true });
+  });
+  var silent = {
+    stop: function () {}, pause: function () {}, resume: function () { return undefined; },
+    playing: false, paused: false
+  };
+  try { Object.freeze(silent); } catch (e) { /* ignore */ }
+
+  G.audio = {
+    // Returns a handle { stop(), pause(), resume(), playing, paused }. Silent (no-op handle, playing
+    // false) without a file or before the first tap. Looping sounds stop automatically when the screen
+    // that started them unmounts.
+    // L25: pause() holds the sound where it is; resume() plays on from that same point (never rewinds,
+    // never makes a new element) and returns the play() promise (rejections swallowed) or undefined; both
+    // are no-ops when stopped, not paused / not playing, or silent, and never throw. playing (read-only)
+    // is true from the start until stop() or until a one-shot sound ends, including while paused;
+    // paused (read-only) is true between pause() and resume().
+    play: function (slotId, opts) {
+      opts = opts || {};
+      var url = G.assets.url(slotId, "audio");
+      if (!url || !gestured || typeof Audio === "undefined") return silent;
+      var a;
+      try {
+        a = new Audio(url);
+        a.loop = !!opts.loop;
+        a.volume = opts.volume != null ? opts.volume : 0.6;
+        var p = a.play();
+        if (p && p.catch) p.catch(function () { /* stays silent */ });
+      } catch (e) { return silent; }
+      var playing = true, paused = false;
+      var handle = {
+        stop: function () {
+          if (!playing) return;
+          playing = false;
+          paused = false;
+          try { a.pause(); a.src = ""; } catch (e) { /* ignore */ }
+        },
+        pause: function () {
+          if (!playing || paused) return;
+          paused = true;
+          try { a.pause(); } catch (e) { /* ignore */ }
+        },
+        resume: function () {
+          if (!playing || !paused) return undefined;
+          paused = false;
+          try {
+            var r = a.play();
+            if (r && typeof r.then === "function") return r.then(null, function () { /* stays silent */ });
+          } catch (e) { /* stays silent */ }
+          return undefined;
+        }
+      };
+      Object.defineProperty(handle, "playing", { enumerable: true, get: function () { return playing; } });
+      Object.defineProperty(handle, "paused", { enumerable: true, get: function () { return paused; } });
+      if (!a.loop) on(a, "ended", function () { playing = false; paused = false; });
+      if (a.loop) G._onUnmount(handle.stop);
+      return handle;
+    }
+  };
+
+  /* ---------------------------------------------------------------- safety */
+  // Pass-through hook; off until she decides on a policy.
+  G.safety = { check: function (text) { return Promise.resolve({ ok: true }); } };
+
+  /* ---------------------------------------------------------------- mail */
+  var jsonpN = 0;
+  G.mail = {
+    // merge: { STATE, VEHICLE, ACTION }. Never throws, never blocks.
+    subscribe: function (email, merge) {
+      // The Records worker's src/core/mail-config.js provides Gate0.config.mailSend; prefer it.
+      if (G.config && typeof G.config.mailSend === "function") {
+        var p;
+        try { p = G.config.mailSend(email, merge); } catch (e) { p = null; }
+        if (p && typeof p.then === "function") {
+          return p.then(function (r) { return r && r.status ? r : { status: "error" }; },
+            function () { return { status: "error" }; });
+        }
+      }
+      return new Promise(function (resolve) {
+        try {
+          var cfg = (G.config && G.config.mailchimp) || {};
+          var action = String(cfg.action || cfg.formAction || "").trim();
+          if (!action || !/list-manage\.com\/subscribe\/post/.test(action)) {
+            resolve({ status: "pending" });
+            return;
+          }
+          if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email))) {
+            resolve({ status: "error", reason: "email" });
+            return;
+          }
+          merge = merge || {};
+          var cb = "gate0_mc_" + Date.now() + "_" + (jsonpN++);
+          var q = ["EMAIL=" + encodeURIComponent(email)];
+          ["STATE", "VEHICLE", "ACTION"].forEach(function (k) {
+            if (merge[k] != null) q.push(k + "=" + encodeURIComponent(String(merge[k])));
+          });
+          q.push("c=" + cb);
+          var src = action.replace("/subscribe/post?", "/subscribe/post-json?") +
+            (action.indexOf("?") >= 0 ? "&" : "?") + q.join("&");
+          var script = document.createElement("script");
+          var done = false;
+          var finish = function (res) {
+            if (done) return;
+            done = true;
+            clearTimeout(timer);
+            try { delete window[cb]; } catch (e) { window[cb] = undefined; }
+            if (script.parentNode) script.parentNode.removeChild(script);
+            resolve(res);
+          };
+          var timer = setTimeout(function () { finish({ status: "error", reason: "timeout" }); }, 10000);
+          window[cb] = function (data) {
+            var ok = data && data.result === "success";
+            var already = data && typeof data.msg === "string" && /already subscribed/i.test(data.msg);
+            finish(ok || already ? { status: "sent" } : { status: "error", reason: data && data.msg });
+          };
+          script.onerror = function () { finish({ status: "error", reason: "network" }); };
+          script.async = true;
+          script.src = src;
+          document.head.appendChild(script);
+        } catch (e) {
+          resolve({ status: "error", reason: String(e) });
+        }
+      });
+    }
+  };
+
+  /* ---------------------------------------------------------------- screens & navigation */
+  var registry = {};
+  var current = null; // { id, def, section }
+  var container = null;
+  var navToken = 0;
+
+  G.screen = function (id, def) {
+    registry[id] = def || {};
+    return registry[id];
+  };
+
+  G.current = function () { return current ? current.id : null; };
+
+  function firstVisit() {
+    var j = G.store.get("journal", []);
+    return !Array.isArray(j) || j.length === 0;
+  }
+
+  function nextOf(id) {
+    switch (id) {
+      case "s5":
+        var hasProfile = !!G.store.get("profile", null);
+        return !hasProfile && (firstVisit() || G.session.night === "wish") ? "s6" : "s7";
+      case "s6": return "s7";
+      case "s9": return "home";
+      case "home": return "s4"; // a new night from home goes straight to the night choice (QUESTIONS.md)
+      case "universe":
+      case "profile": return "home";
+      default:
+        var i = FLOW.indexOf(id);
+        return i >= 0 && i < FLOW.length - 1 ? FLOW[i + 1] : "home";
+    }
+  }
+  G._nextOf = nextOf; // exposed for tests
+
+  G.next = function (params) {
+    var to;
+    try { to = nextOf(current ? current.id : null); } catch (e) { report(e, "next"); to = "home"; }
+    return G.go(to, params);
+  };
+
+  // Screens that need the flat navy background with stars only (no glow, no paper grain).
+  // S1 is built in: the handoff requires "별만 떠 있는 순수한 다크네이비". Others can pass {plain:true}.
+  var PLAIN = { s1: true };
+  // L25: every navigation timer below runs on shown time (pausable, in the core's own never-disposed scope),
+  // and the core holds the CSS fades of the leaving screen (whole subtree, until it is removed) and of the
+  // entering screen (its own opacity fade only, for the length of that fade) while the page is away. So a
+  // page hidden mid-transition resumes the fade where it was, and the next screen never mounts unseen.
+  var leavingUntil = 0;   // shown time (shownNow) at which every leaving screen has fully faded out
+  var pendingMount = null; // pausable timer for a mount waiting on that
+  var coreScope = newScope();
+  var leaving = [];        // leaving screens: { node, timer, release }
+  function navLater(fn, ms) { return pausable(coreScope, fn, ms); }
+  function navCancel(h) { if (h && typeof h.cancel === "function") { try { h.cancel(); } catch (e) { /* ignore */ } } }
+  function dropLeaving(rec, remove) {
+    var i = leaving.indexOf(rec);
+    if (i >= 0) leaving.splice(i, 1);
+    navCancel(rec.timer);
+    rec.timer = null;
+    try { rec.release(); } catch (e) { report(e, "hold"); }
+    if (remove && rec.node.parentNode) rec.node.parentNode.removeChild(rec.node);
+  }
+  function dropEnter(entry) {
+    if (!entry) return;
+    navCancel(entry.enterTimer);
+    entry.enterTimer = null;
+    if (entry.enterRelease) { var r = entry.enterRelease; entry.enterRelease = null; try { r(); } catch (e) { report(e, "hold"); } }
+  }
+
+  function now() { return window.performance ? performance.now() : Date.now(); }
+
+  // How long the old screen's own opacity fade takes (respects a screen that leaves instantly).
+  function fadeOutMs(node) {
+    try {
+      var cs = getComputedStyle(node);
+      var names = cs.transitionProperty.split(",").map(function (x) { return x.trim(); });
+      var durs = cs.transitionDuration.split(","), dels = cs.transitionDelay.split(",");
+      var k = names.indexOf("opacity");
+      if (k < 0) k = names.indexOf("all");
+      if (k < 0) return 0;
+      var sec = function (v) { v = (v || "0s").trim(); return v.indexOf("ms") > 0 ? parseFloat(v) : parseFloat(v) * 1000; };
+      return Math.max(0, sec(durs[k % durs.length]) + sec(dels[k % dels.length]));
+    } catch (e) { return ui.reduced() ? 250 : FADE_MS; }
+  }
+
+  var WATCHDOG_MS = 3000;  // a next screen not mounted after this much shown time is mounted at once
+  var watchdog = null;
+
+  function hasWayOut(section) {
+    return !!section.querySelector("button:not([disabled]), a[href], input, textarea, select, [role=button]");
+  }
+
+  // Leave the user a quiet way on: the placeholder's continue control, added to what is already there.
+  function addWayOut(entry) {
+    try {
+      if (!entry.section.parentNode || hasWayOut(entry.section)) return;
+      var holder = document.createElement("div");
+      placeholder(entry.id, true).mount(holder);
+      var box = holder.firstChild;
+      box.classList.add("g0-wayout");
+      entry.section.appendChild(box);
+    } catch (e) { report(e, "wayout"); }
+  }
+
+  // Replace a screen whose mount failed with the placeholder (its timers and cleanups are dropped first).
+  function fallBack(entry, ctx) {
+    try { if (entry.def && entry.def.unmount) entry.def.unmount(); } catch (e) { record(e, "unmount", true); }
+    disposeScope(scope);
+    scope = newScope();
+    entry.def = placeholder(entry.id, true);
+    entry.section.textContent = "";
+    entry.section.className = "g0-screen";
+    entry.def.mount(entry.section, ctx);
+  }
+
+  function goInner(id, params) {
+    if (!container) container = document.querySelector("[data-g0-screens]");
+    if (!container) { report("screen container missing", "go"); return; }
+    var token = ++navToken;
+    var prev = current;
+    var errCountAtStart = errTotal;
+    navCancel(pendingMount); pendingMount = null;
+    navCancel(watchdog); watchdog = null;
+
+    // 1. Unmount the old screen now (its timers, canvases and looping sounds go), then fade it fully out.
+    //    A throwing unmount is recorded and the navigation carries on.
+    if (prev) dropEnter(prev);
+    if (prev && prev.mounted) {
+      try { if (prev.def && prev.def.unmount) prev.def.unmount(); } catch (e) { report(e, "unmount"); }
+      try {
+        var old = prev.section;
+        old.classList.add("g0-leaving");
+        old.setAttribute("aria-hidden", "true");
+        old.inert = true;
+        // Out of the tab order even where inert is not supported (older Safari).
+        if (!("inert" in old)) {
+          Array.prototype.forEach.call(old.querySelectorAll("button, a[href], input, textarea, select, [tabindex]"),
+            function (n) { n.setAttribute("tabindex", "-1"); });
+        }
+        var ms = fadeOutMs(old);
+        leavingUntil = Math.max(leavingUntil, shownNow() + ms);
+        var rec = { node: old, timer: null, release: function () {} };
+        rec.release = makeHold(old, coreScope, true);
+        rec.timer = navLater(function () { rec.timer = null; dropLeaving(rec, true); }, ms + 20);
+        leaving.push(rec);
+      } catch (e) { report(e, "unmount"); }
+    }
+    if (prev) disposeScope(scope);
+    scope = newScope();
+    if (prev && prev.lineWatch) { try { prev.lineWatch.disconnect(); } catch (e) { /* ignore */ } prev.lineWatch = null; }
+    hush();
+
+    // 2. The next screen (or a quiet placeholder when it is not registered yet) is mounted only once
+    //    the old one is fully gone, so two screens are never visible together.
+    var def = registry[id] || placeholder(id);
+    var section = document.createElement("section");
+    section.className = "g0-screen" + (prev ? " g0-entering" : "");
+    section.setAttribute("data-screen", id);
+    var entry = { id: id, def: def, section: section, mounted: false, mountedAt: 0, enterRelease: null, enterTimer: null };
+    current = entry;
+    var ctx = {
+      id: id,
+      params: params || {},
+      session: G.session,
+      copy: G.copy,
+      next: G.next,
+      go: G.go,
+      later: ui.later
+    };
+
+    var doMount = function (forced) {
+      if (token !== navToken || entry.mounted) return;
+      pendingMount = null;
+      if (forced) {
+        // The old screen is still fading after the deadline: take it away now so only one shows.
+        leaving.slice().forEach(function (rec) { dropLeaving(rec, true); });
+        Array.prototype.slice.call(container.querySelectorAll(".g0-leaving")).forEach(function (n) {
+          if (n.parentNode) n.parentNode.removeChild(n);
+        });
+        leavingUntil = 0;
+      }
+      var frame = container.parentNode;
+      try {
+        frame.setAttribute("data-current", id);
+        if (PLAIN[id] || def.plain) frame.setAttribute("data-plain", ""); else frame.removeAttribute("data-plain");
+      } catch (e) { /* ignore */ }
+      container.appendChild(section);
+      entry.mounted = true;
+      entry.mountedAt = now();
+      // The entering fade is held while away (before the class that starts it is removed).
+      if (prev) entry.enterRelease = makeHold(section, coreScope, false);
+      try {
+        var r = def.mount(section, ctx);
+        if (r && typeof r.then === "function") {
+          // An async mount that rejects: record it and, if the screen offers no way on, add one.
+          r.then(null, function (e) {
+            report(e, "mount");
+            if (token === navToken) addWayOut(entry);
+          });
+        }
+      } catch (e) {
+        report(e, "mount");
+        if (token === navToken) {
+          try { fallBack(entry, ctx); } catch (e2) { report(e2, "mount"); }
+        }
+      }
+      if (token === navToken) a11yEnter(entry, token, !prev);
+      if (prev) {
+        // Fade in on the next frame.
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            section.classList.remove("g0-entering");
+            if (current === entry && entry.enterRelease && !entry.enterTimer) {
+              entry.enterTimer = navLater(function () { entry.enterTimer = null; dropEnter(entry); }, fadeOutMs(section) + 50);
+            }
+          });
+        });
+      }
+      if (debugView) debugView.render();
+    };
+    var safeMount = function (forced) {
+      try { doMount(forced); } catch (e) {
+        report(e, "mount");
+        try { if (token === navToken) { entry.mounted = true; entry.mountedAt = now(); fallBack(entry, ctx); } }
+        catch (e2) { report(e2, "mount"); }
+      }
+    };
+
+    // 3. Watchdog: about 3 s after go, the screen must be mounted. If it is not, mount it now. If it
+    //    mounted but errors have been recorded since and it shows nothing at all, give it a way on.
+    watchdog = navLater(function () {
+      watchdog = null;
+      if (token !== navToken) return;
+      if (!entry.mounted) {
+        record("screen " + id + " not mounted after " + WATCHDOG_MS + " ms", "watchdog", true);
+        navCancel(pendingMount); pendingMount = null;
+        safeMount(true);
+        return;
+      }
+      if (errTotal > errCountAtStart && section.parentNode && !hasWayOut(section) && !section.textContent.trim()) addWayOut(entry);
+    }, WATCHDOG_MS);
+
+    var wait = leavingUntil - shownNow();
+    if (wait > 0) pendingMount = navLater(function () { safeMount(); }, wait);
+    else safeMount();
+    return section;
+  }
+
+  // Last resort when navigation itself throws: show the placeholder for the intended screen.
+  function rescue(id) {
+    try {
+      if (!container) container = document.querySelector("[data-g0-screens]");
+      if (!container) return null;
+      navCancel(pendingMount); pendingMount = null;
+      navCancel(watchdog); watchdog = null;
+      leaving.slice().forEach(function (rec) { dropLeaving(rec, false); });
+      dropEnter(current);
+      Array.prototype.slice.call(container.children).forEach(function (n) { container.removeChild(n); });
+      disposeScope(scope);
+      scope = newScope();
+      navToken++;
+      leavingUntil = 0;
+      var section = document.createElement("section");
+      section.className = "g0-screen";
+      section.setAttribute("data-screen", id);
+      var entry = { id: id, def: placeholder(id, true), section: section, mounted: true, mountedAt: now() };
+      current = entry;
+      container.appendChild(section);
+      entry.def.mount(section, {});
+      return section;
+    } catch (e) { record(e, "rescue"); return null; }
+  }
+
+  /* ---------------------------------------------------------------- accessibility (L12) */
+  // One visually hidden live region in the shell ([data-g0-announce]) replaces aria-live on the screens
+  // container, so a screen change never re-reads a whole screen. Each screen change is spoken once:
+  //  - focus moves (no scroll, no ring: core.css) to the new screen's heading, which speaks it; or, with
+  //    no heading, to the section, and the live region says the screen's first line of her text;
+  //  - a screen that focuses its own control (s5 categories, s6 fields) wins; so does a text field the
+  //    user is typing in. The live region then says the heading or first line, since focus does not.
+  // Lines that a screen reveals one by one (.g0-line: g0-pending -> g0-shown, as in S1) are hidden from
+  // screen readers while pending and said once each as they appear, so S1 is read line by line, never all
+  // at once and never twice. Lines inside a screen's own aria-live region are left to that region.
+  // Every announcement is text already on screen. The app's first screen (boot) gets no focus move.
+  var A11Y_SETTLE_MS = 250;
+  var a11yLog = [];
+  var announcer = null, sayTimer = 0;
+  function announcerNode() {
+    try {
+      if (announcer && announcer.isConnected) return announcer;
+      announcer = doc && doc.querySelector ? doc.querySelector("[data-g0-announce]") : null;
+    } catch (e) { announcer = null; }
+    return announcer;
+  }
+  function say(text, why) {
+    text = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+    if (!text) return;
+    a11yLog.push({ screen: current ? current.id : null, text: text, why: why || "", at: Date.now() });
+    if (a11yLog.length > 80) a11yLog.shift();
+    var n = announcerNode();
+    if (!n) return;
+    if (sayTimer) clearTimeout(sayTimer);
+    n.textContent = "";   // cleared first, so the same words twice in a row are still spoken
+    sayTimer = setTimeout(function () { sayTimer = 0; n.textContent = text; }, 60);
+  }
+  function hush() {
+    if (sayTimer) { clearTimeout(sayTimer); sayTimer = 0; }
+    var n = announcerNode();
+    if (n) n.textContent = "";
+  }
+  // Hidden from screen readers, or inside a region (a screen's own aria-live, a control) that speaks itself.
+  function quietFor(node, section, stopAtLive) {
+    for (var n = node; n && n !== section && n.nodeType === 1; n = n.parentNode) {
+      if (n.getAttribute("aria-hidden") === "true" && !n.__g0hid) return true;
+      if (stopAtLive) {
+        var lv = n.getAttribute("aria-live");
+        if (lv && lv !== "off") return true;
+      }
+    }
+    return false;
+  }
+  function headingOf(section) {
+    var hs = section.querySelectorAll("h1, h2, h3, [role=heading]");
+    for (var i = 0; i < hs.length; i++) if (!quietFor(hs[i], section, false) && hs[i].textContent.trim()) return hs[i];
+    return null;
+  }
+  // The screen's first line of text as it stands: heading, else the first labelled picture, paragraph or
+  // shown line (never a control, a pending line, hidden text or a screen's own live region).
+  function firstLine(section) {
+    var h = headingOf(section);
+    if (h) return h.textContent;
+    var ns = section.querySelectorAll("[role=img][aria-label], p, .g0-line, label");
+    for (var i = 0; i < ns.length; i++) {
+      var n = ns[i];
+      if (n.classList.contains("g0-pending") || quietFor(n, section, true)) continue;
+      if (n.closest && n.closest("button, [role=button], a")) continue;
+      var t = n.getAttribute("role") === "img" ? n.getAttribute("aria-label") : n.textContent;
+      if (t && t.trim()) return t;
+    }
+    return "";
+  }
+  function isTyping(a) {
+    if (!a || a.nodeType !== 1) return false;
+    if (a.isContentEditable || a.tagName === "TEXTAREA" || a.tagName === "SELECT") return true;
+    return a.tagName === "INPUT" && !/^(button|submit|reset|checkbox|radio|range|image|file|color|hidden)$/i.test(a.type || "");
+  }
+  // Pending lines are silent; a line that was seen pending is said once when it is shown.
+  function syncLine(line, section) {
+    if (!line.classList || !line.classList.contains("g0-line") || quietFor(line, section, true)) return;
+    if (line.classList.contains("g0-pending")) {
+      line.__g0pend = true;
+      if (!line.hasAttribute("aria-hidden")) { line.__g0hid = true; line.setAttribute("aria-hidden", "true"); }
+    } else {
+      if (line.__g0hid) { line.__g0hid = false; line.removeAttribute("aria-hidden"); }
+      if (line.__g0pend && !line.__g0said && line.classList.contains("g0-shown")) {
+        line.__g0said = true;
+        say(line.textContent, "line");
+      }
+    }
+  }
+  function watchLines(entry) {
+    var section = entry.section;
+    var scan = function (root) {
+      if (!root || root.nodeType !== 1) return;
+      if (root.classList.contains("g0-line")) syncLine(root, section);
+      var ls = root.querySelectorAll(".g0-line");
+      for (var i = 0; i < ls.length; i++) syncLine(ls[i], section);
+    };
+    scan(section);
+    if (typeof MutationObserver !== "function") return;
+    var mo = new MutationObserver(function (recs) {
+      if (current !== entry) return;
+      recs.forEach(function (r) {
+        if (r.type === "attributes") syncLine(r.target, section);
+        else for (var i = 0; i < r.addedNodes.length; i++) scan(r.addedNodes[i]);
+      });
+    });
+    mo.observe(section, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
+    entry.lineWatch = mo;
+  }
+  // A heading or section the core focuses takes tabindex=-1 only while it holds focus (so a tap on the
+  // page never focuses it), and never shows a ring (core.css [data-g0-focus]).
+  function focusTarget(node) {
+    if (!node.hasAttribute("tabindex")) {
+      node.setAttribute("tabindex", "-1");
+      node.setAttribute("data-g0-focus", "");
+      var drop = function () {
+        if (doc.hasFocus && !doc.hasFocus()) return; // window lost focus: keep it so focus comes back here
+        node.removeEventListener("blur", drop);
+        if (node.getAttribute("data-g0-focus") != null) { node.removeAttribute("tabindex"); node.removeAttribute("data-g0-focus"); }
+      };
+      node.addEventListener("blur", drop);
+    }
+    try { node.focus({ preventScroll: true, focusVisible: false }); } catch (e) {
+      try { node.focus(); } catch (e2) { /* ignore */ }
+    }
+    return doc.activeElement === node;
+  }
+  function a11yEnter(entry, token, isBoot) {
+    if (!doc || !entry.section || !entry.section.querySelector) return;
+    var section = entry.section;
+    try { watchLines(entry); } catch (e) { record(e, "a11y", true); }
+    var focused = null;
+    try {
+      var a = doc.activeElement;
+      var screenOwn = a && a !== section && a !== doc.body && section.contains(a);
+      var typing = isTyping(a) && !section.contains(a) && !(a.closest && a.closest(".g0-leaving"));
+      if (!isBoot && !screenOwn && !typing) {
+        var h = headingOf(section);
+        var target = h || section;
+        if (focusTarget(target)) focused = target;
+      }
+    } catch (e) { record(e, "a11y", true); }
+    entry.a11yFocus = focused;
+    setTimeout(function () {
+      if (token !== navToken || current !== entry) return;
+      try {
+        var a = doc.activeElement;
+        // Focus on the heading has already spoken it; anything else gets the first line, once.
+        if (focused && focused !== section && a === focused) { a11yLog.push({ screen: entry.id, text: "", why: "focus-heading", at: Date.now() }); return; }
+        var line = firstLine(section);
+        if (line && line.trim()) say(line, "enter");
+        else a11yLog.push({ screen: entry.id, text: "", why: "enter-none", at: Date.now() }); // a screen's own live region speaks
+      } catch (e) { record(e, "a11y", true); }
+    }, A11Y_SETTLE_MS);
+  }
+  // A ring only for real keyboard use. Tab / Shift+Tab always keeps the :focus-visible ring. Focus that
+  // arrives any other way (a screen's own focus(), a tap on a field) while the last input was a touch, a
+  // click or nothing yet is marked data-g0-quiet until it leaves, and core.css drops its outline; after a
+  // key press it is left to :focus-visible, so a keyboard user sees where a screen put focus. The core's
+  // own heading/section moves never show a ring ([data-g0-focus] in core.css).
+  var tabbing = false, keyMode = false;
+  on(doc, "keydown", function (ev) {
+    tabbing = !!ev && ev.key === "Tab";
+    if (ev && !/^(Shift|Control|Alt|Meta|CapsLock|Process|Unidentified)$/.test(ev.key || "")) keyMode = true;
+  }, true);
+  on(doc, "keyup", function () { tabbing = false; }, true);
+  ["pointerdown", "mousedown", "touchstart"].forEach(function (t) {
+    on(doc, t, function () { keyMode = false; tabbing = false; }, { capture: true, passive: true });
+  });
+  on(doc, "focusin", function (ev) {
+    var t = ev && ev.target;
+    if (!t || t.nodeType !== 1 || t === doc.body || !t.setAttribute) return;
+    if (tabbing || keyMode) { t.removeAttribute("data-g0-quiet"); return; }
+    t.setAttribute("data-g0-quiet", "");
+    var drop = function () { t.removeEventListener("blur", drop); t.removeAttribute("data-g0-quiet"); };
+    t.addEventListener("blur", drop);
+  }, true);
+  G._a11y = { log: a11yLog, firstLine: firstLine }; // exposed for tests
+
+  G.go = function (id, params) {
+    try { return goInner(id, params); } catch (e) {
+      report(e, "go");
+      return rescue(id);
+    }
+  };
+
+  function placeholder(id, failed) {
+    return {
+      mount: function (root) {
+        root.classList.add("g0-placeholder");
+        var wrap = ui.el("div", "g0-placeholder__box");
+        wrap.appendChild(ui.el("p", "g0-placeholder__id", id));
+        if (failed) wrap.appendChild(ui.el("p", "g0-placeholder__note", "…"));
+        wrap.appendChild(ui.button("→", function () { G.next(); }, "text"));
+        wrap.lastChild.setAttribute("aria-label", "continue");
+        root.appendChild(wrap);
+      },
+      unmount: function () {}
+    };
+  }
+
+  /* ---------------------------------------------------------------- debug */
+  // Field diagnostic. Gate0.debug.snapshot() always works; the overlay shows only when location.hash is
+  // exactly "#debug" (no query strings where the app is published).
+  function snapshot() {
+    var mode = null;
+    try { if (G.fx && typeof G.fx.mode === "function") mode = G.fx.mode(); } catch (e) { mode = null; }
+    return {
+      screen: current ? current.id : null,
+      sinceMountMs: current && current.mounted ? Math.max(0, Math.round(now() - current.mountedAt)) : null,
+      starfield: mode,
+      three: !!window.THREE,
+      viewport: { width: window.innerWidth, height: window.innerHeight },
+      dpr: window.devicePixelRatio || 1,
+      reducedMotion: ui.reduced(),
+      errors: errLog.slice(-3).map(function (x) { return { message: x.message, screen: x.screen }; })
+    };
+  }
+  function snapshotText(s) {
+    var lines = [
+      "screen " + (s.screen || "-") + " · " + (s.sinceMountMs == null ? "-" : (s.sinceMountMs / 1000).toFixed(1) + "s"),
+      "stars " + (s.starfield || "-") + " · THREE " + (s.three ? "yes" : "no"),
+      s.viewport.width + "×" + s.viewport.height + " @" + s.dpr + " · reduced " + (s.reducedMotion ? "on" : "off")
+    ];
+    if (!s.errors.length) lines.push("errors none");
+    s.errors.forEach(function (x) { lines.push("! " + (x.message.length > 80 ? x.message.slice(0, 79) + "…" : x.message) + " (" + (x.screen || "-") + ")"); });
+    return lines.join("\n");
+  }
+  // The overlay's one visible line (errors first, after the screen); copy gives the full snapshotText.
+  function snapshotLine(s) {
+    var parts = ["screen " + (s.screen || "-") + " " + (s.sinceMountMs == null ? "-" : (s.sinceMountMs / 1000).toFixed(1) + "s")];
+    s.errors.slice().reverse().forEach(function (x) { parts.push("! " + x.message + " (" + (x.screen || "-") + ")"); });
+    parts.push("stars " + (s.starfield || "-"), "THREE " + (s.three ? "yes" : "no"),
+      s.viewport.width + "×" + s.viewport.height + "@" + s.dpr, "reduced " + (s.reducedMotion ? "on" : "off"));
+    if (!s.errors.length) parts.push("errors none");
+    return parts.join(" · ").replace(/\s+/g, " ");
+  }
+
+  var debugView = null;
+  function makeDebugView() {
+    var box = ui.el("div", "g0-debug");
+    box.setAttribute("data-g0-debug", "");
+    box.setAttribute("aria-hidden", "true");
+    var pre = ui.el("pre", "g0-debug__text");
+    var copyBtn = ui.el("button", "g0-debug__copy", "copy");
+    copyBtn.type = "button";
+    copyBtn.tabIndex = -1;
+    copyBtn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      view.render();
+      var full = snapshotText(snapshot());
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(pre);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      } catch (e) { /* selection unavailable */ }
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(full).then(null, function () { /* selected only */ });
+        }
+      } catch (e) { /* selected only */ }
+    });
+    box.appendChild(pre);
+    box.appendChild(copyBtn);
+    var timer = 0;
+    var view = {
+      node: box,
+      render: function () {
+        var t = snapshotLine(snapshot());
+        // Keep a user's selection intact between refreshes.
+        if (pre.textContent !== t && !(window.getSelection && String(window.getSelection()).length &&
+            box.contains(window.getSelection().anchorNode))) pre.textContent = t;
+      },
+      show: function () {
+        var frame = document.querySelector("[data-g0-frame]") || document.body;
+        if (box.parentNode !== frame) frame.appendChild(box);
+        view.render();
+        if (!timer) timer = setInterval(view.render, 500);
+      },
+      hide: function () {
+        if (timer) { clearInterval(timer); timer = 0; }
+        if (box.parentNode) box.parentNode.removeChild(box);
+      }
+    };
+    return view;
+  }
+  function syncDebug() {
+    var want = false;
+    try { want = !!window.location && window.location.hash === "#debug"; } catch (e) { want = false; }
+    if (want) {
+      if (!debugView) debugView = makeDebugView();
+      debugView.show();
+    } else if (debugView) {
+      debugView.hide();
+      debugView = null;
+    }
+  }
+  on(window, "hashchange", syncDebug);
+
+  G.debug = {
+    snapshot: snapshot
+  };
+
+  // Three.js / effects guard: a failure in the shared starfield or an effect canvas is recorded and
+  // never stops a screen. three() always resolves (null on any failure); a "gl" canvas that throws
+  // falls back to a "2d" one. Applied once at boot, after fx.js has loaded.
+  function guardFx() {
+    var fx = G.fx;
+    if (!fx || fx.__guarded) return;
+    var stars = fx.stars, three = fx.three, canvas = fx.canvas;
+    if (typeof stars === "function") fx.stars = function (on) {
+      try { return stars.apply(fx, arguments); } catch (e) { report(e, "fx"); }
+    };
+    if (typeof three === "function") fx.three = function () {
+      var p;
+      try { p = three.apply(fx, arguments); } catch (e) { report(e, "fx"); return Promise.resolve(null); }
+      return Promise.resolve(p).then(function (T) { return T || null; },
+        function (e) { report(e, "fx"); return null; });
+    };
+    if (typeof canvas === "function") fx.canvas = function (kind) {
+      try { return canvas.apply(fx, arguments); } catch (e) {
+        report(e, "fx");
+        if (kind === "gl") return canvas.call(fx, "2d");
+        throw e;
+      }
+    };
+    fx.__guarded = true;
+  }
+
+  /* ---------------------------------------------------------------- boot */
+  var booted = false;
+  G.boot = function () {
+    if (booted) return;
+    booted = true;
+    var start = function () {
+      try { guardFx(); } catch (e) { report(e, "fx"); }
+      try { if (G.fx && G.fx.stars) G.fx.stars(true); } catch (e) { report(e, "fx"); }
+      try { syncDebug(); } catch (e) { record(e, "debug", true); }
+      G.go("s1"); // the app always opens on S1
+    };
+    if (doc && doc.readyState === "loading" && on(doc, "DOMContentLoaded", start)) return;
+    start();
+  };
+})();
+
+</script>
+<script>/* core/copy.js */
+/* Gate 0 — every user-facing string from the handoff, character for character.
+   Source: /home/claude/gate0_handoff.txt. Do not retype these in screens; read them from Gate0.copy.
+   Quotation marks that the handoff uses only as notation around a line (S2 greetings, S4 descriptions,
+   S5/S8/S9 lines) are not part of the string. Ride quotes keep their straight quotes: the handoff's
+   "인용구" column shows them as quotations on the card.
+   Templates keep the handoff's own placeholders ([이름], [VEHICLE], [ACTION]); fill them with
+   Gate0.copy.fill(template, { "이름": "...", VEHICLE: "...", ACTION: "..." }). */
+(function () {
+  "use strict";
+  var G = (window.Gate0 = window.Gate0 || {});
+
+  var copy = {
+    brand: { app: "Gate 0", studio: "Moonbrew Studio" },
+
+    // Handoff 13.3: undecided splash tagline candidates (not shown anywhere until she picks one).
+    taglineCandidates: [
+      "조금 더 나은 내일로 떠나는 작은 여행",
+      "A small trip to a kinder tomorrow",
+      "존재하지 않는 문, 그래서 무엇이든 될 수 있는 문",
+      "매일 밤 열리는, 당신만의 작은 문"
+    ],
+
+    s1: {
+      // Array of stanzas; each stanza is an array of lines.
+      monologue: [
+        [
+          "공항의 모든 게이트에는 번호가 있고,",
+          "각자 정해진 목적지로 향합니다.",
+          "하지만 Gate 0은 다릅니다."
+        ],
+        [
+          "어떤 항공사의 시간표에도, 어떤 지도에도 없습니다.",
+          "이 문 너머는 아직 정해지지 않은,",
+          "당신이 만들어가는 차원이기 때문이에요."
+        ],
+        [
+          "존재하지 않는 문,",
+          "그래서 무엇이든 될 수 있는 문."
+        ],
+        [
+          "모든 가능성이 다시 0에서 시작되는 곳,",
+          "Gate 0은 매일 밤 당신을 위해 열립니다."
+        ]
+      ],
+      skip: "건너뛰기"
+    },
+
+    s2: {
+      greetings: [
+        "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?",
+        "어서 오세요. 오늘 밤도 문이 열렸어요.",
+        "여행자님, 오늘 밤도 무사히 도착하셨네요."
+      ],
+      button: "입장하기"
+    },
+
+    s3: {
+      sign: "GATE 0 TERMINAL",
+      lines: ["마지막 출발 안내입니다.", "오늘 밤도 입장하시겠습니까?"],
+      button: "문 열기"
+    },
+
+    s4: {
+      title: "오늘 밤은 어떤 여행인가요?",
+      nights: [
+        { id: "plain", name: "평범한 밤", desc: "그냥 편안하게 쉬고 싶어요" },
+        { id: "hopeful", name: "기대되는 밤", desc: "내일의 좋은 가능성을 만나고 싶어요" },
+        { id: "heavy", name: "무거운 밤", desc: "오늘의 마음을 조금 내려놓고 싶어요" },
+        { id: "wish", name: "간절한 밤", desc: "정말 이루고 싶은 것이 있어요" }
+      ]
+    },
+
+    s5: {
+      // plain / hopeful: the handoff gives no S5 wording ("가볍고 짧은 흐름").
+      heavy: {
+        title: "오늘 밤, 마음에 있는 걸 적어보세요",
+        button: "내려놓기",
+        lines: [
+          "오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.",
+          "이제 가벼워졌습니다."
+        ]
+      },
+      wish: {
+        categories: [
+          { id: "love", name: "사랑", prompt: "지금 마음에 품고 있는 사람이나 관계에 대해 적어보세요" },
+          { id: "career", name: "커리어", prompt: "이루고 싶은 일이나 목표를 적어보세요" },
+          { id: "self", name: "나 자신", prompt: "되고 싶은 나의 모습을 적어보세요" },
+          { id: "other", name: "기타", prompt: "지금 가장 이루고 싶은 걸 적어보세요" }
+        ],
+        title: "오늘 밤, 마음속에 품고 있는 것을 이곳에 맡겨주세요",
+        button: "여기에 맡겨두기",
+        line: "당신의 바람을 잠시 이곳에 맡겨두었습니다. 오늘 밤에는 결과를 쫓지 않아도 괜찮아요."
+      }
+    },
+
+    // S6 / profile: Future Self (handoff 8).
+    futureSelf: {
+      title: "미래의 나",
+      fields: { name: "이름", year: "연도", identity: "한 줄 정체성" },
+      questions: [
+        "당신은 무엇을 믿나요?",
+        "당신은 아침을 어떻게 보내나요?",
+        "당신은 더 이상 견디지 않는 게 뭔가요?",
+        "무서웠을 때 당신은 무엇을 했나요?",
+        "당신은 더 이상 기다리지 않기로 한 게 뭔가요?"
+      ]
+    },
+
+    s7: {
+      lead: "오늘 당신을 데리러 올 것은...",
+      // Template: fill "[이름]" with the ride's Korean name.
+      announce: "오늘 당신을 태울 탈것은 [이름]입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+      rides: [
+        {
+          id: "train", no: "01", en: "Starlight Train", ko: "별빛 열차",
+          desc: "천천히, 하지만 확실하게. 당신을 새로운 세계로 데려가는 열차예요.",
+          quote: "\"때로는, 천천히 가는 것이 더 멀리 가요.\"",
+          tag: "A KINDER TOMORROW"
+        },
+        {
+          id: "ferry", no: "02", en: "Resonance Ferry", ko: "레조넌스 페리",
+          desc: "고요한 물 위를 건너는 페리. 익숙한 경계를 넘어, 새로운 가능성으로.",
+          quote: "\"흐르는 대로, 결국 닿게 될 거예요.\"",
+          tag: "A CALMER WORLD"
+        },
+        {
+          id: "comet", no: "03", en: "Comet Carriage", ko: "코멧 캐리지",
+          desc: "별똥별을 타고, 찰나의 순간에. 당신의 소원이 향하는 곳으로 이동해요.",
+          quote: "\"지금, 상상하는 그곳이 이미 가까워요.\"",
+          tag: "A BOLDER ME"
+        },
+        {
+          id: "liner", no: "04", en: "Drift Liner", ko: "드리프트 라이너",
+          desc: "정해진 노선은 없어요. 어디로 갈지는 타봐야 알 수 있어요.",
+          quote: "\"모르는 길이 더 멋진 풍경을 보여줄지 몰라요.\"",
+          tag: "A FREER ME"
+        },
+        {
+          id: "mist", no: "05", en: "Mist Crossing", ko: "미스트 크로싱",
+          desc: "안개 속을 지나, 보이지 않는 반대편으로. 지금은 흐릿해도, 분명히 닿을 수 있어요.",
+          quote: "\"보이지 않아도, 길은 이어져 있어요.\"",
+          tag: "A DEEPER ME"
+        },
+        {
+          id: "elevator", no: "06", en: "Moon Elevator", ko: "문 엘리베이터",
+          desc: "달빛을 따라, 다른 층의 현실로. 지금보다 조금 더 높은 시선으로 이동해요.",
+          quote: "\"지금, 한 층 더 올라가 볼까요?\"",
+          tag: "A HIGHER PERSPECTIVE"
+        }
+      ]
+    },
+
+    s8: {
+      lines: [
+        "우주 항로를 계산 중입니다.",
+        "당신의 현실이 재구성되고 있습니다.",
+        "지금 느끼는 불안감은 새로운 차원으로 이동하는 중력가속도일 뿐입니다.",
+        "가장 완벽한 엔딩을 향해 정렬 중입니다."
+      ]
+    },
+
+    s9: {
+      arrival: "도착했습니다. 당신은 새로운 Verse에 착륙했습니다.",
+      affirmationLabel: "오늘의 확언",
+      futureLabel: "미래의 나로부터",
+      actionLabel: "내일의 작은 이동",
+      actionExample: "내일, 하고 싶었던 일 하나를 5분만 시작해보세요",
+      actionCheck: "내일 해볼게요",
+      emailLabel: "아침 도착 리포트 받기",
+      mailPending: "준비 중",
+      closing: "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.",
+      foreshadow: "눈을 감으면, 여행은 계속됩니다."
+    },
+
+    universe: {
+      title: "나의 여정 기록",
+      titleEn: "My Universe",
+      summaryTitle: "월간 요약",
+      summary: {
+        visits: "이번 달 방문 횟수",
+        topNight: "가장 많이 선택한 밤의 종류",
+        actionsDone: "완료한 작은 이동 개수"
+      },
+      closing: "당신의 현실은, 쌓인 선택들로 만들어지고 있습니다."
+    },
+
+    // Morning email direction (handoff 8). Template: [VEHICLE], [ACTION] are Mailchimp merge tags.
+    morningEmail: "새로운 Verse에 도착했습니다. 좋은 아침이에요. 어젯밤 당신은 [VEHICLE]를 타고 떠났어요. 오늘의 한 가지 이동: [ACTION]"
+  };
+
+  // Replace [KEY] placeholders. Unknown keys are left as written.
+  Object.defineProperty(copy, "fill", {
+    enumerable: false,
+    value: function (template, map) {
+      return String(template).replace(/\[([^\]]+)\]/g, function (m, k) {
+        return map && Object.prototype.hasOwnProperty.call(map, k) ? String(map[k]) : m;
+      });
+    }
+  });
+
+  // Lookups by id (non-enumerable so the copy check sees only strings).
+  Object.defineProperty(copy, "night", {
+    enumerable: false,
+    value: function (id) { return copy.s4.nights.filter(function (n) { return n.id === id; })[0] || null; }
+  });
+  Object.defineProperty(copy, "ride", {
+    enumerable: false,
+    value: function (id) { return copy.s7.rides.filter(function (r) { return r.id === id; })[0] || null; }
+  });
+  Object.defineProperty(copy, "wishCategory", {
+    enumerable: false,
+    value: function (id) { return copy.s5.wish.categories.filter(function (c) { return c.id === id; })[0] || null; }
+  });
+
+  G.copy = copy;
+})();
+
+</script>
+<script>/* core/fx.js */
+/* Gate 0 fx — the shared starfield behind every screen, plus overlay canvases for screen effects.
+   2D canvas by default; upgrades to a Three.js points field when THREE has loaded. Nothing waits on Three.js.
+   One shared WebGLRenderer (pixel ratio capped at 2), paused while the page is hidden, a still frame with
+   reduced motion. Colours are the palette tokens only. */
+(function () {
+  "use strict";
+  var G = (window.Gate0 = window.Gate0 || {});
+  var DPR_CAP = 2;
+  var COLORS = {
+    cream: [251, 249, 246],   // --cream
+    lav: [201, 182, 228],     // --text2
+    gold: [244, 201, 93]      // --gold
+  };
+
+  function dpr() { return Math.min(window.devicePixelRatio || 1, DPR_CAP); }
+  function reduced() { return G.ui && G.ui.reduced ? G.ui.reduced() : false; }
+  function frameEl() { return document.querySelector("[data-g0-frame]") || document.body; }
+  function frameSize() {
+    var r = frameEl().getBoundingClientRect();
+    return { w: Math.max(1, Math.round(r.width)), h: Math.max(1, Math.round(r.height)) };
+  }
+
+  // Small seeded random so the sky is the same shape on every load (feels drawn, not generated).
+  function rng(seed) {
+    var s = seed >>> 0;
+    return function () {
+      s = (s + 0x6D2B79F5) >>> 0;
+      var t = s;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  /* ------------------------------------------------------------ 3D state for the session
+     Any 3D failure (script error or 404, slow load, no WebGL, shader compile failure, context lost,
+     an exception while rendering) calls off3d(reason) once: the starfield drops to 2D and stays there,
+     three() resolves null, gl overlay canvases refuse to render, and the reason is kept in
+     Gate0.debug.fx3d and Gate0.fx.status(), with one console.warn. Nothing here throws into a screen. */
+  var THREE_WAIT_MS = 4000;     // "a few seconds": later than this and the session stays 2D
+  var REV = "128";              // the cdnjs build we load; another revision is used but noted
+  var dead3d = false, reason3d = "", state3d = "pending";
+
+  function note3d(state, why) {
+    state3d = state;
+    var rec = { state: state, reason: why || "", revision: (window.THREE && window.THREE.REVISION) || null,
+      at: Math.round(window.performance ? performance.now() : 0) };
+    try {
+      var d = G.debug;
+      if (!d || (typeof d !== "object" && typeof d !== "function")) d = G.debug = {};
+      d.fx3d = rec;
+    } catch (e) { /* debug is optional */ }
+  }
+
+  function off3d(why) {
+    if (dead3d) return;
+    dead3d = true;
+    reason3d = String(why || "unknown");
+    note3d("off", reason3d);
+    try { if (window.console && console.warn) console.warn("[Gate0 fx] 3D off for this session: " + reason3d); } catch (e) { /* ignore */ }
+    try { fallBack2d(); } catch (e) { /* the 2D layer is still there */ }
+  }
+
+  /* ------------------------------------------------------------ Three.js loading */
+  var threePromise = null;
+  function threeScript() { return document.getElementById("g0-three"); }
+  // Watch the tag from the moment fx.js runs, so an early 404 is seen as an error, not as a timeout.
+  var scriptFailed = false;
+  (function watchScript() {
+    var s = threeScript();
+    if (!s) return;
+    s.addEventListener("error", function () { scriptFailed = true; });
+  })();
+
+  function usableThree() {
+    var T = window.THREE;
+    if (!T || typeof T.WebGLRenderer !== "function") return null;
+    return T;
+  }
+
+  function three() {
+    if (dead3d) return Promise.resolve(null);
+    if (threePromise) return threePromise;
+    threePromise = new Promise(function (resolve) {
+      var settled = false;
+      var finish = function (T, why) {
+        if (settled) return;
+        settled = true;
+        if (!T) off3d(why);
+        resolve(dead3d ? null : T);
+      };
+      var now = usableThree();
+      if (now) { finish(now); return; }
+      if (window.THREE) { finish(null, "THREE present but has no WebGLRenderer"); return; }
+      var s = threeScript();
+      if (!s) { finish(null, "no three.js script tag"); return; }
+      if (scriptFailed) { finish(null, "three.js script failed to load (error or 404)"); return; }
+      s.addEventListener("load", function () {
+        var T = usableThree();
+        finish(T, T ? "" : (window.THREE ? "THREE present but has no WebGLRenderer" : "three.js script ran but THREE is missing (script error)"));
+      });
+      s.addEventListener("error", function () { finish(null, "three.js script failed to load (error or 404)"); });
+      setTimeout(function () {
+        if (usableThree()) finish(usableThree());
+        else finish(null, "three.js load slower than " + THREE_WAIT_MS + " ms");
+      }, THREE_WAIT_MS);
+    });
+    return threePromise;
+  }
+
+  /* ------------------------------------------------------------ shared renderer */
+  var renderer = null, rendererFailed = false;
+  function sharedRenderer() {
+    if (dead3d) return null;
+    if (renderer || rendererFailed || !usableThree()) return renderer;
+    try {
+      // r128: WebGLRenderer(parameters) tries webgl2 then webgl; throws "Error creating WebGL context."
+      renderer = new window.THREE.WebGLRenderer({ alpha: true, antialias: false, powerPreference: "low-power" });
+      if (renderer.debug) renderer.debug.checkShaderErrors = true; // r128 default; needed for diagnostics
+      renderer.setPixelRatio(dpr());
+      renderer.setClearColor(0x000000, 0);
+      var sz = frameSize();
+      renderer.setSize(sz.w, sz.h);
+      renderer.domElement.className = "g0-stars-canvas";
+      renderer.domElement.setAttribute("aria-hidden", "true");
+      // r128 calls preventDefault on webglcontextlost and rebuilds on restore; we stay 2D either way.
+      renderer.domElement.addEventListener("webglcontextlost", function () { off3d("WebGL context lost"); }, false);
+      renderer.domElement.addEventListener("webglcontextrestored", function () {
+        note3d("off", reason3d + " (context restored later; staying 2D)");
+      }, false);
+      if (String(window.THREE.REVISION) !== REV && window.console && console.info) {
+        console.info("[Gate0 fx] THREE.REVISION " + window.THREE.REVISION + ", expected r" + REV);
+      }
+    } catch (e) {
+      rendererFailed = true;
+      renderer = null;
+      off3d("WebGL unavailable: " + (e && e.message ? e.message : e));
+    }
+    return renderer;
+  }
+
+  // After a render: did any new program fail to compile or link, or did the context go away?
+  // r128: renderer.info.programs is the program cache array; each WebGLProgram has .program (the raw
+  // WebGLProgram) and, with debug.checkShaderErrors, .diagnostics = { runnable, programLog, ... }.
+  // Three.js logs the failure with console.error but never throws, so it must be looked for.
+  function glHealthy(r) {
+    var g = null;
+    try { g = r.getContext ? r.getContext() : null; } catch (e) { g = null; }
+    if (g && g.isContextLost && g.isContextLost()) return "WebGL context lost";
+    var list = r.info && r.info.programs;
+    if (!list || !list.length) return "";
+    for (var i = 0; i < list.length; i++) {
+      var p = list[i];
+      if (!p || p.__g0ok) continue;
+      if (p.diagnostics && p.diagnostics.runnable === false) return "shader compile failure";
+      if (g && p.program && g.getProgramParameter && g.getProgramParameter(p.program, g.LINK_STATUS) === false) {
+        return "shader compile failure";
+      }
+      p.__g0ok = true;
+    }
+    return "";
+  }
+
+  // Render through the shared renderer; any trouble switches 3D off and returns false (never throws).
+  function safeRender(r, scene, camera) {
+    if (dead3d) return false;
+    try {
+      r.setRenderTarget(null);
+      r.render(scene, camera);
+    } catch (e) {
+      off3d("exception while rendering: " + (e && e.message ? e.message : e));
+      return false;
+    }
+    var bad = glHealthy(r);
+    if (bad) { off3d(bad); return false; }
+    return true;
+  }
+
+  /* ------------------------------------------------------------ 2D starfield */
+  var c2d = null, ctx2d = null, stars2d = [], shooting = null, nextShoot = 0;
+  var W = 1, H = 1, R = 1;
+  var running = false, raf = 0, starsOn = false, mode = "2d", t0 = 0;
+
+  function build2d() {
+    var rand = rng(20261112);
+    var area = W * H;
+    var n = Math.round(Math.min(420, Math.max(140, area / 1100)));
+    stars2d = [];
+    for (var i = 0; i < n; i++) {
+      var depth = rand();                       // 0 far .. 1 near
+      var big = rand() < 0.06;
+      var pick = rand();
+      stars2d.push({
+        x: rand() * W, y: rand() * H,
+        r: (big ? 1.1 + rand() * 0.8 : 0.35 + Math.pow(rand(), 2.2) * 0.9),
+        a: 0.35 + rand() * 0.55,
+        tw: 0.4 + rand() * 1.4,                 // twinkle speed
+        ph: rand() * Math.PI * 2,
+        d: 0.25 + depth * 0.9,                  // drift factor
+        c: pick < 0.08 ? COLORS.gold : pick < 0.3 ? COLORS.lav : COLORS.cream,
+        sparkle: big && rand() < 0.5,
+        wob: rand() * 0.35                      // slight unevenness of the dot
+      });
+    }
+  }
+
+  function resize2d() {
+    if (!c2d) return;
+    var sz = frameSize();
+    W = sz.w; H = sz.h; R = dpr();
+    c2d.width = Math.round(W * R);
+    c2d.height = Math.round(H * R);
+    ctx2d.setTransform(R, 0, 0, R, 0, 0);
+    build2d();
+  }
+
+  function rgba(c, a) { return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a.toFixed(3) + ")"; }
+
+  function draw2d(t) {
+    var still = reduced();
+    ctx2d.clearRect(0, 0, W, H);
+    var sec = t / 1000;
+    for (var i = 0; i < stars2d.length; i++) {
+      var s = stars2d[i];
+      var x = s.x, y = s.y, a = s.a;
+      if (!still) {
+        x = (s.x - sec * 1.6 * s.d) % W; if (x < 0) x += W;
+        y = (s.y - sec * 0.7 * s.d) % H; if (y < 0) y += H;
+        a = s.a * (0.72 + 0.28 * Math.sin(sec * s.tw + s.ph));
+      }
+      ctx2d.fillStyle = rgba(s.c, a);
+      ctx2d.beginPath();
+      ctx2d.ellipse(x, y, s.r * (1 + s.wob), s.r, s.ph, 0, Math.PI * 2);
+      ctx2d.fill();
+      if (s.sparkle) {
+        var L = s.r * 4.5 * (still ? 1 : 0.8 + 0.2 * Math.sin(sec * s.tw * 1.3 + s.ph));
+        ctx2d.strokeStyle = rgba(s.c, a * 0.45);
+        ctx2d.lineWidth = 0.6;
+        ctx2d.beginPath();
+        ctx2d.moveTo(x - L, y); ctx2d.lineTo(x + L, y);
+        ctx2d.moveTo(x, y - L); ctx2d.lineTo(x, y + L);
+        ctx2d.stroke();
+      }
+    }
+    if (still) return;
+    // A rare shooting star.
+    if (!shooting && t > nextShoot) {
+      var r = Math.random;
+      shooting = { x: W * (0.2 + r() * 0.7), y: H * (0.05 + r() * 0.35), vx: -(180 + r() * 120),
+        vy: 70 + r() * 60, life: 0, max: 1.1 + r() * 0.5, last: t };
+      nextShoot = t + 14000 + Math.random() * 22000;
+    }
+    if (shooting) {
+      var dt = Math.min(0.05, (t - shooting.last) / 1000);
+      shooting.last = t;
+      shooting.life += dt;
+      shooting.x += shooting.vx * dt;
+      shooting.y += shooting.vy * dt;
+      var k = shooting.life / shooting.max;
+      var fade = Math.sin(Math.min(1, k) * Math.PI);
+      var g = ctx2d.createLinearGradient(shooting.x, shooting.y,
+        shooting.x - shooting.vx * 0.22, shooting.y - shooting.vy * 0.22);
+      g.addColorStop(0, rgba(COLORS.cream, 0.85 * fade));
+      g.addColorStop(1, rgba(COLORS.cream, 0));
+      ctx2d.strokeStyle = g;
+      ctx2d.lineWidth = 1.1;
+      ctx2d.beginPath();
+      ctx2d.moveTo(shooting.x, shooting.y);
+      ctx2d.lineTo(shooting.x - shooting.vx * 0.22, shooting.y - shooting.vy * 0.22);
+      ctx2d.stroke();
+      if (k >= 1) shooting = null;
+    }
+  }
+
+  /* ------------------------------------------------------------ 3D starfield */
+  var gl = null; // { scene, camera, points, mat }
+
+  function build3d(T) {
+    var r = sharedRenderer();
+    if (!r) return false;
+    try { return build3dScene(T, r); } catch (e) {
+      off3d("exception while building the 3D starfield: " + (e && e.message ? e.message : e));
+      return false;
+    }
+  }
+  function build3dScene(T, r) {
+    var rand = rng(97111213);
+    var N = 1400;
+    var pos = new Float32Array(N * 3), col = new Float32Array(N * 3);
+    var size = new Float32Array(N), phase = new Float32Array(N);
+    var palette = [COLORS.cream, COLORS.lav, COLORS.gold];
+    for (var i = 0; i < N; i++) {
+      pos[i * 3] = (rand() - 0.5) * 120;
+      pos[i * 3 + 1] = (rand() - 0.5) * 160;
+      pos[i * 3 + 2] = -rand() * 140 - 4;
+      var p = rand(), c = palette[p < 0.08 ? 2 : p < 0.3 ? 1 : 0];
+      col[i * 3] = c[0] / 255; col[i * 3 + 1] = c[1] / 255; col[i * 3 + 2] = c[2] / 255;
+      size[i] = rand() < 0.05 ? 2.6 + rand() * 1.6 : 0.7 + Math.pow(rand(), 2) * 1.6;
+      phase[i] = rand() * 6.283;
+    }
+    var geo = new T.BufferGeometry();
+    geo.setAttribute("position", new T.BufferAttribute(pos, 3));
+    geo.setAttribute("aColor", new T.BufferAttribute(col, 3)); // not "color": r128 declares that itself when vertexColors is on
+    geo.setAttribute("size", new T.BufferAttribute(size, 1));
+    geo.setAttribute("phase", new T.BufferAttribute(phase, 1));
+    var mat = new T.ShaderMaterial({
+      transparent: true,
+      depthWrite: false,
+      uniforms: { uTime: { value: 0 }, uDpr: { value: dpr() }, uStill: { value: 0 } },
+      vertexShader: [
+        "attribute float size; attribute float phase; attribute vec3 aColor;",
+        "uniform float uTime; uniform float uDpr; uniform float uStill;",
+        "varying vec3 vColor; varying float vAlpha; varying float vPhase;",
+        "void main(){",
+        "  vec4 mv = modelViewMatrix * vec4(position, 1.0);",
+        "  float tw = mix(0.72 + 0.28 * sin(uTime * (0.5 + fract(phase) * 1.3) + phase), 1.0, uStill);",
+        "  vColor = aColor; vPhase = phase;",
+        "  vAlpha = tw * clamp(1.2 - (-mv.z) / 150.0, 0.25, 1.0);",
+        "  gl_PointSize = size * uDpr * (60.0 / -mv.z) + 0.6 * uDpr;",
+        "  gl_Position = projectionMatrix * mv;",
+        "}"
+      ].join("\n"),
+      fragmentShader: [
+        "varying vec3 vColor; varying float vAlpha; varying float vPhase;",
+        "void main(){",
+        "  vec2 p = gl_PointCoord - 0.5;",
+        "  p.x *= 1.0 + 0.25 * fract(vPhase * 3.7);",     // slightly uneven dots
+        "  float d = length(p);",
+        "  float a = smoothstep(0.5, 0.0, d);",
+        "  a = a * a;",
+        "  gl_FragColor = vec4(vColor, a * vAlpha);",
+        "}"
+      ].join("\n")
+    });
+    var points = new T.Points(geo, mat);
+    var scene = new T.Scene();
+    scene.add(points);
+    var sz = frameSize();
+    var camera = new T.PerspectiveCamera(60, sz.w / sz.h, 0.5, 300);
+    gl = { scene: scene, camera: camera, points: points, mat: mat };
+    var layer = document.querySelector("[data-g0-starsgl]");
+    if (layer && r.domElement.parentNode !== layer) layer.appendChild(r.domElement);
+    return true;
+  }
+
+  function resize3d() {
+    if (!renderer || dead3d) return;
+    try {
+      var sz = frameSize();
+      renderer.setPixelRatio(dpr());
+      renderer.setSize(sz.w, sz.h);
+      if (gl) {
+        gl.camera.aspect = sz.w / sz.h;
+        gl.camera.updateProjectionMatrix();
+        gl.mat.uniforms.uDpr.value = dpr();
+      }
+    } catch (e) { off3d("exception while resizing: " + (e && e.message ? e.message : e)); }
+  }
+
+  // Returns false when 3D could not draw (and has been switched off for the session).
+  function draw3d(t) {
+    if (!gl || !renderer || lease) return !dead3d;
+    try { pose3d(t); } catch (e) {
+      off3d("exception in the render loop: " + (e && e.message ? e.message : e));
+      return false;
+    }
+    return safeRender(renderer, gl.scene, gl.camera);
+  }
+  function pose3d(t) {
+    var still = reduced();
+    var sec = t / 1000;
+    gl.mat.uniforms.uStill.value = still ? 1 : 0;
+    gl.mat.uniforms.uTime.value = sec;
+    if (!still) {
+      gl.points.rotation.z = sec * 0.004;
+      gl.camera.position.x = Math.sin(sec * 0.03) * 1.5;
+      gl.camera.position.y = Math.cos(sec * 0.021) * 1.0;
+      gl.points.position.z = (sec * 0.6) % 20;
+    } else {
+      gl.points.rotation.z = 0; gl.camera.position.set(0, 0, 0); gl.points.position.z = 0;
+    }
+  }
+
+  /* ------------------------------------------------------------ loop */
+  // While the shared canvas is lent, the starfield falls back to its 2D layer.
+  function eff() { return mode === "gl" && !lease ? "gl" : "2d"; }
+
+  // One drawing step; a failing 3D draw has already switched to 2D, so draw the 2D field in the same frame.
+  var warned2d = false;
+  function drawAt(t) {
+    if (eff() === "gl" && draw3d(t)) return;
+    if (!ctx2d) return;
+    try { draw2d(t); } catch (e) {
+      if (!warned2d && window.console) { warned2d = true; console.warn("[Gate0 fx] 2D stars draw failed", e); }
+    }
+  }
+  function frame(t) {
+    raf = 0;
+    if (!running) return;
+    drawAt(t - t0);
+    if (!reduced()) raf = requestAnimationFrame(frame);
+  }
+  function drawOnce() {
+    drawAt((window.performance ? performance.now() : Date.now()) - t0);
+  }
+  function start() {
+    if (running || !starsOn || document.hidden) return;
+    running = true;
+    if (reduced()) { drawOnce(); running = false; return; }
+    raf = requestAnimationFrame(frame);
+  }
+  function stop() {
+    running = false;
+    if (raf) cancelAnimationFrame(raf);
+    raf = 0;
+  }
+
+  function setLayers() {
+    var root = document.querySelector("[data-g0-frame]");
+    if (root) {
+      root.setAttribute("data-stars", starsOn ? eff() : "off");
+    }
+  }
+
+  // Switch the starfield to 3D only after one frame has rendered cleanly (shaders linked, context alive),
+  // so the 2D stars never fade out in favour of an empty canvas.
+  function upgrade(T) {
+    if (!T || mode === "gl" || dead3d) return;
+    if (!build3d(T)) return;
+    resize3d();
+    if (dead3d) return;
+    try { pose3d((window.performance ? performance.now() : Date.now()) - t0); } catch (e) {
+      off3d("exception in the render loop: " + (e && e.message ? e.message : e));
+      return;
+    }
+    if (lease) {
+      // The canvas is lent right now: compile the field without drawing over the lender's frame.
+      try { if (renderer.compile) renderer.compile(gl.scene, gl.camera); } catch (e) {
+        off3d("exception while compiling: " + (e && e.message ? e.message : e));
+        return;
+      }
+      var bad = glHealthy(renderer);
+      if (bad) { off3d(bad); return; }
+    } else if (!safeRender(renderer, gl.scene, gl.camera)) {
+      return;
+    }
+    mode = "gl";
+    note3d("on", "");
+    setLayers();
+    if (starsOn) { stop(); start(); }
+  }
+
+  // Show the 2D layer at once, freshly drawn, with no cross-fade (used when the GL layer empties suddenly).
+  function snapTo2d() {
+    var l2 = c2d && c2d.parentNode, lg = document.querySelector("[data-g0-starsgl]");
+    [l2, lg].forEach(function (n) { if (n && n.style) n.style.transition = "none"; });
+    if (ctx2d) { try { draw2d((window.performance ? performance.now() : Date.now()) - t0); } catch (e) { /* ignore */ } }
+    setLayers();
+    if (l2) void l2.offsetWidth; // apply the opacity change before transitions come back
+    setTimeout(function () { [l2, lg].forEach(function (n) { if (n && n.style) n.style.transition = ""; }); }, 60);
+  }
+
+  // Back to 2D for the rest of the session: the 2D layer shows at once (no cross-fade through an
+  // empty sky), the GL canvas leaves the starfield layer, and the shared renderer is let go.
+  function fallBack2d() {
+    var wasGl = mode === "gl";
+    mode = "2d";
+    snapTo2d();
+    if (renderer && !lease) {
+      var cv = renderer.domElement;
+      if (cv && cv.parentNode) cv.parentNode.removeChild(cv);
+      try { renderer.dispose(); } catch (e) { /* ignore */ }
+    }
+    if (wasGl && starsOn) { stop(); start(); }
+  }
+
+  var inited = false;
+  function init() {
+    if (inited) return;
+    inited = true;
+    c2d = document.querySelector("[data-g0-stars2d]");
+    if (c2d) {
+      try { ctx2d = c2d.getContext("2d"); } catch (e) { ctx2d = null; }
+      if (!ctx2d) c2d = null;
+    }
+    t0 = window.performance ? performance.now() : Date.now();
+    nextShoot = 9000 + Math.random() * 12000;
+    resize2d();
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) stop(); else start();
+    });
+    var onResize = function () {
+      resize2d();
+      resize3d();
+      overlays.forEach(sizeOverlay);
+      if (lease) {
+        var sz = frameSize();
+        lease.cv.dpr = dpr(); lease.cv.cssWidth = sz.w; lease.cv.cssHeight = sz.h;
+        try { lease.cv.dispatchEvent(new Event("g0resize")); } catch (e) { /* old browsers */ }
+      }
+      if (!running) drawOnce();
+    };
+    window.addEventListener("resize", onResize);
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+      var onMq = function () { stop(); drawOnce(); start(); };
+      if (mq.addEventListener) mq.addEventListener("change", onMq);
+      else if (mq.addListener) mq.addListener(onMq);
+    }
+    // Upgrade when THREE turns up within THREE_WAIT_MS, without ever waiting for it. A later arrival
+    // is ignored for the session (three() has already resolved null and recorded why).
+    three().then(function (T) {
+      try { upgrade(T); } catch (e) { off3d("exception while upgrading: " + (e && e.message ? e.message : e)); }
+    }, function () { /* never rejects */ });
+  }
+
+  /* ------------------------------------------------------------ overlay canvases */
+  var overlays = [];
+  function sizeOverlay(cv) {
+    var sz = frameSize(), r = dpr();
+    cv.width = Math.round(sz.w * r);
+    cv.height = Math.round(sz.h * r);
+    cv.dpr = r;
+    cv.cssWidth = sz.w;
+    cv.cssHeight = sz.h;
+    try { cv.dispatchEvent(new Event("g0resize")); } catch (e) { /* old browsers */ }
+  }
+
+  /* Direct lease: a long effect (the wormhole) borrows the shared renderer's own canvas and renders
+     straight into it: one render per frame, no copy. While it is lent, the starfield shows its 2D layer
+     (if stars are on at all), and copy-path "gl" canvases return false from render(). On release (or on
+     unmount) the canvas goes back behind every screen and the starfield takes it back. */
+  var lease = null;
+  function directCanvas() {
+    var r = usableThree() ? sharedRenderer() : null;
+    if (!r || lease || dead3d) return null;
+    var cv = r.domElement;
+    var sz = frameSize();
+    lease = { cv: cv };
+    cv.className = "g0-fxcanvas g0-fxcanvas--direct";
+    cv.kind = "gl";
+    cv.gl = true;
+    cv.direct = true;
+    cv.dpr = dpr();
+    cv.cssWidth = sz.w;
+    cv.cssHeight = sz.h;
+    cv.render = function (scene, camera) {
+      if (!lease || lease.cv !== cv || dead3d) return false;
+      return safeRender(r, scene, camera);
+    };
+    var host = document.querySelector("[data-g0-screens] .g0-screen:last-child") ||
+      document.querySelector("[data-g0-screens]");
+    if (host) host.insertBefore(cv, host.firstChild);
+    var released = false;
+    var remove = function () {
+      if (released) return;
+      released = true;
+      if (!lease || lease.cv !== cv) return;
+      lease = null;
+      cv.render = function () { return false; };
+      cv.gl = false;
+      cv.className = "g0-stars-canvas";
+      try {
+        r.setRenderTarget(null);
+        r.setClearColor(0x000000, 0);
+        r.setPixelRatio(dpr());
+        var s = frameSize();
+        r.setSize(s.w, s.h);
+        r.clear();
+      } catch (e) { /* ignore */ }
+      if (dead3d) {
+        // 3D went away while lent: the canvas does not go back; the 2D field is already showing.
+        if (cv.parentNode) cv.parentNode.removeChild(cv);
+        try { r.dispose(); } catch (e) { /* ignore */ }
+      } else {
+        var layer = document.querySelector("[data-g0-starsgl]");
+        if (layer) layer.appendChild(cv);
+      }
+      setLayers();
+      if (starsOn) { stop(); start(); } else if (mode === "gl") drawOnce();
+    };
+    cv.release = remove;
+    if (G._onUnmount) G._onUnmount(remove);
+    snapTo2d(); // the GL canvas has just left the starfield layer: 2D shows at once
+    if (starsOn) { stop(); start(); }
+    return cv;
+  }
+
+  function overlayCanvas(kind, opts) {
+    if (kind === "gl" && opts && opts.direct) {
+      var d = directCanvas();
+      if (d) return d;
+      // No THREE yet, no WebGL, or already lent: fall through to the copy path (its .gl says if it can draw).
+    }
+    var cv = document.createElement("canvas");
+    cv.className = "g0-fxcanvas";
+    cv.setAttribute("aria-hidden", "true");
+    cv.kind = kind === "gl" ? "gl" : "2d";
+    sizeOverlay(cv);
+    var c2 = cv.getContext("2d");
+    if (cv.kind === "gl") {
+      // Draws a scene with the one shared renderer, then copies the frame onto this canvas.
+      cv.gl = !!(usableThree() && sharedRenderer());
+      cv.render = function (scene, camera) {
+        var r = sharedRenderer();
+        if (!r || lease || dead3d) return false; // no 3D, or the canvas is lent to a direct effect
+        if (!r.domElement.parentNode) {
+          var layer = document.querySelector("[data-g0-starsgl]");
+          if (layer) layer.appendChild(r.domElement);
+        }
+        if (!safeRender(r, scene, camera)) { cv.gl = false; return false; }
+        try {
+          c2.clearRect(0, 0, cv.width, cv.height);
+          c2.drawImage(r.domElement, 0, 0, cv.width, cv.height);
+          // Put the starfield back on the shared canvas in the same task, so it never flickers.
+          if (eff() === "gl") drawOnce(); else r.clear();
+        } catch (e) {
+          off3d("exception while copying a gl frame: " + (e && e.message ? e.message : e));
+          cv.gl = false;
+          return false;
+        }
+        return true;
+      };
+    } else {
+      cv.ctx = c2;
+    }
+    var host = document.querySelector("[data-g0-screens] .g0-screen:last-child") ||
+      document.querySelector("[data-g0-screens]");
+    if (host) host.insertBefore(cv, host.firstChild);
+    overlays.push(cv);
+    var remove = function () {
+      var k = overlays.indexOf(cv);
+      if (k >= 0) overlays.splice(k, 1);
+      if (cv.parentNode) cv.parentNode.removeChild(cv);
+      cv.render = function () { return false; };
+    };
+    if (G._onUnmount) G._onUnmount(remove);
+    cv.release = remove;
+    return cv;
+  }
+
+  /* ------------------------------------------------------------ public */
+  function report(e) { try { if (window.console) console.error("[Gate0 fx]", e); } catch (x) { /* ignore */ } }
+  G.fx = {
+    stars: function (on) {
+      try {
+        init();
+        starsOn = on !== false;
+        setLayers();
+        if (starsOn) start(); else stop();
+      } catch (e) { report(e); }
+    },
+    three: function () {
+      try { return three(); } catch (e) { report(e); return Promise.resolve(null); }
+    },
+    canvas: function (kind, opts) {
+      try { return overlayCanvas(kind, opts); } catch (e) { report(e); return null; }
+    },
+    mode: function () { return mode; }, // "2d" | "gl" (for tests and screens that want to know)
+    lent: function () { return !!lease; }, // true while a direct "gl" canvas holds the shared renderer
+    // { three: "pending" | "on" | "off", reason } — why 3D is off, for Gate0.debug and tests.
+    status: function () { return { mode: mode, three: state3d, reason: reason3d }; }
+  };
+  note3d("pending", "");
+})();
+
+</script>
+<script>/* core/mail-config.js */
+/* Gate 0: Mailchimp settings (Records worker). Only this file holds them.
+   How to fill: docs/mailchimp_setup.md, steps 12 to 16. Paste the values between the quotes below.
+
+   Route: the audience's hosted signup form, called as JSONP at /subscribe/post-json (u + id + EMAIL +
+   merge fields + c=callback). This needs no API key. The Mailchimp Marketing API key must NEVER be put
+   here or anywhere in the page: anyone who opens the page can read it, and Mailchimp does not accept
+   browser (CORS) calls to that API anyway.
+
+   Gate0.config.mailSend(email, merge) -> Promise<{status:"sent"|"pending"|"error", ...}>
+     - empty settings: resolves {status:"pending"} at once, without touching the network
+     - never throws, never rejects, gives up after 8 seconds of time the page is shown (the clock
+       stops while the phone is locked or the tab is hidden; a reply that arrives meanwhile still wins)
+     - an address already on the list resolves {status:"sent", already:true}; Mailchimp's form does
+       NOT update that person's STATE / VEHICLE / ACTION (see docs/mailchimp_setup.md, "한계") */
+(function () {
+  "use strict";
+  var G = (window.Gate0 = window.Gate0 || {});
+  G.config = G.config || {};
+
+  // ---------- paste here ----------
+  G.config.mailchimp = {
+    formAction: "",   // e.g. "https://gmail.us21.list-manage.com/subscribe/post?u=abc123&id=def456&f_id=00a1b2"
+    userId: "",       // the u=... value (only needed if formAction has no u=)
+    audienceId: "",   // the id=... value (only needed if formAction has no id=)
+    fields: { STATE: "STATE", VEHICLE: "VEHICLE", ACTION: "ACTION" }  // app key -> merge tag in Mailchimp
+  };
+  // --------------------------------
+
+  var TIMEOUT_MS = 8000;
+  var MAX_FIELD = 255; // Mailchimp text merge fields hold up to 255 characters
+  var seq = 0;
+
+  function str(v) { return v == null ? "" : String(v).trim(); }
+
+  // Build the post-json URL, or return null when the settings are empty or not a Mailchimp form.
+  function endpoint(cfg) {
+    // The embed code writes "&amp;" inside the action attribute; accept it pasted as is.
+    var action = str(cfg.formAction).replace(/&amp;/g, "&");
+    if (!action) return null;
+    var url;
+    try { url = new URL(action); } catch (e) { return null; }
+    // Only ever load a script from Mailchimp's own form host.
+    if (url.protocol !== "https:" && url.protocol !== "http:") return null;
+    if (!/(^|\.)list-manage\.com$/i.test(url.hostname)) return null;
+    url.protocol = "https:";
+    url.pathname = url.pathname.replace(/\/subscribe\/post(-json)?\/?$/, "/subscribe/post-json");
+    if (!/\/subscribe\/post-json$/.test(url.pathname)) url.pathname = "/subscribe/post-json";
+    var u = url.searchParams.get("u") || str(cfg.userId);
+    var id = url.searchParams.get("id") || str(cfg.audienceId);
+    if (!u || !id) return null;
+    url.searchParams.set("u", u);
+    url.searchParams.set("id", id);
+    url.searchParams.delete("c");
+    return { url: url, u: u, id: id };
+  }
+
+  // The give-up clock. It counts only while the page is shown: Gate0.ui.later(..., {pausable:true})
+  // when the core has it, else a plain timer. The core clears a screen's timers when that screen
+  // leaves; if that happens mid-request (nobody is waiting on this screen any more), a plain timer
+  // with the full time takes over so the request still ends. Returns stop().
+  function giveUpClock(fn, ms) {
+    var ui = G.ui, h = null, watch = null, stopped = false, scope = null, screen = null;
+    function plain() { h = setTimeout(fn, ms); }
+    if (ui && typeof ui.later === "function") {
+      try {
+        scope = typeof G._scope === "function" ? G._scope() : null;
+        screen = typeof G.current === "function" ? G.current() : null;
+        h = ui.later(fn, ms, { pausable: true });
+      } catch (e) { h = null; }
+    }
+    if (h == null) plain();
+    else {
+      var gone = function () {
+        if (scope && typeof scope === "object" && "dead" in scope) return !!scope.dead;
+        return typeof G.current === "function" && G.current() !== screen;
+      };
+      var check = function () {
+        watch = null;
+        if (stopped) return;
+        if (gone()) { h = null; plain(); return; }
+        watch = setTimeout(check, 1000);
+      };
+      watch = setTimeout(check, 1000);
+    }
+    return function stop() {
+      stopped = true;
+      if (watch) { clearTimeout(watch); watch = null; }
+      if (h == null) return;
+      if (typeof h === "object") { try { if (ui && ui.cancel) ui.cancel(h); else if (h.cancel) h.cancel(); } catch (e) {} }
+      else clearTimeout(h);
+      h = null;
+    };
+  }
+
+  function cleanMsg(m) {
+    return str(m).replace(/<[^>]*>/g, "").replace(/^\d+\s*-\s*/, "").slice(0, 200);
+  }
+
+  G.config.mailSend = function (email, merge) {
+    return new Promise(function (resolve) {
+      var done = false, timer = null, script = null, cb = null;
+      function finish(res) {
+        if (done) return;
+        done = true;
+        if (timer) { timer(); timer = null; }
+        if (cb) { try { delete window[cb]; } catch (e) { window[cb] = undefined; } }
+        if (script && script.parentNode) { try { script.parentNode.removeChild(script); } catch (e) {} }
+        resolve(res);
+      }
+      try {
+        var cfg = G.config.mailchimp || {};
+        var ep = endpoint(cfg);
+        if (!ep) { finish({ status: "pending" }); return; }
+        email = str(email);
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { finish({ status: "error", reason: "email" }); return; }
+        if (typeof document === "undefined" || !document.createElement) {
+          finish({ status: "error", reason: "no-document" }); return;
+        }
+
+        var map = cfg.fields || {};
+        var url = ep.url;
+        url.searchParams.set("EMAIL", email);
+        merge = merge || {};
+        ["STATE", "VEHICLE", "ACTION"].forEach(function (k) {
+          var tag = str(map[k]) || k;
+          var v = str(merge[k]);
+          if (v) url.searchParams.set(tag, v.slice(0, MAX_FIELD));
+        });
+        url.searchParams.set("b_" + ep.u + "_" + ep.id, ""); // the form's own bot trap; must stay empty
+
+        cb = "gate0_mc_" + Date.now().toString(36) + "_" + (seq++);
+        window[cb] = function (data) {
+          var msg = data && data.msg;
+          if (data && data.result === "success") finish({ status: "sent" });
+          else if (/already subscribed/i.test(str(msg))) finish({ status: "sent", already: true });
+          else finish({ status: "error", reason: cleanMsg(msg) || "mailchimp" });
+        };
+        url.searchParams.set("c", cb);
+
+        timer = giveUpClock(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
+        script = document.createElement("script");
+        script.async = true;
+        script.onerror = function () { finish({ status: "error", reason: "network" }); };
+        script.src = url.toString();
+        (document.head || document.documentElement).appendChild(script);
+      } catch (e) {
+        finish({ status: "error", reason: "exception" });
+      }
+    });
+  };
+})();
+
+</script>
+<script>/* content/affirmations.js */
+/* ==========================================================================
+   Gate 0 — 확언 / 미래의 나 / 내일의 작은 이동 문구  (초안 · DRAFT)
+   ==========================================================================
+
+   ※ 이 파일의 문장은 전부 "초안"입니다. Valerie님이 직접 고쳐 주세요.
+     (나중에 Valerie님이 쓴 문구 풀, 카테고리당 10~15개로 교체 예정)
+
+   고치는 방법 (코딩 몰라도 됩니다)
+   - 아래 ` ` (백틱) 사이에 문장이 한 줄에 하나씩 들어 있어요.
+   - 문장을 고치려면 그 줄의 글자만 바꾸세요.
+   - 문장을 추가하려면 새 줄에 한 문장을 쓰세요.
+   - 문장을 빼려면 그 줄을 지우세요.
+   - 빈 줄은 무시돼요. 따옴표나 쉼표는 따로 붙이지 않아도 돼요.
+   - ` (백틱) 기호만 지우지 않으면 됩니다.
+
+   톤 규칙 (6번 항목)
+   - "당신"에게 말하는, 다정하고 단정적인 어조
+   - 구체적인 수치, 치료·효능 주장 금지
+   - 간절한 밤: 소원을 포기하게 하는 말 금지 (맡겨두기)
+   - 무거운 밤: 밀어붙이지 않고 위로하기
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  // 한 줄에 한 문장 → 목록으로 바꿔 주는 도구 (고치지 않아도 됩니다)
+  function lines(block) {
+    return String(block).split("\n").map(function (s) { return s.trim(); })
+      .filter(function (s) { return s.length > 0; });
+  }
+
+  var affirmations = {
+    status: "draft",
+
+    /* ── 오늘의 확언 ─────────────────────────────────────────────── */
+
+    // 평범한 밤 — "그냥 편안하게 쉬고 싶어요"
+    plain: lines(`
+      오늘 하루를 지나온 것만으로 충분합니다.
+      당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.
+      평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.
+      당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다.
+      오늘 밤, 당신의 마음은 고요한 곳에 닿아 있습니다.
+    `),
+
+    // 기대되는 밤 — "내일의 좋은 가능성을 만나고 싶어요"
+    hopeful: lines(`
+      당신은 이미 좋은 일이 찾아오는 타임라인에 서 있습니다.
+      내일의 가능성은 벌써 당신 쪽으로 열려 있습니다.
+      당신이 기대하는 장면은 이미 어딘가에서 시작되었습니다.
+      당신에게 올 좋은 소식은 서두르지 않아도 제때 도착합니다.
+      당신은 반가운 내일을 맞이할 준비가 되어 있습니다.
+    `),
+
+    // 무거운 밤 — "오늘의 마음을 조금 내려놓고 싶어요" (위로 중심)
+    heavy: lines(`
+      오늘 무거웠던 마음은 여기 두고 가도 괜찮습니다.
+      당신은 오늘도 충분히 애썼습니다.
+      다 해결하지 못해도, 당신은 여전히 소중한 사람입니다.
+      지금은 아무것도 하지 않고 쉬어도 됩니다.
+      어두운 밤에도 당신 곁에는 작은 불빛이 켜져 있습니다.
+    `),
+
+    // 간절한 밤 — 카테고리별
+    wish: {
+
+      // 사랑
+      love: lines(`
+        당신은 이미 다정한 사랑이 머무는 타임라인에 존재합니다.
+        당신은 사랑받기에 충분한 사람입니다.
+        당신의 마음은 닿아야 할 곳으로 천천히 향하고 있습니다.
+        당신이 품은 마음은 결코 헛되지 않습니다.
+      `),
+
+      // 커리어
+      career: lines(`
+        당신은 이미 원하는 일을 이루어 가는 타임라인에 존재합니다.
+        당신에게 맞는 기회는 이미 당신을 향해 오고 있습니다.
+        당신이 쌓아온 시간은 당신을 원하는 자리로 데려갑니다.
+        당신의 노력은 보이지 않는 곳에서도 자라고 있습니다.
+      `),
+
+      // 나 자신
+      self: lines(`
+        당신이 되고 싶은 모습은 이미 당신 안에 있습니다.
+        당신은 매일 조금씩 원하는 나에게 가까워지고 있습니다.
+        당신은 스스로를 믿어도 되는 사람입니다.
+        지금의 당신도, 앞으로의 당신도 모두 빛나고 있습니다.
+      `),
+
+      // 기타
+      other: lines(`
+        당신은 이미 바라는 일이 이루어진 타임라인에 존재합니다.
+        당신의 바람은 우주 어딘가에 잘 맡겨져 있습니다.
+        당신이 이루고 싶은 것은 지금도 당신을 향해 오고 있습니다.
+        결과를 쫓지 않아도, 당신의 바람은 제 길을 찾아갑니다.
+      `)
+    },
+
+    /* ── 미래의 나로부터 ───────────────────────────────────────────
+       "미래의 나" 프로필이 없을 때만 쓰는 짧은 위로 메시지.
+       (프로필이 있으면 사용자가 직접 쓴 답변 중 하나가 대신 나옵니다) */
+    futureFallback: lines(`
+      지금의 당신 덕분에, 나는 여기까지 올 수 있었어요.
+      오늘 하루도 잘 지나왔어요. 고마워요.
+      서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.
+      지금 고민하는 것들이, 나중에 나를 단단하게 만들어 줬어요.
+      걱정하지 마세요. 우리는 천천히, 그래도 분명히 나아가고 있어요.
+    `),
+
+    /* ── 내일의 작은 이동 ──────────────────────────────────────────
+       5분 안팎이면 할 수 있는 아주 작은 행동. 첫 줄은 Valerie님의 예시 문장. */
+    actions: lines(`
+      내일, 하고 싶었던 일 하나를 5분만 시작해보세요
+      내일, 좋아하는 노래 한 곡을 끝까지 들어보세요
+      내일, 창문을 열고 바깥 공기를 천천히 마셔보세요
+      내일, 고마운 사람에게 짧은 메시지 하나를 보내보세요
+      내일, 책상 위 한 곳만 정리해보세요
+      내일, 떠오른 생각 하나를 메모에 적어보세요
+      내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요
+      내일, 집 밖으로 나가 5분만 걸어보세요
+    `)
+  };
+
+  // 앱에 연결 (고치지 않아도 됩니다)
+  var G = (window.Gate0 = window.Gate0 || {});
+  G.content = G.content || {};
+  G.content.affirmations = affirmations;
+})();
+
+</script>
+<script>/* screens/home.js */
+/* Gate 0 — home. Reached after a night ends (s9 -> home) or by Gate0.go("home").
+   Three quiet ways on: tonight's trip (a new night), My Universe, the Future Self profile.
+   The handoff gives no wording for this screen; the one new phrase is listed in QUESTIONS.md. */
+(function () {
+  "use strict";
+  var G = window.Gate0;
+  var NEW_TRIP = "오늘 밤의 여행"; // not in the handoff — QUESTIONS.md
+  var PIC_WAIT = 4000;
+  var live = null; // ends the current visit's picture wait on unmount
+
+  G.screen("home", {
+    mount: function (root) {
+      var ui = G.ui, copy = G.copy;
+      root.classList.add("home");
+      ui.hold(root); // its entrance fade counts only while the page is shown
+
+      // One action per visit: a double tap or a held key never starts two things (a second G.next()
+      // would go on from s4 to s5).
+      var gone = false;
+      var act = function (fn) {
+        return function () { if (gone) return; gone = true; fn(); };
+      };
+      var onceKeys = function (b) {
+        b.addEventListener("keydown", function (ev) {
+          if (ev.repeat && (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar")) ev.preventDefault();
+        });
+        return b;
+      };
+
+      // Her picture (none yet): only once the file has really loaded (own preload; an error or no load
+      // within 4 s keeps the no-picture look). Then the slot goes in under everything, with the picture look.
+      var alive = true;
+      live = function () { alive = false; };
+      var url = G.assets && G.assets.url ? G.assets.url("home", "image") : null;
+      if (url && typeof Image === "function") {
+        var over = false, probe = new Image();
+        ui.later(function () { over = true; }, PIC_WAIT, { pausable: true });
+        probe.onload = function () {
+          if (over || !alive) return;
+          over = true;
+          var slot = ui.imageSlot("home");
+          if (!slot) return;
+          root.insertBefore(slot, root.firstChild);
+          root.classList.add("g0-onpic");
+        };
+        probe.onerror = function () { over = true; };
+        probe.src = url;
+      }
+
+      var top = ui.el("header", "home__top");
+      top.appendChild(ui.el("p", "g0-sign home__sign g0-backed", copy.brand.app));
+      root.appendChild(top);
+
+      var nav = ui.el("nav", "home__ways");
+      nav.setAttribute("aria-label", copy.brand.app);
+
+      var trip = onceKeys(ui.button(NEW_TRIP, act(function () {
+        G.newNight();
+        G.next(); // home -> s4
+      }), "primary"));
+      trip.classList.add("home__trip");
+      nav.appendChild(trip);
+
+      var more = ui.el("div", "home__more");
+      var uni = onceKeys(ui.button(copy.universe.title, act(function () { G.go("universe"); }), "text"));
+      var prof = onceKeys(ui.button(copy.futureSelf.title, act(function () { G.go("profile"); }), "text"));
+      more.appendChild(uni);
+      more.appendChild(ui.el("span", "home__dot", "·"));
+      more.lastChild.setAttribute("aria-hidden", "true");
+      more.classList.add("g0-backed"); // one soft backing for the row, only over her picture (core.css)
+      more.appendChild(prof);
+      nav.appendChild(more);
+
+      root.appendChild(nav);
+    },
+    unmount: function () { if (live) live(); live = null; }
+  });
+})();
+
+</script>
+<script>/* boot */
+Gate0.boot();
+</script>

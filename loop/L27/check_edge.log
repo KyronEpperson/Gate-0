@@ -1,0 +1,19 @@
+== button edges and screenshots
+PASS look bright s3 @ 390x844: picture look on  {"screen": "s3", "slot": true, "onpic": true, "stars": "off"}
+PASS edge s3 문 열기 @ 390x844: border rgb(244, 201, 93) vs backing inside and halo outside >= 3:1  worst 3.10:1
+PASS look bright s9 @ 390x844: picture look on  {"screen": "s9", "slot": true, "onpic": true, "stars": "2d"}
+PASS look bright home @ 390x844: picture look on  {"screen": "home", "slot": true, "onpic": true, "stars": "2d"}
+PASS edge home 오늘 밤의 여행 @ 390x844: border rgb(244, 201, 93) vs backing inside and halo outside >= 3:1  worst 3.15:1
+PASS look bright s3 @ 320x568: picture look on  {"screen": "s3", "slot": true, "onpic": true, "stars": "off"}
+PASS edge s3 문 열기 @ 320x568: border rgb(244, 201, 93) vs backing inside and halo outside >= 3:1  worst 3.15:1
+PASS look bright s9 @ 320x568: picture look on  {"screen": "s9", "slot": true, "onpic": true, "stars": "2d"}
+PASS look bright home @ 320x568: picture look on  {"screen": "home", "slot": true, "onpic": true, "stars": "2d"}
+PASS edge home 오늘 밤의 여행 @ 320x568: border rgb(244, 201, 93) vs backing inside and halo outside >= 3:1  worst 3.15:1
+PASS look dark s3 @ 390x844: picture look on  {"screen": "s3", "slot": true, "onpic": true, "stars": "off"}
+PASS look dark s9 @ 390x844: picture look on  {"screen": "s9", "slot": true, "onpic": true, "stars": "2d"}
+PASS look dark home @ 390x844: picture look on  {"screen": "home", "slot": true, "onpic": true, "stars": "2d"}
+PASS look dark s3 @ 320x568: picture look on  {"screen": "s3", "slot": true, "onpic": true, "stars": "off"}
+PASS look dark s9 @ 320x568: picture look on  {"screen": "s9", "slot": true, "onpic": true, "stars": "2d"}
+PASS look dark home @ 320x568: picture look on  {"screen": "home", "slot": true, "onpic": true, "stars": "2d"}
+
+L27 check: 16/16 passed

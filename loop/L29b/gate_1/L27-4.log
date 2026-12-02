@@ -1,0 +1,14 @@
+$ /usr/local/bin/python3 checks/L27/check.py --page /home/claude/gate0_app/loop/L29/index.html --only 4
+== item 4: share card and wallpaper with a slow arrival picture
+PASS 4 share: preview drawn 116 ms after the tap, picture still on its way (star background)  art=False
+PASS 4 share: redrawn with the picture after it arrived, open preview updated  preview src 1782498 -> 1202354 chars
+PASS 4 share: GATE 0 mark (cream) on its backing >= 4.5:1  5.46:1 vs the 98th-percentile brightest backing pixel around it
+     (test/art brand formula, lavender assumed: 2.67:1)
+PASS 4 share: no page error
+PASS 4 wallpaper: preview drawn 176 ms after the tap, picture still on its way (star background)  art=False
+PASS 4 wallpaper: redrawn with the picture after it arrived, open preview updated  preview src 2529430 -> 1806990 chars
+PASS 4 wallpaper: GATE 0 mark (cream) on its backing >= 4.5:1  5.46:1 vs the 98th-percentile brightest backing pixel around it
+     (test/art brand formula, lavender assumed: 2.67:1)
+PASS 4 wallpaper: no page error
+
+L27 check: 8/8 passed

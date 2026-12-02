@@ -1,0 +1,44 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L20b/debugcover/index.html  seed 20261112  2026-11-13 18:58
+states measured: 10 (2 states x sizes 320x568, 360x740, 390x844, 414x896, 844x390)
+issues: 6 (from 11 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== src/core/core.css  (5 issues, top score 17.0)
+   1. [debug/covers-text] score 17.0  div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-name
+      text: "기대되는 밤"
+      worst: debug overlay-on-s4 @ 320x568: {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 87.4, "overlapH": 13}
+      where (1 states, sizes 320x568, 390x844, 414x896): debug overlay-on-s4 @ 320x568,390x844,414x896
+   2. [debug/covers-text] score 17.0  div.s7-face.s7-front.show-words > div.s7-words > p.s7-ko
+      text: "별빛 열차"
+      worst: debug overlay-on-s7-revealed @ 390x844: {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 67.7, "overlapH": 13}
+      where (1 states, sizes 360x740, 390x844, 414x896): debug overlay-on-s7-revealed @ 360x740,390x844,414x896
+   3. [debug/covers-text] score 14.0  div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-desc
+      text: "오늘의 마음을 조금 내려놓고 싶어요"
+      worst: debug overlay-on-s4 @ 360x740: {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 236, "overlapH": 13}
+      where (1 states, sizes 360x740, 414x896): debug overlay-on-s4 @ 360x740,414x896
+   4. [debug/covers-control] score 10.4  div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice
+      text: "간절한 밤 정말 이루고 싶은 것이 있어요"
+      worst: debug overlay-on-s4 @ 414x896: {"kind": "covers-control", "with": "div.g0-debug", "centreX": 207, "centreY": 448.5}
+      where (1 states, sizes 414x896): debug overlay-on-s4 @ 414x896
+   5. [debug/covers-text] score 8.6  div.s7-face.s7-front.show-words > div.s7-words > p.s7-quote
+      text: ""때로는, 천천히 가는 것이 더 멀리 가요.""
+      worst: debug overlay-on-s7-revealed @ 320x568: {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 151.1, "overlapH": 5.3}
+      where (1 states, sizes 320x568): debug overlay-on-s7-revealed @ 320x568
+
+== src/screens/s4.css  (1 issues, top score 5.7)
+   6. [fold] score 5.7  div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice
+      text: "간절한 밤 정말 이루고 싶은 것이 있어요"
+      worst: debug overlay-on-s4 @ 320x568: {"top": 488, "bottom": 571, "viewportBottom": 568}
+      where (1 states, sizes 320x568): debug overlay-on-s4 @ 320x568
+
+== coverage: every state at every size (screenshot, findings)
+  debug overlay-on-s4                  320x568    2  shots/debug_overlay-on-s4__320x568.jpg
+  debug overlay-on-s7-revealed         320x568    1  shots/debug_overlay-on-s7-revealed__320x568.jpg
+  debug overlay-on-s4                  360x740    1  shots/debug_overlay-on-s4__360x740.jpg
+  debug overlay-on-s7-revealed         360x740    1  shots/debug_overlay-on-s7-revealed__360x740.jpg
+  debug overlay-on-s4                  390x844    1  shots/debug_overlay-on-s4__390x844.jpg
+  debug overlay-on-s7-revealed         390x844    1  shots/debug_overlay-on-s7-revealed__390x844.jpg
+  debug overlay-on-s4                  414x896    3  shots/debug_overlay-on-s4__414x896.jpg
+  debug overlay-on-s7-revealed         414x896    1  shots/debug_overlay-on-s7-revealed__414x896.jpg
+  debug overlay-on-s4                  844x390    0  shots/debug_overlay-on-s4__844x390.jpg
+  debug overlay-on-s7-revealed         844x390    0  shots/debug_overlay-on-s7-revealed__844x390.jpg

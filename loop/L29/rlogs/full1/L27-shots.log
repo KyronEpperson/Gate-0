@@ -1,0 +1,16 @@
+$ /usr/local/bin/python3 checks/L27/check.py --page /home/claude/gate0_app/loop/L29/index.html --only shots
+== button edges and screenshots
+PASS look bright s3 @ 390x844: picture look on  {"screen": "s3", "slot": true, "onpic": true, "stars": "off"}
+PASS look bright s9 @ 390x844: picture look on  {"screen": "s9", "slot": true, "onpic": true, "stars": "2d"}
+PASS look bright home @ 390x844: picture look on  {"screen": "home", "slot": true, "onpic": true, "stars": "2d"}
+PASS look bright s3 @ 320x568: picture look on  {"screen": "s3", "slot": true, "onpic": true, "stars": "off"}
+PASS look bright s9 @ 320x568: picture look on  {"screen": "s9", "slot": true, "onpic": true, "stars": "2d"}
+PASS look bright home @ 320x568: picture look on  {"screen": "home", "slot": true, "onpic": true, "stars": "2d"}
+PASS look dark s3 @ 390x844: picture look on  {"screen": "s3", "slot": true, "onpic": true, "stars": "off"}
+PASS look dark s9 @ 390x844: picture look on  {"screen": "s9", "slot": true, "onpic": true, "stars": "2d"}
+PASS look dark home @ 390x844: picture look on  {"screen": "home", "slot": true, "onpic": true, "stars": "2d"}
+PASS look dark s3 @ 320x568: picture look on  {"screen": "s3", "slot": true, "onpic": true, "stars": "off"}
+PASS look dark s9 @ 320x568: picture look on  {"screen": "s9", "slot": true, "onpic": true, "stars": "2d"}
+PASS look dark home @ 320x568: picture look on  {"screen": "home", "slot": true, "onpic": true, "stars": "2d"}
+
+L27 check: 12/12 passed

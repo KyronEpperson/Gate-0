@@ -1,0 +1,185 @@
+  none          320x568  s9 step-1-arrival          texts  3 slots 0 draws 0
+  none          390x844  s9 step-1-arrival          texts  3 slots 0 draws 0
+  none          320x568  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  none          390x844  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  none          320x568  s9 preview-share           texts  9 slots 0 draws 0
+  none          390x844  s9 preview-share           texts  9 slots 0 draws 0
+  none          320x568  s9 preview-wallpaper       texts  9 slots 0 draws 0
+  none          390x844  s9 preview-wallpaper       texts  9 slots 0 draws 0
+[wave 1/33] none 320x568 s9, none 390x844 s9: 4 s
+  bright        320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  bright        390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  bright        320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  bright        390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  bright        320x568  s9 preview-share           texts  9 slots 1 draws 2
+  bright        390x844  s9 preview-share           texts  9 slots 1 draws 2
+  bright        320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  bright        390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 2/33] bright 320x568 s9, bright 390x844 s9: 4 s
+  dark          320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  dark          390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  dark          320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  dark          390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  dark          320x568  s9 preview-share           texts  9 slots 1 draws 2
+  dark          390x844  s9 preview-share           texts  9 slots 1 draws 2
+  dark          320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  dark          390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 3/33] dark 320x568 s9, dark 390x844 s9: 4 s
+  white         320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  white         390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  white         320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  white         390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  white         320x568  s9 preview-share           texts  9 slots 1 draws 2
+  white         390x844  s9 preview-share           texts  9 slots 1 draws 2
+  white         320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  white         390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 4/33] white 320x568 s9, white 390x844 s9: 4 s
+  black         320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  black         390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  black         320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  black         390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  black         320x568  s9 preview-share           texts  9 slots 1 draws 2
+  black         390x844  s9 preview-share           texts  9 slots 1 draws 2
+  black         320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  black         390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 5/33] black 320x568 s9, black 390x844 s9: 4 s
+  missing       320x568  s9 step-1-arrival          texts  3 slots 0 draws 0
+  missing       390x844  s9 step-1-arrival          texts  3 slots 0 draws 0
+  missing       320x568  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  missing       390x844  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  missing       320x568  s9 preview-share           texts  9 slots 0 draws 0
+  missing       390x844  s9 preview-share           texts  9 slots 0 draws 0
+  missing       320x568  s9 preview-wallpaper       texts  9 slots 0 draws 0
+  missing       390x844  s9 preview-wallpaper       texts  9 slots 0 draws 0
+[wave 6/33] missing 320x568 s9, missing 390x844 s9: 4 s
+  embed         320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  embed         390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  embed         320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  embed         390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  embed         320x568  s9 preview-share           texts  9 slots 1 draws 2
+  embed         390x844  s9 preview-share           texts  9 slots 1 draws 2
+  embed         320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  embed         390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 7/33] embed 320x568 s9, embed 390x844 s9: 4 s
+  cors          320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  cors          390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  cors          320x568  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  cors          390x844  s9 step-2-affirmation      texts  6 slots 1 draws 2
+  cors          320x568  s9 preview-share           texts  9 slots 1 draws 2
+  cors          390x844  s9 preview-share           texts  9 slots 1 draws 2
+  cors          320x568  s9 preview-wallpaper       texts  9 slots 1 draws 2
+  cors          390x844  s9 preview-wallpaper       texts  9 slots 1 draws 2
+[wave 8/33] cors 320x568 s9, cors 390x844 s9: 4 s
+  nocors        320x568  s9 step-1-arrival          texts  3 slots 1 draws 0
+  nocors        390x844  s9 step-1-arrival          texts  3 slots 1 draws 0
+  nocors        320x568  s9 step-2-affirmation      texts  6 slots 1 draws 0
+  nocors        390x844  s9 step-2-affirmation      texts  6 slots 1 draws 0
+  nocors        320x568  s9 preview-share           texts  9 slots 1 draws 0
+  nocors        390x844  s9 preview-share           texts  9 slots 1 draws 0
+  nocors        320x568  s9 preview-wallpaper       texts  9 slots 1 draws 0
+  nocors        390x844  s9 preview-wallpaper       texts  9 slots 1 draws 0
+[wave 9/33] nocors 320x568 s9, nocors 390x844 s9: 4 s
+  none          320x568  home                       texts  5 slots 0 draws 0
+  none          320x568  s3 ready                   texts 16 slots 0 draws 0
+[wave 10/33] none 320x568 s3, none 320x568 home: 2 s
+  none          390x844  home                       texts  5 slots 0 draws 0
+  none          390x844  s3 ready                   texts 16 slots 0 draws 0
+[wave 11/33] none 390x844 s3, none 390x844 home: 2 s
+  bright        320x568  home                       texts  5 slots 1 draws 0
+  bright        320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 12/33] bright 320x568 s3, bright 320x568 home: 2 s
+[lock] held 40 s
+  bright        390x844  home                       texts  5 slots 1 draws 0
+  bright        390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 13/33] bright 390x844 s3, bright 390x844 home: 2 s
+  dark          320x568  home                       texts  5 slots 1 draws 0
+  dark          320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 14/33] dark 320x568 s3, dark 320x568 home: 2 s
+  dark          390x844  home                       texts  5 slots 1 draws 0
+  dark          390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 15/33] dark 390x844 s3, dark 390x844 home: 2 s
+  white         320x568  home                       texts  5 slots 1 draws 0
+  white         320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 16/33] white 320x568 s3, white 320x568 home: 2 s
+  white         390x844  home                       texts  5 slots 1 draws 0
+  white         390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 17/33] white 390x844 s3, white 390x844 home: 2 s
+  black         320x568  home                       texts  5 slots 1 draws 0
+  black         320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 18/33] black 320x568 s3, black 320x568 home: 2 s
+  black         390x844  home                       texts  5 slots 1 draws 0
+  black         390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 19/33] black 390x844 s3, black 390x844 home: 2 s
+  missing       320x568  home                       texts  5 slots 0 draws 0
+  missing       320x568  s3 ready                   texts 16 slots 0 draws 0
+[wave 20/33] missing 320x568 s3, missing 320x568 home: 2 s
+  missing       390x844  home                       texts  5 slots 0 draws 0
+  missing       390x844  s3 ready                   texts 16 slots 0 draws 0
+[wave 21/33] missing 390x844 s3, missing 390x844 home: 2 s
+  embed         320x568  home                       texts  5 slots 1 draws 0
+  embed         320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 22/33] embed 320x568 s3, embed 320x568 home: 2 s
+  embed         390x844  home                       texts  5 slots 1 draws 0
+  embed         390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 23/33] embed 390x844 s3, embed 390x844 home: 2 s
+  cors          320x568  home                       texts  5 slots 1 draws 0
+  cors          320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 24/33] cors 320x568 s3, cors 320x568 home: 2 s
+  cors          390x844  home                       texts  5 slots 1 draws 0
+  cors          390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 25/33] cors 390x844 s3, cors 390x844 home: 2 s
+  nocors        320x568  home                       texts  5 slots 1 draws 0
+  nocors        320x568  s3 ready                   texts 16 slots 1 draws 0
+[wave 26/33] nocors 320x568 s3, nocors 320x568 home: 2 s
+  nocors        390x844  home                       texts  5 slots 1 draws 0
+  nocors        390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 27/33] nocors 390x844 s3, nocors 390x844 home: 2 s
+  slow          320x568  s9 step-1-arrival          texts  3 slots 0 draws 0
+  slow          320x568  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  slow          320x568  s9 preview-share           texts  9 slots 0 draws 0
+  slow          320x568  s9 preview-wallpaper       texts  9 slots 0 draws 0
+[wave 28/33] slow 320x568 s9: 3 s
+  slow          390x844  s9 step-1-arrival          texts  3 slots 0 draws 0
+  slow          390x844  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  slow          390x844  s9 preview-share           texts  9 slots 0 draws 0
+  slow          390x844  s9 preview-wallpaper       texts  9 slots 0 draws 0
+[wave 29/33] slow 390x844 s9: 3 s
+  slow          320x568  s3 ready                   texts 16 slots 0 draws 0
+[wave 30/33] slow 320x568 s3: 1 s
+  slow          320x568  home                       texts  5 slots 0 draws 0
+[wave 31/33] slow 320x568 home: 1 s
+  slow          390x844  s3 ready                   texts 16 slots 0 draws 0
+[wave 32/33] slow 390x844 s3: 2 s
+  slow          390x844  home                       texts  5 slots 0 draws 0
+[wave 33/33] slow 390x844 home: 1 s
+[lock] held 36 s
+run: 60 job(s) run, 0 reused (--resume); locked work 76 s, lock wait 0 s
+report: /home/claude/gate0_app/loop/L27/audit_after/report.txt  (5 issues)
+  measure {"state": "home", "size": "320x568", "sel": "p.g0-sign.home__sign.g0-backed", "text": "Gate 0", "fontPx": 28, "layer": 0.584, "bright": 4.93, "dark": 16.47}
+  measure {"state": "home", "size": "320x568", "sel": "button.g0-btn.g0-btn--primary.home__trip", "text": "오늘 밤의 여행", "fontPx": 17, "layer": 0.584, "bright": 5.0, "dark": 16.45}
+  measure {"state": "home", "size": "320x568", "sel": "button.g0-btn.g0-btn--text", "text": "나의 여정 기록", "fontPx": 15, "layer": 0.584, "bright": 5.0, "dark": 16.47}
+  measure {"state": "home", "size": "320x568", "sel": "span.home__dot", "text": "·", "fontPx": 17, "layer": 0.584, "bright": 5.04, "dark": 18.15}
+  measure {"state": "home", "size": "320x568", "sel": "button.g0-btn.g0-btn--text", "text": "미래의 나", "fontPx": 15, "layer": 0.584, "bright": 5.0, "dark": 16.47}
+  measure {"state": "s3 ready", "size": "320x568", "sel": "p.s3-say.s3-say--sub.s3-on", "text": "마지막 출발 안내입니다.", "fontPx": 15, "layer": 0.584, "bright": 5.0, "dark": 8.76}
+  measure {"state": "s3 ready", "size": "320x568", "sel": "p.s3-say.s3-on", "text": "오늘 밤도 입장하시겠습니까?", "fontPx": 17, "layer": 0.584, "bright": 4.75, "dark": 8.76}
+  measure {"state": "s3 ready", "size": "320x568", "sel": "button.g0-btn.g0-btn--primary.s3-door", "text": "문 열기", "fontPx": 17, "layer": 0.584, "bright": 5.0, "dark": 16.45}
+  measure {"state": "s9 step-1-arrival", "size": "320x568", "sel": "span.s9-part", "text": "도착했습니다.", "fontPx": 22, "layer": 0.584, "bright": 5.3, "dark": 9.13}
+  measure {"state": "s9 step-1-arrival", "size": "320x568", "sel": "span.s9-part", "text": "당신은 새로운 Verse에 착륙했습니", "fontPx": 22, "layer": 0.584, "bright": 5.3, "dark": 9.13}
+  measure {"state": "s9 step-1-arrival", "size": "320x568", "sel": "button.g0-btn.g0-btn--text", "text": "계속", "fontPx": 15, "layer": 0.584, "bright": 5.0, "dark": 8.76}
+  measure {"state": "home", "size": "390x844", "sel": "p.g0-sign.home__sign.g0-backed", "text": "Gate 0", "fontPx": 28, "layer": 0.584, "bright": 4.71, "dark": 15.94}
+  measure {"state": "home", "size": "390x844", "sel": "button.g0-btn.g0-btn--primary.home__trip", "text": "오늘 밤의 여행", "fontPx": 17, "layer": 0.584, "bright": 5.0, "dark": 16.1}
+  measure {"state": "home", "size": "390x844", "sel": "button.g0-btn.g0-btn--text", "text": "나의 여정 기록", "fontPx": 15, "layer": 0.584, "bright": 5.0, "dark": 16.1}
+  measure {"state": "home", "size": "390x844", "sel": "span.home__dot", "text": "·", "fontPx": 17, "layer": 0.584, "bright": 5.0, "dark": 15.94}
+  measure {"state": "home", "size": "390x844", "sel": "button.g0-btn.g0-btn--text", "text": "미래의 나", "fontPx": 15, "layer": 0.584, "bright": 5.0, "dark": 15.94}
+  measure {"state": "s3 ready", "size": "390x844", "sel": "p.s3-say.s3-say--sub.s3-on", "text": "마지막 출발 안내입니다.", "fontPx": 15, "layer": 0.584, "bright": 4.71, "dark": 8.63}
+  measure {"state": "s3 ready", "size": "390x844", "sel": "p.s3-say.s3-on", "text": "오늘 밤도 입장하시겠습니까?", "fontPx": 17, "layer": 0.584, "bright": 4.85, "dark": 8.64}
+  measure {"state": "s3 ready", "size": "390x844", "sel": "button.g0-btn.g0-btn--primary.s3-door", "text": "문 열기", "fontPx": 17, "layer": 0.584, "bright": 5.0, "dark": 15.94}
+  measure {"state": "s9 step-1-arrival", "size": "390x844", "sel": "span.s9-part", "text": "도착했습니다.", "fontPx": 22, "layer": 0.584, "bright": 5.3, "dark": 9.0}
+  measure {"state": "s9 step-1-arrival", "size": "390x844", "sel": "span.s9-part", "text": "당신은 새로운 Verse에 착륙했습니", "fontPx": 22, "layer": 0.584, "bright": 5.3, "dark": 9.0}
+  measure {"state": "s9 step-1-arrival", "size": "390x844", "sel": "button.g0-btn.g0-btn--text", "text": "계속", "fontPx": 15, "layer": 0.584, "bright": 5.07, "dark": 8.64}
+  [load] s9 arrival slot: {"status": "failed net::ERR_FAILED", "decoded": [1200, 1600], "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png"}
+  [card-no-art] s9 share canvas: {"drawnWithArrival": false, "mode": "slow"}
+  [card-no-art] s9 wallpaper canvas: {"drawnWithArrival": false, "mode": "slow"}
+  [brand-contrast] s9 share canvas brand mark: {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+  [brand-contrast] s9 wallpaper canvas brand mark: {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+slot missing in measured records: none; failures []

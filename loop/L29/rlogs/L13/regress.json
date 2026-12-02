@@ -1,0 +1,27 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/index.html",
+ "wall": 657.2,
+ "results": [
+  {
+   "name": "L13",
+   "id": "L13",
+   "what": "s7 ride holds",
+   "expect": {
+    "passed": 1082,
+    "failed": 0
+   },
+   "got": {
+    "passed": 1080,
+    "failed": 2
+   },
+   "exit": 1,
+   "seconds": 657.2,
+   "ok": false,
+   "problems": [
+    "exit 1",
+    "counts 1080/2 != expected 1082/0"
+   ],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/L13/L13.log"
+  }
+ ]
+}

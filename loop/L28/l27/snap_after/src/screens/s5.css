@@ -1,0 +1,186 @@
+/* Gate 0 — S5 mind input. Owner: Mind worker. Tokens only (plus black/white alpha). */
+/* L15: no justify-content:center. Each step's block centres itself with margin:auto, which looks the same
+   when it fits and, when it is taller than the view (844x390), starts at the top so the section's own
+   scroll reaches every control (centring would push the top above the scroll origin). */
+.s5 {
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+/* Selectors below start with .g0-screen.s5 to outrank core's `.g0-screen > *:not(...)` (position:relative).
+   Effect canvases sit above the form so the dust and the star drift in front of it. */
+.g0-screen.s5 > canvas.g0-fxcanvas.s5-canvas--fx,
+.g0-screen.s5 > canvas.s5-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* ---------- plain / hopeful: a quiet beat */
+.s5-beat {
+  margin: auto 0;
+  text-align: center;
+}
+.s5-beat__name {
+  margin: 0 auto;
+  max-width: 85%;
+  font-size: var(--fs-lg);
+  color: var(--text2);
+  letter-spacing: 0.04em;
+  opacity: 0;
+  transition: opacity 0.9s var(--ease);
+}
+.s5-beat__name.is-in { opacity: 1; }
+.s5-beat__name.is-out { opacity: 0; transition-duration: 0.7s; }
+
+/* ---------- wish: categories */
+.s5-cats {
+  width: 100%;
+  max-width: 340px;
+  margin: auto;
+  text-align: center;
+}
+.s5-cats__night {
+  margin: 0 auto 22px;
+  max-width: 85%;
+  color: var(--text2);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.08em;
+}
+.s5-cats__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.s5 .s5-cat {
+  text-align: center;
+  font-size: var(--fs-md);
+  min-height: 56px;
+  padding: 14px 18px;
+  word-break: keep-all;
+  transition: border-color 0.4s var(--ease), color 0.4s var(--ease);
+}
+.s5 .s5-cat:active { border-color: var(--gold); color: var(--gold); }
+
+/* ---------- heavy / wish: writing */
+.s5-write {
+  width: 100%;
+  max-width: 340px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: opacity 0.9s var(--ease) 0.25s;
+}
+.s5-chip {
+  appearance: none;
+  -webkit-appearance: none;
+  font: inherit;
+  font-size: var(--fs-xs);
+  color: var(--text2);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  min-height: 44px;
+  padding: 8px 16px 8px 12px;
+  margin: 0 0 14px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.s5-chip::before { content: "\2039"; margin-right: 8px; opacity: 0.7; }
+.s5 .s5-title {
+  font-size: var(--fs-lg);
+  margin: 0 auto 10px;
+}
+.s5 .s5-guide {
+  margin: 0 auto 4px;
+  max-width: 85%;
+  text-align: center;
+  font-size: var(--fs-sm);
+}
+.s5 .s5-field {
+  display: block;
+  margin-top: 16px;
+  height: 9.6em;
+  min-height: 132px;
+  resize: none;
+  background: var(--card);
+  overflow-y: auto;
+  scrollbar-width: none;
+  white-space: pre-wrap;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  box-shadow: inset 0 1px 6px rgba(0, 0, 0, 0.25);
+  caret-color: var(--gold);
+}
+.s5 .s5-field::-webkit-scrollbar { display: none; }
+.s5 .s5-field:focus,
+.s5 .s5-field:focus-visible { outline: none; border-color: var(--gold); }
+.s5 .s5-field--taken { color: transparent; caret-color: transparent; }
+.s5-nudge {
+  min-height: 1.5em;
+  margin: 10px auto 6px;
+  max-width: 85%;
+  text-align: center;
+  font-size: var(--fs-sm);
+  color: var(--text2);
+  opacity: 0;
+  transition: opacity 0.6s var(--ease);
+}
+.s5-nudge.is-on { opacity: 1; }
+.s5 .s5-go { margin-top: 4px; }
+
+.s5-write--leave { opacity: 0; pointer-events: none; }
+.s5-write--fade { opacity: 0; pointer-events: none; transition: opacity 1.2s linear; }
+
+/* ---------- her lines after the release */
+.g0-screen.s5 > div.s5-after {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0 var(--pad);
+  z-index: 3;
+  font-size: var(--fs-md);
+}
+.g0-screen.s5 > div.s5-after--wish { top: 58%; }
+.s5-after .g0-stanza .g0-line + .g0-line { margin-top: 1.1em; }
+
+/* ---------- reduced motion: the kept star simply fades in */
+.g0-screen.s5 > div.s5-star {
+  position: absolute;
+  left: 50%;
+  top: 20%;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 10px 3px var(--gold);
+  opacity: 0;
+  transition: opacity 1.4s linear;
+  z-index: 3;
+}
+.g0-screen.s5 > div.s5-star::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  border-radius: 50%;
+  background: var(--gold);
+  opacity: 0.12;
+}
+.g0-screen.s5 > div.s5-star.is-in { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .s5-write { transition: opacity 1.2s linear; }
+  .s5-beat__name, .s5-nudge { transition: opacity 0.6s linear; }
+}

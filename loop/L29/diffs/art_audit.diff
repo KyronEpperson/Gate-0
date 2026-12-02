@@ -1,0 +1,138 @@
+--- loop/L29/before/art_audit.py	2026-11-16 12:26:42.837881126 +0900
++++ test/art/audit.py	2026-11-16 12:27:01.644612168 +0900
+@@ -34,7 +34,12 @@
+   fallback-* missing (404) and slow (3 s) files: text still shown, stars still visible, flow not delayed
+ 
+ The lock /tmp/gate0.lock is taken per (variant, size) unit only (fcntl), never while idle.
++With --page PAGE --work DIR (used by test/art/run_art.py) every variant is cut from that built page instead (its
++inlined manifest is replaced, as build.py would inline it; test/regress/pagetree.py) and everything is written
++under DIR instead of loop/L22; nothing in the app folder is touched. When GATE0_LOCK_HELD is set (test/run_all.sh
++holds the lock) the audit does not take the lock itself.
+ Usage: python3 test/art/audit.py [--sizes 320x568,390x844] [--variants a,b] [--analyze] [--fault]
++                                 [--page PAGE --work DIR]
+   --analyze  only re-analyse the raw records already in loop/L22/raw/
+   --fault    seeded-fault proof: a copy of the page with the s3 slot's dark layer removed and the home picture
+              stretched; exits 1 unless both are caught (report: loop/L22/fault/report.txt)
+@@ -48,6 +53,7 @@
+ import http.server
+ import importlib.util
+ import json
++import os
+ import re
+ import subprocess
+ import sys
+@@ -78,6 +84,7 @@
+ PX = L22 / "_px"
+ RAW = L22 / "raw"
+ LOCK = "/tmp/gate0.lock"
++PAGE = None   # --page: variants cut from this built page (fragment or standalone) instead of loop/L22/head
+ SIZES = ["320x568", "390x844"]
+ SIZE_W = {"320x568": 0.85, "390x844": 1.0}
+ TICK_STEP = 1000
+@@ -167,6 +174,9 @@
+ 
+ @contextmanager
+ def locked():
++    if os.environ.get("GATE0_LOCK_HELD"):   # the caller (test/run_all.sh) already holds it: taking it again would block
++        yield
++        return
+     with open(LOCK, "w") as f:
+         fcntl.flock(f, fcntl.LOCK_EX)
+         try:
+@@ -201,6 +211,8 @@
+ 
+ def build_pages(variants, info, port_b):
+     """Build each variant from loop/L22/head with its own manifest (build.py --out), wrapped as a page."""
++    if PAGE:
++        return pages_from_page(variants, info, port_b)
+     mf = HEAD / "assets" / "manifest.json"
+     orig = mf.read_text(encoding="utf-8")
+     sizes, stamps = {}, {}
+@@ -227,6 +239,34 @@
+     return sizes, stamps
+ 
+ 
++def pages_from_page(variants, info, port_b):
++    """--page: each variant is the given built page with its inlined manifest's image slots replaced."""
++    sys.path.insert(0, str(APP / "test" / "regress"))
++    import pagetree
++    text = Path(PAGE).read_text(encoding="utf-8")
++    standalone = text.lstrip("\ufeff \t\r\n")[:20].lower().startswith(("<!doctype", "<html"))
++    sizes, stamps = {}, {}
++    WWW.mkdir(parents=True, exist_ok=True)
++    for v in variants:
++        base_v = v[len("fault-"):] if v.startswith("fault-") else v
++        page = pagetree.set_manifest(text, images=manifest_for(base_v, info, port_b))
++        page = page if standalone else wrap(page)
++        if v.startswith("fault-"):
++            page = page.replace("</head>", FAULT_CSS + "</head>", 1)
++        (WWW / f"{v}.html").write_text(page, encoding="utf-8")
++        sizes[v] = len(page.encode("utf-8"))
++        stamps[v] = hashlib.sha1(page.encode("utf-8")).hexdigest()[:12]
++    return sizes, stamps
++
++
++def set_work(work):
++    """--work: every output (pages, cards, raw records, screenshots, crops, report) under work."""
++    global L22, WWW, SHOTS, CROPS, PX, RAW
++    L22 = Path(work).resolve()
++    WWW, SHOTS, PX, RAW = L22 / "www", L22 / "shots", L22 / "_px", L22 / "raw"
++    CROPS = SHOTS / "crops"
++
++
+ # ---------------------------------------------------------------- driving
+ class _Browser:
+     """Hands Run a context that has the drawImage log and records every response."""
+@@ -995,8 +1035,9 @@
+             F.add("fallback-blocked", r, f"src/screens/{f['screen']}.js", "flow", "", {"error": f["error"]}, "")
+ 
+ 
+-def analyse(roles=None, out_dir=L22, variants=None, sizes=SIZES, page_sizes=None, stamps=None, timing=None):
++def analyse(roles=None, out_dir=None, variants=None, sizes=SIZES, page_sizes=None, stamps=None, timing=None):
+     roles = roles or {"bright": "bright", "dark": "dark", "white": "white", "black": "black"}
++    out_dir = out_dir or L22
+     info = cards.generate(WWW / "art")
+     recs, failures, nets = {}, {}, {}
+     stale = []
+@@ -1058,7 +1099,9 @@
+     js = {"groups": [{k: v for k, v in g.items() if k != "items"} | {"n": len(g["items"])} for g in groups],
+           "failures": failures, "text": tstats, "stats": stats, "pageSizes": page_sizes, "head": head_commit(),
+           "staleRaw": stats.get("staleRaw", []), "timing": timing,
+-          "coverage": sorted({(r["variant"], r["state"], r["size"], r["shot"]) for r in recs})}
++          "coverage": sorted({(r["variant"], r["state"], r["size"], r["shot"]) for r in recs}),
++          "findings": [{k: f[k] for k in ("check", "variant", "size", "state", "screen", "owner", "sel", "text", "numbers")}
++                       for g in groups for f in g["items"]]}
+     (out_dir / "report.json").write_text(json.dumps(js, ensure_ascii=False, indent=1, default=str))
+     t = timing or {}
+     L = [f"Gate 0 art audit  (loop/L22/head = commit {head_commit()})  {time.strftime('%Y-%m-%d %H:%M')}",
+@@ -1149,6 +1192,8 @@
+ 
+ 
+ def head_commit():
++    if PAGE:
++        return "page " + str(PAGE)
+     p = HEAD / ".commit"
+     return p.read_text().strip() if p.is_file() else "unknown"
+ 
+@@ -1180,13 +1225,20 @@
+     ap.add_argument("--resume", action="store_true", help="reuse scenarios already in raw/ for the same page build")
+     ap.add_argument("--jobs", type=int, default=2, help="scenarios run side by side (own browsers)")
+     ap.add_argument("--refresh-head", action="store_true", help="re-extract loop/L22/head from the last commit first")
++    ap.add_argument("--page", default=None, help="cut every variant from this built page (no loop/L22/head)")
++    ap.add_argument("--work", default=None, help="write everything here instead of loop/L22")
+     a = ap.parse_args()
+     t0 = time.time()
++    global PAGE
++    if a.work:
++        set_work(a.work)
++    if a.page:
++        PAGE = str(Path(a.page).resolve())
+     if a.refresh_head:
+         refresh_head()
+     sizes = [s for s in a.sizes.split(",") if s]
+     only = parse_only(a.only)
+-    if not (HEAD / "build.py").is_file():
++    if not PAGE and not (HEAD / "build.py").is_file():
+         sys.exit("loop/L22/head missing: run with --refresh-head")
+     if a.fault:
+         return fault_proof(a)

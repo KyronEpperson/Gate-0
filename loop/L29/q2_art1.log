@@ -1,0 +1,5 @@
+audit: /home/claude/gate0_app/test/art/audit.py --page /home/claude/gate0_app/loop/L29/index.html --work /home/claude/gate0_app/loop/L29/art1/work --jobs 2
+  run: 140 job(s) run, 0 reused (--resume); locked work 248 s, lock wait 1254 s
+  report: /home/claude/gate0_app/loop/L29/art1/work/report.txt  (18 issues)
+  total 1510 s
+art: baseline written: /home/claude/gate0_app/test/art/known_issues.json (85 findings from 420 states)

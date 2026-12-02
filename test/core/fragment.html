@@ -2903,8 +2903,6 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
   "use strict";
   var G = window.Gate0;
   var NEW_TRIP = "오늘 밤의 여행"; // not in the handoff — QUESTIONS.md
-  var PIC_WAIT = 4000;
-  var live = null; // ends the current visit's picture wait on unmount
 
   G.screen("home", {
     mount: function (root) {
@@ -2925,25 +2923,15 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
         return b;
       };
 
-      // Her picture (none yet): only once the file has really loaded (own preload; an error or no load
-      // within 4 s keeps the no-picture look). Then the slot goes in under everything, with the picture look.
-      var alive = true;
-      live = function () { alive = false; };
-      var url = G.assets && G.assets.url ? G.assets.url("home", "image") : null;
-      if (url && typeof Image === "function") {
-        var over = false, probe = new Image();
-        ui.later(function () { over = true; }, PIC_WAIT, { pausable: true });
-        probe.onload = function () {
-          if (over || !alive) return;
-          over = true;
-          var slot = ui.imageSlot("home");
-          if (!slot) return;
-          root.insertBefore(slot, root.firstChild);
-          root.classList.add("g0-onpic");
-        };
-        probe.onerror = function () { over = true; };
-        probe.src = url;
-      }
+      // Her picture (none yet): the core's slot layer loads it; only once the file has really loaded within
+      // the core's 4 s (layer.loaded, not late) does the slot go in under everything, with the picture look.
+      // An error or a later load keeps the no-picture look. The layer is inert after unmount.
+      var slot = ui.imageSlot("home");
+      if (slot) slot.loaded.then(function (r) {
+        if (r.late) return;
+        root.insertBefore(slot, root.firstChild);
+        root.classList.add("g0-onpic");
+      });
 
       var top = ui.el("header", "home__top");
       top.appendChild(ui.el("p", "g0-sign home__sign g0-backed", copy.brand.app));
@@ -2971,7 +2959,7 @@ window.GATE0_MANIFEST = {"_note": "Image and audio slots. Put a file in assets/ 
 
       root.appendChild(nav);
     },
-    unmount: function () { if (live) live(); live = null; }
+    unmount: function () {}
   });
 })();
 

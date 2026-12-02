@@ -1,0 +1,2 @@
+plain mid {'renderer': 'gl', 'lent': True, 'direct': True, 'stars': 'off'} end {'current': 's9', 'lent': False, 'back': True, 'stars': 'gl'} errors []
+heavy mid {'renderer': 'gl', 'lent': True, 'direct': True, 'stars': 'off'} end {'current': 's9', 'lent': False, 'back': True, 'stars': 'gl'} errors []

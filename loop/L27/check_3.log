@@ -1,0 +1,24 @@
+== item 3: missing, slow and late pictures
+PASS 3 missing s3: default look after 7 s (no slot, no picture look, stars '2d')  {"screen": "s3", "slot": false, "onpic": false, "stars": "2d"}
+PASS 3 missing s3: stars at full strength  star pixels 1357 vs no-picture 1358
+PASS 3 missing s3: no page error
+PASS 3 missing s9: default look after 7 s (no slot, no picture look, stars '2d')  {"screen": "s9", "slot": false, "onpic": false, "stars": "2d"}
+PASS 3 missing s9: stars at full strength  star pixels 645 vs no-picture 641
+PASS 3 missing s9: no page error
+PASS 3 missing home: default look after 7 s (no slot, no picture look, stars '2d')  {"screen": "home", "slot": false, "onpic": false, "stars": "2d"}
+PASS 3 missing home: stars at full strength  star pixels 1130 vs no-picture 1131
+PASS 3 missing home: no page error
+PASS 3 slow6 s3: default look after 7 s (no slot, no picture look, stars '2d')  {"screen": "s3", "slot": false, "onpic": false, "stars": "2d"}
+PASS 3 slow6 s3: stars at full strength  star pixels 1351 vs no-picture 1358
+PASS 3 slow6 s3: no page error
+PASS 3 slow6 s9: default look after 7 s (no slot, no picture look, stars '2d')  {"screen": "s9", "slot": false, "onpic": false, "stars": "2d"}
+PASS 3 slow6 s9: stars at full strength  star pixels 641 vs no-picture 641
+PASS 3 slow6 s9: no page error
+PASS 3 slow6 home: default look after 7 s (no slot, no picture look, stars '2d')  {"screen": "home", "slot": false, "onpic": false, "stars": "2d"}
+PASS 3 slow6 home: stars at full strength  star pixels 1131 vs no-picture 1131
+PASS 3 slow6 home: no page error
+PASS 3 late 1 s s3: default look while loading, picture look after it loads  at 0.6 s {"screen": "s3", "slot": false, "onpic": false, "stars": "2d"}; at 2.5 s {"screen": "s3", "slot": true, "onpic": true, "stars": "off"}
+PASS 3 late 1 s s9: default look while loading, picture look after it loads  at 0.6 s {"screen": "s9", "slot": false, "onpic": false, "stars": "2d"}; at 2.5 s {"screen": "s9", "slot": true, "onpic": true, "stars": "2d"}
+PASS 3 late 1 s home: default look while loading, picture look after it loads  at 0.6 s {"screen": "home", "slot": false, "onpic": false, "stars": "2d"}; at 2.5 s {"screen": "home", "slot": true, "onpic": true, "stars": "2d"}
+
+L27 check: 21/21 passed

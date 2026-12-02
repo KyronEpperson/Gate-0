@@ -1,0 +1,27 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/seed/s7tag9.html",
+ "wall": 182.1,
+ "results": [
+  {
+   "name": "L16",
+   "id": "L16",
+   "what": "s7 card text sizes",
+   "expect": {
+    "passed": 1733,
+    "failed": 0
+   },
+   "got": {
+    "passed": 1699,
+    "failed": 34
+   },
+   "exit": 1,
+   "seconds": 182.1,
+   "ok": false,
+   "problems": [
+    "exit 1",
+    "counts 1699/34 != expected 1733/0"
+   ],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/seed_s7tag9/L16.log"
+  }
+ ]
+}

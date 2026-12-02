@@ -1,0 +1,119 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29b/seed/s5nofocus.html",
+ "wall": 333.1,
+ "results": [
+  {
+   "name": "L11",
+   "id": "L11",
+   "what": "s9 journal entry",
+   "expect": {
+    "passed": 79,
+    "failed": 0
+   },
+   "got": {
+    "passed": 79,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 95.0,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/seed_gate2/L11.log"
+  },
+  {
+   "name": "L12",
+   "id": "L12",
+   "what": "focus on screen change",
+   "expect": {
+    "passed": 507,
+    "failed": 0
+   },
+   "got": {
+    "passed": 508,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 234.4,
+   "ok": false,
+   "problems": [
+    "counts 508/0 != expected 507/0"
+   ],
+   "log": "/home/claude/gate0_app/loop/L29b/seed_gate2/L12.log"
+  },
+  {
+   "name": "L15",
+   "id": "L15",
+   "what": "s5 focus per step",
+   "expect": {
+    "passed": 84,
+    "failed": 0
+   },
+   "got": {
+    "passed": 12,
+    "failed": 72
+   },
+   "exit": 1,
+   "seconds": 34.7,
+   "ok": false,
+   "problems": [
+    "exit 1",
+    "counts 12/72 != expected 84/0"
+   ],
+   "log": "/home/claude/gate0_app/loop/L29b/seed_gate2/L15.log"
+  },
+  {
+   "name": "L19",
+   "id": "L19",
+   "what": "records focus, fold",
+   "expect": {
+    "passed": 147,
+    "failed": 0
+   },
+   "got": {
+    "passed": 147,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 63.9,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/seed_gate2/L19.log"
+  },
+  {
+   "name": "L24",
+   "id": "L24",
+   "what": "entrance and home",
+   "expect": {
+    "passed": 181,
+    "failed": 0
+   },
+   "got": {
+    "passed": 181,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 201.5,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/seed_gate2/L24.log"
+  },
+  {
+   "name": "L27:4",
+   "id": "L27",
+   "what": "text over pictures",
+   "expect": {
+    "passed": 8,
+    "failed": 0
+   },
+   "got": {
+    "passed": 8,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 29.6,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/seed_gate2/L27-4.log"
+  }
+ ]
+}

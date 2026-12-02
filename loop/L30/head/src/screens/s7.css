@@ -1,0 +1,369 @@
+/* S7 — ride reveal (handoff section 5). Owner: Ride and jump worker.
+   Card sizes scale with --cw (card width in px, set from JS) so the card reads the same at 360 and 390 wide.
+   Every line on the revealed face has a 12px floor (max(px, --cw share)): small cards keep readable words,
+   large cards keep the old proportions. --ix / --iy are the face's inner margins (inside the drawn frame). */
+.g0-screen.s7 {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  padding: 0;
+}
+.s7-fx {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;            /* sparkles and border light sit above the card */
+}
+.s7-fx canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.s7-stage {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: max(28px, env(safe-area-inset-top)) max(16px, var(--pad, 20px)) max(24px, env(safe-area-inset-bottom));
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------------- card */
+.s7-card {
+  --cw: 300px;
+  --ix: max(17px, calc(var(--cw) * 0.08));
+  --iy: max(20px, calc(var(--cw) * 0.08));
+  position: relative;
+  width: var(--cw);
+  height: calc(var(--cw) * 1.5);
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  perspective: 1200px;
+  -webkit-tap-highlight-color: transparent;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 1100ms var(--ease, ease), transform 1400ms var(--ease, ease);
+}
+.s7-card.is-in { opacity: 1; transform: none; }
+.s7-card:disabled { cursor: default; }
+.s7-card:focus-visible { outline: none; }
+.s7-card:focus-visible .s7-back { box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold) 70%, transparent); }
+/* After the flip the card keeps keyboard focus until the board button appears: show it on the face. */
+.s7-card.is-flipped:focus-visible .s7-front {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold) 70%, transparent), 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+/* Page hidden, in a browser without element.getAnimations(): the core's ui.hold fallback class (g0-held)
+   pauses animations on elements; the card back's breathing glow is on ::after, so hold pseudo-elements too. */
+.g0-screen.s7.g0-held *::before,
+.g0-screen.s7.g0-held *::after { animation-play-state: paused !important; }
+
+.s7-shadow {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: -14px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  filter: blur(10px);
+  pointer-events: none;
+}
+.s7-inner {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+.s7-face {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius, 14px);
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+.s7-face > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.s7-front { transform: rotateY(180deg); }
+
+/* A slow breath on the face-down card says "tap me" without adding words. */
+.s7-back::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--gold) 30%, transparent),
+    0 0 18px color-mix(in srgb, var(--gold) 10%, transparent);
+  opacity: 0.4;
+  animation: s7-breathe 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes s7-breathe { 50% { opacity: 1; } }
+
+/* Soft paper light that slides across a face while it turns. Low alpha, wide: paper, not gloss. */
+.s7-light {
+  position: absolute;
+  inset: -20%;
+  background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.13) 48%, transparent 66%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Revealed face */
+.s7-art {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+.s7-scrim {
+  position: absolute;
+  inset: 0;
+  display: none;
+  background: linear-gradient(to bottom, transparent 30%, rgba(0, 0, 0, 0.5) 52%, rgba(0, 0, 0, 0.58) 100%);
+}
+/* With her picture on the face, the words sit on their own dark layer (below), sized to the words, so the
+   picture stays clear above them however many lines the words take. The old fixed scrim stays off. */
+.s7-tag {
+  position: absolute;
+  top: var(--iy);
+  right: var(--ix);
+  max-width: calc(100% - 2 * var(--ix));
+  margin: 0;
+  font-family: var(--font-sign);
+  font-size: max(12px, calc(var(--cw) * 0.042));
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-align: right;
+  color: var(--gold);
+}
+/* With her picture: the tag sits on its own small plate, black 58% over the whole box of the words, with a
+   soft blurred rim outside it (never a hard pill edge, and no darkening of the rest of the picture). */
+.s7-front.has-art .s7-tag {
+  padding: 3px 9px;
+  border-radius: 9px;
+  background: rgba(0, 0, 0, 0.58);
+  box-shadow: 0 0 9px 3px rgba(0, 0, 0, 0.42);
+}
+.s7-words {
+  position: absolute;
+  left: var(--ix);
+  right: var(--ix);
+  bottom: var(--iy);
+  isolation: isolate;    /* keeps the words' dark layer (::before) behind the words, above the picture */
+  text-align: center;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: 1.5;
+}
+.s7-words p { margin: 0; }
+/* With her picture: one even layer of black 58% under the words, from a little above the first line down to
+   the card's bottom edge, with a soft eased fade above it (--s7-fade tall) so her art stays clear above. The
+   canvas draws no vignette under it then (s7.js), so 58% is all the darkening the words get. --s7-fade is
+   also read by s7.js to keep the picture's centre box above the layer. */
+.s7-words { --s7-fade: max(28px, calc(var(--cw) * 0.14)); }
+.s7-front.has-art .s7-words::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: calc(-1 * var(--ix));
+  right: calc(-1 * var(--ix));
+  bottom: calc(-1 * var(--iy));
+  top: calc(-1 * var(--s7-fade));
+  background: linear-gradient(to bottom,
+    rgba(0, 0, 0, 0) 0,
+    rgba(0, 0, 0, 0.06) calc(var(--s7-fade) * 0.25),
+    rgba(0, 0, 0, 0.2) calc(var(--s7-fade) * 0.45),
+    rgba(0, 0, 0, 0.4) calc(var(--s7-fade) * 0.65),
+    rgba(0, 0, 0, 0.53) calc(var(--s7-fade) * 0.82),
+    rgba(0, 0, 0, 0.58) calc(var(--s7-fade) - 6px),
+    rgba(0, 0, 0, 0.58) 100%);
+  pointer-events: none;
+}
+/* Over a picture, small words are cream: under 58% black, gold and lavender cannot reach 4.5:1 on a light
+   picture (cream does). The gold star mark between them stays as thin decoration. No picture: unchanged. */
+.s7-front.has-art .s7-tag,
+.s7-front.has-art .s7-ko,
+.s7-front.has-art .s7-quote { color: var(--cream); }
+.s7-en {
+  font-family: var(--font-sign);
+  font-size: max(17px, calc(var(--cw) * 0.08));
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  color: var(--cream);
+}
+.s7-ko {
+  margin-top: calc(var(--cw) * 0.012) !important;
+  font-family: var(--font-ko);
+  font-size: max(13px, calc(var(--cw) * 0.05));
+  letter-spacing: 0.08em;
+  color: var(--text2);
+}
+.s7-mark {
+  display: block;
+  width: calc(var(--cw) * 0.05);
+  height: calc(var(--cw) * 0.05);
+  margin: calc(var(--cw) * 0.03) auto;
+  color: var(--gold);
+  opacity: 0.8;
+}
+.s7-desc {
+  font-family: var(--font-ko);
+  font-size: max(12px, calc(var(--cw) * 0.047));
+  color: var(--cream);
+}
+.s7-quote {
+  margin-top: max(6px, calc(var(--cw) * 0.03)) !important;
+  font-family: var(--font-ko);
+  font-size: max(12px, calc(var(--cw) * 0.047));
+  color: var(--gold);
+}
+/* The words arrive after the picture. */
+.s7-tag, .s7-words {
+  opacity: 0;
+  transition: opacity 1200ms var(--ease, ease);
+}
+.s7-front.show-words .s7-tag,
+.s7-front.show-words .s7-words { opacity: 1; }
+
+/* Border light (CSS path): a short gold dash running round the face. */
+.s7-border {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.s7-border path {
+  fill: none;
+  stroke: var(--gold);
+  stroke-linecap: round;
+}
+.s7-border .s7-rim { stroke-width: 1; opacity: 0; transition: opacity 1600ms var(--ease, ease); }
+.s7-border .s7-run {
+  stroke-width: 2;
+  stroke-dasharray: 9 91;
+  stroke-dashoffset: 0;
+  opacity: 0;
+  filter: drop-shadow(0 0 3px var(--gold));
+}
+.s7-card.is-flipped .s7-rim { opacity: 0.4; }
+
+/* CSS flip: lift, turn, catch light, settle. */
+.s7-card.is-flipping .s7-inner { animation: s7-flip 1800ms cubic-bezier(0.45, 0.05, 0.25, 1) forwards; }
+.s7-card.is-flipping .s7-light { animation: s7-sheen 1800ms ease-in-out forwards; }
+.s7-card.is-flipping .s7-shadow { animation: s7-shadow 1800ms ease-in-out forwards; }
+/* Border light runs 900 to 3300 ms after the tap, past the end of the turn (1800), as the GL trail does. */
+.s7-card.is-lit .s7-run { animation: s7-run 2400ms linear 900ms 1 forwards; }
+.s7-card.is-flipped .s7-inner { transform: rotateY(180deg); }
+
+@keyframes s7-flip {
+  0%   { transform: translate3d(0, 0, 0) rotateX(0) rotateY(0) rotateZ(0); }
+  35%  { transform: translate3d(0, -10px, 70px) rotateX(6deg) rotateY(55deg) rotateZ(-1.5deg); }
+  70%  { transform: translate3d(0, -6px, 50px) rotateX(3deg) rotateY(160deg) rotateZ(-0.5deg); }
+  100% { transform: translate3d(0, 0, 0) rotateX(0) rotateY(180deg) rotateZ(0); }
+}
+@keyframes s7-sheen {
+  0%   { opacity: 0; transform: translateX(-30%); }
+  45%  { opacity: 1; }
+  100% { opacity: 0; transform: translateX(30%); }
+}
+@keyframes s7-shadow {
+  40%  { transform: scale(0.84); opacity: 0.6; filter: blur(16px); }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes s7-run {
+  0%   { stroke-dashoffset: 0; opacity: 0; }
+  10%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { stroke-dashoffset: -200; opacity: 0; }
+}
+
+/* WebGL path: the DOM card hides while the GL card turns, then takes over (identical face). */
+.s7-card.is-gl .s7-inner { visibility: hidden; }
+.s7-card.is-gl .s7-shadow { opacity: 0; transition: opacity 300ms; }
+
+/* Reduced motion: a plain cross-fade. */
+.s7-card.is-fade .s7-face { transition: opacity 900ms var(--ease, ease); backface-visibility: visible; -webkit-backface-visibility: visible; }
+.s7-card.is-fade .s7-front { transform: none; opacity: 0; }
+.s7-card.is-fade.is-flipped .s7-inner { transform: none; }
+.s7-card.is-fade.is-flipped .s7-front { opacity: 1; }
+.s7-card.is-fade.is-flipped .s7-back { opacity: 0; }
+
+/* ---------------------------------------------------------------- lines under the card */
+.s7-below {
+  display: grid;
+  width: 100%;
+  margin-top: 26px;
+  min-height: 150px;
+  justify-items: center;
+  align-items: start;
+}
+.s7-below > * { grid-area: 1 / 1; }
+.s7-lead, .s7-announce {
+  max-width: var(--measure, 85%);
+  margin: 0;
+  font-family: var(--font-ko);
+  line-height: var(--lh, 1.5);
+  text-align: center;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  opacity: 0;
+  transition: opacity 1100ms var(--ease, ease);
+}
+.s7-lead { font-size: var(--fs-lg); color: var(--cream); }
+.s7-announce { font-size: var(--fs-md); color: var(--cream); }
+.s7-announce b { font-weight: inherit; color: var(--gold); white-space: nowrap; }
+.s7-after {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  visibility: hidden;
+}
+.s7-after.is-on { visibility: visible; }
+.s7-after .g0-btn {
+  opacity: 0;
+  transition: opacity 900ms var(--ease, ease);
+  min-height: 48px;
+  min-width: 44px;
+}
+.is-on-text { opacity: 1 !important; }
+
+/* Landscape phone (class from s7.js when the screen is wider than tall and short): card and lines side by
+   side, so the board button sits in view. Portrait is unchanged. */
+.g0-screen.s7.s7--wide .s7-stage {
+  flex-direction: row;
+  gap: clamp(24px, 6vw, 64px);
+  padding: 26px max(24px, env(safe-area-inset-right)) 26px max(24px, env(safe-area-inset-left));
+  overflow-y: auto;
+}
+.g0-screen.s7.s7--wide .s7-below {
+  flex: 0 1 380px;
+  width: auto;
+  min-width: 0;
+  margin-top: 0;
+  min-height: 0;
+  align-self: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .s7-card { transform: none; transition: opacity 600ms ease; }
+  .s7-back::after { animation: none; opacity: 0.7; }
+}

@@ -1,0 +1,11 @@
+[white 390x844] waiting for /tmp/gate0.lock
+[white 390x844] lock taken
+  white         390x844  s3 ready                   texts 16 slots 1 draws 0
+  white         390x844  home                       texts  5 slots 1 draws 0
+[white 390x844] 2 states in 468 s
+[black 390x844] waiting for /tmp/gate0.lock
+[black 390x844] lock taken
+  black         390x844  s3 ready                   texts 16 slots 1 draws 0
+  black         390x844  home                       texts  5 slots 1 draws 0
+[black 390x844] 2 states in 3 s
+report: /home/claude/gate0_app/loop/L22/report.txt  (7 issues)

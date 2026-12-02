@@ -1,0 +1,111 @@
+--- loop/L27/check.py	2026-11-16 11:25:49.236375319 +0900
++++ test/regress/checks/L27/check.py	2026-11-16 12:39:03.911875952 +0900
+@@ -15,6 +15,9 @@
+ Screens over bright and dark pictures for s3, s9 step 1 and home at both sizes go to loop/L27/shots/.
+ Usage: python3 loop/L27/check.py [--only 3,4,5,edge,shots]
+ """
++import os as _os  # regress: page/tree/output come from test/regress/run.py
++G0_ROOT = _os.environ.get('G0_ROOT', '')
++G0_OUT = _os.environ.get('G0_OUT') or __import__('tempfile').mkdtemp(prefix='g0_regress_')
+ import argparse
+ import functools
+ import http.server
+@@ -30,11 +33,12 @@
+ import numpy as np
+ from PIL import Image
+ 
+-APP = Path(__file__).resolve().parents[2]
+-L27 = APP / "loop" / "L27"
+-WWW = L27 / "www"
+-SHOTS = L27 / "shots"
+-ART = L27 / "audit_after" / "www" / "art"
++APP = Path(__file__).resolve().parents[4]
++L27 = Path(__file__).resolve().parent  # regress: before/ = the seven files as they were before L27
++W = Path(G0_OUT)
++WWW = W / "www"
++SHOTS = W / "shots"
++ART = W / "art"
+ SLOTS = ("terminal", "arrival", "home")
+ SESSION9 = {"night": "heavy", "ride": "train", "text": "오늘 회의에서 했던 말이"}
+ SHELL = ('<!doctype html>\n<html lang="ko"><head><meta charset="utf-8">\n'
+@@ -50,23 +54,21 @@
+ 
+ 
+ # ---------------------------------------------------------------- pages and server
++def page_text(tag):
++    """regress: "after"/"live" = the page under test; "before" = it with the pre-L27 files swapped in."""
++    sys.path.insert(0, str(APP / "test" / "regress"))
++    import pagetree
++    text = Path(sys.argv[sys.argv.index("--page") + 1]).read_text(encoding="utf-8")
++    if tag == "before":
++        for f in MINE:
++            text = pagetree.swap(text, f, (L27 / "before" / Path(f).name).read_text(encoding="utf-8"))
++    return text, pagetree
++
++
+ def build(tag, name, images):
+-    snap = L27 / f"snap_{tag}"
+-    mf = snap / "assets" / "manifest.json"
+-    orig = subprocess.run(["git", "show", "HEAD:assets/manifest.json"], cwd=APP, capture_output=True, text=True,
+-                          check=True).stdout
+-    m = json.loads(orig)
+-    for k in m["images"]:
+-        m["images"][k] = images.get(k)
+-    mf.write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")
+-    frag = WWW / f"_{name}.frag"
+-    r = subprocess.run([sys.executable, str(snap / "build.py"), "--out", str(frag)], cwd=snap, capture_output=True,
+-                       text=True)
+-    mf.write_text(orig, encoding="utf-8")
+-    if r.returncode:
+-        sys.exit(f"build {name} failed: {r.stderr[-400:]}")
+-    (WWW / f"{name}.html").write_text(SHELL.format(frag=frag.read_text(encoding="utf-8")), encoding="utf-8")
+-    frag.unlink()
++    text, pagetree = page_text(tag)
++    text = pagetree.set_manifest(text, images=images)
++    (WWW / f"{name}.html").write_text(SHELL.format(frag=text), encoding="utf-8")
+ 
+ 
+ MINE = ["src/core/core.css", "src/screens/s3.js", "src/screens/s3.css", "src/screens/s9.js", "src/screens/s9.css",
+@@ -74,8 +76,10 @@
+ 
+ 
+ def pages():
+-    for f in MINE:                      # snap_after = HEAD + the current L27 files (HEAD core.js on both sides)
+-        shutil.copy(APP / f, L27 / "snap_after" / f)
++    sys.path.insert(0, str(APP / "test" / "art"))
++    import cards
++    cards.SETS = {k: v for k, v in cards.SETS.items() if k in ("bright", "dark")}
++    cards.generate(ART)
+     WWW.mkdir(parents=True, exist_ok=True)
+     for kind in ("bright", "dark"):
+         shutil.copytree(ART / kind, WWW / "art" / kind, dirs_exist_ok=True)
+@@ -367,11 +371,7 @@
+     """The live core.js (another worker's imageSlot: children hidden until its own probe loads) with the L27
+     files: on bright, slot in, picture look on, picture and layer at full opacity; on 404, no slot."""
+     print("== merged: live core.js + L27 files", flush=True)
+-    live = L27 / "snap_live"
+-    if live.exists():
+-        shutil.rmtree(live)
+-    shutil.copytree(L27 / "snap_after", live)
+-    shutil.copy(APP / "src" / "core" / "core.js", live / "src" / "core" / "core.js")
++    # regress: the page under test already carries its own core.js, so "live" is the page itself
+     every = lambda p: {s: p.format(s=s) for s in SLOTS}  # noqa: E731
+     build("live", "live_bright", every("art/bright/{s}.png"))
+     build("live", "live_missing", every("art/none/{s}.png"))
+@@ -399,6 +399,7 @@
+ def main():
+     ap = argparse.ArgumentParser()
+     ap.add_argument("--only", default="3,4,5,edge,shots,merged")
++    ap.add_argument("--page", required=True)
+     a = ap.parse_args()
+     only = set(a.only.split(","))
+     pages()
+@@ -424,7 +425,7 @@
+         srv.shutdown()
+     bad = [r for r in results if not r[1]]
+     print(f"\nL27 check: {len(results) - len(bad)}/{len(results)} passed")
+-    (L27 / "check_result.json").write_text(json.dumps(results, ensure_ascii=False, indent=1))
++    (W / "check_result.json").write_text(json.dumps(results, ensure_ascii=False, indent=1))
+     return 1 if bad else 0
+ 
+ 

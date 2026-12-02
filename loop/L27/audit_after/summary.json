@@ -1,0 +1,68 @@
+{
+ "groups": [
+  {
+   "check": "load",
+   "screen": "s9",
+   "sel": "arrival slot",
+   "owner": "src/core/core.js",
+   "worst": {
+    "status": "failed net::ERR_FAILED",
+    "decoded": [
+     1200,
+     1600
+    ],
+    "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png"
+   }
+  },
+  {
+   "check": "card-no-art",
+   "screen": "s9",
+   "sel": "share canvas",
+   "owner": "src/screens/s9.js",
+   "worst": {
+    "drawnWithArrival": false,
+    "mode": "slow"
+   }
+  },
+  {
+   "check": "card-no-art",
+   "screen": "s9",
+   "sel": "wallpaper canvas",
+   "owner": "src/screens/s9.js",
+   "worst": {
+    "drawnWithArrival": false,
+    "mode": "slow"
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "share canvas brand mark",
+   "owner": "src/screens/s9.js",
+   "worst": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "wallpaper canvas brand mark",
+   "owner": "src/screens/s9.js",
+   "worst": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  }
+ ],
+ "slotMissing": [],
+ "failures": []
+}

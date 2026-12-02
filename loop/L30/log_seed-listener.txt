@@ -1,0 +1,7 @@
+[seed-listener] 4 nights, k=12, cpu x1, three=standin, dpr=1, seed=listener
+  [seed-listener] night  1 plain   s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home (12.0s) win/doc listeners 8/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 13 heap 3.3MB journal 1
+  [seed-listener] night  2 hopeful s4 > s5 > s7 > s8 > s9 > home (11.1s) win/doc listeners 9/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 20 heap 3.3MB journal 2
+  [seed-listener] night  3 heavy   s4 > s5 > s7 > s8 > s9 > home (16.3s) win/doc listeners 10/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 27 heap 3.5MB journal 3
+  [seed-listener] night  4 wish    s4 > s5 > s6 > s7 > s8 > s9 > home (14.4s) win/doc listeners 11/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 33 heap 3.5MB journal 4
+[seed-listener] wrote /home/claude/gate0_app/loop/L30/pass_seed-listener.json (60.1 s, complete=True)
+wrote /home/claude/gate0_app/loop/L30/report.txt

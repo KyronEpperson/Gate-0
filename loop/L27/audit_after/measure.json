@@ -1,0 +1,222 @@
+[
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "p.g0-sign.home__sign.g0-backed",
+  "text": "Gate 0",
+  "fontPx": 28,
+  "layer": 0.584,
+  "bright": 4.93,
+  "dark": 16.47
+ },
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--primary.home__trip",
+  "text": "오늘 밤의 여행",
+  "fontPx": 17,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 16.45
+ },
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "나의 여정 기록",
+  "fontPx": 15,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 16.47
+ },
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "span.home__dot",
+  "text": "·",
+  "fontPx": 17,
+  "layer": 0.584,
+  "bright": 5.04,
+  "dark": 18.15
+ },
+ {
+  "state": "home",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "미래의 나",
+  "fontPx": 15,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 16.47
+ },
+ {
+  "state": "s3 ready",
+  "size": "320x568",
+  "sel": "p.s3-say.s3-say--sub.s3-on",
+  "text": "마지막 출발 안내입니다.",
+  "fontPx": 15,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 8.76
+ },
+ {
+  "state": "s3 ready",
+  "size": "320x568",
+  "sel": "p.s3-say.s3-on",
+  "text": "오늘 밤도 입장하시겠습니까?",
+  "fontPx": 17,
+  "layer": 0.584,
+  "bright": 4.75,
+  "dark": 8.76
+ },
+ {
+  "state": "s3 ready",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--primary.s3-door",
+  "text": "문 열기",
+  "fontPx": 17,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 16.45
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "320x568",
+  "sel": "span.s9-part",
+  "text": "도착했습니다.",
+  "fontPx": 22,
+  "layer": 0.584,
+  "bright": 5.3,
+  "dark": 9.13
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "320x568",
+  "sel": "span.s9-part",
+  "text": "당신은 새로운 Verse에 착륙했습니",
+  "fontPx": 22,
+  "layer": 0.584,
+  "bright": 5.3,
+  "dark": 9.13
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "320x568",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "계속",
+  "fontPx": 15,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 8.76
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "p.g0-sign.home__sign.g0-backed",
+  "text": "Gate 0",
+  "fontPx": 28,
+  "layer": 0.584,
+  "bright": 4.71,
+  "dark": 15.94
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--primary.home__trip",
+  "text": "오늘 밤의 여행",
+  "fontPx": 17,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 16.1
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "나의 여정 기록",
+  "fontPx": 15,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 16.1
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "span.home__dot",
+  "text": "·",
+  "fontPx": 17,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 15.94
+ },
+ {
+  "state": "home",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "미래의 나",
+  "fontPx": 15,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 15.94
+ },
+ {
+  "state": "s3 ready",
+  "size": "390x844",
+  "sel": "p.s3-say.s3-say--sub.s3-on",
+  "text": "마지막 출발 안내입니다.",
+  "fontPx": 15,
+  "layer": 0.584,
+  "bright": 4.71,
+  "dark": 8.63
+ },
+ {
+  "state": "s3 ready",
+  "size": "390x844",
+  "sel": "p.s3-say.s3-on",
+  "text": "오늘 밤도 입장하시겠습니까?",
+  "fontPx": 17,
+  "layer": 0.584,
+  "bright": 4.85,
+  "dark": 8.64
+ },
+ {
+  "state": "s3 ready",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--primary.s3-door",
+  "text": "문 열기",
+  "fontPx": 17,
+  "layer": 0.584,
+  "bright": 5.0,
+  "dark": 15.94
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "390x844",
+  "sel": "span.s9-part",
+  "text": "도착했습니다.",
+  "fontPx": 22,
+  "layer": 0.584,
+  "bright": 5.3,
+  "dark": 9.0
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "390x844",
+  "sel": "span.s9-part",
+  "text": "당신은 새로운 Verse에 착륙했습니",
+  "fontPx": 22,
+  "layer": 0.584,
+  "bright": 5.3,
+  "dark": 9.0
+ },
+ {
+  "state": "s9 step-1-arrival",
+  "size": "390x844",
+  "sel": "button.g0-btn.g0-btn--text",
+  "text": "계속",
+  "fontPx": 15,
+  "layer": 0.584,
+  "bright": 5.07,
+  "dark": 8.64
+ }
+]

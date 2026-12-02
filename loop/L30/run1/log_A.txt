@@ -1,0 +1,15 @@
+[A] 12 nights, k=8, cpu x1, three=standin, dpr=1, seed=None
+  [A] night  1 plain   s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home (13.9s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 6 heap 3.3MB journal 1
+  [A] night  2 hopeful s4 > s5 > s7 > s8 > s9 > home (12.3s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 6 heap 3.3MB journal 2
+  [A] night  3 heavy   s4 > s5 > s7 > s8 > s9 > home (18.0s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 6 heap 3.5MB journal 3
+  [A] night  4 wish    s4 > s5 > s6 > s7 > s8 > s9 > home (16.2s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 5 heap 3.5MB journal 4
+  [A] night  5 plain   s4 > s5 > s7 > s8 > s9 > home (12.3s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 5 heap 3.6MB journal 5
+  [A] night  6 hopeful s4 > s5 > s7 > s8 > s9 > home (12.4s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 5 heap 3.6MB journal 6
+  [A] night  7 heavy   s4 > s5 > s7 > s8 > s9 > home (17.9s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 5 heap 3.6MB journal 7
+  [A] night  8 wish    s4 > s5 > s7 > s8 > s9 > home (15.3s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 5 heap 3.6MB journal 8
+  [A] night  9 plain   s4 > s5 > s7 > s8 > s9 > home (12.5s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 5 heap 3.8MB journal 9
+  [A] night 10 hopeful s4 > s5 > s7 > s8 > s9 > home (12.3s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 5 heap 3.8MB journal 10
+  [A] night 11 heavy   s4 > s5 > s7 > s8 > s9 > home (17.9s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 5 heap 3.8MB journal 11
+  [A] night 12 wish    s4 > s5 > s7 > s8 > s9 > home (15.2s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 2 ctx 3 detached 5 heap 3.8MB journal 12
+[A] wrote /home/claude/gate0_app/loop/L30/pass_A.json (197.4 s, complete=True)
+wrote /home/claude/gate0_app/loop/L30/report.txt

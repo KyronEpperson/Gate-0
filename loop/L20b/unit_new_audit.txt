@@ -1,0 +1,6 @@
+ok   sr text skipped
+ok   visible text off the right edge reported
+ok   debug strip alone: no finding
+ok   debug strip over screen text
+ok   debug strip over a control centre
+unit_audit: 5/5 passed

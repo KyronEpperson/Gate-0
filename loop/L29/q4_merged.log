@@ -1,0 +1,9 @@
+regress: 1 checks on /home/claude/gate0_app/loop/L29/index.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29/rlogs/merged
+  L27:merged     ok     39.3s         6/0  (expected 6/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L27:merged     text over pictures         6/0           6/0    39.3  PASS
+
+regress: 1/1 checks match the manifest, 6 assertions passed, wall 39 s (jobs 2)

@@ -1,0 +1,62 @@
+[
+ [
+  "look bright s3 @ 390x844: picture look on",
+  true,
+  "{\"screen\": \"s3\", \"slot\": true, \"onpic\": true, \"stars\": \"off\"}"
+ ],
+ [
+  "look bright s9 @ 390x844: picture look on",
+  true,
+  "{\"screen\": \"s9\", \"slot\": true, \"onpic\": true, \"stars\": \"2d\"}"
+ ],
+ [
+  "look bright home @ 390x844: picture look on",
+  true,
+  "{\"screen\": \"home\", \"slot\": true, \"onpic\": true, \"stars\": \"2d\"}"
+ ],
+ [
+  "look bright s3 @ 320x568: picture look on",
+  true,
+  "{\"screen\": \"s3\", \"slot\": true, \"onpic\": true, \"stars\": \"off\"}"
+ ],
+ [
+  "look bright s9 @ 320x568: picture look on",
+  true,
+  "{\"screen\": \"s9\", \"slot\": true, \"onpic\": true, \"stars\": \"2d\"}"
+ ],
+ [
+  "look bright home @ 320x568: picture look on",
+  true,
+  "{\"screen\": \"home\", \"slot\": true, \"onpic\": true, \"stars\": \"2d\"}"
+ ],
+ [
+  "look dark s3 @ 390x844: picture look on",
+  true,
+  "{\"screen\": \"s3\", \"slot\": true, \"onpic\": true, \"stars\": \"off\"}"
+ ],
+ [
+  "look dark s9 @ 390x844: picture look on",
+  true,
+  "{\"screen\": \"s9\", \"slot\": true, \"onpic\": true, \"stars\": \"2d\"}"
+ ],
+ [
+  "look dark home @ 390x844: picture look on",
+  true,
+  "{\"screen\": \"home\", \"slot\": true, \"onpic\": true, \"stars\": \"2d\"}"
+ ],
+ [
+  "look dark s3 @ 320x568: picture look on",
+  true,
+  "{\"screen\": \"s3\", \"slot\": true, \"onpic\": true, \"stars\": \"off\"}"
+ ],
+ [
+  "look dark s9 @ 320x568: picture look on",
+  true,
+  "{\"screen\": \"s9\", \"slot\": true, \"onpic\": true, \"stars\": \"2d\"}"
+ ],
+ [
+  "look dark home @ 320x568: picture look on",
+  true,
+  "{\"screen\": \"home\", \"slot\": true, \"onpic\": true, \"stars\": \"2d\"}"
+ ]
+]

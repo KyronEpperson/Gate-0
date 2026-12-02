@@ -1,0 +1,1208 @@
+{
+ "meta": {
+  "page": "/home/claude/gate0_app/loop/L20b/debugcover/index.html",
+  "seed": 20261112,
+  "sizes": [
+   "320x568",
+   "360x740",
+   "390x844",
+   "414x896",
+   "844x390"
+  ],
+  "when": "2026-11-13 18:58",
+  "seconds": 16
+ },
+ "failures": [],
+ "issues": [
+  {
+   "owner": "src/core/core.css",
+   "check": "debug",
+   "kind": "covers-text",
+   "selector": "div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-name",
+   "text": "기대되는 밤",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ],
+    [
+     "debug overlay-on-s4",
+     "390x844"
+    ],
+    [
+     "debug overlay-on-s4",
+     "414x896"
+    ]
+   ],
+   "crops": [],
+   "worst": {
+    "check": "debug",
+    "selector": "div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-name",
+    "text": "기대되는 밤",
+    "classes": [
+     [
+      "s4-name"
+     ],
+     [
+      "g0-card",
+      "g0-card--choice",
+      "s4-choice"
+     ],
+     [
+      "s4-choices"
+     ],
+     [
+      "s4-box"
+     ],
+     [
+      "g0-screen",
+      "s4"
+     ],
+     [
+      "g0-screens"
+     ]
+    ],
+    "numbers": {
+     "kind": "covers-text",
+     "with": "div.g0-debug",
+     "overlapW": 87.4,
+     "overlapH": 13
+    },
+    "rect": {
+     "x": 4,
+     "y": 269,
+     "w": 312,
+     "h": 25
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568"
+   },
+   "score": 17.0,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844",
+    "414x896"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "debug",
+   "kind": "covers-text",
+   "selector": "div.s7-face.s7-front.show-words > div.s7-words > p.s7-ko",
+   "text": "별빛 열차",
+   "where": [
+    [
+     "debug overlay-on-s7-revealed",
+     "360x740"
+    ],
+    [
+     "debug overlay-on-s7-revealed",
+     "390x844"
+    ],
+    [
+     "debug overlay-on-s7-revealed",
+     "414x896"
+    ]
+   ],
+   "crops": [],
+   "worst": {
+    "check": "debug",
+    "selector": "div.s7-face.s7-front.show-words > div.s7-words > p.s7-ko",
+    "text": "별빛 열차",
+    "classes": [
+     [
+      "s7-ko"
+     ],
+     [
+      "s7-words"
+     ],
+     [
+      "s7-face",
+      "s7-front",
+      "show-words"
+     ],
+     [
+      "s7-inner"
+     ],
+     [
+      "s7-card",
+      "is-in",
+      "is-lit",
+      "is-flipped"
+     ],
+     [
+      "s7-stage"
+     ],
+     [
+      "g0-screen",
+      "s7"
+     ],
+     [
+      "g0-screens"
+     ]
+    ],
+    "numbers": {
+     "kind": "covers-text",
+     "with": "div.g0-debug",
+     "overlapW": 67.7,
+     "overlapH": 13
+    },
+    "rect": {
+     "x": 4,
+     "y": 408.1,
+     "w": 382,
+     "h": 21
+    },
+    "state": "debug overlay-on-s7-revealed",
+    "size": "390x844"
+   },
+   "score": 17.0,
+   "states": [
+    "debug overlay-on-s7-revealed"
+   ],
+   "sizes": [
+    "360x740",
+    "390x844",
+    "414x896"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "debug",
+   "kind": "covers-text",
+   "selector": "div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-desc",
+   "text": "오늘의 마음을 조금 내려놓고 싶어요",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "360x740"
+    ],
+    [
+     "debug overlay-on-s4",
+     "414x896"
+    ]
+   ],
+   "crops": [],
+   "worst": {
+    "check": "debug",
+    "selector": "div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-desc",
+    "text": "오늘의 마음을 조금 내려놓고 싶어요",
+    "classes": [
+     [
+      "s4-desc"
+     ],
+     [
+      "g0-card",
+      "g0-card--choice",
+      "s4-choice"
+     ],
+     [
+      "s4-choices"
+     ],
+     [
+      "s4-box"
+     ],
+     [
+      "g0-screen",
+      "s4"
+     ],
+     [
+      "g0-screens"
+     ]
+    ],
+    "numbers": {
+     "kind": "covers-text",
+     "with": "div.g0-debug",
+     "overlapW": 236,
+     "overlapH": 13
+    },
+    "rect": {
+     "x": 4,
+     "y": 356.5,
+     "w": 352,
+     "h": 21
+    },
+    "state": "debug overlay-on-s4",
+    "size": "360x740"
+   },
+   "score": 14.0,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "360x740",
+    "414x896"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "debug",
+   "kind": "covers-control",
+   "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+   "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "414x896"
+    ]
+   ],
+   "crops": [],
+   "worst": {
+    "check": "debug",
+    "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+    "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+    "classes": [
+     [
+      "g0-card",
+      "g0-card--choice",
+      "s4-choice"
+     ],
+     [
+      "s4-choices"
+     ],
+     [
+      "s4-box"
+     ],
+     [
+      "g0-screen",
+      "s4"
+     ],
+     [
+      "g0-screens"
+     ]
+    ],
+    "numbers": {
+     "kind": "covers-control",
+     "with": "div.g0-debug",
+     "centreX": 207,
+     "centreY": 448.5
+    },
+    "rect": {
+     "x": 31,
+     "y": 407,
+     "w": 351.9,
+     "h": 83
+    },
+    "state": "debug overlay-on-s4",
+    "size": "414x896"
+   },
+   "score": 10.4,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "414x896"
+   ]
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "debug",
+   "kind": "covers-text",
+   "selector": "div.s7-face.s7-front.show-words > div.s7-words > p.s7-quote",
+   "text": "\"때로는, 천천히 가는 것이 더 멀리 가요.\"",
+   "where": [
+    [
+     "debug overlay-on-s7-revealed",
+     "320x568"
+    ]
+   ],
+   "crops": [],
+   "worst": {
+    "check": "debug",
+    "selector": "div.s7-face.s7-front.show-words > div.s7-words > p.s7-quote",
+    "text": "\"때로는, 천천히 가는 것이 더 멀리 가요.\"",
+    "classes": [
+     [
+      "s7-quote"
+     ],
+     [
+      "s7-words"
+     ],
+     [
+      "s7-face",
+      "s7-front",
+      "show-words"
+     ],
+     [
+      "s7-inner"
+     ],
+     [
+      "s7-card",
+      "is-in",
+      "is-lit",
+      "is-flipped"
+     ],
+     [
+      "s7-stage"
+     ],
+     [
+      "g0-screen",
+      "s7"
+     ],
+     [
+      "g0-screens"
+     ]
+    ],
+    "numbers": {
+     "kind": "covers-text",
+     "with": "div.g0-debug",
+     "overlapW": 151.1,
+     "overlapH": 5.3
+    },
+    "rect": {
+     "x": 4,
+     "y": 278,
+     "w": 312,
+     "h": 24.7
+    },
+    "state": "debug overlay-on-s7-revealed",
+    "size": "320x568"
+   },
+   "score": 8.6,
+   "states": [
+    "debug overlay-on-s7-revealed"
+   ],
+   "sizes": [
+    "320x568"
+   ]
+  },
+  {
+   "owner": "src/screens/s4.css",
+   "check": "fold",
+   "kind": "",
+   "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+   "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+   "where": [
+    [
+     "debug overlay-on-s4",
+     "320x568"
+    ]
+   ],
+   "crops": [],
+   "worst": {
+    "check": "fold",
+    "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+    "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+    "classes": [
+     [
+      "g0-card",
+      "g0-card--choice",
+      "s4-choice"
+     ],
+     [
+      "s4-choices"
+     ],
+     [
+      "s4-box"
+     ],
+     [
+      "g0-screen",
+      "s4"
+     ],
+     [
+      "g0-screens"
+     ]
+    ],
+    "numbers": {
+     "top": 488,
+     "bottom": 571,
+     "viewportBottom": 568
+    },
+    "rect": {
+     "x": 24,
+     "y": 488,
+     "w": 272,
+     "h": 83
+    },
+    "state": "debug overlay-on-s4",
+    "size": "320x568"
+   },
+   "score": 5.7,
+   "states": [
+    "debug overlay-on-s4"
+   ],
+   "sizes": [
+    "320x568"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 591,
+    "clientHeight": 568
+   },
+   "needScroll": [
+    "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice"
+   ],
+   "modal": false,
+   "counts": {
+    "elements": 16,
+    "texts": 9,
+    "controls": 4
+   },
+   "findings": [
+    {
+     "check": "debug",
+     "selector": "div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-name",
+     "text": "기대되는 밤",
+     "classes": [
+      [
+       "s4-name"
+      ],
+      [
+       "g0-card",
+       "g0-card--choice",
+       "s4-choice"
+      ],
+      [
+       "s4-choices"
+      ],
+      [
+       "s4-box"
+      ],
+      [
+       "g0-screen",
+       "s4"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-text",
+      "with": "div.g0-debug",
+      "overlapW": 87.4,
+      "overlapH": 13
+     },
+     "rect": {
+      "x": 4,
+      "y": 269,
+      "w": 312,
+      "h": 25
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568"
+    },
+    {
+     "check": "fold",
+     "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+     "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+     "classes": [
+      [
+       "g0-card",
+       "g0-card--choice",
+       "s4-choice"
+      ],
+      [
+       "s4-choices"
+      ],
+      [
+       "s4-box"
+      ],
+      [
+       "g0-screen",
+       "s4"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "top": 488,
+      "bottom": 571,
+      "viewportBottom": 568
+     },
+     "rect": {
+      "x": 24,
+      "y": 488,
+      "w": 272,
+      "h": 83
+     },
+     "state": "debug overlay-on-s4",
+     "size": "320x568"
+    }
+   ],
+   "state": "debug overlay-on-s4",
+   "size": "320x568",
+   "shot": "shots/debug_overlay-on-s4__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 320,
+    "h": 568
+   },
+   "viewport": {
+    "w": 320,
+    "h": 568
+   },
+   "secScroll": {
+    "scrollHeight": 568,
+    "clientHeight": 568
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [
+    {
+     "check": "debug",
+     "selector": "div.s7-face.s7-front.show-words > div.s7-words > p.s7-quote",
+     "text": "\"때로는, 천천히 가는 것이 더 멀리 가요.\"",
+     "classes": [
+      [
+       "s7-quote"
+      ],
+      [
+       "s7-words"
+      ],
+      [
+       "s7-face",
+       "s7-front",
+       "show-words"
+      ],
+      [
+       "s7-inner"
+      ],
+      [
+       "s7-card",
+       "is-in",
+       "is-lit",
+       "is-flipped"
+      ],
+      [
+       "s7-stage"
+      ],
+      [
+       "g0-screen",
+       "s7"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-text",
+      "with": "div.g0-debug",
+      "overlapW": 151.1,
+      "overlapH": 5.3
+     },
+     "rect": {
+      "x": 4,
+      "y": 278,
+      "w": 312,
+      "h": 24.7
+     },
+     "state": "debug overlay-on-s7-revealed",
+     "size": "320x568"
+    }
+   ],
+   "state": "debug overlay-on-s7-revealed",
+   "size": "320x568",
+   "shot": "shots/debug_overlay-on-s7-revealed__320x568.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 16,
+    "texts": 9,
+    "controls": 4
+   },
+   "findings": [
+    {
+     "check": "debug",
+     "selector": "div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-desc",
+     "text": "오늘의 마음을 조금 내려놓고 싶어요",
+     "classes": [
+      [
+       "s4-desc"
+      ],
+      [
+       "g0-card",
+       "g0-card--choice",
+       "s4-choice"
+      ],
+      [
+       "s4-choices"
+      ],
+      [
+       "s4-box"
+      ],
+      [
+       "g0-screen",
+       "s4"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-text",
+      "with": "div.g0-debug",
+      "overlapW": 236,
+      "overlapH": 13
+     },
+     "rect": {
+      "x": 4,
+      "y": 356.5,
+      "w": 352,
+      "h": 21
+     },
+     "state": "debug overlay-on-s4",
+     "size": "360x740"
+    }
+   ],
+   "state": "debug overlay-on-s4",
+   "size": "360x740",
+   "shot": "shots/debug_overlay-on-s4__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 360,
+    "h": 740
+   },
+   "viewport": {
+    "w": 360,
+    "h": 740
+   },
+   "secScroll": {
+    "scrollHeight": 740,
+    "clientHeight": 740
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [
+    {
+     "check": "debug",
+     "selector": "div.s7-face.s7-front.show-words > div.s7-words > p.s7-ko",
+     "text": "별빛 열차",
+     "classes": [
+      [
+       "s7-ko"
+      ],
+      [
+       "s7-words"
+      ],
+      [
+       "s7-face",
+       "s7-front",
+       "show-words"
+      ],
+      [
+       "s7-inner"
+      ],
+      [
+       "s7-card",
+       "is-in",
+       "is-lit",
+       "is-flipped"
+      ],
+      [
+       "s7-stage"
+      ],
+      [
+       "g0-screen",
+       "s7"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-text",
+      "with": "div.g0-debug",
+      "overlapW": 62.4,
+      "overlapH": 6.5
+     },
+     "rect": {
+      "x": 4,
+      "y": 350.5,
+      "w": 352,
+      "h": 26.5
+     },
+     "state": "debug overlay-on-s7-revealed",
+     "size": "360x740"
+    }
+   ],
+   "state": "debug overlay-on-s7-revealed",
+   "size": "360x740",
+   "shot": "shots/debug_overlay-on-s7-revealed__360x740.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 16,
+    "texts": 9,
+    "controls": 4
+   },
+   "findings": [
+    {
+     "check": "debug",
+     "selector": "div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-name",
+     "text": "간절한 밤",
+     "classes": [
+      [
+       "s4-name"
+      ],
+      [
+       "g0-card",
+       "g0-card--choice",
+       "s4-choice"
+      ],
+      [
+       "s4-choices"
+      ],
+      [
+       "s4-box"
+      ],
+      [
+       "g0-screen",
+       "s4"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-text",
+      "with": "div.g0-debug",
+      "overlapW": 71,
+      "overlapH": 6
+     },
+     "rect": {
+      "x": 4,
+      "y": 416,
+      "w": 382,
+      "h": 32
+     },
+     "state": "debug overlay-on-s4",
+     "size": "390x844"
+    }
+   ],
+   "state": "debug overlay-on-s4",
+   "size": "390x844",
+   "shot": "shots/debug_overlay-on-s4__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 390,
+    "h": 844
+   },
+   "viewport": {
+    "w": 390,
+    "h": 844
+   },
+   "secScroll": {
+    "scrollHeight": 844,
+    "clientHeight": 844
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [
+    {
+     "check": "debug",
+     "selector": "div.s7-face.s7-front.show-words > div.s7-words > p.s7-ko",
+     "text": "별빛 열차",
+     "classes": [
+      [
+       "s7-ko"
+      ],
+      [
+       "s7-words"
+      ],
+      [
+       "s7-face",
+       "s7-front",
+       "show-words"
+      ],
+      [
+       "s7-inner"
+      ],
+      [
+       "s7-card",
+       "is-in",
+       "is-lit",
+       "is-flipped"
+      ],
+      [
+       "s7-stage"
+      ],
+      [
+       "g0-screen",
+       "s7"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-text",
+      "with": "div.g0-debug",
+      "overlapW": 67.7,
+      "overlapH": 13
+     },
+     "rect": {
+      "x": 4,
+      "y": 408.1,
+      "w": 382,
+      "h": 21
+     },
+     "state": "debug overlay-on-s7-revealed",
+     "size": "390x844"
+    }
+   ],
+   "state": "debug overlay-on-s7-revealed",
+   "size": "390x844",
+   "shot": "shots/debug_overlay-on-s7-revealed__390x844.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 16,
+    "texts": 9,
+    "controls": 4
+   },
+   "findings": [
+    {
+     "check": "debug",
+     "selector": "div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-name",
+     "text": "간절한 밤",
+     "classes": [
+      [
+       "s4-name"
+      ],
+      [
+       "g0-card",
+       "g0-card--choice",
+       "s4-choice"
+      ],
+      [
+       "s4-choices"
+      ],
+      [
+       "s4-box"
+      ],
+      [
+       "g0-screen",
+       "s4"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-text",
+      "with": "div.g0-debug",
+      "overlapW": 71,
+      "overlapH": 6
+     },
+     "rect": {
+      "x": 4,
+      "y": 423,
+      "w": 406,
+      "h": 32
+     },
+     "state": "debug overlay-on-s4",
+     "size": "414x896"
+    },
+    {
+     "check": "debug",
+     "selector": "div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-desc",
+     "text": "정말 이루고 싶은 것이 있어요",
+     "classes": [
+      [
+       "s4-desc"
+      ],
+      [
+       "g0-card",
+       "g0-card--choice",
+       "s4-choice"
+      ],
+      [
+       "s4-choices"
+      ],
+      [
+       "s4-box"
+      ],
+      [
+       "g0-screen",
+       "s4"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-text",
+      "with": "div.g0-debug",
+      "overlapW": 192.5,
+      "overlapH": 3.5
+     },
+     "rect": {
+      "x": 4,
+      "y": 442,
+      "w": 406,
+      "h": 30.5
+     },
+     "state": "debug overlay-on-s4",
+     "size": "414x896"
+    },
+    {
+     "check": "debug",
+     "selector": "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+     "text": "간절한 밤 정말 이루고 싶은 것이 있어요",
+     "classes": [
+      [
+       "g0-card",
+       "g0-card--choice",
+       "s4-choice"
+      ],
+      [
+       "s4-choices"
+      ],
+      [
+       "s4-box"
+      ],
+      [
+       "g0-screen",
+       "s4"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-control",
+      "with": "div.g0-debug",
+      "centreX": 207,
+      "centreY": 448.5
+     },
+     "rect": {
+      "x": 31,
+      "y": 407,
+      "w": 351.9,
+      "h": 83
+     },
+     "state": "debug overlay-on-s4",
+     "size": "414x896"
+    }
+   ],
+   "state": "debug overlay-on-s4",
+   "size": "414x896",
+   "shot": "shots/debug_overlay-on-s4__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 414,
+    "h": 896
+   },
+   "viewport": {
+    "w": 414,
+    "h": 896
+   },
+   "secScroll": {
+    "scrollHeight": 896,
+    "clientHeight": 896
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [
+    {
+     "check": "debug",
+     "selector": "div.s7-face.s7-front.show-words > div.s7-words > p.s7-ko",
+     "text": "별빛 열차",
+     "classes": [
+      [
+       "s7-ko"
+      ],
+      [
+       "s7-words"
+      ],
+      [
+       "s7-face",
+       "s7-front",
+       "show-words"
+      ],
+      [
+       "s7-inner"
+      ],
+      [
+       "s7-card",
+       "is-in",
+       "is-lit",
+       "is-flipped"
+      ],
+      [
+       "s7-stage"
+      ],
+      [
+       "g0-screen",
+       "s7"
+      ],
+      [
+       "g0-screens"
+      ]
+     ],
+     "numbers": {
+      "kind": "covers-text",
+      "with": "div.g0-debug",
+      "overlapW": 68.6,
+      "overlapH": 13
+     },
+     "rect": {
+      "x": 4,
+      "y": 435.1,
+      "w": 406,
+      "h": 21
+     },
+     "state": "debug overlay-on-s7-revealed",
+     "size": "414x896"
+    }
+   ],
+   "state": "debug overlay-on-s7-revealed",
+   "size": "414x896",
+   "shot": "shots/debug_overlay-on-s7-revealed__414x896.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s4",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 510,
+    "clientHeight": 390
+   },
+   "needScroll": [
+    "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice",
+    "div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice"
+   ],
+   "modal": false,
+   "counts": {
+    "elements": 16,
+    "texts": 9,
+    "controls": 4
+   },
+   "findings": [],
+   "state": "debug overlay-on-s4",
+   "size": "844x390",
+   "shot": "shots/debug_overlay-on-s4__844x390.jpg",
+   "errors": []
+  },
+  {
+   "screen": "s7",
+   "frame": {
+    "w": 844,
+    "h": 390
+   },
+   "viewport": {
+    "w": 844,
+    "h": 390
+   },
+   "secScroll": {
+    "scrollHeight": 390,
+    "clientHeight": 390
+   },
+   "needScroll": [],
+   "modal": false,
+   "counts": {
+    "elements": 18,
+    "texts": 8,
+    "controls": 1
+   },
+   "findings": [],
+   "state": "debug overlay-on-s7-revealed",
+   "size": "844x390",
+   "shot": "shots/debug_overlay-on-s7-revealed__844x390.jpg",
+   "errors": []
+  }
+ ]
+}

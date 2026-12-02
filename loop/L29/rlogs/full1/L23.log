@@ -1,0 +1,12 @@
+$ /usr/local/bin/python3 checks/L23/check.py --page /home/claude/gate0_app/loop/L29/index.html
+== hide
+plain-normal: D=22000 baseline lines [1453, 5629, 9821, 13997] next [22541]
+plain-reduced: D=18000 baseline lines [993, 4417, 7825, 11249] next [18241]
+heavy-normal: D=34000 baseline lines [1948, 8412, 14876, 21324] next [34540]
+heavy-reduced: D=24000 baseline lines [1233, 5793, 10353, 14913] next [24241]
+hide: 20 runs, worst line diff 8 ms, worst advance diff 8 ms
+== fail
+fail baseline lines [1447, 5623, 9815, 13991] next [22535]
+== a11y
+== layout
+L23 check (index.html, hide,fail,a11y,layout): 354 checks, 0 failed

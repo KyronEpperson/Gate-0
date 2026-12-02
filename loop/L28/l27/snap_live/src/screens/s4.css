@@ -1,0 +1,57 @@
+/* Gate 0 — S4 night choice. */
+.g0-screen.s4 {
+  align-items: center;
+  padding-top: 64px;
+  scrollbar-width: none;
+}
+.g0-screen.s4::-webkit-scrollbar { display: none; }
+
+.g0-screen.s4 > .s4-box {
+  width: calc((100% + 2 * var(--pad)) * 0.85);
+  max-width: calc((100% + 2 * var(--pad)) * 0.85);
+  margin: 0 auto;
+  text-align: center;
+  flex-shrink: 0;
+}
+.s4-title { margin: 0 auto 22px; max-width: none; }
+.s4-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+.g0-card--choice.s4-choice {
+  min-height: 76px;
+  padding: 15px 18px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.s4-name {
+  display: block;
+  font-size: var(--fs-md);
+  line-height: var(--lh);
+  color: var(--cream);
+  word-break: keep-all;
+}
+.s4-desc {
+  display: block;
+  margin-top: 3px;
+  font-size: var(--fs-sm);
+  line-height: var(--lh);
+  color: var(--text2);
+  word-break: keep-all;
+}
+.g0-card--choice.s4-choice { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+/* The touch itself shows: a soft lift while the finger is down. */
+.g0-card--choice.s4-choice:active { border-color: rgba(244, 201, 93, 0.45); }
+/* The chosen card lights at once (no transition), the others dim and stop taking taps. */
+.s4-choice[aria-pressed="true"] {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 1px rgba(244, 201, 93, 0.55), 0 0 26px rgba(244, 201, 93, 0.28);
+  transition: none;
+}
+.s4--chosen .s4-choice { pointer-events: none; }
+.s4--chosen .s4-choice[aria-pressed="false"] { opacity: 0.45; transition: opacity 0.25s var(--ease); }
+@media (prefers-reduced-motion: reduce) {
+  .s4--chosen .s4-choice[aria-pressed="false"] { transition: none; }
+}
+

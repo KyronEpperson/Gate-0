@@ -1,0 +1,33 @@
+[seed-listener]
+  ok   pass seed-listener complete (4 nights)
+  ok   seeded window listener reported as a finding: listeners on window: orientationchange | screens/s4.js @screens/s4.js:19 [1, 2, 3, 4]
+  ok   finding names src/screens/s4.js
+  ok   window listener total grows on the seeded page
+[seed-canvas]
+  ok   pass seed-canvas complete (4 nights)
+  ok   canvas left in the DOM reported: canvas in DOM: .l30-seed-left [1, 2, 3, 4]
+  ok   live <canvas> total grows
+  ok   detached canvas kept alive (context after GC) reported: canvas context: 2d detached | screens/s9.js @screens/s9.js:199 [2, 4, 6, 8]
+  ok   finding names src/screens/s9.js
+[clean A]
+  ok   pass A complete (12 nights)
+  ok   clean page: no orientationchange listener finding
+  ok   clean page: no canvas finding owned by s9.js
+  ok   clean A: 12 nights driven in one tab
+  ok   clean A: journal +1 per night, session reset at S4 
+[clean B]
+  ok   pass B complete (12 nights)
+  ok   clean page: no orientationchange listener finding
+  ok   clean page: no canvas finding owned by s9.js
+  ok   clean B: 12 nights driven in one tab
+  ok   clean B: journal +1 per night, session reset at S4 
+[report]
+  ok   report.txt has passes A and B
+  ok   report.txt has per-night tables
+  ok   report.txt has ranked findings
+  ok   report.txt has frame windows (pass B)
+[compile]
+  ok   py_compile run.py
+  ok   node --check instrument.js 
+  ok   node --check three_count.js 
+L30 check: PASS

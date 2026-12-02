@@ -1,0 +1,82 @@
+$ /usr/local/bin/python3 checks/L11/check.py
+PASS abandon@1: after step 1 shown, exactly one entry
+PASS abandon@1: no page errors
+PASS abandon@1: stored journal after close has exactly one entry
+PASS abandon@1: keys are exactly the schema, in order
+PASS abandon@1: fields known so far (affirmation empty, action empty)
+PASS step1: My Universe shows one entry, visits 1
+PASS step1: My Universe checkbox only when the move was shown
+PASS step1: My Universe shows night, ride, summary (no blank/undefined)
+PASS step1: My Universe no page errors
+PASS abandon@1: reload -> arrival of the next night adds exactly one entry
+PASS abandon@1: previous night's partial entry left untouched
+PASS abandon@2: after step 1 shown, exactly one entry
+PASS abandon@2: after step 2 shown, exactly one entry
+PASS abandon@2: no page errors
+PASS abandon@2: stored journal after close has exactly one entry
+PASS abandon@2: keys are exactly the schema, in order
+PASS abandon@2: fields known so far (affirmation set, action empty)
+PASS step2: My Universe shows one entry, visits 1
+PASS step2: My Universe checkbox only when the move was shown
+PASS step2: My Universe shows night, ride, summary (no blank/undefined)
+PASS step2: My Universe no page errors
+PASS abandon@3: after step 1 shown, exactly one entry
+PASS abandon@3: after step 2 shown, exactly one entry
+PASS abandon@3: after step 3 shown, exactly one entry
+PASS abandon@3: no page errors
+PASS abandon@3: stored journal after close has exactly one entry
+PASS abandon@3: keys are exactly the schema, in order
+PASS abandon@3: fields known so far (affirmation set, action empty)
+PASS step3: My Universe shows one entry, visits 1
+PASS step3: My Universe checkbox only when the move was shown
+PASS step3: My Universe shows night, ride, summary (no blank/undefined)
+PASS step3: My Universe no page errors
+PASS abandon@3: reload -> arrival of the next night adds exactly one entry
+PASS abandon@3: previous night's partial entry left untouched
+PASS abandon@4: after step 1 shown, exactly one entry
+PASS abandon@4: after step 2 shown, exactly one entry
+PASS abandon@4: after step 3 shown, exactly one entry
+PASS abandon@4: after step 4 shown, exactly one entry
+PASS abandon@4: ticking 3x adds no entry, changes nothing
+PASS abandon@4: no page errors
+PASS abandon@4: stored journal after close has exactly one entry
+PASS abandon@4: keys are exactly the schema, in order
+PASS abandon@4: fields known so far (affirmation set, action set)
+PASS step4: My Universe shows one entry, visits 1
+PASS step4: My Universe checkbox only when the move was shown
+PASS step4: My Universe shows night, ride, summary (no blank/undefined)
+PASS step4: My Universe no page errors
+PASS abandon@5: after step 1 shown, exactly one entry
+PASS abandon@5: after step 2 shown, exactly one entry
+PASS abandon@5: after step 3 shown, exactly one entry
+PASS abandon@5: after step 4 shown, exactly one entry
+PASS abandon@5: after step 5 shown, exactly one entry
+PASS abandon@5: no page errors
+PASS abandon@5: stored journal after close has exactly one entry
+PASS abandon@5: keys are exactly the schema, in order
+PASS abandon@5: fields known so far (affirmation set, action set)
+PASS step5: My Universe shows one entry, visits 1
+PASS step5: My Universe checkbox only when the move was shown
+PASS step5: My Universe shows night, ride, summary (no blank/undefined)
+PASS step5: My Universe no page errors
+PASS abandon@6: after step 1 shown, exactly one entry
+PASS abandon@6: after step 2 shown, exactly one entry
+PASS abandon@6: after step 3 shown, exactly one entry
+PASS abandon@6: after step 4 shown, exactly one entry
+PASS abandon@6: after step 5 shown, exactly one entry
+PASS abandon@6: after step 6 shown, exactly one entry
+PASS abandon@6: no page errors
+PASS abandon@6: stored journal after close has exactly one entry
+PASS abandon@6: keys are exactly the schema, in order
+PASS abandon@6: fields known so far (affirmation set, action set)
+PASS step6: My Universe shows one entry, visits 1
+PASS step6: My Universe checkbox only when the move was shown
+PASS step6: My Universe shows night, ride, summary (no blank/undefined)
+PASS step6: My Universe no page errors
+PASS complete: home reached
+PASS complete: exactly one entry
+PASS complete: entry identical to the pre-L11 rule
+PASS complete: entry unchanged between closing and home
+PASS complete: no page errors
+
+79/79 checks passed

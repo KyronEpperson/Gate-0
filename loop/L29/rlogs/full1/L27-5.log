@@ -1,0 +1,18 @@
+$ /usr/local/bin/python3 checks/L27/check.py --page /home/claude/gate0_app/loop/L29/index.html --only 5
+== item 5: no picture, before vs after
+PASS 5 s2 @ 390x844: unchanged with no picture  mean diff 0.002, p99.9 1, pixels > 24 levels 0.000%
+PASS 5 s3 @ 390x844: unchanged with no picture  mean diff 0.002, p99.9 1, pixels > 24 levels 0.000%
+PASS 5 s4 @ 390x844: unchanged with no picture  mean diff 0.002, p99.9 1, pixels > 24 levels 0.000%
+PASS 5 s9 @ 390x844: unchanged with no picture  mean diff 0.017, p99.9 2, pixels > 24 levels 0.015%
+PASS 5 home @ 390x844: unchanged with no picture  mean diff 0.008, p99.9 2, pixels > 24 levels 0.001%
+PASS 5 universe @ 390x844: unchanged with no picture  mean diff 0.005, p99.9 2, pixels > 24 levels 0.000%
+PASS 5 profile @ 390x844: unchanged with no picture  mean diff 0.008, p99.9 2, pixels > 24 levels 0.001%
+PASS 5 s2 @ 320x568: unchanged with no picture  mean diff 0.002, p99.9 1, pixels > 24 levels 0.000%
+PASS 5 s3 @ 320x568: unchanged with no picture  mean diff 0.002, p99.9 1, pixels > 24 levels 0.000%
+PASS 5 s4 @ 320x568: unchanged with no picture  mean diff 0.001, p99.9 0, pixels > 24 levels 0.000%
+PASS 5 s9 @ 320x568: unchanged with no picture  mean diff 0.008, p99.9 2, pixels > 24 levels 0.002%
+PASS 5 home @ 320x568: unchanged with no picture  mean diff 0.007, p99.9 2, pixels > 24 levels 0.000%
+PASS 5 universe @ 320x568: unchanged with no picture  mean diff 0.003, p99.9 1, pixels > 24 levels 0.000%
+PASS 5 profile @ 320x568: unchanged with no picture  mean diff 0.007, p99.9 2, pixels > 24 levels 0.000%
+
+L27 check: 14/14 passed

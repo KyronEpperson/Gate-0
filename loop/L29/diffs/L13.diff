@@ -1,0 +1,61 @@
+--- loop/L16/l13/check.py	2026-11-12 22:09:49.215090463 +0900
++++ test/regress/checks/L13/check.py	2026-11-16 12:20:09.472140193 +0900
+@@ -17,13 +17,16 @@
+ (Tab + Enter or Space). Extra taps / double taps / repeated Enter and Space during the flip. Plus no-hide
+ baselines per ride and path, reduced-motion cases, and a keyboard-only run per path (focus, AX order, board).
+ """
++import os as _os  # regress: page/tree/output come from test/regress/run.py
++G0_ROOT = _os.environ.get('G0_ROOT', '')
++G0_OUT = _os.environ.get('G0_OUT') or __import__('tempfile').mkdtemp(prefix='g0_regress_')
+ import functools, http.server, json, os, sys, threading
+ from playwright.sync_api import sync_playwright
+ 
+ HERE = os.path.dirname(os.path.abspath(__file__))
+-APP = os.path.abspath(os.path.join(HERE, "..", "..", ".."))  # L16: copy of loop/L13/check.py run from loop/L16/l13 so L13 evidence is untouched
+-BEFORE = "--before" in sys.argv
+-HARNESS = "loop/L13/harness_before.html" if BEFORE else "test/ride/harness.html"
++APP = G0_ROOT  # regress: the page's own tree (test/regress/pagetree.py)
++BEFORE = False
++HARNESS = "test/ride/harness.html"
+ CDN = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+ RIDES = ["train", "ferry", "comet", "liner", "mist", "elevator"]
+ AWAY = 30000
+@@ -358,7 +361,7 @@
+                    name: document.getElementById(c.getAttribute('aria-labelledby') || 'x') ? document.getElementById(c.getAttribute('aria-labelledby')).textContent : null }; }""")
+         ok(f"{label}: Tab reaches the card as a button named by her line",
+            info["focused"] and info["role"] == "button" and info["tab"] == 0 and info["name"] == "오늘 당신을 데리러 올 것은...", json.dumps(info, ensure_ascii=False))
+-        p.screenshot(path=os.path.join(HERE, f"s7_{path}_kbd_focus_390.png"))
++        p.screenshot(path=os.path.join(G0_OUT, f"s7_{path}_kbd_focus_390.png"))
+         p.keyboard.press(" ")
+         p.clock.run_for(50)
+         p.keyboard.down("Enter"); p.keyboard.down("Enter"); p.keyboard.down("Enter"); p.keyboard.up("Enter")
+@@ -376,7 +379,7 @@
+         p.clock.run_for(2100)
+         f = p.evaluate("() => document.activeElement === document.querySelector('.s7-after .g0-btn')")
+         ok(f"{label}: board button takes focus when it appears", f, "")
+-        p.screenshot(path=os.path.join(HERE, f"s7_{path}_kbd_board_390.png"))
++        p.screenshot(path=os.path.join(G0_OUT, f"s7_{path}_kbd_board_390.png"))
+         p.keyboard.down("Enter")              # repeat from a held key must not press it
+         p.evaluate("() => document.activeElement.dispatchEvent(new KeyboardEvent('keydown', {key: 'Enter', repeat: true, bubbles: true, cancelable: true}))")
+         n0 = p.evaluate("__next")
+@@ -422,17 +425,17 @@
+         p.evaluate("__sig('hideVis')")
+         p.wait_for_timeout(600)
+         p.clock.run_for(AWAY)
+-        p.screenshot(path=os.path.join(HERE, "s7_css_held_midflip_390.png"))
++        p.screenshot(path=os.path.join(G0_OUT, "s7_css_held_midflip_390.png"))
+         p.evaluate("__sig('showVis')")
+         p.wait_for_timeout(2500)
+         p.clock.run_for(6000)
+         p.wait_for_timeout(1300)
+-        p.screenshot(path=os.path.join(HERE, "s7_css_after_return_390.png"))
++        p.screenshot(path=os.path.join(G0_OUT, "s7_css_after_return_390.png"))
+         ctx.close()
+         env.b.close()
+     httpd.shutdown()
+     name = "check_results_before.json" if BEFORE else "check_results.json"
+-    with open(os.path.join(HERE, name), "w") as f:
++    with open(os.path.join(G0_OUT, name), "w") as f:
+         json.dump(results, f, ensure_ascii=False, indent=1)
+     print(f"\n{len(results)} checks, {len(fails)} failed")
+     sys.exit(1 if fails else 0)

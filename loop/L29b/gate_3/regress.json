@@ -1,0 +1,114 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/index.html",
+ "wall": 318.0,
+ "results": [
+  {
+   "name": "L11",
+   "id": "L11",
+   "what": "s9 journal entry",
+   "expect": {
+    "passed": 79,
+    "failed": 0
+   },
+   "got": {
+    "passed": 79,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 95.3,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/gate_3/L11.log"
+  },
+  {
+   "name": "L12",
+   "id": "L12",
+   "what": "focus on screen change",
+   "expect": {
+    "passed": 507,
+    "failed": 0
+   },
+   "got": {
+    "passed": 507,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 220.5,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/gate_3/L12.log"
+  },
+  {
+   "name": "L15",
+   "id": "L15",
+   "what": "s5 focus per step",
+   "expect": {
+    "passed": 84,
+    "failed": 0
+   },
+   "got": {
+    "passed": 84,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 33.9,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/gate_3/L15.log"
+  },
+  {
+   "name": "L19",
+   "id": "L19",
+   "what": "records focus, fold",
+   "expect": {
+    "passed": 147,
+    "failed": 0
+   },
+   "got": {
+    "passed": 147,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 63.6,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/gate_3/L19.log"
+  },
+  {
+   "name": "L24",
+   "id": "L24",
+   "what": "entrance and home",
+   "expect": {
+    "passed": 181,
+    "failed": 0
+   },
+   "got": {
+    "passed": 181,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 188.6,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/gate_3/L24.log"
+  },
+  {
+   "name": "L27:4",
+   "id": "L27",
+   "what": "text over pictures",
+   "expect": {
+    "passed": 8,
+    "failed": 0
+   },
+   "got": {
+    "passed": 8,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 28.7,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29b/gate_3/L27-4.log"
+  }
+ ]
+}

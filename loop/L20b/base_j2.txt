@@ -1,0 +1,10 @@
+unit_audit: 5/5 passed
+audit: /home/claude/gate0_app/test/layout/audit.py --page /home/claude/gate0_app/loop/L20b/index.html --out /home/claude/gate0_app/loop/L20b/base_j2 --no-crops --jobs 2 --sizes 320x568,360x740,390x844,414x896,844x390
+  [414x896] done: 85 measurements, 0 not driven
+  [844x390] done: 85 measurements, 0 not driven
+  425 state measurements, 8 issues, 0 scenario(s) not driven, 553 s -> /home/claude/gate0_app/loop/L20b/base_j2/report.txt
+layout: baseline written: loop/L20b/known_issues.j2.json (206 issues from 425 measurements)
+
+real	20m7.098s
+user	0m58.065s
+sys	0m11.454s

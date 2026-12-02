@@ -1,0 +1,17 @@
+[l25] FAIL  4/20 L25 browser checks
+    FAIL leave fade held 30 s + 400 ms real at the same progress ({'t': 0, 's': 'running'} -> None)
+    FAIL while hidden: old screen still there, next not mounted (['l25b'], {'l25a': 1, 'l25b': 1})
+    FAIL after return the leave fade plays on from where it was (None -> None)
+    FAIL next screen mounts after the 550 ms of shown leave time, old one removed (['l25b'] -> ['l25b'])
+    FAIL enter fade held 30 s + 400 ms real at the same progress (None -> None)
+    FAIL stuck nav: watchdog does not fire while hidden ({'l25a': 1, 'l25b': 1, 'l25slow': 1, 'l25c': 1}, ['screen l25c not mounted after 3000 ms'])
+    FAIL stuck nav: rescued at 3 s of shown time (['l25c'] -> ['l25c'], ['screen l25c not mounted after 3000 ms'])
+    FAIL load: starts hidden ({'st': None, 'kids': ['', '']})
+    FAIL load: shown once loaded, at once (None, ['1', '1'])
+    FAIL load: no failure later (None)
+    FAIL 404: removed, data-g0-slot=failed, failed/onfail with error (None, [], None)
+    FAIL slow 3 s: hidden while loading (None, ['1', '1'])
+    FAIL slow 3 s: loaded at 3 s and faded in (1 request(s); ['1', '1'] -> ['1', '1'])
+    FAIL slow 3 s: no timeout afterwards
+    FAIL slow 6 s: at 4 s of shown time removed, failed (timeout) (None -> None, [])
+    FAIL slow 6 s: late load put back at its place and faded in (None, index 0, ['1', '1'] -> ['1', '1'])

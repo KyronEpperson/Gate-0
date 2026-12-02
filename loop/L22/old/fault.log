@@ -1,0 +1,18 @@
+[fault-bright 390x844] waiting for /tmp/gate0.lock
+[fault-bright 390x844] lock taken
+  fault-bright  390x844  s3 ready                   texts 16 slots 1 draws 0
+  fault-bright  390x844  home                       texts  5 slots 1 draws 0
+[fault-bright 390x844] 2 states in 515 s
+[fault-white 390x844] waiting for /tmp/gate0.lock
+[fault-white 390x844] lock taken
+  fault-white   390x844  s3 ready                   texts 16 slots 1 draws 0
+  fault-white   390x844  home                       texts  5 slots 1 draws 0
+[fault-white 390x844] 2 states in 3 s
+[fault-black 390x844] waiting for /tmp/gate0.lock
+[fault-black 390x844] lock taken
+  fault-black   390x844  s3 ready                   texts 16 slots 1 draws 0
+  fault-black   390x844  home                       texts  5 slots 1 draws 0
+[fault-black 390x844] 2 states in 302 s
+report: /home/claude/gate0_app/loop/L22/fault/report.txt  (11 issues)
+seeded fault: s3 layer findings 3 (worst layer 0.0); home stretched findings 1 (aspect error 0.384)
+SEEDED FAULT CAUGHT

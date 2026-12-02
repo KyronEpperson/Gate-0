@@ -1,0 +1,232 @@
+{
+ "groups": [
+  {
+   "owner": "src/core/core.js",
+   "check": "load",
+   "screen": "s9",
+   "sel": "gone-404 slot",
+   "text": "",
+   "note": "",
+   "sev": 90,
+   "worst": {
+    "check": "load",
+    "sev": 90,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.js",
+    "sel": "gone-404 slot",
+    "text": "",
+    "numbers": {
+     "status": 404,
+     "decoded": null,
+     "url": "http://127.0.0.1:8770/art/bright/gone-404.png",
+     "slotLayer": "absent"
+    },
+    "crop": "shots/crops/s9_step-1-arrival__390x844__load__b5081036.png",
+    "note": ""
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 94.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "note": "",
+   "sev": 50,
+   "worst": {
+    "check": "brand-contrast",
+    "sev": 50,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s9 preview-share",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "share canvas brand mark",
+    "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+    "numbers": {
+     "contrastP98": 1.94,
+     "behindP98": [
+      127,
+      127,
+      127
+     ]
+    },
+    "crop": "shots/bright/s9_preview-share__390x844__canvas-share.png",
+    "note": ""
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-share"
+   ],
+   "score": 54.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "note": "",
+   "sev": 50,
+   "worst": {
+    "check": "brand-contrast",
+    "sev": 50,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s9 preview-wallpaper",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "wallpaper canvas brand mark",
+    "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+    "numbers": {
+     "contrastP98": 1.94,
+     "behindP98": [
+      127,
+      127,
+      127
+     ]
+    },
+    "crop": "shots/bright/s9_preview-wallpaper__390x844__canvas-wallpaper.png",
+    "note": ""
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-wallpaper"
+   ],
+   "score": 54.0,
+   "n": 1
+  }
+ ],
+ "failures": [],
+ "text": {
+  "boxes": 0,
+  "over": 0,
+  "unsynced": 0
+ },
+ "stats": {
+  "slots": 0,
+  "draws": 6,
+  "cards": 2,
+  "fallback": 0,
+  "staleRaw": [],
+  "infos": []
+ },
+ "pageSizes": {
+  "bright": 365319
+ },
+ "head": "page /home/claude/gate0_app/loop/L28b/seed_404.html",
+ "staleRaw": [],
+ "timing": {
+  "locked": 3.2315175533294678,
+  "wait": 8.797645568847656e-05,
+  "skipped": 0,
+  "ran": 1,
+  "wallS": 4
+ },
+ "info": [],
+ "coverage": [
+  [
+   "bright",
+   "s9 preview-share",
+   "390x844",
+   "shots/bright/s9_preview-share__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/bright/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/bright/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/bright/s9_step-2-affirmation__390x844.png"
+  ]
+ ],
+ "findings": [
+  {
+   "check": "load",
+   "variant": "bright",
+   "size": "390x844",
+   "state": "s9 step-1-arrival",
+   "screen": "s9",
+   "owner": "src/core/core.js",
+   "sel": "gone-404 slot",
+   "text": "",
+   "numbers": {
+    "status": 404,
+    "decoded": null,
+    "url": "http://127.0.0.1:8770/art/bright/gone-404.png",
+    "slotLayer": "absent"
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "variant": "bright",
+   "size": "390x844",
+   "state": "s9 preview-share",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "variant": "bright",
+   "size": "390x844",
+   "state": "s9 preview-wallpaper",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  }
+ ]
+}

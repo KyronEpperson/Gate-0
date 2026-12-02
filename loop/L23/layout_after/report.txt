@@ -1,0 +1,26 @@
+Gate 0 layout audit  /home/claude/gate0_app/loop/L23/index.html  seed 20261112  2026-11-16 08:33
+states measured: 20 (4 states x sizes 320x568, 360x740, 390x844, 414x896, 844x390)
+issues: 0 (from 0 findings); scenarios not driven: 0
+Ranking: severity x size weight (320 counts 0.6, landscape only unreachable) x how often a user meets the state (+long 0.7, #debug 0.1), plus spread. Higher = more noticeable.
+
+== coverage: every state at every size (screenshot, findings)
+  s8 loading-line-1                    320x568    0  shots/s8_loading-line-1__320x568.jpg
+  s8 loading-line-2                    320x568    0  shots/s8_loading-line-2__320x568.jpg
+  s8 loading-line-3                    320x568    0  shots/s8_loading-line-3__320x568.jpg
+  s8 loading-line-4                    320x568    0  shots/s8_loading-line-4__320x568.jpg
+  s8 loading-line-1                    360x740    0  shots/s8_loading-line-1__360x740.jpg
+  s8 loading-line-2                    360x740    0  shots/s8_loading-line-2__360x740.jpg
+  s8 loading-line-3                    360x740    0  shots/s8_loading-line-3__360x740.jpg
+  s8 loading-line-4                    360x740    0  shots/s8_loading-line-4__360x740.jpg
+  s8 loading-line-1                    390x844    0  shots/s8_loading-line-1__390x844.jpg
+  s8 loading-line-2                    390x844    0  shots/s8_loading-line-2__390x844.jpg
+  s8 loading-line-3                    390x844    0  shots/s8_loading-line-3__390x844.jpg
+  s8 loading-line-4                    390x844    0  shots/s8_loading-line-4__390x844.jpg
+  s8 loading-line-1                    414x896    0  shots/s8_loading-line-1__414x896.jpg
+  s8 loading-line-2                    414x896    0  shots/s8_loading-line-2__414x896.jpg
+  s8 loading-line-3                    414x896    0  shots/s8_loading-line-3__414x896.jpg
+  s8 loading-line-4                    414x896    0  shots/s8_loading-line-4__414x896.jpg
+  s8 loading-line-1                    844x390    0  shots/s8_loading-line-1__844x390.jpg
+  s8 loading-line-2                    844x390    0  shots/s8_loading-line-2__844x390.jpg
+  s8 loading-line-3                    844x390    0  shots/s8_loading-line-3__844x390.jpg
+  s8 loading-line-4                    844x390    0  shots/s8_loading-line-4__844x390.jpg

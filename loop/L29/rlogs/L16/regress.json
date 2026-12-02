@@ -1,0 +1,24 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/index.html",
+ "wall": 181.2,
+ "results": [
+  {
+   "name": "L16",
+   "id": "L16",
+   "what": "s7 card text sizes",
+   "expect": {
+    "passed": 1733,
+    "failed": 0
+   },
+   "got": {
+    "passed": 1733,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 181.2,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/L16/L16.log"
+  }
+ ]
+}

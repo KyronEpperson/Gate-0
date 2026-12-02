@@ -1,0 +1,39 @@
+/* Gate 0 — home */
+.g0-screen.home {
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+.home__top {
+  margin-top: 18vh;
+  margin-top: 18svh;
+}
+.home__sign {
+  margin: 0;
+  font-size: var(--fs-sign);
+  letter-spacing: 0.32em;
+  padding-left: 0.32em; /* balance the tracking so the word sits centred */
+}
+.home__ways {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+  max-width: var(--measure);
+  margin-bottom: 9vh;
+  margin-bottom: 9svh;
+}
+.home__trip { min-width: 200px; }
+.home__more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+.home__dot { color: var(--text2); opacity: 0.5; }
+
+/* over her home picture (root.g0-onpic, set only once the file has loaded): the sign and the lower row sit
+   on soft backings (core.css), cream like the row's controls */
+.g0-onpic .home__dot { color: var(--cream); opacity: 1; }

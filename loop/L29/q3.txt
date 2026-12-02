@@ -1,0 +1,5 @@
+full1 exit 1 2669s
+art1 (baseline) exit 0 1511s
+art2 (HEAD vs baseline) exit 0 1120s
+art fault exit 1 263s
+done

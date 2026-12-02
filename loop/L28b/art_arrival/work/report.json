@@ -1,0 +1,477 @@
+{
+ "groups": [
+  {
+   "owner": "src/screens/s9.js",
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "note": "",
+   "sev": 50,
+   "worst": {
+    "check": "brand-contrast",
+    "sev": 50,
+    "variant": "cors",
+    "size": "320x568",
+    "state": "s9 preview-share",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "share canvas brand mark",
+    "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+    "numbers": {
+     "contrastP98": 1.94,
+     "behindP98": [
+      127,
+      127,
+      127
+     ]
+    },
+    "crop": "shots/cors/s9_preview-share__320x568__canvas-share.png",
+    "note": ""
+   },
+   "variants": [
+    "bright",
+    "cors"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-share"
+   ],
+   "score": 56.0,
+   "n": 4
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "note": "",
+   "sev": 50,
+   "worst": {
+    "check": "brand-contrast",
+    "sev": 50,
+    "variant": "cors",
+    "size": "320x568",
+    "state": "s9 preview-wallpaper",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "wallpaper canvas brand mark",
+    "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+    "numbers": {
+     "contrastP98": 1.94,
+     "behindP98": [
+      127,
+      127,
+      127
+     ]
+    },
+    "crop": "shots/cors/s9_preview-wallpaper__320x568__canvas-wallpaper.png",
+    "note": ""
+   },
+   "variants": [
+    "bright",
+    "cors"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-wallpaper"
+   ],
+   "score": 56.0,
+   "n": 4
+  }
+ ],
+ "failures": [],
+ "text": {
+  "boxes": 0,
+  "over": 0,
+  "unsynced": 0
+ },
+ "stats": {
+  "slots": 6,
+  "draws": 24,
+  "cards": 12,
+  "fallback": 0,
+  "staleRaw": [],
+  "infos": [
+   {
+    "kind": "info",
+    "check": "info-other-loader",
+    "variant": "nocors",
+    "size": "320x568",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.js",
+    "sel": "arrival slot",
+    "numbers": {
+     "otherLoaderFailed": "failed net::ERR_FAILED",
+     "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png",
+     "slotLoaded": true,
+     "note": "failed request to a slot URL by a different loader (s9 CORS card load); the slot's own load succeeded"
+    }
+   },
+   {
+    "kind": "info",
+    "check": "info-other-loader",
+    "variant": "nocors",
+    "size": "390x844",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.js",
+    "sel": "arrival slot",
+    "numbers": {
+     "otherLoaderFailed": "failed net::ERR_FAILED",
+     "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png",
+     "slotLoaded": true,
+     "note": "failed request to a slot URL by a different loader (s9 CORS card load); the slot's own load succeeded"
+    }
+   }
+  ]
+ },
+ "pageSizes": {
+  "nocors": 365552,
+  "cors": 365530,
+  "bright": 365233
+ },
+ "head": "page /home/claude/gate0_app/loop/L28b/index.html",
+ "staleRaw": [],
+ "timing": {
+  "locked": 16.447049856185913,
+  "wait": 9.012222290039062e-05,
+  "skipped": 0,
+  "ran": 6,
+  "wallS": 19
+ },
+ "info": [
+  {
+   "kind": "info",
+   "check": "info-other-loader",
+   "variant": "nocors",
+   "size": "320x568",
+   "state": "s9 step-1-arrival",
+   "screen": "s9",
+   "owner": "src/core/core.js",
+   "sel": "arrival slot",
+   "numbers": {
+    "otherLoaderFailed": "failed net::ERR_FAILED",
+    "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png",
+    "slotLoaded": true,
+    "note": "failed request to a slot URL by a different loader (s9 CORS card load); the slot's own load succeeded"
+   }
+  },
+  {
+   "kind": "info",
+   "check": "info-other-loader",
+   "variant": "nocors",
+   "size": "390x844",
+   "state": "s9 step-1-arrival",
+   "screen": "s9",
+   "owner": "src/core/core.js",
+   "sel": "arrival slot",
+   "numbers": {
+    "otherLoaderFailed": "failed net::ERR_FAILED",
+    "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png",
+    "slotLoaded": true,
+    "note": "failed request to a slot URL by a different loader (s9 CORS card load); the slot's own load succeeded"
+   }
+  }
+ ],
+ "coverage": [
+  [
+   "bright",
+   "s9 preview-share",
+   "320x568",
+   "shots/bright/s9_preview-share__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 preview-share",
+   "390x844",
+   "shots/bright/s9_preview-share__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/bright/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/bright/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/bright/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/bright/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/bright/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/bright/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 preview-share",
+   "320x568",
+   "shots/cors/s9_preview-share__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 preview-share",
+   "390x844",
+   "shots/cors/s9_preview-share__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/cors/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/cors/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/cors/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/cors/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/cors/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/cors/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-share",
+   "320x568",
+   "shots/nocors/s9_preview-share__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-share",
+   "390x844",
+   "shots/nocors/s9_preview-share__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/nocors/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/nocors/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/nocors/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/nocors/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/nocors/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/nocors/s9_step-2-affirmation__390x844.png"
+  ]
+ ],
+ "findings": [
+  {
+   "check": "brand-contrast",
+   "variant": "cors",
+   "size": "320x568",
+   "state": "s9 preview-share",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "variant": "cors",
+   "size": "390x844",
+   "state": "s9 preview-share",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "variant": "bright",
+   "size": "320x568",
+   "state": "s9 preview-share",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "variant": "bright",
+   "size": "390x844",
+   "state": "s9 preview-share",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "variant": "cors",
+   "size": "320x568",
+   "state": "s9 preview-wallpaper",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "variant": "cors",
+   "size": "390x844",
+   "state": "s9 preview-wallpaper",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "variant": "bright",
+   "size": "320x568",
+   "state": "s9 preview-wallpaper",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  {
+   "check": "brand-contrast",
+   "variant": "bright",
+   "size": "390x844",
+   "state": "s9 preview-wallpaper",
+   "screen": "s9",
+   "owner": "src/screens/s9.js",
+   "sel": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "numbers": {
+    "contrastP98": 1.94,
+    "behindP98": [
+     127,
+     127,
+     127
+    ]
+   }
+  }
+ ]
+}

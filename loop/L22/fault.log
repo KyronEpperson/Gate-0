@@ -1,0 +1,16 @@
+  fault-bright  390x844  home                       texts  5 slots 1 draws 0
+  fault-bright  390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 1/3] fault-bright 390x844 s3, fault-bright 390x844 home: 3 s
+  fault-white   390x844  home                       texts  5 slots 1 draws 0
+  fault-white   390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 2/3] fault-white 390x844 s3, fault-white 390x844 home: 2 s
+  fault-black   390x844  home                       texts  5 slots 1 draws 0
+  fault-black   390x844  s3 ready                   texts 16 slots 1 draws 0
+[wave 3/3] fault-black 390x844 s3, fault-black 390x844 home: 2 s
+[lock] held 6 s
+run: 6 job(s) run, 0 reused (--resume); locked work 6 s, lock wait 0 s
+report: /home/claude/gate0_app/loop/L22/fault/report.txt  (11 issues)
+fault CSS applied: s3 scrim opacity [0, 0, 0], home background-size ['100% 100%', '100% 100%', '100% 100%']
+seeded fault: s3 layer findings 3 (worst layer 0.0); home stretched findings 1 (aspect error 0.384)
+SEEDED FAULT CAUGHT
+exit 0

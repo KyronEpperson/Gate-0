@@ -1,0 +1,74 @@
+Gate 0 art audit  (loop/L22/head = commit page /home/claude/gate0_app/loop/L28b/index.html)  2026-11-19 21:32
+this invocation: 6 scenario run(s), 0 reused; locked work 16 s, lock wait 0 s, wall 19 s
+states measured: 24 over 3 variants x sizes 320x568, 390x844; scenarios not driven: 0
+text boxes checked: 0, over a picture: 0, not matched across renders: 0; CSS slots measured: 6; canvas draws: 24; s9 canvases: 12; fallback states: 0
+Score = severity x size weight (320: 0.85) + spread over states and variants. Owner = file likely to need the fix.
+Contrast = 2nd-percentile worst pixel behind the text (text hidden, same frame); layer = 1 - share of the picture that reaches the screen (white vs black picture renders).
+
+page sizes: nocors 357 KB, cors 357 KB, bright 357 KB
+
+== ranked findings
+   1. score  56.0  [brand-contrast] s9  share canvas brand mark  -> fix in src/screens/s9.js
+      text: "GATE 0 mark (--text2 at 85%) on the 50% scrim"
+      worst: cors s9 preview-share @ 320x568: {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+      where (4 findings; variants bright, cors; sizes 320x568, 390x844): bright: s9 preview-share @ 320,390; cors: s9 preview-share @ 320,390
+      crop: loop/L22/shots/cors/s9_preview-share__320x568__canvas-share.png
+   2. score  56.0  [brand-contrast] s9  wallpaper canvas brand mark  -> fix in src/screens/s9.js
+      text: "GATE 0 mark (--text2 at 85%) on the 50% scrim"
+      worst: cors s9 preview-wallpaper @ 320x568: {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+      where (4 findings; variants bright, cors; sizes 320x568, 390x844): bright: s9 preview-wallpaper @ 320,390; cors: s9 preview-wallpaper @ 320,390
+      crop: loop/L22/shots/cors/s9_preview-wallpaper__320x568__canvas-wallpaper.png
+
+== info (not findings; never new, never fail the run)
+   [info] nocors s9 step-1-arrival @ 320x568 arrival slot: {"otherLoaderFailed": "failed net::ERR_FAILED", "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png", "slotLoaded": true, "note": "failed request to a slot URL by a different loader (s9 CORS card load); the slot's own load succeeded"}
+   [info] nocors s9 step-1-arrival @ 390x844 arrival slot: {"otherLoaderFailed": "failed net::ERR_FAILED", "url": "http://127.0.0.1:8771/nocors/art/bright/arrival.png", "slotLoaded": true, "note": "failed request to a slot URL by a different loader (s9 CORS card load); the slot's own load succeeded"}
+
+== by screen file
+-- src/screens/s3.*  (0 issues)
+-- src/screens/s7.*  (0 issues)
+-- src/screens/s8.*  (0 issues)
+-- src/screens/s9.*  (2 issues)
+   #1   [brand-contrast] share canvas brand mark (src/screens/s9.js): {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+   #2   [brand-contrast] wallpaper canvas brand mark (src/screens/s9.js): {"contrastP98": 1.94, "behindP98": [127, 127, 127]}
+-- src/screens/home.*  (0 issues)
+
+== pass evidence: s9 canvases (variant size kind: arrival drawn / readable / toBlob bytes)
+   bright    320x568  share     arrival drawn; readable; blob 898276 B; errors 0
+   bright    320x568  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   bright    390x844  share     arrival drawn; readable; blob 898276 B; errors 0
+   bright    390x844  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   cors      320x568  share     arrival drawn; readable; blob 898276 B; errors 0
+   cors      320x568  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   cors      390x844  share     arrival drawn; readable; blob 898276 B; errors 0
+   cors      390x844  wallpaper arrival drawn; readable; blob 1350458 B; errors 0
+   nocors    320x568  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   nocors    320x568  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+   nocors    390x844  share     arrival NOT drawn (stars); readable; blob 1333804 B; errors 0
+   nocors    390x844  wallpaper arrival NOT drawn (stars); readable; blob 1892451 B; errors 0
+== pass evidence: s7 card (variant size state: back slot / front slot drawn)
+
+== coverage (variant, state, size -> screenshot)
+  bright    s9 preview-share           320x568  loop/L22/shots/bright/s9_preview-share__320x568.png
+  bright    s9 preview-share           390x844  loop/L22/shots/bright/s9_preview-share__390x844.png
+  bright    s9 preview-wallpaper       320x568  loop/L22/shots/bright/s9_preview-wallpaper__320x568.png
+  bright    s9 preview-wallpaper       390x844  loop/L22/shots/bright/s9_preview-wallpaper__390x844.png
+  bright    s9 step-1-arrival          320x568  loop/L22/shots/bright/s9_step-1-arrival__320x568.png
+  bright    s9 step-1-arrival          390x844  loop/L22/shots/bright/s9_step-1-arrival__390x844.png
+  bright    s9 step-2-affirmation      320x568  loop/L22/shots/bright/s9_step-2-affirmation__320x568.png
+  bright    s9 step-2-affirmation      390x844  loop/L22/shots/bright/s9_step-2-affirmation__390x844.png
+  cors      s9 preview-share           320x568  loop/L22/shots/cors/s9_preview-share__320x568.png
+  cors      s9 preview-share           390x844  loop/L22/shots/cors/s9_preview-share__390x844.png
+  cors      s9 preview-wallpaper       320x568  loop/L22/shots/cors/s9_preview-wallpaper__320x568.png
+  cors      s9 preview-wallpaper       390x844  loop/L22/shots/cors/s9_preview-wallpaper__390x844.png
+  cors      s9 step-1-arrival          320x568  loop/L22/shots/cors/s9_step-1-arrival__320x568.png
+  cors      s9 step-1-arrival          390x844  loop/L22/shots/cors/s9_step-1-arrival__390x844.png
+  cors      s9 step-2-affirmation      320x568  loop/L22/shots/cors/s9_step-2-affirmation__320x568.png
+  cors      s9 step-2-affirmation      390x844  loop/L22/shots/cors/s9_step-2-affirmation__390x844.png
+  nocors    s9 preview-share           320x568  loop/L22/shots/nocors/s9_preview-share__320x568.png
+  nocors    s9 preview-share           390x844  loop/L22/shots/nocors/s9_preview-share__390x844.png
+  nocors    s9 preview-wallpaper       320x568  loop/L22/shots/nocors/s9_preview-wallpaper__320x568.png
+  nocors    s9 preview-wallpaper       390x844  loop/L22/shots/nocors/s9_preview-wallpaper__390x844.png
+  nocors    s9 step-1-arrival          320x568  loop/L22/shots/nocors/s9_step-1-arrival__320x568.png
+  nocors    s9 step-1-arrival          390x844  loop/L22/shots/nocors/s9_step-1-arrival__390x844.png
+  nocors    s9 step-2-affirmation      320x568  loop/L22/shots/nocors/s9_step-2-affirmation__320x568.png
+  nocors    s9 step-2-affirmation      390x844  loop/L22/shots/nocors/s9_step-2-affirmation__390x844.png

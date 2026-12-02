@@ -1,0 +1,4 @@
+== hide
+plain-normal: D=22000 baseline lines [1448, 5624, 9816, 13992] next [22536]
+hide: 5 runs, worst line diff 12 ms, worst advance diff 12 ms
+L23 check (index.html, hide): 69 checks, 0 failed

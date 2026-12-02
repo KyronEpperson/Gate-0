@@ -47,3 +47,10 @@
 }
 .g0r-skip.g0-btn:hover,
 .g0r-skip.g0-btn:focus-visible { opacity: 1; }
+
+/* 320-wide phones (L19): a little less air so "건너뛰기" stays in view under the three fields. */
+@media (max-width: 359px) {
+  .g0r-s6 .g0r-step { gap: 14px; }
+  .g0r-s6 .g0r-wrap { padding-top: 12px; padding-bottom: 20px; }
+  .g0r-s6 .g0r-body { margin-top: 3vh; margin-top: 3svh; }
+}

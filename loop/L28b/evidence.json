@@ -1,0 +1,44 @@
+{
+ "none": {
+  "layerInDom": false,
+  "dataG0Slot": null,
+  "layerOpacity": null,
+  "imgOpacity": null,
+  "scrimOpacity": null,
+  "bg": null,
+  "rootClass": "g0-screen s9",
+  "rootHasOnpic": false,
+  "net": []
+ },
+ "nocors": {
+  "layerInDom": true,
+  "dataG0Slot": "loaded",
+  "layerOpacity": "1",
+  "imgOpacity": "1",
+  "scrimOpacity": "1",
+  "bg": "url(\"http://127.0.0.1:8771/nocors/art/bright/arrival.png\")",
+  "rootClass": "g0-screen s9 g0-onpic",
+  "rootHasOnpic": true,
+  "net": [
+   [
+    "http://127.0.0.1:8771/nocors/art/bright/arrival.png",
+    "failed net::ERR_FAILED"
+   ],
+   [
+    "http://127.0.0.1:8771/nocors/art/bright/arrival.png",
+    200
+   ]
+  ]
+ },
+ "pixels": {
+  "shape": [
+   844,
+   390,
+   3
+  ],
+  "mean_abs_diff": 88.92356503422855,
+  "frac_pixels_diff_gt16": 0.9958470044962936,
+  "mean_lum_nocors": 126.49108437639244,
+  "mean_lum_none": 42.28660631101389
+ }
+}

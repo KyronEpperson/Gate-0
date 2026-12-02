@@ -1,0 +1,19 @@
+== a11y
+  FAIL a11y 2d: pending lines hidden, outside any screen live region
+  FAIL a11y 2d: shown line has no core transition or lift (None)
+  FAIL a11y 2d: no image slot when only the sound file is set
+  FAIL a11y 2d: mid-journey only the current line is readable ([True, True, True, True])
+  FAIL a11y gl: pending lines hidden, outside any screen live region
+  FAIL a11y gl: shown line has no core transition or lift (None)
+  FAIL a11y gl: no image slot when only the sound file is set
+  FAIL a11y gl: mid-journey only the current line is readable ([True, True, True, True])
+  FAIL a11y 2d reduced: pending lines hidden, outside any screen live region
+  FAIL a11y 2d reduced: shown line has no core transition or lift (None)
+  FAIL a11y 2d reduced: no image slot when only the sound file is set
+  FAIL a11y 2d reduced: mid-journey only the current line is readable ([True, True, True, True])
+== fail
+fail baseline lines [1455, 5631, 9823, 13999] next [22543]
+  FAIL 3D fails (false) at render 30: switched to 2D (2d, failure at t=None ms)
+  FAIL fail: crashed: TypeError: type NoneType doesn't define __round__ method
+== layout
+L23 check (index_before.html, a11y,fail,layout): 47 checks, 14 failed

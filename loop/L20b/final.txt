@@ -1,0 +1,14 @@
+unit_audit: 5/5 passed
+audit: /home/claude/gate0_app/test/layout/audit.py --page /home/claude/gate0_app/loop/L20b/index.html --out /home/claude/gate0_app/loop/L20b/final --no-crops --jobs 5 --sizes 320x568,360x740,390x844,414x896,844x390
+  [390x844] done: 85 measurements, 0 not driven
+  [414x896] done: 85 measurements, 0 not driven
+  425 state measurements, 8 issues, 0 scenario(s) not driven, 302 s -> /home/claude/gate0_app/loop/L20b/final/report.txt
+
+
+layout: 425 measurements, 206 findings; baseline 206 in scope (of 206), matched 206; new 0, worse 0, gone 0, page errors 0, not driven 0; 303 s; report /home/claude/gate0_app/loop/L20b/final
+layout: PASS
+
+real	8m49.036s
+user	0m57.210s
+sys	0m10.534s
+exit 0

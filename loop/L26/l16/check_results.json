@@ -1,0 +1,2660 @@
+{
+ "page": "/home/claude/gate0_app/loop/L26/l16/index.html",
+ "passed": 1733,
+ "failed": 0,
+ "fails": [],
+ "cases": [
+  {
+   "case": "320x568 train",
+   "cw": "205px",
+   "wide": false,
+   "board": {
+    "l": 96.8,
+    "t": 489.7,
+    "r": 223.2,
+    "b": 537.8
+   },
+   "card": {
+    "l": 57.5,
+    "t": 34.2,
+    "r": 262.5,
+    "b": 341.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 2577,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 6974,
+     "text": "오늘 당신을 태울 탈것은 별빛 열차입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 6974,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "320x568 ferry",
+   "cw": "205px",
+   "wide": false,
+   "board": {
+    "l": 96.8,
+    "t": 489.7,
+    "r": 223.2,
+    "b": 537.8
+   },
+   "card": {
+    "l": 57.5,
+    "t": 34.2,
+    "r": 262.5,
+    "b": 341.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 13822,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 18692,
+     "text": "오늘 당신을 태울 탈것은 레조넌스 페리입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 18692,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "320x568 comet",
+   "cw": "205px",
+   "wide": false,
+   "board": {
+    "l": 96.8,
+    "t": 489.7,
+    "r": 223.2,
+    "b": 537.8
+   },
+   "card": {
+    "l": 57.5,
+    "t": 34.2,
+    "r": 262.5,
+    "b": 341.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 25532,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 30395,
+     "text": "오늘 당신을 태울 탈것은 코멧 캐리지입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 30395,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "320x568 liner",
+   "cw": "205px",
+   "wide": false,
+   "board": {
+    "l": 96.8,
+    "t": 489.7,
+    "r": 223.2,
+    "b": 537.8
+   },
+   "card": {
+    "l": 57.5,
+    "t": 34.2,
+    "r": 262.5,
+    "b": 341.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 37224,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 42092,
+     "text": "오늘 당신을 태울 탈것은 드리프트 라이너입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 42092,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "320x568 mist",
+   "cw": "205px",
+   "wide": false,
+   "board": {
+    "l": 96.8,
+    "t": 489.7,
+    "r": 223.2,
+    "b": 537.8
+   },
+   "card": {
+    "l": 57.5,
+    "t": 34.2,
+    "r": 262.5,
+    "b": 341.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 48936,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 53817,
+     "text": "오늘 당신을 태울 탈것은 미스트 크로싱입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 53817,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "320x568 elevator",
+   "cw": "205px",
+   "wide": false,
+   "board": {
+    "l": 96.8,
+    "t": 489.7,
+    "r": 223.2,
+    "b": 537.8
+   },
+   "card": {
+    "l": 57.5,
+    "t": 34.2,
+    "r": 262.5,
+    "b": 341.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 60649,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 65528,
+     "text": "오늘 당신을 태울 탈것은 문 엘리베이터입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 65528,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "320x568 mist +art",
+   "cw": "205px",
+   "wide": false,
+   "board": {
+    "l": 96.8,
+    "t": 489.7,
+    "r": 223.2,
+    "b": 537.8
+   },
+   "card": {
+    "l": 57.5,
+    "t": 34.2,
+    "r": 262.5,
+    "b": 341.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 72397,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 76970,
+     "text": "오늘 당신을 태울 탈것은 미스트 크로싱입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 76970,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "320x568 elevator +art",
+   "cw": "205px",
+   "wide": false,
+   "board": {
+    "l": 96.8,
+    "t": 489.7,
+    "r": 223.2,
+    "b": 537.8
+   },
+   "card": {
+    "l": 57.5,
+    "t": 34.2,
+    "r": 262.5,
+    "b": 341.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 83823,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 88366,
+     "text": "오늘 당신을 태울 탈것은 문 엘리베이터입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 88366,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "360x740 train",
+   "cw": "273px",
+   "wide": false,
+   "board": {
+    "l": 116.8,
+    "t": 611.3,
+    "r": 243.2,
+    "b": 659.3
+   },
+   "card": {
+    "l": 43.5,
+    "t": 79.3,
+    "r": 316.5,
+    "b": 488.8
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 21.84,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13.65,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12.831,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12.831,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 2577,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 6966,
+     "text": "오늘 당신을 태울 탈것은 별빛 열차입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 6966,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "360x740 ferry",
+   "cw": "273px",
+   "wide": false,
+   "board": {
+    "l": 116.8,
+    "t": 626.7,
+    "r": 243.2,
+    "b": 674.8
+   },
+   "card": {
+    "l": 43.5,
+    "t": 69.2,
+    "r": 316.5,
+    "b": 478.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 21.84,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13.65,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12.831,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12.831,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 12362,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 17254,
+     "text": "오늘 당신을 태울 탈것은 레조넌스 페리입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 17254,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "360x740 comet",
+   "cw": "273px",
+   "wide": false,
+   "board": {
+    "l": 116.8,
+    "t": 611.3,
+    "r": 243.2,
+    "b": 659.3
+   },
+   "card": {
+    "l": 43.5,
+    "t": 79.3,
+    "r": 316.5,
+    "b": 488.8
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 21.84,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13.65,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12.831,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12.831,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 22646,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 26989,
+     "text": "오늘 당신을 태울 탈것은 코멧 캐리지입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 26989,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "360x740 liner",
+   "cw": "273px",
+   "wide": false,
+   "board": {
+    "l": 116.8,
+    "t": 626.7,
+    "r": 243.2,
+    "b": 674.8
+   },
+   "card": {
+    "l": 43.5,
+    "t": 69.2,
+    "r": 316.5,
+    "b": 478.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 21.84,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13.65,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12.831,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12.831,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 32378,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 37246,
+     "text": "오늘 당신을 태울 탈것은 드리프트 라이너입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 37246,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "360x740 mist",
+   "cw": "273px",
+   "wide": false,
+   "board": {
+    "l": 116.8,
+    "t": 626.7,
+    "r": 243.2,
+    "b": 674.8
+   },
+   "card": {
+    "l": 43.5,
+    "t": 69.2,
+    "r": 316.5,
+    "b": 478.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 21.84,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13.65,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12.831,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12.831,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 42637,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 47526,
+     "text": "오늘 당신을 태울 탈것은 미스트 크로싱입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 47526,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "360x740 elevator",
+   "cw": "273px",
+   "wide": false,
+   "board": {
+    "l": 116.8,
+    "t": 626.7,
+    "r": 243.2,
+    "b": 674.8
+   },
+   "card": {
+    "l": 43.5,
+    "t": 69.2,
+    "r": 316.5,
+    "b": 478.7
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 21.84,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13.65,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12.831,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12.831,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 52913,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 57256,
+     "text": "오늘 당신을 태울 탈것은 문 엘리베이터입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 57256,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "390x844 train",
+   "cw": "296px",
+   "wide": false,
+   "board": {
+    "l": 131.8,
+    "t": 680.5,
+    "r": 258.2,
+    "b": 728.6
+   },
+   "card": {
+    "l": 47,
+    "t": 114,
+    "r": 343,
+    "b": 558
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.432,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 23.68,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 14.8,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 13.912,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 13.912,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 2604,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 6999,
+     "text": "오늘 당신을 태울 탈것은 별빛 열차입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 6999,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "390x844 ferry",
+   "cw": "296px",
+   "wide": false,
+   "board": {
+    "l": 131.8,
+    "t": 680.5,
+    "r": 258.2,
+    "b": 728.6
+   },
+   "card": {
+    "l": 47,
+    "t": 114,
+    "r": 343,
+    "b": 558
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.432,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 23.68,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 14.8,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 13.912,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 13.912,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 14048,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 18408,
+     "text": "오늘 당신을 태울 탈것은 레조넌스 페리입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 18408,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "390x844 comet",
+   "cw": "296px",
+   "wide": false,
+   "board": {
+    "l": 131.8,
+    "t": 680.5,
+    "r": 258.2,
+    "b": 728.6
+   },
+   "card": {
+    "l": 47,
+    "t": 114,
+    "r": 343,
+    "b": 558
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.432,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 23.68,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 14.8,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 13.912,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 13.912,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 25362,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 29706,
+     "text": "오늘 당신을 태울 탈것은 코멧 캐리지입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 29706,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "390x844 liner",
+   "cw": "296px",
+   "wide": false,
+   "board": {
+    "l": 131.8,
+    "t": 696,
+    "r": 258.2,
+    "b": 744
+   },
+   "card": {
+    "l": 47,
+    "t": 104,
+    "r": 343,
+    "b": 548
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.432,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 23.68,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 14.8,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 13.912,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 13.912,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 36659,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 40997,
+     "text": "오늘 당신을 태울 탈것은 드리프트 라이너입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 40997,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "390x844 mist",
+   "cw": "296px",
+   "wide": false,
+   "board": {
+    "l": 131.8,
+    "t": 680.5,
+    "r": 258.2,
+    "b": 728.6
+   },
+   "card": {
+    "l": 47,
+    "t": 114,
+    "r": 343,
+    "b": 558
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.432,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 23.68,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 14.8,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 13.912,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 13.912,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 48012,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 52363,
+     "text": "오늘 당신을 태울 탈것은 미스트 크로싱입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 52363,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "390x844 elevator",
+   "cw": "296px",
+   "wide": false,
+   "board": {
+    "l": 131.8,
+    "t": 680.5,
+    "r": 258.2,
+    "b": 728.6
+   },
+   "card": {
+    "l": 47,
+    "t": 114,
+    "r": 343,
+    "b": 558
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.432,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 23.68,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 14.8,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 13.912,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 13.912,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 59341,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 63688,
+     "text": "오늘 당신을 태울 탈것은 문 엘리베이터입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 63688,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "390x844 mist +art",
+   "cw": "296px",
+   "wide": false,
+   "board": {
+    "l": 131.8,
+    "t": 680.5,
+    "r": 258.2,
+    "b": 728.6
+   },
+   "card": {
+    "l": 47,
+    "t": 114,
+    "r": 343,
+    "b": 558
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.432,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 23.68,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 14.8,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 13.912,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 13.912,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 70664,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 75195,
+     "text": "오늘 당신을 태울 탈것은 미스트 크로싱입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 75195,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "390x844 elevator +art",
+   "cw": "296px",
+   "wide": false,
+   "board": {
+    "l": 131.8,
+    "t": 680.5,
+    "r": 258.2,
+    "b": 728.6
+   },
+   "card": {
+    "l": 47,
+    "t": 114,
+    "r": 343,
+    "b": 558
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.432,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 23.68,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 14.8,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 13.912,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 13.912,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 82154,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 86713,
+     "text": "오늘 당신을 태울 탈것은 문 엘리베이터입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 86713,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "414x896 train",
+   "cw": "300px",
+   "wide": false,
+   "board": {
+    "l": 143.8,
+    "t": 709.5,
+    "r": 270.2,
+    "b": 757.6
+   },
+   "card": {
+    "l": 57,
+    "t": 137,
+    "r": 357,
+    "b": 587
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.6,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 24,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 15,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 14.1,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 14.1,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 2622,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 7020,
+     "text": "오늘 당신을 태울 탈것은 별빛 열차입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 7020,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "414x896 ferry",
+   "cw": "300px",
+   "wide": false,
+   "board": {
+    "l": 143.8,
+    "t": 709.5,
+    "r": 270.2,
+    "b": 757.6
+   },
+   "card": {
+    "l": 57,
+    "t": 137,
+    "r": 357,
+    "b": 587
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.6,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 24,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 15,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 14.1,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 14.1,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 12422,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 16786,
+     "text": "오늘 당신을 태울 탈것은 레조넌스 페리입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 16786,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "414x896 comet",
+   "cw": "300px",
+   "wide": false,
+   "board": {
+    "l": 143.8,
+    "t": 709.5,
+    "r": 270.2,
+    "b": 757.6
+   },
+   "card": {
+    "l": 57,
+    "t": 137,
+    "r": 357,
+    "b": 587
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.6,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 24,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 15,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 14.1,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 14.1,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 22217,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 26567,
+     "text": "오늘 당신을 태울 탈것은 코멧 캐리지입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 26567,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "414x896 liner",
+   "cw": "300px",
+   "wide": false,
+   "board": {
+    "l": 143.8,
+    "t": 709.5,
+    "r": 270.2,
+    "b": 757.6
+   },
+   "card": {
+    "l": 57,
+    "t": 137,
+    "r": 357,
+    "b": 587
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.6,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 24,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 15,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 14.1,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 14.1,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 31968,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 36328,
+     "text": "오늘 당신을 태울 탈것은 드리프트 라이너입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 36328,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "414x896 mist",
+   "cw": "300px",
+   "wide": false,
+   "board": {
+    "l": 143.8,
+    "t": 709.5,
+    "r": 270.2,
+    "b": 757.6
+   },
+   "card": {
+    "l": 57,
+    "t": 137,
+    "r": 357,
+    "b": 587
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.6,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 24,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 15,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 14.1,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 14.1,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 41721,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 46086,
+     "text": "오늘 당신을 태울 탈것은 미스트 크로싱입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 46086,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "414x896 elevator",
+   "cw": "300px",
+   "wide": false,
+   "board": {
+    "l": 143.8,
+    "t": 709.5,
+    "r": 270.2,
+    "b": 757.6
+   },
+   "card": {
+    "l": 57,
+    "t": 137,
+    "r": 357,
+    "b": 587
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12.6,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 24,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 15,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 14.1,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 14.1,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 51472,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 55798,
+     "text": "오늘 당신을 태울 탈것은 문 엘리베이터입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 55798,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "844x390 train",
+   "cw": "213px",
+   "wide": true,
+   "board": {
+    "l": 490.6,
+    "t": 219.2,
+    "r": 617,
+    "b": 267.3
+   },
+   "card": {
+    "l": 100.2,
+    "t": 35.3,
+    "r": 313.2,
+    "b": 354.8
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17.04,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 2560,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 7466,
+     "text": "오늘 당신을 태울 탈것은 별빛 열차입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 7466,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "844x390 ferry",
+   "cw": "213px",
+   "wide": true,
+   "board": {
+    "l": 490.6,
+    "t": 219.2,
+    "r": 617,
+    "b": 267.3
+   },
+   "card": {
+    "l": 100.2,
+    "t": 35.3,
+    "r": 313.2,
+    "b": 354.8
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17.04,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 14346,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 19219,
+     "text": "오늘 당신을 태울 탈것은 레조넌스 페리입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 19219,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "844x390 comet",
+   "cw": "213px",
+   "wide": true,
+   "board": {
+    "l": 490.6,
+    "t": 219.2,
+    "r": 617,
+    "b": 267.3
+   },
+   "card": {
+    "l": 100.2,
+    "t": 35.3,
+    "r": 313.2,
+    "b": 354.8
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17.04,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 26143,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 30482,
+     "text": "오늘 당신을 태울 탈것은 코멧 캐리지입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 30482,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "844x390 liner",
+   "cw": "213px",
+   "wide": true,
+   "board": {
+    "l": 490.6,
+    "t": 219.2,
+    "r": 617,
+    "b": 267.3
+   },
+   "card": {
+    "l": 100.2,
+    "t": 35.3,
+    "r": 313.2,
+    "b": 354.8
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17.04,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 37450,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 41807,
+     "text": "오늘 당신을 태울 탈것은 드리프트 라이너입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 41807,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "844x390 mist",
+   "cw": "213px",
+   "wide": true,
+   "board": {
+    "l": 490.6,
+    "t": 219.2,
+    "r": 617,
+    "b": 267.3
+   },
+   "card": {
+    "l": 100.2,
+    "t": 35.3,
+    "r": 313.2,
+    "b": 354.8
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17.04,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 2,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 48696,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 53568,
+     "text": "오늘 당신을 태울 탈것은 미스트 크로싱입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 53568,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  },
+  {
+   "case": "844x390 elevator",
+   "cw": "213px",
+   "wide": true,
+   "board": {
+    "l": 490.6,
+    "t": 219.2,
+    "r": 617,
+    "b": 267.3
+   },
+   "card": {
+    "l": 100.2,
+    "t": 35.3,
+    "r": 313.2,
+    "b": 354.8
+   },
+   "items": [
+    {
+     "k": "tag",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "en",
+     "fs": 17.04,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "ko",
+     "fs": 13,
+     "lines": 1,
+     "wb": "keep-all"
+    },
+    {
+     "k": "desc",
+     "fs": 12,
+     "lines": 3,
+     "wb": "keep-all"
+    },
+    {
+     "k": "quote",
+     "fs": 12,
+     "lines": 1,
+     "wb": "keep-all"
+    }
+   ],
+   "borderLight": {
+    "op": 1,
+    "end": 3300,
+    "n": 1,
+    "op2": 0
+   },
+   "live": [
+    {
+     "t": 60484,
+     "text": "오늘 당신을 데리러 올 것은...",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 64822,
+     "text": "오늘 당신을 태울 탈것은 문 엘리베이터입니다. 어디로 향할지는 도착하기 전까지 알 수 없습니다.",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    },
+    {
+     "t": 64822,
+     "text": "탑승하기",
+     "live": "polite",
+     "region": "s7-below",
+     "screen": "s7"
+    }
+   ]
+  }
+ ]
+}

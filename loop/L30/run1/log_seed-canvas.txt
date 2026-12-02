@@ -1,0 +1,8 @@
+[seed-canvas] 5 nights, k=8, cpu x1, three=standin, dpr=1, seed=canvas
+  [seed-canvas] night  1 plain   s1 > s2 > s3 > s4 > s5 > s6 > s7 > s8 > s9 > home (14.1s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 3 ctx 7 detached 24 heap 3.3MB journal 1
+  [seed-canvas] night  2 hopeful s4 > s5 > s7 > s8 > s9 > home (12.4s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 4 ctx 11 detached 42 heap 3.3MB journal 2
+  [seed-canvas] night  3 heavy   s4 > s5 > s7 > s8 > s9 > home (17.9s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 5 ctx 15 detached 60 heap 3.5MB journal 3
+  [seed-canvas] night  4 wish    s4 > s5 > s6 > s7 > s8 > s9 > home (16.1s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 6 ctx 19 detached 77 heap 3.5MB journal 4
+  [seed-canvas] night  5 plain   s4 > s5 > s7 > s8 > s9 > home (12.4s) win/doc listeners 7/20 timers 1 raf 1 anim 0 canvas 7 ctx 23 detached 90 heap 3.6MB journal 5
+[seed-canvas] wrote /home/claude/gate0_app/loop/L30/pass_seed-canvas.json (81.5 s, complete=True)
+wrote /home/claude/gate0_app/loop/L30/report.txt

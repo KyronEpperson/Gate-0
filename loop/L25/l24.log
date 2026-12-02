@@ -1,0 +1,25 @@
+[1] no private lifecycle listeners in the four screens
+  -> listeners: 0 failed
+[1] s1: hidden 30 s at three moments
+  -> s1hold: 0 failed
+[1] s2, s3, home hidden mid-entrance
+  -> holds: 0 failed
+[1/2] s1 first frame and a real back/forward-cache restore
+  -> bfcache: 0 failed
+[1] hidden during the leave fade: the next screen mounts while away
+  FAIL 입장하기 -> s3: mounted while away, its entrance fade paused near 0 through 30 s + 400 ms ([], None) (the faked clock also fires rAF while 'hidden', which a real hidden tab would not)
+  FAIL 입장하기 -> s3: fade plays from the start after the return ([])
+  FAIL leavehide: crashed: TypeError: 'NoneType' object is not subscriptable
+  -> leavehide: 3 failed
+[2] single action: double tap, tap during the transition, held Enter / Space, two clicks in one task
+  -> single: 0 failed
+[2] a key-repeat keydown on each control is cancelled (a held key cannot press again)
+  -> repeat: 0 failed
+[2] 건너뛰기 never sits over 입장하기 (s2 mounts at once after a skip)
+  -> skipenter: 0 failed
+[3] Tab walks, focus rings, announcements, names, decoration
+  -> keys: 0 failed
+[4] returning visitor (same night, next night) and home with 0 / 1 / 40 entries
+  -> returning: 0 failed
+L24 check (index.html): 173 passed, 3 failed
+l24 exit 1

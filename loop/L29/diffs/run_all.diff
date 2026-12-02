@@ -1,0 +1,107 @@
+--- loop/L29/before/run_all.sh	2026-11-16 12:23:08.573522388 +0900
++++ test/run_all.sh	2026-11-16 12:28:21.666056120 +0900
+@@ -1,12 +1,14 @@
+ #!/usr/bin/env bash
+ # Gate 0: run every test runner in sequence, under the shared lock, and write test/summary.json.
+ #
+-#   bash test/run_all.sh            full mode: every runner listed below (the last, layout, builds the
+-#                                   working tree into the log folder and fails only on layout issues not
+-#                                   in test/layout/known_issues.json; not run in --quick)
++#   bash test/run_all.sh            full mode: every runner listed below (17). layout, regress and art build
++#                                   the working tree into the log folder; layout and art fail only on findings
++#                                   not in their baseline (test/layout/known_issues.json, test/art/known_issues.json);
++#                                   regress fails when a loop check's count differs from test/regress/manifest.json
+ #   bash test/run_all.sh --quick    copy check, node --check on every src JS file, full flow
+ #   add --min to either             also build with build.py --min (into the log folder) and run the
+ #                                   full flow on that page (runner full_flow_min, after full_flow)
++#   add --list to either            print the runners that mode would run (name and command), run nothing
+ #
+ # The shared lock (/tmp/gate0.lock) is taken ONCE for the whole run (the script re-runs itself under
+ # flock), so do not wrap this command in flock yourself. One failing or hanging runner never stops the
+@@ -22,36 +24,45 @@
+ 
+ MODE=full
+ WITH_MIN=0
++LIST=0
+ for a in "$@"; do
+   case "$a" in
+     --quick) MODE=quick ;;
+     --full) MODE=full ;;
+     --min) WITH_MIN=1 ;;
+-    -h|--help) sed -n '2,17p' "$SELF"; exit 0 ;;
+-    *) echo "unknown option: $a (use --quick, --min or nothing)" >&2; exit 2 ;;
++    --list) LIST=1 ;;
++    -h|--help) sed -n '2,/^set -u/{/^set -u/d;p}' "$SELF"; LIST=1 ;;
++    *) echo "unknown option: $a (use --quick, --min, --list or nothing)" >&2; exit 2 ;;
+   esac
+ done
+ 
+-if [ -z "${GATE0_LOCK_HELD:-}" ]; then
++if [ "$LIST" = 0 ] && [ -z "${GATE0_LOCK_HELD:-}" ]; then
+   echo "waiting for /tmp/gate0.lock ..."
+   exec env GATE0_LOCK_HELD=1 flock /tmp/gate0.lock bash "$SELF" "$@"
+ fi
+ 
+ TIMEOUT="${GATE0_RUNNER_TIMEOUT:-1500}"
++SERVER_PID=""
++cleanup() { if [ -n "$SERVER_PID" ]; then kill "$SERVER_PID" 2>/dev/null; wait "$SERVER_PID" 2>/dev/null; fi; }
++if [ "$LIST" = 1 ]; then
++  LOGS='$LOGS'
++  N_LISTED=0
++  echo "runners ($MODE mode$([ "$WITH_MIN" = 1 ] && echo ', with --min flow')):"
++else
+ LOGS="${GATE0_LOG_DIR:-$(mktemp -d /tmp/gate0_run_all.XXXXXX)}"
+ mkdir -p "$LOGS"
+ TSV="$LOGS/results.tsv"
+ : > "$TSV"
+-SERVER_PID=""
+-cleanup() { if [ -n "$SERVER_PID" ]; then kill "$SERVER_PID" 2>/dev/null; wait "$SERVER_PID" 2>/dev/null; fi; }
+ trap cleanup EXIT INT TERM
++fi
+ 
+ cd "$APP" || exit 2
+-echo "Gate 0 tests ($MODE mode$([ "$WITH_MIN" = 1 ] && echo ', with --min flow')), logs in $LOGS"
++[ "$LIST" = 1 ] || echo "Gate 0 tests ($MODE mode$([ "$WITH_MIN" = 1 ] && echo ', with --min flow')), logs in $LOGS"
+ 
+ # run NAME COMMAND...   runs one runner, logs its output, records exit code and seconds
+ run() {
+   local name="$1"; shift
++  if [ "$LIST" = 1 ]; then N_LISTED=$((N_LISTED + 1)); printf '  %2d %-14s %s\n' "$N_LISTED" "$name" "$*"; return 0; fi
+   local log="$LOGS/$name.log" t0 t1 code
+   printf '  %-16s ... ' "$name"
+   t0=$(date +%s.%N)
+@@ -76,6 +87,7 @@
+ 
+ # Start the arrival helper server on 8765 unless one already serves this folder.
+ arrival_server() {
++  [ "$LIST" = 1 ] && return 0
+   if curl -fsS -o /dev/null "http://localhost:8765/test/arrival/run.py" 2>/dev/null &&
+      cmp -s <(curl -fsS "http://localhost:8765/test/arrival/run.py") test/arrival/run.py; then
+     echo "  (port 8765 already serves this app folder; reusing it)"
+@@ -116,8 +128,13 @@
+   run s8direct       python3 test/core/s8direct/run.py
+   run layout_probe   python3 test/core/layout_probe.py "$LOGS/layout_probe.json"
+   run layout         python3 test/layout/run_layout.py --out "$LOGS/layout"   # audit vs known_issues.json
++  # the loop's per-iteration checks on one build of the working tree, counts vs test/regress/manifest.json
++  run regress        bash -c 'python3 build.py --out "$1/regress_page.html" >/dev/null && python3 test/regress/run.py --page "$1/regress_page.html" --logs "$1/regress"' _ "$LOGS"
++  run art            python3 test/art/run_art.py --out "$LOGS/art"          # picture audit vs test/art/known_issues.json
+ fi
+ 
++if [ "$LIST" = 1 ]; then echo "$N_LISTED runners"; exit 0; fi
++
+ python3 - "$TSV" "$LOGS" "$MODE" "$APP/test/summary.json" <<'PY'
+ import json, re, sys
+ from pathlib import Path
+@@ -166,6 +183,12 @@
+                               r"new (?P<new>\d+), worse (?P<worse>\d+), gone (?P<gone>\d+)", text))
+     if name == "s8direct":
+         return {"nights": len(re.findall(r"^\w+ mid ", text, re.M))}
++    if name == "regress":
++        return ints(re.search(r"regress: (?P<matched>\d+)/(?P<checks>\d+) checks match the manifest, "
++                              r"(?P<assertions>\d+) assertions passed, wall (?P<wall_s>\d+) s", text))
++    if name == "art":
++        return ints(re.search(r"art: (?P<states>\d+) states, (?P<findings>\d+) findings; baseline \d+, matched \d+; "
++                              r"new (?P<new>\d+), gone (?P<gone>\d+), not driven (?P<not_driven>\d+)", text))
+     return {}
+ 
+ 

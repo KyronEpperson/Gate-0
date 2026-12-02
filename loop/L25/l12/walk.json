@@ -1,0 +1,2495 @@
+{
+ "noSteal": "outside:input#l12-typing",
+ "coreFocusMoves": 9,
+ "coreFocusMovesWithFocusVisibleTrue": 0,
+ "keyTabStopsWithRing": 64,
+ "screenOwnFocus": [
+  {
+   "d": "s5:button[role=listitem] \"사랑\"",
+   "byKey": false,
+   "fv": true,
+   "outline": "solid 2px",
+   "core": false,
+   "screen": "s5"
+  },
+  {
+   "d": "s5:textarea",
+   "byKey": false,
+   "fv": true,
+   "outline": "none",
+   "core": false,
+   "screen": "s5"
+  },
+  {
+   "d": "s5:div",
+   "byKey": false,
+   "fv": true,
+   "outline": "solid 2px",
+   "core": false,
+   "screen": "s5"
+  },
+  {
+   "d": "s6:textarea#g0r-s6-q0",
+   "byKey": false,
+   "fv": true,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s6:textarea#g0r-s6-q1",
+   "byKey": false,
+   "fv": false,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s6:textarea#g0r-s6-q2",
+   "byKey": false,
+   "fv": false,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s6:textarea#g0r-s6-q3",
+   "byKey": false,
+   "fv": false,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s6:textarea#g0r-s6-q4",
+   "byKey": false,
+   "fv": false,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s6:input#g0r-s6-name",
+   "byKey": false,
+   "fv": false,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s6:input#g0r-s6-year",
+   "byKey": false,
+   "fv": true,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s6:input#g0r-s6-identity",
+   "byKey": false,
+   "fv": true,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s6:article \"미래의 나, 별, 2031, 빛나\"",
+   "byKey": false,
+   "fv": false,
+   "outline": "none",
+   "core": false,
+   "screen": "s6"
+  },
+  {
+   "d": "s7:button \"탑승하기\"",
+   "byKey": false,
+   "fv": true,
+   "outline": "solid 2px",
+   "core": false,
+   "screen": "s7"
+  },
+  {
+   "d": "outside:input#l12-typing",
+   "byKey": false,
+   "fv": true,
+   "outline": "solid 2px",
+   "core": false,
+   "screen": "profile"
+  }
+ ],
+ "walk": [
+  {
+   "night": "plain",
+   "screen": "s1",
+   "focusAtMount": "BODY",
+   "focusAfter": "BODY",
+   "heading": null,
+   "said": [
+    "공항의 모든 게이트에는 번호가 있고,",
+    "각자 정해진 목적지로 향합니다.",
+    "하지만 Gate 0은 다릅니다.",
+    "어떤 항공사의 시간표에도, 어떤 지도에도 없습니다.",
+    "이 문 너머는 아직 정해지지 않은,",
+    "당신이 만들어가는 차원이기 때문이에요.",
+    "존재하지 않는 문,",
+    "그래서 무엇이든 될 수 있는 문.",
+    "모든 가능성이 다시 0에서 시작되는 곳,",
+    "Gate 0은 매일 밤 당신을 위해 열립니다."
+   ],
+   "s0": {
+    "cur": "s1",
+    "mounted": true,
+    "active": "BODY",
+    "activeIsSection": false,
+    "activeIsHeading": false,
+    "activeCore": false,
+    "activeOutline": "n/a",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 10,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "(not pressed: monologue left to play)"
+   ],
+   "shiftTab": null,
+   "monologueSaidOnceEach": true
+  },
+  {
+   "night": "plain",
+   "screen": "s2",
+   "focusAtMount": "s2:section",
+   "focusAfter": "s2:section",
+   "heading": null,
+   "said": [
+    "여행자님, 오늘 밤도 무사히 도착하셨네요."
+   ],
+   "s0": {
+    "cur": "s2",
+    "mounted": true,
+    "active": "s2:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [
+     {
+      "id": "s1",
+      "inert": true,
+      "hidden": "true"
+     }
+    ],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s2:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:여행자님, 오늘 밤도 무사히 도착하셨네요."
+   ],
+   "tabOrder": [
+    "s2:button \"입장하기\"",
+    "BODY",
+    "s2:button \"입장하기\""
+   ],
+   "shiftTab": "s2:button \"입장하기\""
+  },
+  {
+   "night": "plain",
+   "screen": "s3",
+   "focusAtMount": "s3:section",
+   "focusAfter": "s3:section",
+   "heading": null,
+   "said": [
+    "GATE 0 TERMINAL"
+   ],
+   "s0": {
+    "cur": "s3",
+    "mounted": true,
+    "active": "s3:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s3:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:GATE 0 TERMINAL"
+   ],
+   "tabOrderBeforeDoor": [
+    "BODY",
+    "BODY"
+   ],
+   "tabOrder": [
+    "s3:button \"문 열기\"",
+    "BODY",
+    "s3:button \"문 열기\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "plain",
+   "screen": "s4",
+   "focusAtMount": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "focusAfter": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "heading": "오늘 밤은 어떤 여행인가요?",
+   "said": [],
+   "s0": {
+    "cur": "s4",
+    "mounted": true,
+    "active": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+    "activeIsSection": false,
+    "activeIsHeading": true,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": "오늘 밤은 어떤 여행인가요?",
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "focus-heading:"
+   ],
+   "tabOrder": [
+    "s4:button[plain] \"평범한 밤그냥 편안하게 쉬고 싶어\"",
+    "s4:button[hopeful] \"기대되는 밤내일의 좋은 가능성을 \"",
+    "s4:button[heavy] \"무거운 밤오늘의 마음을 조금 내려\"",
+    "s4:button[wish] \"간절한 밤정말 이루고 싶은 것이 \"",
+    "BODY",
+    "s4:button[plain] \"평범한 밤그냥 편안하게 쉬고 싶어\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "plain",
+   "screen": "s5",
+   "focusAtMount": "s5:section[plain]",
+   "focusAfter": "s5:section[plain]",
+   "heading": null,
+   "said": [
+    "평범한 밤"
+   ],
+   "s0": {
+    "cur": "s5",
+    "mounted": true,
+    "active": "s5:section[plain]",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s5:section[plain]",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:평범한 밤"
+   ],
+   "tabOrder": [
+    "BODY",
+    "BODY"
+   ],
+   "shiftTab": "BODY",
+   "note": "short beat, goes on by itself"
+  },
+  {
+   "night": "plain",
+   "screen": "s6",
+   "focusAtMount": "s6:section",
+   "focusAfter": "s6:textarea#g0r-s6-q0",
+   "heading": null,
+   "said": [
+    "미래의 나"
+   ],
+   "s0": {
+    "cur": "s6",
+    "mounted": true,
+    "active": "s6:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s6:section",
+   "screenOwnFocus": [
+    "s6:textarea#g0r-s6-q0"
+   ],
+   "screenOwnFocusRing": [
+    "s6:textarea#g0r-s6-q0 none"
+   ],
+   "entryLog": [
+    "enter:미래의 나"
+   ],
+   "tabOrder": [
+    "s6:button \"다음\"",
+    "s6:button \"건너뛰기\"",
+    "BODY",
+    "s6:textarea#g0r-s6-q0",
+    "s6:button \"다음\""
+   ],
+   "shiftTab": "s6:textarea#g0r-s6-q0"
+  },
+  {
+   "night": "plain",
+   "screen": "s7",
+   "focusAtMount": "s7:section",
+   "focusAfter": "s7:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s7",
+    "mounted": true,
+    "active": "s7:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s7:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\"",
+    "BODY",
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\""
+   ],
+   "shiftTab": "BODY",
+   "afterFlip": "s7:div \"Starlight Train별빛 \"",
+   "boardTabOrder": [
+    "BODY",
+    "s7:button \"탑승하기\"",
+    "BODY"
+   ]
+  },
+  {
+   "night": "plain",
+   "screen": "s8",
+   "focusAtMount": "s8:section",
+   "focusAfter": "s8:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s8",
+    "mounted": true,
+    "active": "s8:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s8:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "BODY",
+    "BODY"
+   ],
+   "shiftTab": "BODY",
+   "note": "no controls; goes on by itself"
+  },
+  {
+   "night": "plain",
+   "screen": "s9",
+   "focusAtMount": "s9:section",
+   "focusAfter": "s9:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s9",
+    "mounted": true,
+    "active": "s9:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [
+     {
+      "id": "s8",
+      "inert": true,
+      "hidden": "true"
+     }
+    ],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s9:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "steps": [
+    {
+     "step": "1",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"계속\""
+     ]
+    },
+    {
+     "step": "2",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"카드 저장·공유\"",
+      "s9:button \"배경화면 받기\"",
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"카드 저장·공유\""
+     ]
+    },
+    {
+     "step": "3",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"계속\""
+     ]
+    },
+    {
+     "step": "4",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:input[checkbox]",
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:input[checkbox]"
+     ]
+    },
+    {
+     "step": "5",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:input",
+      "s9:button \"받기\"",
+      "s9:button \"건너뛰기\"",
+      "BODY",
+      "s9:input"
+     ]
+    },
+    {
+     "step": "6",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"홈으로\"",
+      "BODY",
+      "s9:button \"홈으로\""
+     ]
+    }
+   ],
+   "tabOrder": "per step (see steps)"
+  },
+  {
+   "night": "plain",
+   "screen": "home",
+   "focusAtMount": "home:section",
+   "focusAfter": "home:section",
+   "heading": null,
+   "said": [
+    "Gate 0"
+   ],
+   "s0": {
+    "cur": "home",
+    "mounted": true,
+    "active": "home:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "home:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:Gate 0"
+   ],
+   "tabOrder": [
+    "home:button \"오늘 밤의 여행\"",
+    "home:button \"나의 여정 기록\"",
+    "home:button \"미래의 나\"",
+    "BODY",
+    "home:button \"오늘 밤의 여행\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "hopeful",
+   "screen": "s1",
+   "focusAtMount": "BODY",
+   "focusAfter": "BODY",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s1",
+    "mounted": true,
+    "active": "BODY",
+    "activeIsSection": false,
+    "activeIsHeading": false,
+    "activeCore": false,
+    "activeOutline": "n/a",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 10,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "s1:button \"건너뛰기\"",
+    "BODY",
+    "s1:button \"건너뛰기\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "hopeful",
+   "screen": "s2",
+   "focusAtMount": "s2:section",
+   "focusAfter": "s2:section",
+   "heading": null,
+   "said": [
+    "어서 오세요. 오늘 밤도 문이 열렸어요."
+   ],
+   "s0": {
+    "cur": "s2",
+    "mounted": true,
+    "active": "s2:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s2:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:어서 오세요. 오늘 밤도 문이 열렸어요."
+   ],
+   "tabOrder": [
+    "s2:button \"입장하기\"",
+    "BODY",
+    "s2:button \"입장하기\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "hopeful",
+   "screen": "s3",
+   "focusAtMount": "s3:section",
+   "focusAfter": "s3:section",
+   "heading": null,
+   "said": [
+    "GATE 0 TERMINAL"
+   ],
+   "s0": {
+    "cur": "s3",
+    "mounted": true,
+    "active": "s3:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s3:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:GATE 0 TERMINAL"
+   ],
+   "tabOrderBeforeDoor": [
+    "BODY",
+    "BODY"
+   ],
+   "tabOrder": [
+    "s3:button \"문 열기\"",
+    "BODY",
+    "s3:button \"문 열기\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "hopeful",
+   "screen": "s4",
+   "focusAtMount": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "focusAfter": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "heading": "오늘 밤은 어떤 여행인가요?",
+   "said": [],
+   "s0": {
+    "cur": "s4",
+    "mounted": true,
+    "active": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+    "activeIsSection": false,
+    "activeIsHeading": true,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": "오늘 밤은 어떤 여행인가요?",
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "focus-heading:"
+   ],
+   "tabOrder": [
+    "s4:button[plain] \"평범한 밤그냥 편안하게 쉬고 싶어\"",
+    "s4:button[hopeful] \"기대되는 밤내일의 좋은 가능성을 \"",
+    "s4:button[heavy] \"무거운 밤오늘의 마음을 조금 내려\"",
+    "s4:button[wish] \"간절한 밤정말 이루고 싶은 것이 \"",
+    "BODY",
+    "s4:button[plain] \"평범한 밤그냥 편안하게 쉬고 싶어\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "hopeful",
+   "screen": "s5",
+   "focusAtMount": "s5:section[hopeful]",
+   "focusAfter": "s5:section[hopeful]",
+   "heading": null,
+   "said": [
+    "기대되는 밤"
+   ],
+   "s0": {
+    "cur": "s5",
+    "mounted": true,
+    "active": "s5:section[hopeful]",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s5:section[hopeful]",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:기대되는 밤"
+   ],
+   "tabOrder": [
+    "BODY",
+    "BODY"
+   ],
+   "shiftTab": "BODY",
+   "note": "short beat, goes on by itself"
+  },
+  {
+   "night": "hopeful",
+   "screen": "s7",
+   "focusAtMount": "s7:section",
+   "focusAfter": "s7:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s7",
+    "mounted": true,
+    "active": "s7:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s7:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\"",
+    "BODY",
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\""
+   ],
+   "shiftTab": "BODY",
+   "afterFlip": "s7:div \"Resonance Ferry레조넌\"",
+   "boardTabOrder": [
+    "BODY",
+    "s7:button \"탑승하기\"",
+    "BODY"
+   ]
+  },
+  {
+   "night": "hopeful",
+   "screen": "s8",
+   "focusAtMount": "s8:section",
+   "focusAfter": "s8:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s8",
+    "mounted": true,
+    "active": "s8:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s8:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "BODY",
+    "BODY"
+   ],
+   "shiftTab": "BODY",
+   "note": "no controls; goes on by itself"
+  },
+  {
+   "night": "hopeful",
+   "screen": "s9",
+   "focusAtMount": "s9:section",
+   "focusAfter": "s9:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s9",
+    "mounted": true,
+    "active": "s9:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s9:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "steps": [
+    {
+     "step": "1",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"계속\""
+     ]
+    },
+    {
+     "step": "2",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"카드 저장·공유\"",
+      "s9:button \"배경화면 받기\"",
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"카드 저장·공유\""
+     ]
+    },
+    {
+     "step": "3",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"계속\""
+     ]
+    },
+    {
+     "step": "4",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:input[checkbox]",
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:input[checkbox]"
+     ]
+    },
+    {
+     "step": "5",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:input",
+      "s9:button \"받기\"",
+      "s9:button \"건너뛰기\"",
+      "BODY",
+      "s9:input"
+     ]
+    },
+    {
+     "step": "6",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"홈으로\"",
+      "BODY",
+      "s9:button \"홈으로\""
+     ]
+    }
+   ],
+   "tabOrder": "per step (see steps)"
+  },
+  {
+   "night": "hopeful",
+   "screen": "home",
+   "focusAtMount": "home:section",
+   "focusAfter": "home:section",
+   "heading": null,
+   "said": [
+    "Gate 0"
+   ],
+   "s0": {
+    "cur": "home",
+    "mounted": true,
+    "active": "home:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "home:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:Gate 0"
+   ],
+   "tabOrder": [
+    "home:button \"오늘 밤의 여행\"",
+    "home:button \"나의 여정 기록\"",
+    "home:button \"미래의 나\"",
+    "BODY",
+    "home:button \"오늘 밤의 여행\""
+   ],
+   "shiftTab": "home:button \"미래의 나\""
+  },
+  {
+   "night": "heavy",
+   "screen": "s1",
+   "focusAtMount": "BODY",
+   "focusAfter": "BODY",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s1",
+    "mounted": true,
+    "active": "BODY",
+    "activeIsSection": false,
+    "activeIsHeading": false,
+    "activeCore": false,
+    "activeOutline": "n/a",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 10,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "s1:button \"건너뛰기\"",
+    "BODY",
+    "s1:button \"건너뛰기\""
+   ],
+   "shiftTab": "s1:button \"건너뛰기\""
+  },
+  {
+   "night": "heavy",
+   "screen": "s2",
+   "focusAtMount": "s2:section",
+   "focusAfter": "s2:section",
+   "heading": null,
+   "said": [
+    "좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+   ],
+   "s0": {
+    "cur": "s2",
+    "mounted": true,
+    "active": "s2:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s2:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?"
+   ],
+   "tabOrder": [
+    "s2:button \"입장하기\"",
+    "BODY",
+    "s2:button \"입장하기\""
+   ],
+   "shiftTab": "s2:button \"입장하기\""
+  },
+  {
+   "night": "heavy",
+   "screen": "s3",
+   "focusAtMount": "s3:section",
+   "focusAfter": "s3:section",
+   "heading": null,
+   "said": [
+    "GATE 0 TERMINAL"
+   ],
+   "s0": {
+    "cur": "s3",
+    "mounted": true,
+    "active": "s3:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s3:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:GATE 0 TERMINAL"
+   ],
+   "tabOrderBeforeDoor": [
+    "BODY",
+    "BODY"
+   ],
+   "tabOrder": [
+    "s3:button \"문 열기\"",
+    "BODY",
+    "s3:button \"문 열기\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "heavy",
+   "screen": "s4",
+   "focusAtMount": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "focusAfter": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "heading": "오늘 밤은 어떤 여행인가요?",
+   "said": [],
+   "s0": {
+    "cur": "s4",
+    "mounted": true,
+    "active": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+    "activeIsSection": false,
+    "activeIsHeading": true,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": "오늘 밤은 어떤 여행인가요?",
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "focus-heading:"
+   ],
+   "tabOrder": [
+    "s4:button[plain] \"평범한 밤그냥 편안하게 쉬고 싶어\"",
+    "s4:button[hopeful] \"기대되는 밤내일의 좋은 가능성을 \"",
+    "s4:button[heavy] \"무거운 밤오늘의 마음을 조금 내려\"",
+    "s4:button[wish] \"간절한 밤정말 이루고 싶은 것이 \"",
+    "BODY",
+    "s4:button[plain] \"평범한 밤그냥 편안하게 쉬고 싶어\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "heavy",
+   "screen": "s5",
+   "focusAtMount": "s5:h1#s5-title \"오늘 밤, 마음에 있는 걸 적어보\"",
+   "focusAfter": "s5:h1#s5-title \"오늘 밤, 마음에 있는 걸 적어보\"",
+   "heading": "오늘 밤, 마음에 있는 걸 적어보세요",
+   "said": [],
+   "s0": {
+    "cur": "s5",
+    "mounted": true,
+    "active": "s5:h1#s5-title \"오늘 밤, 마음에 있는 걸 적어보\"",
+    "activeIsSection": false,
+    "activeIsHeading": true,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": "오늘 밤, 마음에 있는 걸 적어보세요",
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s5:h1#s5-title \"오늘 밤, 마음에 있는 걸 적어보\"",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "focus-heading:"
+   ],
+   "tabOrder": [
+    "s5:textarea",
+    "s5:button \"내려놓기\"",
+    "BODY",
+    "s5:textarea"
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "heavy",
+   "screen": "s7",
+   "focusAtMount": "s7:section",
+   "focusAfter": "s7:section",
+   "heading": null,
+   "said": [
+    "오늘 밤, 해결하지 않아도 되는 것들을 잠시 이곳에 두고 가세요.",
+    "이제 가벼워졌습니다."
+   ],
+   "s0": {
+    "cur": "s7",
+    "mounted": true,
+    "active": "s7:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s7:section",
+   "screenOwnFocus": [
+    "s5:div"
+   ],
+   "screenOwnFocusRing": [
+    "s5:div solid 2px"
+   ],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\"",
+    "BODY",
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\""
+   ],
+   "shiftTab": "BODY",
+   "afterFlip": "s7:div \"Resonance Ferry레조넌\"",
+   "boardTabOrder": [
+    "BODY",
+    "s7:button \"탑승하기\"",
+    "BODY"
+   ]
+  },
+  {
+   "night": "heavy",
+   "screen": "s8",
+   "focusAtMount": "s8:section",
+   "focusAfter": "s8:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s8",
+    "mounted": true,
+    "active": "s8:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s8:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "BODY",
+    "BODY"
+   ],
+   "shiftTab": "BODY",
+   "note": "no controls; goes on by itself"
+  },
+  {
+   "night": "heavy",
+   "screen": "s9",
+   "focusAtMount": "s9:section",
+   "focusAfter": "s9:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s9",
+    "mounted": true,
+    "active": "s9:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s9:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "steps": [
+    {
+     "step": "1",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"계속\""
+     ]
+    },
+    {
+     "step": "2",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"카드 저장·공유\"",
+      "s9:button \"배경화면 받기\"",
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"카드 저장·공유\""
+     ]
+    },
+    {
+     "step": "3",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"계속\""
+     ]
+    },
+    {
+     "step": "4",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:input[checkbox]",
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:input[checkbox]"
+     ]
+    },
+    {
+     "step": "5",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:input",
+      "s9:button \"받기\"",
+      "s9:button \"건너뛰기\"",
+      "BODY",
+      "s9:input"
+     ]
+    },
+    {
+     "step": "6",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"홈으로\"",
+      "BODY",
+      "s9:button \"홈으로\""
+     ]
+    }
+   ],
+   "tabOrder": "per step (see steps)"
+  },
+  {
+   "night": "heavy",
+   "screen": "home",
+   "focusAtMount": "home:section",
+   "focusAfter": "home:section",
+   "heading": null,
+   "said": [
+    "Gate 0"
+   ],
+   "s0": {
+    "cur": "home",
+    "mounted": true,
+    "active": "home:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "home:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:Gate 0"
+   ],
+   "tabOrder": [
+    "home:button \"오늘 밤의 여행\"",
+    "home:button \"나의 여정 기록\"",
+    "home:button \"미래의 나\"",
+    "BODY",
+    "home:button \"오늘 밤의 여행\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "wish",
+   "screen": "s1",
+   "focusAtMount": "BODY",
+   "focusAfter": "BODY",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s1",
+    "mounted": true,
+    "active": "BODY",
+    "activeIsSection": false,
+    "activeIsHeading": false,
+    "activeCore": false,
+    "activeOutline": "n/a",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 10,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "s1:button \"건너뛰기\"",
+    "s1:button \"건너뛰기\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "wish",
+   "screen": "s2",
+   "focusAtMount": "s2:section",
+   "focusAfter": "s2:section",
+   "heading": null,
+   "said": [
+    "어서 오세요. 오늘 밤도 문이 열렸어요."
+   ],
+   "s0": {
+    "cur": "s2",
+    "mounted": true,
+    "active": "s2:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s2:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:어서 오세요. 오늘 밤도 문이 열렸어요."
+   ],
+   "tabOrder": [
+    "s2:button \"입장하기\"",
+    "s2:button \"입장하기\""
+   ],
+   "shiftTab": "BODY"
+  },
+  {
+   "night": "wish",
+   "screen": "s3",
+   "focusAtMount": "s3:section",
+   "focusAfter": "s3:section",
+   "heading": null,
+   "said": [
+    "GATE 0 TERMINAL"
+   ],
+   "s0": {
+    "cur": "s3",
+    "mounted": true,
+    "active": "s3:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s3:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:GATE 0 TERMINAL"
+   ],
+   "tabOrderBeforeDoor": [
+    "BODY",
+    "BODY"
+   ],
+   "tabOrder": [
+    "s3:button \"문 열기\"",
+    "BODY",
+    "s3:button \"문 열기\""
+   ],
+   "shiftTab": "s3:button \"문 열기\""
+  },
+  {
+   "night": "wish",
+   "screen": "s4",
+   "focusAtMount": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "focusAfter": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "heading": "오늘 밤은 어떤 여행인가요?",
+   "said": [],
+   "s0": {
+    "cur": "s4",
+    "mounted": true,
+    "active": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+    "activeIsSection": false,
+    "activeIsHeading": true,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": "오늘 밤은 어떤 여행인가요?",
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "focus-heading:"
+   ],
+   "tabOrder": [
+    "s4:button[plain] \"평범한 밤그냥 편안하게 쉬고 싶어\"",
+    "s4:button[hopeful] \"기대되는 밤내일의 좋은 가능성을 \"",
+    "s4:button[heavy] \"무거운 밤오늘의 마음을 조금 내려\"",
+    "s4:button[wish] \"간절한 밤정말 이루고 싶은 것이 \"",
+    "BODY",
+    "s4:button[plain] \"평범한 밤그냥 편안하게 쉬고 싶어\""
+   ],
+   "shiftTab": "s4:button[wish] \"간절한 밤정말 이루고 싶은 것이 \""
+  },
+  {
+   "night": "wish",
+   "screen": "s5",
+   "focusAtMount": "s5:button[role=listitem] \"사랑\"",
+   "focusAfter": "s5:button[role=listitem] \"사랑\"",
+   "heading": null,
+   "said": [
+    "간절한 밤"
+   ],
+   "s0": {
+    "cur": "s5",
+    "mounted": true,
+    "active": "s5:button[role=listitem] \"사랑\"",
+    "activeIsSection": false,
+    "activeIsHeading": false,
+    "activeCore": false,
+    "activeOutline": "solid",
+    "activeFV": true,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s5:section[wish]",
+   "screenOwnFocus": [
+    "s5:button[role=listitem] \"사랑\""
+   ],
+   "screenOwnFocusRing": [
+    "s5:button[role=listitem] \"사랑\" solid 2px"
+   ],
+   "entryLog": [
+    "enter:간절한 밤"
+   ],
+   "tabOrder": [
+    "s5:button[role=listitem] \"커리어\"",
+    "s5:button[role=listitem] \"나 자신\"",
+    "s5:button[role=listitem] \"기타\"",
+    "BODY",
+    "s5:button[role=listitem] \"사랑\"",
+    "s5:button[role=listitem] \"커리어\""
+   ],
+   "shiftTab": "s5:button[role=listitem] \"사랑\"",
+   "afterCategory": "s5:textarea",
+   "writeTabOrder": [
+    "s5:button \"여기에 맡겨두기\"",
+    "BODY",
+    "s5:button \"사랑\"",
+    "s5:textarea",
+    "s5:button \"여기에 맡겨두기\""
+   ]
+  },
+  {
+   "night": "wish",
+   "screen": "s6",
+   "focusAtMount": "s6:section",
+   "focusAfter": "s6:textarea#g0r-s6-q0",
+   "heading": null,
+   "said": [
+    "당신의 바람을 잠시 이곳에 맡겨두었습니다. 오늘 밤에는 결과를 쫓지 않아도 괜찮아요.",
+    "미래의 나"
+   ],
+   "s0": {
+    "cur": "s6",
+    "mounted": true,
+    "active": "s6:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s6:section",
+   "screenOwnFocus": [
+    "s5:div",
+    "s6:textarea#g0r-s6-q0"
+   ],
+   "screenOwnFocusRing": [
+    "s5:div solid 2px",
+    "s6:textarea#g0r-s6-q0 none"
+   ],
+   "entryLog": [
+    "enter:미래의 나"
+   ],
+   "tabOrder": [
+    "s6:button \"다음\"",
+    "s6:button \"건너뛰기\"",
+    "BODY",
+    "s6:textarea#g0r-s6-q0",
+    "s6:button \"다음\""
+   ],
+   "shiftTab": "s6:textarea#g0r-s6-q0",
+   "fieldsFocus": "s6:input#g0r-s6-name",
+   "cardStepFocus": "s6:article \"미래의 나, 별, 2031, 빛나\"",
+   "cardTabOrder": [
+    "s6:button \"계속\"",
+    "BODY",
+    "s6:button \"계속\""
+   ]
+  },
+  {
+   "night": "wish",
+   "screen": "s7",
+   "focusAtMount": "s7:section",
+   "focusAfter": "s7:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s7",
+    "mounted": true,
+    "active": "s7:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s7:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\"",
+    "BODY",
+    "s7:div[role=button] \"오늘 당신을 데리러 올 것은...\""
+   ],
+   "shiftTab": "BODY",
+   "afterFlip": "s7:div \"Comet Carriage코멧 캐\"",
+   "boardTabOrder": [
+    "BODY",
+    "s7:button \"탑승하기\"",
+    "BODY"
+   ]
+  },
+  {
+   "night": "wish",
+   "screen": "s8",
+   "focusAtMount": "s8:section",
+   "focusAfter": "s8:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s8",
+    "mounted": true,
+    "active": "s8:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [
+     {
+      "id": "s7",
+      "inert": true,
+      "hidden": "true"
+     }
+    ],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s8:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "tabOrder": [
+    "BODY",
+    "BODY"
+   ],
+   "shiftTab": "BODY",
+   "note": "no controls; goes on by itself"
+  },
+  {
+   "night": "wish",
+   "screen": "s9",
+   "focusAtMount": "s9:section",
+   "focusAfter": "s9:section",
+   "heading": null,
+   "said": [],
+   "s0": {
+    "cur": "s9",
+    "mounted": true,
+    "active": "s9:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "s9:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter-none:"
+   ],
+   "steps": [
+    {
+     "step": "1",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"계속\""
+     ]
+    },
+    {
+     "step": "2",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"카드 저장·공유\"",
+      "s9:button \"배경화면 받기\"",
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"카드 저장·공유\""
+     ]
+    },
+    {
+     "step": "3",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:button \"계속\""
+     ]
+    },
+    {
+     "step": "4",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:input[checkbox]",
+      "s9:button \"계속\"",
+      "BODY",
+      "s9:input[checkbox]"
+     ]
+    },
+    {
+     "step": "5",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:input",
+      "s9:button \"받기\"",
+      "s9:button \"건너뛰기\"",
+      "BODY",
+      "s9:input"
+     ]
+    },
+    {
+     "step": "6",
+     "focusBefore": null,
+     "tabOrder": [
+      "s9:button \"홈으로\"",
+      "BODY",
+      "s9:button \"홈으로\""
+     ]
+    }
+   ],
+   "tabOrder": "per step (see steps)"
+  },
+  {
+   "night": "wish",
+   "screen": "home",
+   "focusAtMount": "home:section",
+   "focusAfter": "home:section",
+   "heading": null,
+   "said": [
+    "Gate 0"
+   ],
+   "s0": {
+    "cur": "home",
+    "mounted": true,
+    "active": "home:section",
+    "activeIsSection": true,
+    "activeIsHeading": false,
+    "activeCore": true,
+    "activeOutline": "none",
+    "activeFV": false,
+    "heading": null,
+    "containerLive": null,
+    "ann": {
+     "live": "polite",
+     "atomic": "true",
+     "inScreens": false,
+     "hidden": false
+    },
+    "secHidden": null,
+    "secInert": false,
+    "leaving": [],
+    "pendingVisibleToAT": 0,
+    "pending": 0,
+    "scroll": [
+     0,
+     0
+    ],
+    "s3": null
+   },
+   "coreFocus": "home:section",
+   "screenOwnFocus": [],
+   "screenOwnFocusRing": [],
+   "entryLog": [
+    "enter:Gate 0"
+   ],
+   "tabOrder": [
+    "home:button \"오늘 밤의 여행\"",
+    "home:button \"나의 여정 기록\"",
+    "home:button \"미래의 나\"",
+    "BODY",
+    "home:button \"오늘 밤의 여행\""
+   ],
+   "shiftTab": "home:button \"미래의 나\""
+  }
+ ],
+ "pointer": {
+  "focusEvents": [
+   {
+    "d": "s1:button \"건너뛰기\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s1"
+   },
+   {
+    "d": "s2:section",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s2"
+   },
+   {
+    "d": "s2:button \"입장하기\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s2"
+   },
+   {
+    "d": "s3:section",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s3"
+   },
+   {
+    "d": "s3:button \"문 열기\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s3"
+   },
+   {
+    "d": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s4"
+   },
+   {
+    "d": "s4:button[plain] \"평범한 밤그냥 편안하게 쉬고 싶어\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s4"
+   },
+   {
+    "d": "s5:section[plain]",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s5"
+   },
+   {
+    "d": "s6:section",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s6"
+   },
+   {
+    "d": "s6:textarea#g0r-s6-q0",
+    "byKey": false,
+    "fv": true,
+    "outline": "none",
+    "core": false,
+    "screen": "s6"
+   },
+   {
+    "d": "s6:button \"건너뛰기\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s6"
+   },
+   {
+    "d": "s7:section",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s7"
+   },
+   {
+    "d": "s1:button \"건너뛰기\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s1"
+   },
+   {
+    "d": "s2:section",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s2"
+   },
+   {
+    "d": "s2:button \"입장하기\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s2"
+   },
+   {
+    "d": "s3:section",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s3"
+   },
+   {
+    "d": "s3:button \"문 열기\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s3"
+   },
+   {
+    "d": "s4:h1 \"오늘 밤은 어떤 여행인가요?\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s4"
+   },
+   {
+    "d": "s4:button[wish] \"간절한 밤정말 이루고 싶은 것이 \"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s4"
+   },
+   {
+    "d": "s5:section[wish]",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": true,
+    "screen": "s5"
+   },
+   {
+    "d": "s5:button[role=listitem] \"사랑\"",
+    "byKey": false,
+    "fv": false,
+    "outline": "none",
+    "core": false,
+    "screen": "s5"
+   }
+  ]
+ }
+}

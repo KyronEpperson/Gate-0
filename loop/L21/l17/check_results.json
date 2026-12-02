@@ -1,0 +1,1602 @@
+{
+ "results": [
+  {
+   "name": "baseline normal: reached home",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "baseline normal: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "announce normal: step 1 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.'] want ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.']"
+  },
+  {
+   "name": "announce normal: step 2 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['오늘의 확언', '오늘 하루를 지나온 것만으로 충분합니다.'] want ['오늘의 확언', '오늘 하루를 지나온 것만으로 충분합니다.']"
+  },
+  {
+   "name": "announce normal: step 3 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['미래의 나로부터', '오늘 하루도 잘 지나왔어요. 고마워요.'] want ['미래의 나로부터', '오늘 하루도 잘 지나왔어요. 고마워요.']"
+  },
+  {
+   "name": "announce normal: step 4 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['내일의 작은 이동', '내일, 떠오른 생각 하나를 메모에 적어보세요'] want ['내일의 작은 이동', '내일, 떠오른 생각 하나를 메모에 적어보세요']"
+  },
+  {
+   "name": "announce normal: step 6 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.'] want ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.']"
+  },
+  {
+   "name": "announce normal: step 5 label then notice, once",
+   "ok": true,
+   "detail": "['아침 도착 리포트 받기', '이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.']"
+  },
+  {
+   "name": "announce normal: step 5 mail note said by its status region once",
+   "ok": true,
+   "detail": "['준비 중', '이메일은 이 기기에 기억해 둘게요.']"
+  },
+  {
+   "name": "announce normal: no control ever announced",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "announce normal: no text announced twice",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "announce normal: core says no whole-screen first line on entry (s9 speaks for itself)",
+   "ok": true,
+   "detail": "['enter-none:', 'line:이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', 'line:눈을 감으면, 여행은 계속됩니다.']"
+  },
+  {
+   "name": "baseline reduced: reached home",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "baseline reduced: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "announce reduced: step 1 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.'] want ['도착했습니다.', '당신은 새로운 Verse에 착륙했습니다.']"
+  },
+  {
+   "name": "announce reduced: step 2 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['오늘의 확언', '당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다.'] want ['오늘의 확언', '당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다.']"
+  },
+  {
+   "name": "announce reduced: step 3 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['미래의 나로부터', '서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.'] want ['미래의 나로부터', '서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요.']"
+  },
+  {
+   "name": "announce reduced: step 4 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['내일의 작은 이동', '내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요'] want ['내일의 작은 이동', '내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요']"
+  },
+  {
+   "name": "announce reduced: step 6 each text once, in reading order",
+   "ok": true,
+   "detail": "said ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.'] want ['이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', '눈을 감으면, 여행은 계속됩니다.']"
+  },
+  {
+   "name": "announce reduced: step 5 label then notice, once",
+   "ok": true,
+   "detail": "['아침 도착 리포트 받기', '이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요.']"
+  },
+  {
+   "name": "announce reduced: step 5 mail note said by its status region once",
+   "ok": true,
+   "detail": "['준비 중', '이메일은 이 기기에 기억해 둘게요.']"
+  },
+  {
+   "name": "announce reduced: no control ever announced",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "announce reduced: no text announced twice",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "announce reduced: core says no whole-screen first line on entry (s9 speaks for itself)",
+   "ok": true,
+   "detail": "['enter-none:', 'line:이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요.', 'line:눈을 감으면, 여행은 계속됩니다.']"
+  },
+  {
+   "name": "aria: stage is not a live region; 계속 row hidden + inert before it appears; arrival line hidden until whole",
+   "ok": true,
+   "detail": "{'live': None, 'rowHidden': 'true', 'rowInert': True, 'arrHidden': 'true'}"
+  },
+  {
+   "name": "aria: 계속 row and arrival line in the reading order once shown",
+   "ok": true,
+   "detail": "{'rowHidden': None, 'rowInert': False, 'arrHidden': None}"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: step 1 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. in@0, live@0, live@1399, whole@1399, cont@3999"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@700, in@717, live@717, live@717, tools@2900, cont@3300"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 1 hide@800 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: step 1 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. in@0, live@0, live@1400, whole@1400, cont@3999"
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@700, in@722, live@722, live@722, tools@2900, cont@3300"
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 1 hide@2000 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: step 1 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. in@0, live@0, live@1400, whole@1400, cont@3999"
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@700, in@724, live@724, live@724, tools@2900, cont@3300"
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 1 hide@3300 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@700, in@722, live@722, live@722, tools@2900, cont@3300"
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@700, in@726, live@726, live@726, cont@3100"
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@300 via freeze: journal updated on the wall clock while hidden (affirmation)",
+   "ok": true,
+   "detail": "{'date': '2026-11-13', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '', 'actionDone': False, 'affirmation': '오늘 하루를 지나온 것만으로 충분합니다.'}"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: CSS transitions paused and still (2 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@700, in@718, live@718, live@718, tools@2900, cont@3300"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@700, in@730, live@730, live@730, cont@3100"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 2 hide@1700 via touch: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@700, in@724, live@724, live@724, tools@2900, cont@3300"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@700, in@720, live@720, live@720, cont@3100"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 2 hide@2950 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 3 hide@300 via page: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 3 hide@300 via page: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 3 hide@300 via page: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@700, in@728, live@728, live@728, cont@3100"
+  },
+  {
+   "name": "normal step 3 hide@300 via page: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@700, in@724, live@724, live@724, cont@2500"
+  },
+  {
+   "name": "normal step 3 hide@300 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 3 hide@300 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: CSS transitions paused and still (2 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@700, in@732, live@732, live@732, cont@3100"
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@700, in@720, live@720, live@720, cont@2500"
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 3 hide@1900 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@700, in@724, live@724, live@724, cont@2500"
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@700, in@728, live@728, live@728, live@1500, live@1500"
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 4 hide@300 via freeze: journal updated on the wall clock while hidden (action)",
+   "ok": true,
+   "detail": "{'date': '2026-11-13', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '내일, 창문을 열고 바깥 공기를 천천히 마셔보세요', 'actionDone': False, 'affirmation': '당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다.'}"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: CSS transitions paused and still (2 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@700, in@718, live@718, live@718, cont@2500"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@700, in@730, live@730, live@730, live@1500, live@1500"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 4 hide@1600 via touch: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@700, in@732, live@732, live@732, live@1500, live@1500"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@724, live@761, line@3301"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 5 hide@300 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@700, in@723, live@723, live@723, live@1500, live@1500"
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@723, live@761, line@3301"
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 5 hide@1000 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@700, in@732, live@732, live@732, live@1500, live@1500"
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@732, live@761, line@3301"
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 5 hide@1700 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@731, live@761, line@3301"
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 6 hide@300 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@720, live@761, line@3301"
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 6 hide@1700 via touch: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: CSS transitions paused and still (6 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@700, line@701, line@701, in@730, live@761, line@3301"
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "normal step 6 hide@4600 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "normal step 2 hide@800: card pre-render (400 ms) not held by hiding",
+   "ok": true,
+   "detail": "['share', 'wallpaper']"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: step 1 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. in@0, live@0, live@700, whole@700, cont@2000"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@350, in@367, live@367, live@367, tools@1450, cont@1650"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 1 hide@600 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: step 1 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. in@0, live@0, live@700, whole@700, cont@2000"
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@350, in@375, live@375, live@375, tools@1450, cont@1650"
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 1 hide@1500 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@350, in@381, live@381, live@381, tools@1450, cont@1650"
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@350, in@371, live@371, live@371, cont@1550"
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 2 hide@200 via freeze: journal updated on the wall clock while hidden (affirmation)",
+   "ok": true,
+   "detail": "{'date': '2026-11-13', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '', 'actionDone': False, 'affirmation': '당신은 지금 이대로 편안히 쉬어도 되는 사람입니다.'}"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: CSS transitions paused and still (1 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: step 2 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "6 beats, e.g. build@350, in@376, live@376, live@376, tools@1450, cont@1650"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@350, in@374, live@374, live@374, cont@1550"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 2 hide@1300 via touch: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@350, in@382, live@382, live@382, cont@1550"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@350, in@376, live@376, live@376, cont@1250"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 3 hide@200 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: CSS transitions paused and still (1 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: step 3 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@350, in@370, live@370, live@370, cont@1550"
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@350, in@372, live@372, live@372, cont@1250"
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 3 hide@1000 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@350, in@374, live@374, live@374, cont@1250"
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@350, in@380, live@380, live@380, live@1500, live@1500"
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 4 hide@200 via blur: journal updated on the wall clock while hidden (action)",
+   "ok": true,
+   "detail": "{'date': '2026-11-13', 'night': 'plain', 'wishCategory': None, 'ride': 'ferry', 'summary': '오늘은 회의가 길어서 조금 지쳤지만 ', 'action': '내일, 떠오른 생각 하나를 메모에 적어보세요', 'actionDone': False, 'affirmation': '평범한 오늘도 당신의 타임라인을 단단하게 채우고 있습니다.'}"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: CSS transitions paused and still (1 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: step 4 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "5 beats, e.g. build@350, in@372, live@372, live@372, cont@1250"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@350, in@370, live@370, live@370, live@1500, live@1500"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 4 hide@800 via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@350, in@377, live@377, live@377, live@1500, live@1500"
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@350, line@351, line@351, in@371, live@411, line@1651"
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 5 hide@200 via touch: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: CSS transitions paused and still (2 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: step 5 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "8 beats, e.g. build@350, in@379, live@379, live@379, live@1500, live@1500"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@350, line@351, line@351, in@381, live@411, line@1651"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 5 hide@1600 via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: CSS transitions paused and still (4 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@350, line@351, line@351, in@379, live@411, line@1651"
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 6 hide@200 via page: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: nothing new appears or is announced while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: CSS transitions paused and still (3 running at hide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: step 6 shown-time offsets = baseline",
+   "ok": true,
+   "detail": "9 beats, e.g. build@350, line@351, line@351, in@372, live@411, line@1651"
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: reached home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "reduced step 6 hide@2700 via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mail reply at 1000 (no hide): note at 1000 says sent, 계속 900 later",
+   "ok": true,
+   "detail": "[(1000, '내일 아침, 이메일로 찾아갈게요.')] cont 1900"
+  },
+  {
+   "name": "mail no reply via vis: nothing while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mail no reply via vis: timeout note at 8000 shown ms (준비 중), 계속 at 8900",
+   "ok": true,
+   "detail": "[(8000, '준비 중이메일은 이 기기에 기억해 둘게요.')] cont 8900"
+  },
+  {
+   "name": "mail no reply via vis: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mail no reply via freeze: nothing while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mail no reply via freeze: timeout note at 8000 shown ms (준비 중), 계속 at 8900",
+   "ok": true,
+   "detail": "[(8000, '준비 중이메일은 이 기기에 기억해 둘게요.')] cont 8900"
+  },
+  {
+   "name": "mail no reply via freeze: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mail no reply via blur: nothing while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mail no reply via blur: timeout note at 8000 shown ms (준비 중), 계속 at 8900",
+   "ok": true,
+   "detail": "[(8000, '준비 중이메일은 이 기기에 기억해 둘게요.')] cont 8900"
+  },
+  {
+   "name": "mail no reply via blur: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mail reply while hidden (sent) via vis: nothing shown while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mail reply while hidden (sent) via vis: honoured on return (its words, not the timeout's)",
+   "ok": true,
+   "detail": "[(2000, 0, '내일 아침, 이메일로 찾아갈게요.')]"
+  },
+  {
+   "name": "mail reply while hidden (sent) via vis: 계속 900 shown ms after return",
+   "ok": true,
+   "detail": "900"
+  },
+  {
+   "name": "mail reply while hidden (error) via page: nothing shown while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mail reply while hidden (error) via page: honoured on return (its words, not the timeout's)",
+   "ok": true,
+   "detail": "[(2000, 0, '지금은 연결이 어려워요. 그대로 계속해도 괜찮아요.')]"
+  },
+  {
+   "name": "mail reply while hidden (error) via page: 계속 900 shown ms after return",
+   "ok": true,
+   "detail": "900"
+  },
+  {
+   "name": "mail reply while hidden (sent) via touch: nothing shown while hidden",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mail reply while hidden (sent) via touch: honoured on return (its words, not the timeout's)",
+   "ok": true,
+   "detail": "[(2000, 0, '내일 아침, 이메일로 찾아갈게요.')]"
+  },
+  {
+   "name": "mail reply while hidden (sent) via touch: 계속 900 shown ms after return",
+   "ok": true,
+   "detail": "900"
+  },
+  {
+   "name": "repeat: double click on 계속 (steps 1-4) moves one step each",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5]"
+  },
+  {
+   "name": "repeat: double click on 받기 + two more submits send one mail",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "repeat: double click on step 5 계속 moves one step",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5, 6]"
+  },
+  {
+   "name": "repeat: double click on 홈으로 goes home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "repeat: journal has one entry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "repeat: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "repeat: Enter, Enter, Space on 계속 / double click on 건너뛰기: one step each, no mail",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5, 6]"
+  },
+  {
+   "name": "repeat: Enter twice on 홈으로 goes home once",
+   "ok": true,
+   "detail": "['home']"
+  },
+  {
+   "name": "repeat (keyboard): no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "repeat: skip during a pending mail reply, then the reply: one step 6, no extra 계속",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5, 6]"
+  }
+ ],
+ "summary": {
+  "hide_cases": 28,
+  "baseline": {
+   "normal": {
+    "1": [
+     [
+      "in",
+      0
+     ],
+     [
+      "live",
+      0
+     ],
+     [
+      "live",
+      1400
+     ],
+     [
+      "whole",
+      1400
+     ],
+     [
+      "cont",
+      4000
+     ]
+    ],
+    "2": [
+     [
+      "build",
+      700
+     ],
+     [
+      "in",
+      717
+     ],
+     [
+      "live",
+      717
+     ],
+     [
+      "live",
+      717
+     ],
+     [
+      "tools",
+      2900
+     ],
+     [
+      "cont",
+      3300
+     ]
+    ],
+    "3": [
+     [
+      "build",
+      700
+     ],
+     [
+      "in",
+      721
+     ],
+     [
+      "live",
+      721
+     ],
+     [
+      "live",
+      721
+     ],
+     [
+      "cont",
+      3100
+     ]
+    ],
+    "4": [
+     [
+      "build",
+      700
+     ],
+     [
+      "in",
+      717
+     ],
+     [
+      "live",
+      717
+     ],
+     [
+      "live",
+      717
+     ],
+     [
+      "cont",
+      2500
+     ]
+    ],
+    "5": [
+     [
+      "build",
+      700
+     ],
+     [
+      "in",
+      721
+     ],
+     [
+      "live",
+      721
+     ],
+     [
+      "live",
+      721
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "note",
+      1500
+     ],
+     [
+      "cont",
+      2400
+     ]
+    ],
+    "6": [
+     [
+      "build",
+      700
+     ],
+     [
+      "line",
+      701
+     ],
+     [
+      "line",
+      701
+     ],
+     [
+      "in",
+      729
+     ],
+     [
+      "live",
+      761
+     ],
+     [
+      "line",
+      3301
+     ],
+     [
+      "line",
+      3301
+     ],
+     [
+      "live",
+      3361
+     ],
+     [
+      "cont",
+      5601
+     ]
+    ]
+   },
+   "reduced": {
+    "1": [
+     [
+      "in",
+      0
+     ],
+     [
+      "live",
+      0
+     ],
+     [
+      "live",
+      697
+     ],
+     [
+      "whole",
+      697
+     ],
+     [
+      "cont",
+      1999
+     ]
+    ],
+    "2": [
+     [
+      "build",
+      350
+     ],
+     [
+      "in",
+      381
+     ],
+     [
+      "live",
+      381
+     ],
+     [
+      "live",
+      381
+     ],
+     [
+      "tools",
+      1450
+     ],
+     [
+      "cont",
+      1650
+     ]
+    ],
+    "3": [
+     [
+      "build",
+      350
+     ],
+     [
+      "in",
+      371
+     ],
+     [
+      "live",
+      371
+     ],
+     [
+      "live",
+      371
+     ],
+     [
+      "cont",
+      1550
+     ]
+    ],
+    "4": [
+     [
+      "build",
+      350
+     ],
+     [
+      "in",
+      381
+     ],
+     [
+      "live",
+      381
+     ],
+     [
+      "live",
+      381
+     ],
+     [
+      "cont",
+      1250
+     ]
+    ],
+    "5": [
+     [
+      "build",
+      350
+     ],
+     [
+      "in",
+      371
+     ],
+     [
+      "live",
+      371
+     ],
+     [
+      "live",
+      371
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "live",
+      1500
+     ],
+     [
+      "note",
+      1500
+     ],
+     [
+      "cont",
+      1950
+     ]
+    ],
+    "6": [
+     [
+      "build",
+      350
+     ],
+     [
+      "line",
+      351
+     ],
+     [
+      "line",
+      351
+     ],
+     [
+      "in",
+      381
+     ],
+     [
+      "live",
+      411
+     ],
+     [
+      "line",
+      1651
+     ],
+     [
+      "line",
+      1651
+     ],
+     [
+      "live",
+      1711
+     ],
+     [
+      "cont",
+      3251
+     ]
+    ]
+   }
+  },
+  "announce": {
+   "normal": [
+    [
+     1,
+     "s9",
+     "도착했습니다."
+    ],
+    [
+     1,
+     "s9",
+     "당신은 새로운 Verse에 착륙했습니다."
+    ],
+    [
+     2,
+     "s9",
+     "오늘의 확언"
+    ],
+    [
+     2,
+     "s9",
+     "오늘 하루를 지나온 것만으로 충분합니다."
+    ],
+    [
+     3,
+     "s9",
+     "미래의 나로부터"
+    ],
+    [
+     3,
+     "s9",
+     "오늘 하루도 잘 지나왔어요. 고마워요."
+    ],
+    [
+     4,
+     "s9",
+     "내일의 작은 이동"
+    ],
+    [
+     4,
+     "s9",
+     "내일, 떠오른 생각 하나를 메모에 적어보세요"
+    ],
+    [
+     5,
+     "s9",
+     "아침 도착 리포트 받기"
+    ],
+    [
+     5,
+     "s9",
+     "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요."
+    ],
+    [
+     5,
+     "status",
+     "준비 중"
+    ],
+    [
+     5,
+     "status",
+     "이메일은 이 기기에 기억해 둘게요."
+    ],
+    [
+     6,
+     "core",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요."
+    ],
+    [
+     6,
+     "core",
+     "눈을 감으면, 여행은 계속됩니다."
+    ]
+   ],
+   "reduced": [
+    [
+     1,
+     "s9",
+     "도착했습니다."
+    ],
+    [
+     1,
+     "s9",
+     "당신은 새로운 Verse에 착륙했습니다."
+    ],
+    [
+     2,
+     "s9",
+     "오늘의 확언"
+    ],
+    [
+     2,
+     "s9",
+     "당신이 쉬는 동안에도 좋은 흐름은 계속 이어집니다."
+    ],
+    [
+     3,
+     "s9",
+     "미래의 나로부터"
+    ],
+    [
+     3,
+     "s9",
+     "서두르지 않아도 돼요. 나는 여기서 당신을 기다리고 있어요."
+    ],
+    [
+     4,
+     "s9",
+     "내일의 작은 이동"
+    ],
+    [
+     4,
+     "s9",
+     "내일, 물 한 잔을 천천히 마시며 하루를 시작해보세요"
+    ],
+    [
+     5,
+     "s9",
+     "아침 도착 리포트 받기"
+    ],
+    [
+     5,
+     "s9",
+     "이메일과 오늘 밤의 종류·탈것·작은 이동은 아침 메일 발송에만 쓰고, 수신을 거부하면 지워요. 동의하지 않아도 앱은 그대로 쓸 수 있어요. 만 14세 이상만 신청할 수 있어요."
+    ],
+    [
+     5,
+     "status",
+     "준비 중"
+    ],
+    [
+     5,
+     "status",
+     "이메일은 이 기기에 기억해 둘게요."
+    ],
+    [
+     6,
+     "core",
+     "이제 편안히 쉬어도 됩니다. 좋은 밤. 내일 다시 만나요."
+    ],
+    [
+     6,
+     "core",
+     "눈을 감으면, 여행은 계속됩니다."
+    ]
+   ]
+  }
+ }
+}

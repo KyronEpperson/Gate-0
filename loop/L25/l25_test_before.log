@@ -1,0 +1,41 @@
+  FAIL audio: handle has stop/pause/resume
+  FAIL audio: playing is a read-only getter, true while playing
+  FAIL audio: pause() pauses the element at 1000 ms (1000)
+  FAIL audio: 30 s later still at the same currentTime (31000)
+  FAIL audio: resume() returns a promise or undefined, no throw
+  FAIL audio: resume plays on from the same point (31100, rewinds 0, made 1)
+  FAIL audio: repeated pause/resume are no-ops (plays 1, pauses 0)
+  FAIL audio: after stop(), playing false and pause/resume are no-ops
+  FAIL audio: s8's soundHold works through h.pause/h.resume with no captured element (600 -> 30700)
+  FAIL audio: no file -> silent handle, pause/resume exist, are no-ops, resume returns undefined
+  FAIL audio: crashed: h3.pause is not a function
+  FAIL slots: url('wormhole','image') is null when only the sound exists (w.mp3)
+  FAIL slots: url('terminal','audio') is null
+  FAIL slots: imageSlot('wormhole') is null with only an mp3 (never a sound in a picture slot)
+  FAIL nav: hidden 30 s at 200 ms: leave fade held at 200 ms (finished 550)
+  FAIL nav: the leaving screen is still there while hidden
+  FAIL nav: B not mounted while hidden (mounted 1)
+  FAIL nav: on return the leave fade plays on
+  FAIL nav: B mounts after the 350 ms of fade left (350 ms after return)
+  FAIL nav: B's enter fade has run 300 ms (700)
+  FAIL nav: hidden 30 s mid-enter: fade held at 300 ms (finished 700)
+  FAIL nav: enter fade continues from where it was (700)
+  FAIL watchdog: does not fire during 30 s hidden (C mounted 1)
+  FAIL watchdog: rescues the stuck navigation at 3 s of shown time (screen C not mounted after 3000 ms)
+  FAIL slot load: starts hidden, data-g0-slot=loading ({"st":null,"kids":[null,null]})
+  FAIL slot load: shown once loaded at 10 ms, at once (no fade when within 150 ms) (null, ,)
+  FAIL slot load: layer.loaded resolves
+  FAIL slot load: no failure later
+  FAIL slot 404: starts hidden
+  FAIL slot 404: on the error it removes itself, data-g0-slot=failed (null)
+  FAIL slot 404: failed resolves {reason:error}, onfail('error') once (null[])
+  FAIL slot 404: nothing of the layer is left on the screen
+  FAIL slot slow 3 s: hidden until 3 s, then fades in (null, ,)
+  FAIL slot slow 3 s: no timeout afterwards
+  FAIL slot slow 6 s: at 4 s removed, failed {reason:timeout}, onfail once (null, [])
+  FAIL slot slow 6 s: late load at 6 s puts it back at its place, data-g0-slot=loaded (null, index 0)
+  FAIL slot slow 6 s: the late load fades in
+  FAIL slot slow 6 s: onfail not called again
+  FAIL slot: the 4 s limit counts shown time only (30 s hidden did not count)
+  FAIL slot: after unmount, no load/fail handling (null)
+l25_test: 16 passed, 40 failed

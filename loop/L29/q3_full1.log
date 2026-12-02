@@ -1,0 +1,46 @@
+regress: 18 checks on /home/claude/gate0_app/loop/L29/index.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29/rlogs/full1
+  L23            ok    493.7s       354/0  (expected 354/0) 
+  L13            FAIL  832.7s      1077/5  (expected 1082/0) exit 1; counts 1077/5 != expected 1082/0
+  L26            ok    939.8s       560/0  (expected 560/0) 
+  L07            ok    700.3s        96/0  (expected 96/0) 
+  L12            ok    253.2s       507/0  (expected 507/0) 
+  L16            FAIL  293.7s     1710/23  (expected 1733/0) exit 1; counts 1710/23 != expected 1733/0
+  L17            ok    337.0s       223/0  (expected 223/0) 
+  L24            ok    199.2s       181/0  (expected 181/0) 
+  L11            ok     93.6s        79/0  (expected 79/0) 
+  L27:3          ok     82.4s        21/0  (expected 21/0) 
+  L27:5          ok     48.7s        14/0  (expected 14/0) 
+  L27:edge       ok     86.2s        16/0  (expected 16/0) 
+  L09            ok    362.9s       171/0  (expected 171/0) 
+  L15            ok     34.8s        84/0  (expected 84/0) 
+  L27:shots      ok    129.3s        12/0  (expected 12/0) 
+  L19            ok     64.5s       147/0  (expected 147/0) 
+  L27:merged     FAIL   40.0s         5/1  (expected 6/0) exit 1; counts 5/1 != expected 6/0
+  L27:4          ok     28.7s         8/0  (expected 8/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L07            s4 hold                   96/0          96/0   700.3  PASS
+L09            s5 beats hold            171/0         171/0   362.9  PASS
+L11            s9 journal entry          79/0          79/0    93.6  PASS
+L12            focus on screen change   507/0         507/0   253.2  PASS
+L13            s7 ride holds           1082/0        1077/5   832.7  FAIL exit 1; counts 1077/5 != expected 1082/0
+L15            s5 focus per step         84/0          84/0    34.8  PASS
+L16            s7 card text sizes      1733/0       1710/23   293.7  FAIL exit 1; counts 1710/23 != expected 1733/0
+L17            s9 beats hold            223/0         223/0   337.0  PASS
+L19            records focus, fold      147/0         147/0    64.5  PASS
+L23            s8 wormhole holds        354/0         354/0   493.7  PASS
+L24            entrance and home        181/0         181/0   199.2  PASS
+L26            s7 card over pictures    560/0         560/0   939.8  PASS
+L27:merged     text over pictures         6/0           5/1    40.0  FAIL exit 1; counts 5/1 != expected 6/0
+L27:3          text over pictures        21/0          21/0    82.4  PASS
+L27:4          text over pictures         8/0           8/0    28.7  PASS
+L27:5          text over pictures        14/0          14/0    48.7  PASS
+L27:edge       text over pictures        16/0          16/0    86.2  PASS
+L27:shots      text over pictures        12/0          12/0   129.3  PASS
+
+regress: 15/18 checks match the manifest, 5265 assertions passed, wall 2517 s (jobs 2)
+FAIL L13: exit 1; counts 1077/5 != expected 1082/0 (log /home/claude/gate0_app/loop/L29/rlogs/full1/L13.log)
+FAIL L16: exit 1; counts 1710/23 != expected 1733/0 (log /home/claude/gate0_app/loop/L29/rlogs/full1/L16.log)
+FAIL L27:merged: exit 1; counts 5/1 != expected 6/0 (log /home/claude/gate0_app/loop/L29/rlogs/full1/L27-merged.log)

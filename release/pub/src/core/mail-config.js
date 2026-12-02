@@ -8,7 +8,8 @@
 
    Gate0.config.mailSend(email, merge) -> Promise<{status:"sent"|"pending"|"error", ...}>
      - empty settings: resolves {status:"pending"} at once, without touching the network
-     - never throws, never rejects, gives up after 8 seconds
+     - never throws, never rejects, gives up after 8 seconds of time the page is shown (the clock
+       stops while the phone is locked or the tab is hidden; a reply that arrives meanwhile still wins)
      - an address already on the list resolves {status:"sent", already:true}; Mailchimp's form does
        NOT update that person's STATE / VEHICLE / ACTION (see docs/mailchimp_setup.md, "한계") */
 (function () {
@@ -53,6 +54,44 @@
     return { url: url, u: u, id: id };
   }
 
+  // The give-up clock. It counts only while the page is shown: Gate0.ui.later(..., {pausable:true})
+  // when the core has it, else a plain timer. The core clears a screen's timers when that screen
+  // leaves; if that happens mid-request (nobody is waiting on this screen any more), a plain timer
+  // with the full time takes over so the request still ends. Returns stop().
+  function giveUpClock(fn, ms) {
+    var ui = G.ui, h = null, watch = null, stopped = false, scope = null, screen = null;
+    function plain() { h = setTimeout(fn, ms); }
+    if (ui && typeof ui.later === "function") {
+      try {
+        scope = typeof G._scope === "function" ? G._scope() : null;
+        screen = typeof G.current === "function" ? G.current() : null;
+        h = ui.later(fn, ms, { pausable: true });
+      } catch (e) { h = null; }
+    }
+    if (h == null) plain();
+    else {
+      var gone = function () {
+        if (scope && typeof scope === "object" && "dead" in scope) return !!scope.dead;
+        return typeof G.current === "function" && G.current() !== screen;
+      };
+      var check = function () {
+        watch = null;
+        if (stopped) return;
+        if (gone()) { h = null; plain(); return; }
+        watch = setTimeout(check, 1000);
+      };
+      watch = setTimeout(check, 1000);
+    }
+    return function stop() {
+      stopped = true;
+      if (watch) { clearTimeout(watch); watch = null; }
+      if (h == null) return;
+      if (typeof h === "object") { try { if (ui && ui.cancel) ui.cancel(h); else if (h.cancel) h.cancel(); } catch (e) {} }
+      else clearTimeout(h);
+      h = null;
+    };
+  }
+
   function cleanMsg(m) {
     return str(m).replace(/<[^>]*>/g, "").replace(/^\d+\s*-\s*/, "").slice(0, 200);
   }
@@ -63,7 +102,7 @@
       function finish(res) {
         if (done) return;
         done = true;
-        if (timer) clearTimeout(timer);
+        if (timer) { timer(); timer = null; }
         if (cb) { try { delete window[cb]; } catch (e) { window[cb] = undefined; } }
         if (script && script.parentNode) { try { script.parentNode.removeChild(script); } catch (e) {} }
         resolve(res);
@@ -98,7 +137,7 @@
         };
         url.searchParams.set("c", cb);
 
-        timer = setTimeout(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
+        timer = giveUpClock(function () { finish({ status: "error", reason: "timeout" }); }, TIMEOUT_MS);
         script = document.createElement("script");
         script.async = true;
         script.onerror = function () { finish({ status: "error", reason: "network" }); };

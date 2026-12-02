@@ -4,3 +4,8 @@ loop/*/shots/
 *.png
 dist/
 site/
+
+__pycache__/
+*.pyc
+loop/batch*/
+loop/_cancelled/

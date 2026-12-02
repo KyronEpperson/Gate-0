@@ -1,0 +1,1340 @@
+{
+ "groups": [
+  {
+   "owner": "src/screens/s7.js",
+   "check": "crop",
+   "screen": "s7",
+   "sel": "s7-front canvas (ride-*)",
+   "text": "",
+   "note": "subject box cut by the cover fit",
+   "sev": 35,
+   "worst": {
+    "check": "crop",
+    "sev": 35,
+    "variant": "wide",
+    "size": "320x568",
+    "state": "s7 face-down",
+    "screen": "s7",
+    "owner": "src/screens/s7.js",
+    "sel": "s7-front canvas (ride-train)",
+    "text": "",
+    "numbers": {
+     "visible": 0.74,
+     "lostPct": 26.0,
+     "picture": [
+      1800,
+      600
+     ],
+     "canvas": [
+      205,
+      308
+     ]
+    },
+    "crop": "shots/crops/s7_face-down__320x568__crop__6d81804c.png",
+    "note": "subject box cut by the cover fit"
+   },
+   "variants": [
+    "wide"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 face-down",
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 51.0,
+   "n": 14
+  },
+  {
+   "owner": "src/screens/s7.js",
+   "check": "crop",
+   "screen": "s7",
+   "sel": "s7-back canvas (card-back)",
+   "text": "",
+   "note": "subject box cut by the cover fit",
+   "sev": 35,
+   "worst": {
+    "check": "crop",
+    "sev": 35,
+    "variant": "wide",
+    "size": "320x568",
+    "state": "s7 face-down",
+    "screen": "s7",
+    "owner": "src/screens/s7.js",
+    "sel": "s7-back canvas (card-back)",
+    "text": "",
+    "numbers": {
+     "visible": 0.74,
+     "lostPct": 26.0,
+     "picture": [
+      1800,
+      600
+     ],
+     "canvas": [
+      205,
+      308
+     ]
+    },
+    "crop": "shots/crops/s7_face-down__320x568__crop__6d81804c.png",
+    "note": "subject box cut by the cover fit"
+   },
+   "variants": [
+    "wide"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 face-down",
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 51.0,
+   "n": 14
+  }
+ ],
+ "failures": [],
+ "text": {
+  "boxes": 98,
+  "over": 60,
+  "unsynced": 0
+ },
+ "stats": {
+  "slots": 0,
+  "draws": 258,
+  "cards": 0,
+  "fallback": 28,
+  "slowStates": [
+   "s7 face-down @ 320x568: card-back pending",
+   "s7 revealed-comet @ 320x568: card-back pending, ride-comet pending",
+   "s7 revealed-elevator @ 320x568: card-back arrived, ride-elevator pending",
+   "s7 revealed-ferry @ 320x568: card-back pending, ride-ferry pending",
+   "s7 revealed-liner @ 320x568: card-back arrived, ride-liner pending",
+   "s7 revealed-mist @ 320x568: card-back arrived, ride-mist pending",
+   "s7 revealed-train @ 320x568: card-back pending, ride-train pending",
+   "s7 face-down @ 390x844: card-back pending",
+   "s7 revealed-comet @ 390x844: card-back pending, ride-comet pending",
+   "s7 revealed-elevator @ 390x844: card-back arrived, ride-elevator pending",
+   "s7 revealed-ferry @ 390x844: card-back pending, ride-ferry pending",
+   "s7 revealed-liner @ 390x844: card-back arrived, ride-liner pending",
+   "s7 revealed-mist @ 390x844: card-back arrived, ride-mist pending",
+   "s7 revealed-train @ 390x844: card-back pending, ride-train pending"
+  ],
+  "staleRaw": []
+ },
+ "pageSizes": {
+  "none": 348975,
+  "bright": 349216,
+  "dark": 349194,
+  "white": 349205,
+  "black": 349205,
+  "wide": 349194,
+  "tall": 349194,
+  "small": 349205,
+  "large": 349205,
+  "embed": 1396939,
+  "cors": 349513,
+  "nocors": 349535,
+  "missing": 349227,
+  "slow": 349271
+ },
+ "head": "0c9c37d",
+ "staleRaw": [],
+ "timing": {
+  "locked": 58.00931143760681,
+  "wait": 325.2824990749359,
+  "skipped": 16,
+  "ran": 12,
+  "wallS": 385
+ },
+ "coverage": [
+  [
+   "black",
+   "s7 face-down",
+   "320x568",
+   "shots/black/s7_face-down__320x568.png"
+  ],
+  [
+   "black",
+   "s7 face-down",
+   "390x844",
+   "shots/black/s7_face-down__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/black/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/black/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/black/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/black/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/black/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/black/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/black/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/black/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/black/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/black/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-train",
+   "320x568",
+   "shots/black/s7_revealed-train__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-train",
+   "390x844",
+   "shots/black/s7_revealed-train__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 face-down",
+   "320x568",
+   "shots/bright/s7_face-down__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 face-down",
+   "390x844",
+   "shots/bright/s7_face-down__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/bright/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/bright/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/bright/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/bright/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/bright/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/bright/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/bright/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/bright/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/bright/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/bright/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-train",
+   "320x568",
+   "shots/bright/s7_revealed-train__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-train",
+   "390x844",
+   "shots/bright/s7_revealed-train__390x844.png"
+  ],
+  [
+   "cors",
+   "s7 face-down",
+   "320x568",
+   "shots/cors/s7_face-down__320x568.png"
+  ],
+  [
+   "cors",
+   "s7 face-down",
+   "390x844",
+   "shots/cors/s7_face-down__390x844.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/cors/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/cors/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/cors/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/cors/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/cors/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/cors/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/cors/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/cors/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/cors/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/cors/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-train",
+   "320x568",
+   "shots/cors/s7_revealed-train__320x568.png"
+  ],
+  [
+   "cors",
+   "s7 revealed-train",
+   "390x844",
+   "shots/cors/s7_revealed-train__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 face-down",
+   "320x568",
+   "shots/dark/s7_face-down__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 face-down",
+   "390x844",
+   "shots/dark/s7_face-down__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/dark/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/dark/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/dark/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/dark/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/dark/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/dark/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/dark/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/dark/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/dark/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/dark/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-train",
+   "320x568",
+   "shots/dark/s7_revealed-train__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-train",
+   "390x844",
+   "shots/dark/s7_revealed-train__390x844.png"
+  ],
+  [
+   "embed",
+   "s7 face-down",
+   "320x568",
+   "shots/embed/s7_face-down__320x568.png"
+  ],
+  [
+   "embed",
+   "s7 face-down",
+   "390x844",
+   "shots/embed/s7_face-down__390x844.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/embed/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/embed/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/embed/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/embed/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/embed/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/embed/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/embed/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/embed/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/embed/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/embed/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-train",
+   "320x568",
+   "shots/embed/s7_revealed-train__320x568.png"
+  ],
+  [
+   "embed",
+   "s7 revealed-train",
+   "390x844",
+   "shots/embed/s7_revealed-train__390x844.png"
+  ],
+  [
+   "large",
+   "s7 face-down",
+   "320x568",
+   "shots/large/s7_face-down__320x568.png"
+  ],
+  [
+   "large",
+   "s7 face-down",
+   "390x844",
+   "shots/large/s7_face-down__390x844.png"
+  ],
+  [
+   "large",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/large/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "large",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/large/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "large",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/large/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "large",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/large/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "large",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/large/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "large",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/large/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "large",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/large/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "large",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/large/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "large",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/large/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "large",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/large/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "large",
+   "s7 revealed-train",
+   "320x568",
+   "shots/large/s7_revealed-train__320x568.png"
+  ],
+  [
+   "large",
+   "s7 revealed-train",
+   "390x844",
+   "shots/large/s7_revealed-train__390x844.png"
+  ],
+  [
+   "missing",
+   "s7 face-down",
+   "320x568",
+   "shots/missing/s7_face-down__320x568.png"
+  ],
+  [
+   "missing",
+   "s7 face-down",
+   "390x844",
+   "shots/missing/s7_face-down__390x844.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/missing/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/missing/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/missing/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/missing/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/missing/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/missing/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/missing/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/missing/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/missing/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/missing/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-train",
+   "320x568",
+   "shots/missing/s7_revealed-train__320x568.png"
+  ],
+  [
+   "missing",
+   "s7 revealed-train",
+   "390x844",
+   "shots/missing/s7_revealed-train__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 face-down",
+   "320x568",
+   "shots/nocors/s7_face-down__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 face-down",
+   "390x844",
+   "shots/nocors/s7_face-down__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/nocors/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/nocors/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/nocors/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/nocors/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/nocors/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/nocors/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/nocors/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/nocors/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/nocors/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/nocors/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-train",
+   "320x568",
+   "shots/nocors/s7_revealed-train__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-train",
+   "390x844",
+   "shots/nocors/s7_revealed-train__390x844.png"
+  ],
+  [
+   "none",
+   "s7 face-down",
+   "320x568",
+   "shots/none/s7_face-down__320x568.png"
+  ],
+  [
+   "none",
+   "s7 face-down",
+   "390x844",
+   "shots/none/s7_face-down__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/none/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/none/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/none/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/none/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/none/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/none/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/none/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/none/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/none/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/none/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-train",
+   "320x568",
+   "shots/none/s7_revealed-train__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-train",
+   "390x844",
+   "shots/none/s7_revealed-train__390x844.png"
+  ],
+  [
+   "slow",
+   "s7 face-down",
+   "320x568",
+   "shots/slow/s7_face-down__320x568.png"
+  ],
+  [
+   "slow",
+   "s7 face-down",
+   "390x844",
+   "shots/slow/s7_face-down__390x844.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/slow/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/slow/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/slow/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/slow/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/slow/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/slow/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/slow/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/slow/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/slow/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/slow/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-train",
+   "320x568",
+   "shots/slow/s7_revealed-train__320x568.png"
+  ],
+  [
+   "slow",
+   "s7 revealed-train",
+   "390x844",
+   "shots/slow/s7_revealed-train__390x844.png"
+  ],
+  [
+   "small",
+   "s7 face-down",
+   "320x568",
+   "shots/small/s7_face-down__320x568.png"
+  ],
+  [
+   "small",
+   "s7 face-down",
+   "390x844",
+   "shots/small/s7_face-down__390x844.png"
+  ],
+  [
+   "small",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/small/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "small",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/small/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "small",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/small/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "small",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/small/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "small",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/small/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "small",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/small/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "small",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/small/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "small",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/small/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "small",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/small/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "small",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/small/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "small",
+   "s7 revealed-train",
+   "320x568",
+   "shots/small/s7_revealed-train__320x568.png"
+  ],
+  [
+   "small",
+   "s7 revealed-train",
+   "390x844",
+   "shots/small/s7_revealed-train__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 face-down",
+   "320x568",
+   "shots/tall/s7_face-down__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 face-down",
+   "390x844",
+   "shots/tall/s7_face-down__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/tall/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/tall/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/tall/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/tall/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/tall/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/tall/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/tall/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/tall/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/tall/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/tall/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-train",
+   "320x568",
+   "shots/tall/s7_revealed-train__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-train",
+   "390x844",
+   "shots/tall/s7_revealed-train__390x844.png"
+  ],
+  [
+   "white",
+   "s7 face-down",
+   "320x568",
+   "shots/white/s7_face-down__320x568.png"
+  ],
+  [
+   "white",
+   "s7 face-down",
+   "390x844",
+   "shots/white/s7_face-down__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/white/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/white/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/white/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/white/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/white/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/white/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/white/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/white/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/white/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/white/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-train",
+   "320x568",
+   "shots/white/s7_revealed-train__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-train",
+   "390x844",
+   "shots/white/s7_revealed-train__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 face-down",
+   "320x568",
+   "shots/wide/s7_face-down__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 face-down",
+   "390x844",
+   "shots/wide/s7_face-down__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/wide/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/wide/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/wide/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/wide/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/wide/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/wide/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/wide/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/wide/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/wide/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/wide/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-train",
+   "320x568",
+   "shots/wide/s7_revealed-train__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-train",
+   "390x844",
+   "shots/wide/s7_revealed-train__390x844.png"
+  ]
+ ]
+}

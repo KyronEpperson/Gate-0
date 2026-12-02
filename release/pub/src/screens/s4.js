@@ -2,7 +2,7 @@
    Her title and four nights from Gate0.copy.s4. Choosing one sets Gate0.session.night
    (plain | hopeful | heavy | wish), lights the chosen card at once and goes on with Gate0.next()
    after a short beat (L01: the choice must visibly register and always reach S5).
-   L07: the beat only counts while the page is shown. If the page is hidden, the phone locks or the
+   L07: the beat only counts while the page is shown (L21: through the core's ui.onAway / ui.away). If the page is hidden, the phone locks or the
    page goes into the back/forward cache during the beat, the card stays lit and, on return, the flow
    goes on after the time that was left (at least a short look at the lit card, never more than the
    beat), exactly once. */
@@ -40,18 +40,17 @@
       }
 
       // The beat after a choice. It runs only while the page is shown: hidden, frozen or cached time
-      // does not count. Every way back (visibilitychange, pageshow, focus, resume, a touch) re-arms it, so a
-      // browser that misses one of them still moves on; advance() runs at most once.
+      // does not count (the core's away state: ui.away / ui.onAway). On return the beat re-arms with what
+      // was left, but the lit card is seen again for at least BACK ms first; advance() runs at most once.
       var reduced = ui.reduced();
       var hold = (function () {
-        var left = reduced ? HOLD_REDUCED_MS : HOLD_MS;
-        var back = reduced ? BACK_REDUCED_MS : BACK_MS;
-        var timer = null, armedAt = 0, armedFor = 0, advanced = false;
+        var full = reduced ? HOLD_REDUCED_MS : HOLD_MS;
+        var left = full, back = reduced ? BACK_REDUCED_MS : BACK_MS;
+        var timer = null, armedAt = 0, advanced = false;
         function now() { return window.performance ? performance.now() : Date.now(); }
-        function hidden() { return !!document.hidden; }
         function arm(ms) {
           disarm();
-          armedAt = now(); armedFor = ms;
+          armedAt = now();
           timer = ui.later(advance, ms);
         }
         function disarm() {
@@ -66,25 +65,13 @@
           try { G.next(); } catch (e) { if (window.console) console.error("[Gate0] s4", e); }
           if (G.current() === "s4") G.go("s5"); // never left on S4 after a choice
         }
-        function away() { if (chosen && !advanced) disarm(); }
-        function returned() {
+        ui.onAway(function (away) {
           if (!chosen || advanced) return;
-          // Overdue (a timer that was frozen and has not fired yet) counts as no timer: re-arm.
-          if (timer != null && now() - armedAt <= armedFor + 50) return;
-          if (timer != null) { ui.cancel(timer); timer = null; left = 0; }
-          arm(Math.min(reduced ? HOLD_REDUCED_MS : HOLD_MS, Math.max(left, back)));
-        }
-        function onVis() { if (hidden()) away(); else returned(); }
-        function onResume() { if (!hidden()) returned(); }
-        function onHide() { away(); }
-        var subs = [[document, "visibilitychange", onVis], [document, "resume", onResume],
-                    [document, "freeze", onHide], [window, "pagehide", onHide],
-                    [window, "pageshow", returned], [window, "focus", returned],
-                    [document, "pointerdown", returned]];   // last resort: any touch on the page
-        subs.forEach(function (x) { x[0].addEventListener(x[1], x[2]); });
-        G._onUnmount(function () { subs.forEach(function (x) { x[0].removeEventListener(x[1], x[2]); }); });
-        // Chosen while already hidden: the beat starts when the page is shown again.
-        return { start: function () { if (!hidden()) arm(left); } };
+          if (away) disarm();
+          else arm(Math.min(full, Math.max(left, back)));
+        });
+        // Chosen while already away: the beat starts when the page is shown again.
+        return { start: function () { if (!ui.away()) arm(left); } };
       })();
 
       var box = ui.el("div", "s4-box");

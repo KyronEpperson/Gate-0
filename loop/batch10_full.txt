@@ -1,0 +1,45 @@
+waiting for /tmp/gate0.lock ...
+Gate 0 tests (full mode), logs in /tmp/gate0_run_all.ZbsK8y
+  copy_check       ... exit 0
+  node_check       ... exit 0
+  full_flow        ... exit 0
+  probe_built      ... exit 0
+  core             ... exit 0
+  entrance         ... exit 0
+  mind             ... exit 0
+  ride             ... exit 0
+  ride_copy        ... exit 0
+  records          ... exit 0
+  records_mail     ... exit 0
+  (port 8765 already serves this app folder; reusing it)
+  arrival          ... exit 0
+  s8direct         ... exit 0
+  layout_probe     ... exit 0
+  layout           ... exit 0
+  regress          ... exit 0
+  art              ... exit 1
+
+runner         status   secs  counts
+-------------- ------ ------  ----------------------------------------
+copy_check     PASS      0.1  strings 118, mismatches 0
+node_check     PASS      0.5  files 17, failed 0
+full_flow      PASS    332.8  passes 2, passes_ok 2, failures 0, script_errors 0
+probe_built    PASS     38.4  failures 0
+core           PASS    118.2  runs 6, failed 0
+entrance       PASS    177.8  cases 11, copy_strings 159, problems 0
+mind           PASS    105.0  checks 126, failed 0
+ride           PASS    257.3  failures 0
+ride_copy      PASS      0.2  strings 195, records 29
+records        PASS     47.5  checks 74, failed 0
+records_mail   PASS      8.2  checks 32, failed 0
+arrival        PASS    378.8  checks 265, failed 0
+s8direct       PASS     25.7  nights 2
+layout_probe   PASS     16.8  -
+layout         PASS    316.6  measurements 425, findings 206, new 0, worse 0, gone 0
+regress        PASS    329.0  matched 6, checks 6, assertions 1006, wall_s 329
+art            FAIL    246.1  states 420, findings 86, new 1, gone 0, not_driven 0
+
+FAIL art (/tmp/gate0_run_all.ZbsK8y/art.log):
+    NEW   nocors | s9 | s9 step-1-arrival | 390x844 | load | src/core/core.js | arrival slot | {"status": "failed net::ERR_FAILED", "decoded": [1200, 1600], "url": "http://127.0.0.1:8771/nocors/art/bright
+    art: FAIL
+16/17 runners passed. Summary: /home/claude/gate0_app/test/summary.json

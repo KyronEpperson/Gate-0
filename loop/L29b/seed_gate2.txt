@@ -1,0 +1,27 @@
+regress: 6 checks on /home/claude/gate0_app/loop/L29b/seed/s5nofocus.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29b/seed_gate2
+  L24            ok    201.5s       181/0  (expected 181/0) 
+  L12            FAIL  234.4s       508/0  (expected 507/0) counts 508/0 != expected 507/0
+  L15            FAIL   34.7s       12/72  (expected 84/0) exit 1; counts 12/72 != expected 84/0
+  L11            ok     95.0s        79/0  (expected 79/0) 
+  L27:4          ok     29.6s         8/0  (expected 8/0) 
+  L19            ok     63.9s       147/0  (expected 147/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L11            s9 journal entry          79/0          79/0    95.0  PASS
+L12            focus on screen change   507/0         508/0   234.4  FAIL counts 508/0 != expected 507/0
+L15            s5 focus per step         84/0         12/72    34.7  FAIL exit 1; counts 12/72 != expected 84/0
+L19            records focus, fold      147/0         147/0    63.9  PASS
+L24            entrance and home        181/0         181/0   201.5  PASS
+L27:4          text over pictures         8/0           8/0    29.6  PASS
+
+regress: 4/6 checks match the manifest, 935 assertions passed, wall 333 s (jobs 2)
+FAIL L12: counts 508/0 != expected 507/0 (log /home/claude/gate0_app/loop/L29b/seed_gate2/L12.log)
+FAIL L15: exit 1; counts 12/72 != expected 84/0 (log /home/claude/gate0_app/loop/L29b/seed_gate2/L15.log)
+regress gate: 4/6 units match (12 deep skipped, use --all)
+
+real	5m33.142s
+user	1m15.742s
+sys	0m19.953s
+exit 1

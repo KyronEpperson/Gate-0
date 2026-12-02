@@ -1,0 +1,9 @@
+  nocors        390x844  s9 step-1-arrival          texts  3 slots 0 draws 0
+  nocors        390x844  s9 step-2-affirmation      texts  6 slots 0 draws 0
+  nocors        390x844  s9 preview-share           texts  9 slots 0 draws 0
+  nocors        390x844  s9 preview-wallpaper       texts  9 slots 0 draws 0
+[wave 1/1] nocors 390x844 s9: 3 s
+[lock] held 3 s
+run: 1 job(s) run, 0 reused (--resume); locked work 3 s, lock wait 0 s
+report: /home/claude/gate0_app/loop/L28b/art_fault/work/report.txt  (2 issues)
+total 4 s

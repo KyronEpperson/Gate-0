@@ -1,0 +1,25 @@
+regress: 6 checks on /home/claude/gate0_app/loop/L29/seed/s7tag9.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29b/seed_gate
+  L24            ok    186.9s       181/0  (expected 181/0) 
+  L12            ok    218.3s       507/0  (expected 507/0) 
+  L15            ok     34.0s        84/0  (expected 84/0) 
+  L11            ok     94.5s        79/0  (expected 79/0) 
+  L27:4          ok     29.5s         8/0  (expected 8/0) 
+  L19            ok     63.8s       147/0  (expected 147/0) 
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L11            s9 journal entry          79/0          79/0    94.5  PASS
+L12            focus on screen change   507/0         507/0   218.3  PASS
+L15            s5 focus per step         84/0          84/0    34.0  PASS
+L19            records focus, fold      147/0         147/0    63.8  PASS
+L24            entrance and home        181/0         181/0   186.9  PASS
+L27:4          text over pictures         8/0           8/0    29.5  PASS
+
+regress: 6/6 checks match the manifest, 1006 assertions passed, wall 316 s (jobs 2)
+regress gate: 6/6 units match (12 deep skipped, use --all)
+
+real	5m16.187s
+user	1m11.410s
+sys	0m17.919s
+exit 0

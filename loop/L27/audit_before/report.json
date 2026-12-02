@@ -1,0 +1,1671 @@
+{
+ "groups": [
+  {
+   "owner": "src/core/core.css",
+   "check": "control-contrast",
+   "screen": "s9",
+   "sel": "button.g0-btn.g0-btn--text",
+   "text": "계속",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.css",
+    "sel": "button.g0-btn.g0-btn--text",
+    "text": "계속",
+    "numbers": {
+     "layer": 0.502,
+     "layerRange": [
+      0.494,
+      0.506
+     ],
+     "overPicturePct": 100,
+     "fontPx": 15,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 1.85,
+     "contrastMin": 1.83,
+     "color": [
+      201,
+      182,
+      228
+     ],
+     "alpha": 0.8,
+     "worstBehind": [
+      129,
+      129,
+      129
+     ],
+     "shadow": false,
+     "control": "button.g0-btn.g0-btn--text"
+    },
+    "crop": "shots/crops/s9_step-1-arrival__390x844__contrast__42533ef5.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright",
+    "dark"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 98.0,
+   "n": 4
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "control-contrast",
+   "screen": "home",
+   "sel": "button.g0-btn.g0-btn--primary.home__trip",
+   "text": "오늘 밤의 여행",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "home",
+    "screen": "home",
+    "owner": "src/core/core.css",
+    "sel": "button.g0-btn.g0-btn--primary.home__trip",
+    "text": "오늘 밤의 여행",
+    "numbers": {
+     "layer": 0.525,
+     "layerRange": [
+      0.518,
+      0.533
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 2.69,
+     "contrastMin": 2.66,
+     "color": [
+      244,
+      201,
+      93
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      124,
+      124,
+      124
+     ],
+     "shadow": false,
+     "control": "button.g0-btn.g0-btn--primary.home__trip"
+    },
+    "crop": "shots/crops/home__320x568__contrast__9097ca25.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "home"
+   ],
+   "score": 96.0,
+   "n": 2
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "control-contrast",
+   "screen": "home",
+   "sel": "button.g0-btn.g0-btn--text",
+   "text": "나의 여정 기록",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "home",
+    "screen": "home",
+    "owner": "src/core/core.css",
+    "sel": "button.g0-btn.g0-btn--text",
+    "text": "나의 여정 기록",
+    "numbers": {
+     "layer": 0.553,
+     "layerRange": [
+      0.545,
+      0.557
+     ],
+     "overPicturePct": 100,
+     "fontPx": 15,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 2.13,
+     "contrastMin": 2.11,
+     "color": [
+      201,
+      182,
+      228
+     ],
+     "alpha": 0.8,
+     "worstBehind": [
+      117,
+      117,
+      117
+     ],
+     "shadow": false,
+     "control": "button.g0-btn.g0-btn--text"
+    },
+    "crop": "shots/crops/home__320x568__contrast__480a9bf2.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "home"
+   ],
+   "score": 96.0,
+   "n": 4
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "control-contrast",
+   "screen": "s3",
+   "sel": "button.g0-btn.g0-btn--primary.s3-door",
+   "text": "문 열기",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/core/core.css",
+    "sel": "button.g0-btn.g0-btn--primary.s3-door",
+    "text": "문 열기",
+    "numbers": {
+     "layer": 0.522,
+     "layerRange": [
+      0.514,
+      0.525
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 2.66,
+     "contrastMin": 2.62,
+     "color": [
+      244,
+      201,
+      93
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      125,
+      125,
+      125
+     ],
+     "shadow": false,
+     "control": "button.g0-btn.g0-btn--primary.s3-door"
+    },
+    "crop": "shots/crops/s3_ready__390x844__contrast__816f03c9.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 96.0,
+   "n": 2
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "contrast",
+   "screen": "home",
+   "sel": "span.home__dot",
+   "text": "·",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "home",
+    "screen": "home",
+    "owner": "src/core/core.css",
+    "sel": "span.home__dot",
+    "text": "·",
+    "numbers": {
+     "layer": 0.557,
+     "layerRange": [
+      0.553,
+      0.565
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 1.65,
+     "contrastMin": 1.65,
+     "color": [
+      201,
+      182,
+      228
+     ],
+     "alpha": 0.5,
+     "worstBehind": [
+      115,
+      115,
+      115
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/home__390x844__contrast__3688d878.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright",
+    "dark"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "home"
+   ],
+   "score": 94.0,
+   "n": 4
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "contrast",
+   "screen": "s3",
+   "sel": "p.s3-say.s3-say--sub.s3-on",
+   "text": "마지막 출발 안내입니다.",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/core/core.css",
+    "sel": "p.s3-say.s3-say--sub.s3-on",
+    "text": "마지막 출발 안내입니다.",
+    "numbers": {
+     "layer": 0.467,
+     "layerRange": [
+      0.459,
+      0.475
+     ],
+     "overPicturePct": 100,
+     "fontPx": 15,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 1.86,
+     "contrastMin": 1.81,
+     "color": [
+      201,
+      182,
+      228
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      140,
+      140,
+      140
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/s3_ready__320x568__contrast__d02c2a92.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright",
+    "dark"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 94.0,
+   "n": 4
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "contrast",
+   "screen": "home",
+   "sel": "p.g0-sign.home__sign",
+   "text": "Gate 0",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "home",
+    "screen": "home",
+    "owner": "src/core/core.css",
+    "sel": "p.g0-sign.home__sign",
+    "text": "Gate 0",
+    "numbers": {
+     "layer": 0.431,
+     "layerRange": [
+      0.424,
+      0.439
+     ],
+     "overPicturePct": 100,
+     "fontPx": 28,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 1.95,
+     "contrastMin": 1.91,
+     "color": [
+      244,
+      201,
+      93
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      149,
+      149,
+      149
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/home__390x844__contrast__4197f9ca.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "home"
+   ],
+   "score": 92.0,
+   "n": 2
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "contrast",
+   "screen": "s3",
+   "sel": "p.s3-say.s3-on",
+   "text": "오늘 밤도 입장하시겠습니까?",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/core/core.css",
+    "sel": "p.s3-say.s3-on",
+    "text": "오늘 밤도 입장하시겠습니까?",
+    "numbers": {
+     "layer": 0.478,
+     "layerRange": [
+      0.471,
+      0.486
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 3.42,
+     "contrastMin": 3.33,
+     "color": [
+      251,
+      249,
+      246
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      137,
+      137,
+      137
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/s3_ready__320x568__contrast__970fe0ad.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 92.0,
+   "n": 2
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "contrast",
+   "screen": "s9",
+   "sel": "span.s9-part",
+   "text": "도착했습니다.",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.css",
+    "sel": "span.s9-part",
+    "text": "도착했습니다.",
+    "numbers": {
+     "layer": 0.459,
+     "layerRange": [
+      0.451,
+      0.467
+     ],
+     "overPicturePct": 100,
+     "fontPx": 22,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 3.33,
+     "contrastMin": 3.2,
+     "color": [
+      251,
+      249,
+      246
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      140,
+      140,
+      140
+     ],
+     "shadow": true,
+     "control": null
+    },
+    "crop": "shots/crops/s9_step-1-arrival__320x568__contrast__e83675f6.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 92.0,
+   "n": 4
+  },
+  {
+   "owner": "src/core/core.css",
+   "check": "contrast",
+   "screen": "s9",
+   "sel": "p",
+   "text": "도착했습니다.",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.css",
+    "sel": "p",
+    "text": "도착했습니다.",
+    "numbers": {
+     "layer": 0.396,
+     "layerRange": [
+      0.392,
+      0.404
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 2.64,
+     "contrastMin": 2.61,
+     "color": [
+      251,
+      249,
+      246
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      156,
+      156,
+      156
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/s9_step-1-arrival__320x568__contrast__a059c7a2.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 92.0,
+   "n": 3
+  },
+  {
+   "owner": "src/screens/s9.css",
+   "check": "contrast",
+   "screen": "s9",
+   "sel": "p",
+   "text": "도착했습니다.",
+   "note": "",
+   "sev": 88,
+   "worst": {
+    "check": "contrast",
+    "sev": 88,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/screens/s9.css",
+    "sel": "p",
+    "text": "도착했습니다.",
+    "numbers": {
+     "layer": 0.392,
+     "layerRange": [
+      0.388,
+      0.4
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "text",
+     "picture": "bright",
+     "contrastP2": 2.61,
+     "contrastMin": 2.58,
+     "color": [
+      251,
+      249,
+      246
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      157,
+      157,
+      157
+     ],
+     "shadow": false,
+     "control": null
+    },
+    "crop": "shots/crops/s9_step-1-arrival__390x844__contrast__14de0f65.png",
+    "note": ""
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 92.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s9.css",
+   "check": "layer",
+   "screen": "s9",
+   "sel": "p",
+   "text": "도착했습니다.",
+   "note": "dark layer weaker than 40%",
+   "sev": 85,
+   "worst": {
+    "check": "layer",
+    "sev": 85,
+    "variant": "bright",
+    "size": "390x844",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/screens/s9.css",
+    "sel": "p",
+    "text": "도착했습니다.",
+    "numbers": {
+     "layer": 0.392,
+     "layerRange": [
+      0.388,
+      0.4
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "text",
+     "rule": "black 40-60%"
+    },
+    "crop": "shots/crops/s9_step-1-arrival__390x844__layer__e252821f.png",
+    "note": "dark layer weaker than 40%"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 89.0,
+   "n": 1
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "slow-preview",
+   "screen": "s9",
+   "sel": "share canvas",
+   "text": "",
+   "note": "the preview waits for the arrival file",
+   "sev": 75,
+   "worst": {
+    "check": "slow-preview",
+    "sev": 75,
+    "variant": "slow",
+    "size": "320x568",
+    "state": "s9 preview-share",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "share canvas",
+    "text": "",
+    "numbers": {
+     "tapToPreviewMs": 2889
+    },
+    "crop": "shots/crops/s9_preview-share__320x568__card__a0adeb1b.png",
+    "note": "the preview waits for the arrival file"
+   },
+   "variants": [
+    "slow"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-share"
+   ],
+   "score": 79.0,
+   "n": 2
+  },
+  {
+   "owner": "src/core/core.js",
+   "check": "fallback-stars",
+   "screen": "s9",
+   "sel": "star background",
+   "text": "the slot's dark layer stays over the stars when the file fails or is still loading",
+   "note": "stars dimmed or switched off while the picture is missing",
+   "sev": 70,
+   "worst": {
+    "check": "fallback-stars",
+    "sev": 70,
+    "variant": "missing",
+    "size": "320x568",
+    "state": "s9 step-1-arrival",
+    "screen": "s9",
+    "owner": "src/core/core.js",
+    "sel": "star background",
+    "text": "the slot's dark layer stays over the stars when the file fails or is still loading",
+    "numbers": {
+     "starPixels": 69,
+     "withoutPictures": 366,
+     "pct": 19
+    },
+    "crop": "shots/crops/s9_step-1-arrival__320x568__fallback-stars__5f4bd1e8.png",
+    "note": "stars dimmed or switched off while the picture is missing"
+   },
+   "variants": [
+    "missing",
+    "slow"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 step-1-arrival"
+   ],
+   "score": 76.0,
+   "n": 4
+  },
+  {
+   "owner": "src/screens/s3.js",
+   "check": "fallback-stars",
+   "screen": "s3",
+   "sel": "star background",
+   "text": "s3.js switches the stars off 900 ms after mount whenever the slot has a URL, whether or not the file loads",
+   "note": "stars dimmed or switched off while the picture is missing",
+   "sev": 70,
+   "worst": {
+    "check": "fallback-stars",
+    "sev": 70,
+    "variant": "missing",
+    "size": "390x844",
+    "state": "s3 ready",
+    "screen": "s3",
+    "owner": "src/screens/s3.js",
+    "sel": "star background",
+    "text": "s3.js switches the stars off 900 ms after mount whenever the slot has a URL, whether or not the file loads",
+    "numbers": {
+     "starPixels": 397,
+     "withoutPictures": 1780,
+     "pct": 22
+    },
+    "crop": "shots/crops/s3_ready__390x844__fallback-stars__89faead0.png",
+    "note": "stars dimmed or switched off while the picture is missing"
+   },
+   "variants": [
+    "missing",
+    "slow"
+   ],
+   "sizes": [
+    "390x844"
+   ],
+   "states": [
+    "s3 ready"
+   ],
+   "score": 76.0,
+   "n": 2
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "share canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "note": "",
+   "sev": 50,
+   "worst": {
+    "check": "brand-contrast",
+    "sev": 50,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s9 preview-share",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "share canvas brand mark",
+    "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+    "numbers": {
+     "contrastP98": 1.94,
+     "behindP98": [
+      127,
+      127,
+      127
+     ]
+    },
+    "crop": "shots/bright/s9_preview-share__320x568__canvas-share.png",
+    "note": ""
+   },
+   "variants": [
+    "bright",
+    "cors",
+    "embed",
+    "slow"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-share"
+   ],
+   "score": 60.0,
+   "n": 8
+  },
+  {
+   "owner": "src/screens/s9.js",
+   "check": "brand-contrast",
+   "screen": "s9",
+   "sel": "wallpaper canvas brand mark",
+   "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+   "note": "",
+   "sev": 50,
+   "worst": {
+    "check": "brand-contrast",
+    "sev": 50,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s9 preview-wallpaper",
+    "screen": "s9",
+    "owner": "src/screens/s9.js",
+    "sel": "wallpaper canvas brand mark",
+    "text": "GATE 0 mark (--text2 at 85%) on the 50% scrim",
+    "numbers": {
+     "contrastP98": 1.94,
+     "behindP98": [
+      127,
+      127,
+      127
+     ]
+    },
+    "crop": "shots/bright/s9_preview-wallpaper__320x568__canvas-wallpaper.png",
+    "note": ""
+   },
+   "variants": [
+    "bright",
+    "cors",
+    "embed",
+    "slow"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s9 preview-wallpaper"
+   ],
+   "score": 60.0,
+   "n": 8
+  }
+ ],
+ "failures": [],
+ "text": {
+  "boxes": 80,
+  "over": 26,
+  "unsynced": 0
+ },
+ "stats": {
+  "slots": 42,
+  "draws": 56,
+  "cards": 32,
+  "fallback": 24,
+  "slowStates": [
+   "home @ 320x568: home pending",
+   "s3 ready @ 320x568: terminal pending",
+   "s9 preview-share @ 320x568: arrival arrived",
+   "s9 preview-wallpaper @ 320x568: arrival arrived",
+   "s9 step-1-arrival @ 320x568: arrival pending",
+   "s9 step-2-affirmation @ 320x568: arrival pending",
+   "home @ 390x844: home pending",
+   "s3 ready @ 390x844: terminal pending",
+   "s9 preview-share @ 390x844: arrival arrived",
+   "s9 preview-wallpaper @ 390x844: arrival arrived",
+   "s9 step-1-arrival @ 390x844: arrival pending",
+   "s9 step-2-affirmation @ 390x844: arrival pending"
+  ],
+  "staleRaw": []
+ },
+ "pageSizes": null,
+ "head": "0c9c37d",
+ "staleRaw": [],
+ "timing": {
+  "wallS": 0
+ },
+ "coverage": [
+  [
+   "black",
+   "home",
+   "320x568",
+   "shots/black/home__320x568.png"
+  ],
+  [
+   "black",
+   "home",
+   "390x844",
+   "shots/black/home__390x844.png"
+  ],
+  [
+   "black",
+   "s3 ready",
+   "320x568",
+   "shots/black/s3_ready__320x568.png"
+  ],
+  [
+   "black",
+   "s3 ready",
+   "390x844",
+   "shots/black/s3_ready__390x844.png"
+  ],
+  [
+   "black",
+   "s9 preview-share",
+   "320x568",
+   "shots/black/s9_preview-share__320x568.png"
+  ],
+  [
+   "black",
+   "s9 preview-share",
+   "390x844",
+   "shots/black/s9_preview-share__390x844.png"
+  ],
+  [
+   "black",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/black/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "black",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/black/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "black",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/black/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "black",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/black/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "black",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/black/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "black",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/black/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "bright",
+   "home",
+   "320x568",
+   "shots/bright/home__320x568.png"
+  ],
+  [
+   "bright",
+   "home",
+   "390x844",
+   "shots/bright/home__390x844.png"
+  ],
+  [
+   "bright",
+   "s3 ready",
+   "320x568",
+   "shots/bright/s3_ready__320x568.png"
+  ],
+  [
+   "bright",
+   "s3 ready",
+   "390x844",
+   "shots/bright/s3_ready__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 preview-share",
+   "320x568",
+   "shots/bright/s9_preview-share__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 preview-share",
+   "390x844",
+   "shots/bright/s9_preview-share__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/bright/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/bright/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/bright/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/bright/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "bright",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/bright/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "bright",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/bright/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "cors",
+   "home",
+   "320x568",
+   "shots/cors/home__320x568.png"
+  ],
+  [
+   "cors",
+   "home",
+   "390x844",
+   "shots/cors/home__390x844.png"
+  ],
+  [
+   "cors",
+   "s3 ready",
+   "320x568",
+   "shots/cors/s3_ready__320x568.png"
+  ],
+  [
+   "cors",
+   "s3 ready",
+   "390x844",
+   "shots/cors/s3_ready__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 preview-share",
+   "320x568",
+   "shots/cors/s9_preview-share__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 preview-share",
+   "390x844",
+   "shots/cors/s9_preview-share__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/cors/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/cors/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/cors/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/cors/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "cors",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/cors/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "cors",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/cors/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "dark",
+   "home",
+   "320x568",
+   "shots/dark/home__320x568.png"
+  ],
+  [
+   "dark",
+   "home",
+   "390x844",
+   "shots/dark/home__390x844.png"
+  ],
+  [
+   "dark",
+   "s3 ready",
+   "320x568",
+   "shots/dark/s3_ready__320x568.png"
+  ],
+  [
+   "dark",
+   "s3 ready",
+   "390x844",
+   "shots/dark/s3_ready__390x844.png"
+  ],
+  [
+   "dark",
+   "s9 preview-share",
+   "320x568",
+   "shots/dark/s9_preview-share__320x568.png"
+  ],
+  [
+   "dark",
+   "s9 preview-share",
+   "390x844",
+   "shots/dark/s9_preview-share__390x844.png"
+  ],
+  [
+   "dark",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/dark/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "dark",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/dark/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "dark",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/dark/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "dark",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/dark/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "dark",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/dark/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "dark",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/dark/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "embed",
+   "home",
+   "320x568",
+   "shots/embed/home__320x568.png"
+  ],
+  [
+   "embed",
+   "home",
+   "390x844",
+   "shots/embed/home__390x844.png"
+  ],
+  [
+   "embed",
+   "s3 ready",
+   "320x568",
+   "shots/embed/s3_ready__320x568.png"
+  ],
+  [
+   "embed",
+   "s3 ready",
+   "390x844",
+   "shots/embed/s3_ready__390x844.png"
+  ],
+  [
+   "embed",
+   "s9 preview-share",
+   "320x568",
+   "shots/embed/s9_preview-share__320x568.png"
+  ],
+  [
+   "embed",
+   "s9 preview-share",
+   "390x844",
+   "shots/embed/s9_preview-share__390x844.png"
+  ],
+  [
+   "embed",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/embed/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "embed",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/embed/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "embed",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/embed/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "embed",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/embed/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "embed",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/embed/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "embed",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/embed/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "missing",
+   "home",
+   "320x568",
+   "shots/missing/home__320x568.png"
+  ],
+  [
+   "missing",
+   "home",
+   "390x844",
+   "shots/missing/home__390x844.png"
+  ],
+  [
+   "missing",
+   "s3 ready",
+   "320x568",
+   "shots/missing/s3_ready__320x568.png"
+  ],
+  [
+   "missing",
+   "s3 ready",
+   "390x844",
+   "shots/missing/s3_ready__390x844.png"
+  ],
+  [
+   "missing",
+   "s9 preview-share",
+   "320x568",
+   "shots/missing/s9_preview-share__320x568.png"
+  ],
+  [
+   "missing",
+   "s9 preview-share",
+   "390x844",
+   "shots/missing/s9_preview-share__390x844.png"
+  ],
+  [
+   "missing",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/missing/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "missing",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/missing/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "missing",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/missing/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "missing",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/missing/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "missing",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/missing/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "missing",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/missing/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "nocors",
+   "home",
+   "320x568",
+   "shots/nocors/home__320x568.png"
+  ],
+  [
+   "nocors",
+   "home",
+   "390x844",
+   "shots/nocors/home__390x844.png"
+  ],
+  [
+   "nocors",
+   "s3 ready",
+   "320x568",
+   "shots/nocors/s3_ready__320x568.png"
+  ],
+  [
+   "nocors",
+   "s3 ready",
+   "390x844",
+   "shots/nocors/s3_ready__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-share",
+   "320x568",
+   "shots/nocors/s9_preview-share__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-share",
+   "390x844",
+   "shots/nocors/s9_preview-share__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/nocors/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/nocors/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/nocors/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/nocors/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "nocors",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/nocors/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "nocors",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/nocors/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "none",
+   "home",
+   "320x568",
+   "shots/none/home__320x568.png"
+  ],
+  [
+   "none",
+   "home",
+   "390x844",
+   "shots/none/home__390x844.png"
+  ],
+  [
+   "none",
+   "s3 ready",
+   "320x568",
+   "shots/none/s3_ready__320x568.png"
+  ],
+  [
+   "none",
+   "s3 ready",
+   "390x844",
+   "shots/none/s3_ready__390x844.png"
+  ],
+  [
+   "none",
+   "s9 preview-share",
+   "320x568",
+   "shots/none/s9_preview-share__320x568.png"
+  ],
+  [
+   "none",
+   "s9 preview-share",
+   "390x844",
+   "shots/none/s9_preview-share__390x844.png"
+  ],
+  [
+   "none",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/none/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "none",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/none/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "none",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/none/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "none",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/none/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "none",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/none/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "none",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/none/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "slow",
+   "home",
+   "320x568",
+   "shots/slow/home__320x568.png"
+  ],
+  [
+   "slow",
+   "home",
+   "390x844",
+   "shots/slow/home__390x844.png"
+  ],
+  [
+   "slow",
+   "s3 ready",
+   "320x568",
+   "shots/slow/s3_ready__320x568.png"
+  ],
+  [
+   "slow",
+   "s3 ready",
+   "390x844",
+   "shots/slow/s3_ready__390x844.png"
+  ],
+  [
+   "slow",
+   "s9 preview-share",
+   "320x568",
+   "shots/slow/s9_preview-share__320x568.png"
+  ],
+  [
+   "slow",
+   "s9 preview-share",
+   "390x844",
+   "shots/slow/s9_preview-share__390x844.png"
+  ],
+  [
+   "slow",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/slow/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "slow",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/slow/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "slow",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/slow/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "slow",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/slow/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "slow",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/slow/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "slow",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/slow/s9_step-2-affirmation__390x844.png"
+  ],
+  [
+   "white",
+   "home",
+   "320x568",
+   "shots/white/home__320x568.png"
+  ],
+  [
+   "white",
+   "home",
+   "390x844",
+   "shots/white/home__390x844.png"
+  ],
+  [
+   "white",
+   "s3 ready",
+   "320x568",
+   "shots/white/s3_ready__320x568.png"
+  ],
+  [
+   "white",
+   "s3 ready",
+   "390x844",
+   "shots/white/s3_ready__390x844.png"
+  ],
+  [
+   "white",
+   "s9 preview-share",
+   "320x568",
+   "shots/white/s9_preview-share__320x568.png"
+  ],
+  [
+   "white",
+   "s9 preview-share",
+   "390x844",
+   "shots/white/s9_preview-share__390x844.png"
+  ],
+  [
+   "white",
+   "s9 preview-wallpaper",
+   "320x568",
+   "shots/white/s9_preview-wallpaper__320x568.png"
+  ],
+  [
+   "white",
+   "s9 preview-wallpaper",
+   "390x844",
+   "shots/white/s9_preview-wallpaper__390x844.png"
+  ],
+  [
+   "white",
+   "s9 step-1-arrival",
+   "320x568",
+   "shots/white/s9_step-1-arrival__320x568.png"
+  ],
+  [
+   "white",
+   "s9 step-1-arrival",
+   "390x844",
+   "shots/white/s9_step-1-arrival__390x844.png"
+  ],
+  [
+   "white",
+   "s9 step-2-affirmation",
+   "320x568",
+   "shots/white/s9_step-2-affirmation__320x568.png"
+  ],
+  [
+   "white",
+   "s9 step-2-affirmation",
+   "390x844",
+   "shots/white/s9_step-2-affirmation__390x844.png"
+  ]
+ ]
+}

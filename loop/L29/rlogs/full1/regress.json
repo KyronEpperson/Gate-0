@@ -1,0 +1,339 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/index.html",
+ "wall": 2516.9,
+ "results": [
+  {
+   "name": "L07",
+   "id": "L07",
+   "what": "s4 hold",
+   "expect": {
+    "passed": 96,
+    "failed": 0
+   },
+   "got": {
+    "passed": 96,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 700.3,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L07.log"
+  },
+  {
+   "name": "L09",
+   "id": "L09",
+   "what": "s5 beats hold",
+   "expect": {
+    "passed": 171,
+    "failed": 0
+   },
+   "got": {
+    "passed": 171,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 362.9,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L09.log"
+  },
+  {
+   "name": "L11",
+   "id": "L11",
+   "what": "s9 journal entry",
+   "expect": {
+    "passed": 79,
+    "failed": 0
+   },
+   "got": {
+    "passed": 79,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 93.6,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L11.log"
+  },
+  {
+   "name": "L12",
+   "id": "L12",
+   "what": "focus on screen change",
+   "expect": {
+    "passed": 507,
+    "failed": 0
+   },
+   "got": {
+    "passed": 507,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 253.2,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L12.log"
+  },
+  {
+   "name": "L13",
+   "id": "L13",
+   "what": "s7 ride holds",
+   "expect": {
+    "passed": 1082,
+    "failed": 0
+   },
+   "got": {
+    "passed": 1077,
+    "failed": 5
+   },
+   "exit": 1,
+   "seconds": 832.7,
+   "ok": false,
+   "problems": [
+    "exit 1",
+    "counts 1077/5 != expected 1082/0"
+   ],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L13.log"
+  },
+  {
+   "name": "L15",
+   "id": "L15",
+   "what": "s5 focus per step",
+   "expect": {
+    "passed": 84,
+    "failed": 0
+   },
+   "got": {
+    "passed": 84,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 34.8,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L15.log"
+  },
+  {
+   "name": "L16",
+   "id": "L16",
+   "what": "s7 card text sizes",
+   "expect": {
+    "passed": 1733,
+    "failed": 0
+   },
+   "got": {
+    "passed": 1710,
+    "failed": 23
+   },
+   "exit": 1,
+   "seconds": 293.7,
+   "ok": false,
+   "problems": [
+    "exit 1",
+    "counts 1710/23 != expected 1733/0"
+   ],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L16.log"
+  },
+  {
+   "name": "L17",
+   "id": "L17",
+   "what": "s9 beats hold",
+   "expect": {
+    "passed": 223,
+    "failed": 0
+   },
+   "got": {
+    "passed": 223,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 337.0,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L17.log"
+  },
+  {
+   "name": "L19",
+   "id": "L19",
+   "what": "records focus, fold",
+   "expect": {
+    "passed": 147,
+    "failed": 0
+   },
+   "got": {
+    "passed": 147,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 64.5,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L19.log"
+  },
+  {
+   "name": "L23",
+   "id": "L23",
+   "what": "s8 wormhole holds",
+   "expect": {
+    "passed": 354,
+    "failed": 0
+   },
+   "got": {
+    "passed": 354,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 493.7,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L23.log"
+  },
+  {
+   "name": "L24",
+   "id": "L24",
+   "what": "entrance and home",
+   "expect": {
+    "passed": 181,
+    "failed": 0
+   },
+   "got": {
+    "passed": 181,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 199.2,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L24.log"
+  },
+  {
+   "name": "L26",
+   "id": "L26",
+   "what": "s7 card over pictures",
+   "expect": {
+    "passed": 560,
+    "failed": 0
+   },
+   "got": {
+    "passed": 560,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 939.8,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L26.log"
+  },
+  {
+   "name": "L27:merged",
+   "id": "L27",
+   "what": "text over pictures",
+   "expect": {
+    "passed": 6,
+    "failed": 0
+   },
+   "got": {
+    "passed": 5,
+    "failed": 1
+   },
+   "exit": 1,
+   "seconds": 40.0,
+   "ok": false,
+   "problems": [
+    "exit 1",
+    "counts 5/1 != expected 6/0"
+   ],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L27-merged.log"
+  },
+  {
+   "name": "L27:3",
+   "id": "L27",
+   "what": "text over pictures",
+   "expect": {
+    "passed": 21,
+    "failed": 0
+   },
+   "got": {
+    "passed": 21,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 82.4,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L27-3.log"
+  },
+  {
+   "name": "L27:4",
+   "id": "L27",
+   "what": "text over pictures",
+   "expect": {
+    "passed": 8,
+    "failed": 0
+   },
+   "got": {
+    "passed": 8,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 28.7,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L27-4.log"
+  },
+  {
+   "name": "L27:5",
+   "id": "L27",
+   "what": "text over pictures",
+   "expect": {
+    "passed": 14,
+    "failed": 0
+   },
+   "got": {
+    "passed": 14,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 48.7,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L27-5.log"
+  },
+  {
+   "name": "L27:edge",
+   "id": "L27",
+   "what": "text over pictures",
+   "expect": {
+    "passed": 16,
+    "failed": 0
+   },
+   "got": {
+    "passed": 16,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 86.2,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L27-edge.log"
+  },
+  {
+   "name": "L27:shots",
+   "id": "L27",
+   "what": "text over pictures",
+   "expect": {
+    "passed": 12,
+    "failed": 0
+   },
+   "got": {
+    "passed": 12,
+    "failed": 0
+   },
+   "exit": 0,
+   "seconds": 129.3,
+   "ok": true,
+   "problems": [],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/full1/L27-shots.log"
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+[none 320x568] waiting for /tmp/gate0.lock
+[none 320x568] lock taken
+  none          320x568  s3 ready                   texts 16 slots 0 draws 0
+  none          320x568  s7 face-down               texts  1 slots 0 draws 0
+  none          320x568  s7 revealed-train          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-ferry          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-comet          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-liner          texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-mist           texts  8 slots 0 draws 0
+  none          320x568  s7 revealed-elevator       texts  8 slots 0 draws 0
+  none          320x568  s8 loading-line-1          texts  1 slots 0 draws 0
+  none          320x568  s8 loading-line-4          texts  1 slots 0 draws 0
+  none          320x568  s9 step-1-arrival          texts  5 slots 0 draws 0
+  none          320x568  s9 step-2-affirmation      texts  8 slots 0 draws 0
+  none          320x568  s9 preview-share           texts 11 slots 0 draws 0
+  none          320x568  s9 preview-wallpaper       texts 11 slots 0 draws 0
+  none          320x568  home                       texts  5 slots 0 draws 0
+[none 320x568] 15 states in 233 s
+[none 390x844] waiting for /tmp/gate0.lock
+[none 390x844] lock taken
+  none          390x844  s3 ready                   texts 16 slots 0 draws 0
+  none          390x844  s7 face-down               texts  1 slots 0 draws 0
+  none          390x844  s7 revealed-train          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-ferry          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-comet          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-liner          texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-mist           texts  8 slots 0 draws 0
+  none          390x844  s7 revealed-elevator       texts  8 slots 0 draws 0
+  none          390x844  s8 loading-line-1          texts  1 slots 0 draws 0
+  none          390x844  s8 loading-line-4          texts  1 slots 0 draws 0
+  none          390x844  s9 step-1-arrival          texts  5 slots 0 draws 0
+  none          390x844  s9 step-2-affirmation      texts  8 slots 0 draws 0
+  none          390x844  s9 preview-share           texts 11 slots 0 draws 0
+  none          390x844  s9 preview-wallpaper       texts 11 slots 0 draws 0
+  none          390x844  home                       texts  5 slots 0 draws 0
+[none 390x844] 15 states in 608 s
+[bright 320x568] waiting for /tmp/gate0.lock
+[bright 320x568] lock taken
+  bright        320x568  s3 ready                   texts 16 slots 1 draws 0
+  bright        320x568  s7 face-down               texts  1 slots 0 draws 2
+  bright        320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  bright        320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  bright        320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  bright        320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  bright        320x568  s9 step-1-arrival          texts  5 slots 1 draws 0
+  bright        320x568  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  bright        320x568  s9 preview-share           texts 11 slots 1 draws 2
+  bright        320x568  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  bright        320x568  home                       texts  5 slots 1 draws 0
+[bright 320x568] 15 states in 303 s
+[bright 390x844] waiting for /tmp/gate0.lock
+[bright 390x844] lock taken
+  bright        390x844  s3 ready                   texts 16 slots 1 draws 0
+  bright        390x844  s7 face-down               texts  1 slots 0 draws 2
+  bright        390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  bright        390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+  bright        390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  bright        390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  bright        390x844  s9 step-1-arrival          texts  5 slots 1 draws 0
+  bright        390x844  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  bright        390x844  s9 preview-share           texts 11 slots 1 draws 2
+  bright        390x844  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  bright        390x844  home                       texts  5 slots 1 draws 0
+[bright 390x844] 15 states in 233 s
+[dark 320x568] waiting for /tmp/gate0.lock
+[dark 320x568] lock taken
+  dark          320x568  s3 ready                   texts 16 slots 1 draws 0
+  dark          320x568  s7 face-down               texts  1 slots 0 draws 2
+  dark          320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  dark          320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  dark          320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  dark          320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  dark          320x568  s9 step-1-arrival          texts  5 slots 1 draws 0
+  dark          320x568  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  dark          320x568  s9 preview-share           texts 11 slots 1 draws 2
+  dark          320x568  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  dark          320x568  home                       texts  5 slots 1 draws 0
+[dark 320x568] 15 states in 36 s
+[dark 390x844] waiting for /tmp/gate0.lock
+[dark 390x844] lock taken
+  dark          390x844  s3 ready                   texts 16 slots 1 draws 0
+  dark          390x844  s7 face-down               texts  1 slots 0 draws 2
+  dark          390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  dark          390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+  dark          390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  dark          390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  dark          390x844  s9 step-1-arrival          texts  5 slots 1 draws 0
+  dark          390x844  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  dark          390x844  s9 preview-share           texts 11 slots 1 draws 2
+  dark          390x844  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  dark          390x844  home                       texts  5 slots 1 draws 0
+[dark 390x844] 15 states in 515 s
+[white 320x568] waiting for /tmp/gate0.lock
+[white 320x568] lock taken
+  white         320x568  s3 ready                   texts 16 slots 1 draws 0
+  white         320x568  s7 face-down               texts  1 slots 0 draws 2
+  white         320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  white         320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  white         320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  white         320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  white         320x568  s9 step-1-arrival          texts  5 slots 1 draws 0
+  white         320x568  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  white         320x568  s9 preview-share           texts 11 slots 1 draws 2
+  white         320x568  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  white         320x568  home                       texts  5 slots 1 draws 0
+[white 320x568] 15 states in 36 s
+[white 390x844] waiting for /tmp/gate0.lock
+[white 390x844] lock taken
+  white         390x844  s3 ready                   texts 16 slots 1 draws 0
+  white         390x844  s7 face-down               texts  1 slots 0 draws 2
+  white         390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  white         390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+  white         390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  white         390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  white         390x844  s9 step-1-arrival          texts  5 slots 1 draws 0
+  white         390x844  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  white         390x844  s9 preview-share           texts 11 slots 1 draws 2
+  white         390x844  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  white         390x844  home                       texts  5 slots 1 draws 0
+[white 390x844] 15 states in 39 s
+[black 320x568] waiting for /tmp/gate0.lock
+[black 320x568] lock taken
+  black         320x568  s3 ready                   texts 16 slots 1 draws 0
+  black         320x568  s7 face-down               texts  1 slots 0 draws 2
+  black         320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  black         320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  black         320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  black         320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  black         320x568  s9 step-1-arrival          texts  5 slots 1 draws 0
+  black         320x568  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  black         320x568  s9 preview-share           texts 11 slots 1 draws 2
+  black         320x568  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  black         320x568  home                       texts  5 slots 1 draws 0
+[black 320x568] 15 states in 36 s
+[black 390x844] waiting for /tmp/gate0.lock
+[black 390x844] lock taken
+  black         390x844  s3 ready                   texts 16 slots 1 draws 0
+  black         390x844  s7 face-down               texts  1 slots 0 draws 2
+  black         390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  black         390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+  black         390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  black         390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  black         390x844  s9 step-1-arrival          texts  5 slots 1 draws 0
+  black         390x844  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  black         390x844  s9 preview-share           texts 11 slots 1 draws 2
+  black         390x844  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  black         390x844  home                       texts  5 slots 1 draws 0
+[black 390x844] 15 states in 38 s
+[wide 320x568] waiting for /tmp/gate0.lock
+[wide 320x568] lock taken
+  wide          320x568  s3 ready                   texts 16 slots 1 draws 0
+  wide          320x568  s7 face-down               texts  1 slots 0 draws 2
+  wide          320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  wide          320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  wide          320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  wide          320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  wide          320x568  s9 step-1-arrival          texts  5 slots 1 draws 0
+  wide          320x568  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  wide          320x568  s9 preview-share           texts 11 slots 1 draws 2
+  wide          320x568  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  wide          320x568  home                       texts  5 slots 1 draws 0
+[wide 320x568] 15 states in 37 s
+[wide 390x844] waiting for /tmp/gate0.lock
+[wide 390x844] lock taken
+  wide          390x844  s3 ready                   texts 16 slots 1 draws 0
+  wide          390x844  s7 face-down               texts  1 slots 0 draws 2
+  wide          390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  wide          390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+  wide          390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  wide          390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  wide          390x844  s9 step-1-arrival          texts  5 slots 1 draws 0
+  wide          390x844  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  wide          390x844  s9 preview-share           texts 11 slots 1 draws 2
+  wide          390x844  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  wide          390x844  home                       texts  5 slots 1 draws 0
+[wide 390x844] 15 states in 39 s
+[tall 320x568] waiting for /tmp/gate0.lock
+[tall 320x568] lock taken
+  tall          320x568  s3 ready                   texts 16 slots 1 draws 0
+  tall          320x568  s7 face-down               texts  1 slots 0 draws 2
+  tall          320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  tall          320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  tall          320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  tall          320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  tall          320x568  s9 step-1-arrival          texts  5 slots 1 draws 0
+  tall          320x568  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  tall          320x568  s9 preview-share           texts 11 slots 1 draws 2
+  tall          320x568  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  tall          320x568  home                       texts  5 slots 1 draws 0
+[tall 320x568] 15 states in 35 s
+[tall 390x844] waiting for /tmp/gate0.lock
+[tall 390x844] lock taken
+  tall          390x844  s3 ready                   texts 16 slots 1 draws 0
+  tall          390x844  s7 face-down               texts  1 slots 0 draws 2
+  tall          390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  tall          390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+  tall          390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  tall          390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  tall          390x844  s9 step-1-arrival          texts  5 slots 1 draws 0
+  tall          390x844  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  tall          390x844  s9 preview-share           texts 11 slots 1 draws 2
+  tall          390x844  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  tall          390x844  home                       texts  5 slots 1 draws 0
+[tall 390x844] 15 states in 38 s
+[small 320x568] waiting for /tmp/gate0.lock
+[small 320x568] lock taken
+  small         320x568  s3 ready                   texts 16 slots 1 draws 0
+  small         320x568  s7 face-down               texts  1 slots 0 draws 2
+  small         320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  small         320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  small         320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  small         320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  small         320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  small         320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  small         320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  small         320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  small         320x568  s9 step-1-arrival          texts  5 slots 1 draws 0
+  small         320x568  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  small         320x568  s9 preview-share           texts 11 slots 1 draws 2
+  small         320x568  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  small         320x568  home                       texts  5 slots 1 draws 0
+[small 320x568] 15 states in 35 s
+[small 390x844] waiting for /tmp/gate0.lock
+[small 390x844] lock taken
+  small         390x844  s3 ready                   texts 16 slots 1 draws 0
+  small         390x844  s7 face-down               texts  1 slots 0 draws 2
+  small         390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  small         390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  small         390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  small         390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  small         390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  small         390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+  small         390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  small         390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  small         390x844  s9 step-1-arrival          texts  5 slots 1 draws 0
+  small         390x844  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  small         390x844  s9 preview-share           texts 11 slots 1 draws 2
+  small         390x844  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  small         390x844  home                       texts  5 slots 1 draws 0
+[small 390x844] 15 states in 38 s
+[large 320x568] waiting for /tmp/gate0.lock
+[large 320x568] lock taken
+  large         320x568  s3 ready                   texts 16 slots 1 draws 0
+  large         320x568  s7 face-down               texts  1 slots 0 draws 2
+  large         320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  large         320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  large         320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  large         320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  large         320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  large         320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  large         320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  large         320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  large         320x568  s9 step-1-arrival          texts  5 slots 1 draws 0
+  large         320x568  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  large         320x568  s9 preview-share           texts 11 slots 1 draws 2
+  large         320x568  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  large         320x568  home                       texts  5 slots 1 draws 0
+[large 320x568] 15 states in 36 s
+[large 390x844] waiting for /tmp/gate0.lock
+[large 390x844] lock taken
+  large         390x844  s3 ready                   texts 16 slots 1 draws 0
+  large         390x844  s7 face-down               texts  1 slots 0 draws 2
+  large         390x844  s7 revealed-train          texts  8 slots 0 draws 2
+  large         390x844  s7 revealed-ferry          texts  8 slots 0 draws 2
+  large         390x844  s7 revealed-comet          texts  8 slots 0 draws 2
+  large         390x844  s7 revealed-liner          texts  8 slots 0 draws 2
+  large         390x844  s7 revealed-mist           texts  8 slots 0 draws 2
+  large         390x844  s7 revealed-elevator       texts  8 slots 0 draws 2
+  large         390x844  s8 loading-line-1          texts  1 slots 1 draws 0
+  large         390x844  s8 loading-line-4          texts  1 slots 1 draws 0
+  large         390x844  s9 step-1-arrival          texts  5 slots 1 draws 0
+  large         390x844  s9 step-2-affirmation      texts  8 slots 1 draws 2
+  large         390x844  s9 preview-share           texts 11 slots 1 draws 2
+  large         390x844  s9 preview-wallpaper       texts 11 slots 1 draws 2
+  large         390x844  home                       texts  5 slots 1 draws 0
+[large 390x844] 15 states in 39 s
+[embed 320x568] waiting for /tmp/gate0.lock
+[embed 320x568] lock taken
+  embed         320x568  s3 ready                   texts 16 slots 1 draws 0
+  embed         320x568  s7 face-down               texts  1 slots 0 draws 2
+  embed         320x568  s7 revealed-train          texts  8 slots 0 draws 2
+  embed         320x568  s7 revealed-ferry          texts  8 slots 0 draws 2
+  embed         320x568  s7 revealed-comet          texts  8 slots 0 draws 2
+  embed         320x568  s7 revealed-liner          texts  8 slots 0 draws 2
+  embed         320x568  s7 revealed-mist           texts  8 slots 0 draws 2
+  embed         320x568  s7 revealed-elevator       texts  8 slots 0 draws 2
+  embed         320x568  s8 loading-line-1          texts  1 slots 1 draws 0
+  embed         320x568  s8 loading-line-4          texts  1 slots 1 draws 0
+  embed         320x568  s9 step-1-arrival          texts  5 slots 1 draws 0

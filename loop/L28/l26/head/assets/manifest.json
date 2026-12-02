@@ -1,0 +1,19 @@
+{
+  "_note": "Image and audio slots. Put a file in assets/ and set its slot to the relative path (e.g. \"assets/terminal.jpg\"). null = empty slot: the screen shows stars and text only.",
+  "images": {
+    "terminal": null,
+    "ride-train": null,
+    "ride-ferry": null,
+    "ride-comet": null,
+    "ride-liner": null,
+    "ride-mist": null,
+    "ride-elevator": null,
+    "card-back": null,
+    "wormhole": null,
+    "arrival": null,
+    "home": null
+  },
+  "audio": {
+    "wormhole": null
+  }
+}

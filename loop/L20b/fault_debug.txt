@@ -1,0 +1,20 @@
+unit_audit: 5/5 passed
+audit: /home/claude/gate0_app/test/layout/audit.py --page /home/claude/gate0_app/loop/L20b/debugcover/index.html --out /home/claude/gate0_app/loop/L20b/fault_debug --no-crops --jobs 5 --sizes 320x568,360x740,390x844,414x896,844x390 --only debug
+  [390x844] done: 2 measurements, 0 not driven
+  [414x896] done: 2 measurements, 0 not driven
+  10 state measurements, 6 issues, 0 scenario(s) not driven, 16 s -> /home/claude/gate0_app/loop/L20b/fault_debug/report.txt
+
+NEW   s4 | debug overlay-on-s4 | 320x568 | debug/covers-text | div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-name | "기대되는 밤" | {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 87.4, "overlapH": 13}
+NEW   s7 | debug overlay-on-s7-revealed | 320x568 | debug/covers-text | div.s7-face.s7-front.show-words > div.s7-words > p.s7-quote | ""때로는, 천천히 가는 것이 더 멀리 가요."" | {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 151.1, "overlapH": 5.3}
+NEW   s4 | debug overlay-on-s4 | 360x740 | debug/covers-text | div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-desc | "오늘의 마음을 조금 내려놓고 싶어요" | {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 236, "overlapH": 13}
+NEW   s7 | debug overlay-on-s7-revealed | 360x740 | debug/covers-text | div.s7-face.s7-front.show-words > div.s7-words > p.s7-ko | "별빛 열차" | {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 62.4, "overlapH": 6.5}
+NEW   s4 | debug overlay-on-s4 | 390x844 | debug/covers-text | div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-name | "간절한 밤" | {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 71, "overlapH": 6}
+NEW   s7 | debug overlay-on-s7-revealed | 390x844 | debug/covers-text | div.s7-face.s7-front.show-words > div.s7-words > p.s7-ko | "별빛 열차" | {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 67.7, "overlapH": 13}
+NEW   s4 | debug overlay-on-s4 | 414x896 | debug/covers-text | div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-name | "간절한 밤" | {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 71, "overlapH": 6}
+NEW   s4 | debug overlay-on-s4 | 414x896 | debug/covers-text | div.s4-choices > button.g0-card.g0-card--choice.s4-choice > span.s4-desc | "정말 이루고 싶은 것이 있어요" | {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 192.5, "overlapH": 3.5}
+NEW   s4 | debug overlay-on-s4 | 414x896 | debug/covers-control | div.s4-box > div.s4-choices > button.g0-card.g0-card--choice.s4-choice | "간절한 밤 정말 이루고 싶은 것이 있어요" | {"kind": "covers-control", "with": "div.g0-debug", "centreX": 207, "centreY": 448.5}
+NEW   s7 | debug overlay-on-s7-revealed | 414x896 | debug/covers-text | div.s7-face.s7-front.show-words > div.s7-words > p.s7-ko | "별빛 열차" | {"kind": "covers-text", "with": "div.g0-debug", "overlapW": 68.6, "overlapH": 13}
+
+layout: 10 measurements, 11 findings; baseline 1 in scope (of 206), matched 1; new 10, worse 0, gone 0, page errors 0, not driven 0; 17 s; report /home/claude/gate0_app/loop/L20b/fault_debug
+layout: FAIL
+exit 1

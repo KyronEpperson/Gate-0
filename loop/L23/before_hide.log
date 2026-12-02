@@ -1,0 +1,21 @@
+== hide
+  FAIL plain-normal baseline: lines announced once each, in order (0 said) said=[]
+plain-normal: D=22000 baseline lines [1450, 5626, 9818, 13994] next [22538]
+  FAIL plain-normal hide@1150ms/vis: sound paused while hidden at the same currentTime (600 -> 30600 ms)
+  FAIL plain-normal hide@1150ms/vis: lines announced once each, in order (0 said) said=[]
+  FAIL plain-normal hide@3538ms/page: nothing moves in 30 s hidden (u 0.136->None, t None->None, sim None->None, lines 1->4, next 0->1)
+  FAIL plain-normal hide@3538ms/page: sound paused while hidden at the same currentTime (2988 -> 21995 ms)
+  FAIL plain-normal hide@3538ms/page: sound plays on from the same point after return (21995 -> 21995 ms after 100 ms, plays 1, rewinds 0)
+  FAIL plain-normal hide@3538ms/page: lines announced once each, in order (0 said) said=[]
+  FAIL plain-normal hide@7722ms/freeze: nothing moves in 30 s hidden (u 0.326->None, t None->None, sim None->None, lines 2->4, next 0->1)
+  FAIL plain-normal hide@7722ms/freeze: sound paused while hidden at the same currentTime (7172 -> 21999 ms)
+  FAIL plain-normal hide@7722ms/freeze: sound plays on from the same point after return (21999 -> 21999 ms after 100 ms, plays 1, rewinds 0)
+  FAIL plain-normal hide@7722ms/freeze: lines announced once each, in order (0 said) said=[]
+  FAIL plain-normal hide@11906ms/vis: sound paused while hidden at the same currentTime (11356 -> 41356 ms)
+  FAIL plain-normal hide@11906ms/vis: lines announced once each, in order (0 said) said=[]
+  FAIL plain-normal hide@22338ms/page: nothing moves in 30 s hidden (u 0.990->None, t None->None, sim None->None, lines 4->4, next 0->1)
+  FAIL plain-normal hide@22338ms/page: sound paused while hidden at the same currentTime (21788 -> 21997 ms)
+  FAIL plain-normal hide@22338ms/page: sound plays on from the same point after return (21997 -> 21997 ms after 100 ms, plays 1, rewinds 0)
+  FAIL plain-normal hide@22338ms/page: lines announced once each, in order (0 said) said=[]
+hide: 5 runs, worst line diff 11 ms, worst advance diff 11 ms
+L23 check (index_before.html, hide): 63 checks, 17 failed

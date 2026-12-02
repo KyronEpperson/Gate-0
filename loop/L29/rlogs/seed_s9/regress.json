@@ -1,0 +1,27 @@
+{
+ "page": "/home/claude/gate0_app/loop/L29/seed/s9nopause.html",
+ "wall": 248.7,
+ "results": [
+  {
+   "name": "L17",
+   "id": "L17",
+   "what": "s9 beats hold",
+   "expect": {
+    "passed": 223,
+    "failed": 0
+   },
+   "got": {
+    "passed": 169,
+    "failed": 54
+   },
+   "exit": 1,
+   "seconds": 248.7,
+   "ok": false,
+   "problems": [
+    "exit 1",
+    "counts 169/54 != expected 223/0"
+   ],
+   "log": "/home/claude/gate0_app/loop/L29/rlogs/seed_s9/L17.log"
+  }
+ ]
+}

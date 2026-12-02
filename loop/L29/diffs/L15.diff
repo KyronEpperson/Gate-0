@@ -1,0 +1,20 @@
+--- loop/L15/check.py	2026-11-12 21:27:14.875343207 +0900
++++ test/regress/checks/L15/check.py	2026-11-16 12:39:03.908938895 +0900
+@@ -15,7 +15,7 @@
+ from pathlib import Path
+ 
+ HERE = Path(__file__).resolve().parent
+-APP = HERE.parent.parent
++APP = HERE.parents[3]
+ sys.path.insert(0, str(APP / "test" / "layout"))
+ import audit  # noqa: E402  (reused, not edited: page_for + serve)
+ from playwright.sync_api import sync_playwright  # noqa: E402
+@@ -148,7 +148,7 @@
+ 
+ def main():
+     ap = argparse.ArgumentParser()
+-    ap.add_argument("--page", default=str(HERE / "index.html"))
++    ap.add_argument("--page", required=True)
+     ap.add_argument("--shots", default="")
+     a = ap.parse_args()
+     run(a.page, a.shots)

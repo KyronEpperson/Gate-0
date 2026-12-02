@@ -1,0 +1,98 @@
+  small         320x568  s7 face-down               texts  1 slots 0 draws 2
+  small         390x844  s7 face-down               texts  1 slots 0 draws 2
+  small         320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  small         390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  small         320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  small         390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  small         320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  small         390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  small         320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  small         320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  small         390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  small         320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  small         390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  small         390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 1/7] small 320x568 s7, small 390x844 s7: 9 s
+  large         320x568  s7 face-down               texts  1 slots 0 draws 2
+  large         390x844  s7 face-down               texts  1 slots 0 draws 2
+  large         320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  large         390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  large         320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  large         390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  large         320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  large         390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  large         320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  large         320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  large         390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  large         320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  large         390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  large         390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 2/7] large 320x568 s7, large 390x844 s7: 10 s
+  embed         320x568  s7 face-down               texts  1 slots 0 draws 2
+  embed         390x844  s7 face-down               texts  1 slots 0 draws 2
+  embed         320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  embed         320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  embed         390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 3/7] embed 320x568 s7, embed 390x844 s7: 9 s
+  cors          320x568  s7 face-down               texts  1 slots 0 draws 2
+  cors          390x844  s7 face-down               texts  1 slots 0 draws 2
+  cors          320x568  s7 revealed-train          texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-train          texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-ferry          texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-ferry          texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-comet          texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-comet          texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-liner          texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-liner          texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-mist           texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-mist           texts  8 slots 0 draws 3
+  cors          320x568  s7 revealed-elevator       texts  8 slots 0 draws 3
+  cors          390x844  s7 revealed-elevator       texts  8 slots 0 draws 3
+[wave 4/7] cors 320x568 s7, cors 390x844 s7: 8 s
+  missing       320x568  s7 face-down               texts  1 slots 0 draws 0
+  missing       390x844  s7 face-down               texts  1 slots 0 draws 0
+  missing       320x568  s7 revealed-train          texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-train          texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-ferry          texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-ferry          texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-comet          texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-comet          texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-liner          texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-mist           texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-liner          texts  8 slots 0 draws 0
+  missing       320x568  s7 revealed-elevator       texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-mist           texts  8 slots 0 draws 0
+  missing       390x844  s7 revealed-elevator       texts  8 slots 0 draws 0
+[wave 5/7] missing 320x568 s7, missing 390x844 s7: 9 s
+[lock] held 44 s after waiting 325 s
+  slow          320x568  s7 face-down               texts  1 slots 0 draws 0
+  slow          320x568  s7 revealed-train          texts  8 slots 0 draws 0
+  slow          320x568  s7 revealed-ferry          texts  8 slots 0 draws 0
+  slow          320x568  s7 revealed-comet          texts  8 slots 0 draws 0
+  slow          320x568  s7 revealed-liner          texts  8 slots 0 draws 1
+  slow          320x568  s7 revealed-mist           texts  8 slots 0 draws 1
+  slow          320x568  s7 revealed-elevator       texts  8 slots 0 draws 1
+[wave 6/7] slow 320x568 s7: 6 s
+  slow          390x844  s7 face-down               texts  1 slots 0 draws 0
+  slow          390x844  s7 revealed-train          texts  8 slots 0 draws 0
+  slow          390x844  s7 revealed-ferry          texts  8 slots 0 draws 0
+  slow          390x844  s7 revealed-comet          texts  8 slots 0 draws 0
+  slow          390x844  s7 revealed-liner          texts  8 slots 0 draws 1
+  slow          390x844  s7 revealed-mist           texts  8 slots 0 draws 1
+  slow          390x844  s7 revealed-elevator       texts  8 slots 0 draws 1
+[wave 7/7] slow 390x844 s7: 8 s
+[lock] held 14 s
+run: 12 job(s) run, 16 reused (--resume); locked work 58 s, lock wait 325 s
+report: /home/claude/gate0_app/loop/L26/audit_after/report.txt  (2 issues)
+s7 issues: 2; not driven: 0
+  [crop] s7-front canvas (ride-*): {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}
+  [crop] s7-back canvas (card-back): {"visible": 0.74, "lostPct": 26.0, "picture": [1800, 600], "canvas": [205, 308]}

@@ -1,0 +1,22 @@
+[360x740]
+  360x740  s3 sign-mid-flap                   s3        findings 0
+  360x740  s3 ready                           s3        findings 0
+  360x740  s9 step-1-arrival                  s9        findings 0
+  360x740  s9 step-2-affirmation              s9        findings 0
+  360x740  s9 preview-share                   s9        findings 0
+  360x740  s9 preview-wallpaper               s9        findings 0
+  360x740  s9 step-3-future-self              s9        findings 0
+  360x740  s9 step-4-small-move               s9        findings 0
+  360x740  s9 step-5-email                    s9        findings 0
+  360x740  s9 step-6-closing                  s9        findings 0
+  360x740  s9 step-3-future-self+long         s9        findings 1
+  360x740  s9 step-5-email+long               s9        findings 0
+  360x740  s9 email-note-invalid              s9        findings 0
+  360x740  s9 email-note-sent                 s9        findings 0
+  360x740  s9 email-note-pending              s9        findings 0
+  360x740  s9 email-note-error                s9        findings 0
+  360x740  s9 email-note-invalid+long         s9        findings 0
+  360x740  s9 email-note-sent+long            s9        findings 0
+  360x740  s9 email-note-pending+long         s9        findings 0
+  360x740  s9 email-note-error+long           s9        findings 0
+  360x740  home                               home      findings 0

@@ -1,0 +1,10 @@
+regress: 1 checks on /home/claude/gate0_app/loop/L29/seed/s9nopause.html (33 files cut from the page), jobs 2
+regress: logs in /home/claude/gate0_app/loop/L29/rlogs/seed_s9
+  L17            FAIL  248.7s      169/54  (expected 223/0) exit 1; counts 169/54 != expected 223/0
+
+check          what                     expected        got    secs  status
+-------------- ---------------------- ---------- ---------- -------  ------
+L17            s9 beats hold            223/0        169/54   248.7  FAIL exit 1; counts 169/54 != expected 223/0
+
+regress: 0/1 checks match the manifest, 169 assertions passed, wall 249 s (jobs 2)
+FAIL L17: exit 1; counts 169/54 != expected 223/0 (log /home/claude/gate0_app/loop/L29/rlogs/seed_s9/L17.log)

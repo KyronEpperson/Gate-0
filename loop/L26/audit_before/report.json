@@ -1,0 +1,1279 @@
+{
+ "groups": [
+  {
+   "owner": "src/screens/s7.css",
+   "check": "control-contrast",
+   "screen": "s7",
+   "sel": "p.s7-ko",
+   "text": "코멧 캐리지",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s7 revealed-comet",
+    "screen": "s7",
+    "owner": "src/screens/s7.css",
+    "sel": "p.s7-ko",
+    "text": "코멧 캐리지",
+    "numbers": {
+     "layer": 0.525,
+     "layerRange": [
+      0.502,
+      0.553
+     ],
+     "overPicturePct": 100,
+     "fontPx": 13,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 2.12,
+     "contrastMin": 2.07,
+     "color": [
+      201,
+      182,
+      228
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      130,
+      130,
+      130
+     ],
+     "shadow": false,
+     "control": "div.s7-card.is-in.is-lit"
+    },
+    "crop": "shots/crops/s7_revealed-comet__320x568__contrast__52a80fd6.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright",
+    "dark"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 108.0,
+   "n": 19
+  },
+  {
+   "owner": "src/screens/s7.css",
+   "check": "control-contrast",
+   "screen": "s7",
+   "sel": "p.s7-en",
+   "text": "Comet Carriage",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s7 revealed-comet",
+    "screen": "s7",
+    "owner": "src/screens/s7.css",
+    "sel": "p.s7-en",
+    "text": "Comet Carriage",
+    "numbers": {
+     "layer": 0.518,
+     "layerRange": [
+      0.494,
+      0.541
+     ],
+     "overPicturePct": 100,
+     "fontPx": 17,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 3.61,
+     "contrastMin": 3.51,
+     "color": [
+      251,
+      249,
+      246
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      133,
+      133,
+      133
+     ],
+     "shadow": false,
+     "control": "div.s7-card.is-in.is-lit"
+    },
+    "crop": "shots/crops/s7_revealed-comet__320x568__contrast__2f7e9deb.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 106.0,
+   "n": 12
+  },
+  {
+   "owner": "src/screens/s7.css",
+   "check": "control-contrast",
+   "screen": "s7",
+   "sel": "p.s7-desc",
+   "text": "별똥별을 타고, 찰나의 순간에. 당신의 소원이 향하는 곳으로 이동해요.",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s7 revealed-comet",
+    "screen": "s7",
+    "owner": "src/screens/s7.css",
+    "sel": "p.s7-desc",
+    "text": "별똥별을 타고, 찰나의 순간에. 당신의 소원이 향하는 곳으로 이동해요.",
+    "numbers": {
+     "layer": 0.561,
+     "layerRange": [
+      0.525,
+      0.588
+     ],
+     "overPicturePct": 100,
+     "fontPx": 12,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 4.08,
+     "contrastMin": 3.86,
+     "color": [
+      251,
+      249,
+      246
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      126,
+      126,
+      126
+     ],
+     "shadow": false,
+     "control": "div.s7-card.is-in.is-lit"
+    },
+    "crop": "shots/crops/s7_revealed-comet__320x568__contrast__2796edf5.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 106.0,
+   "n": 7
+  },
+  {
+   "owner": "src/screens/s7.css",
+   "check": "control-contrast",
+   "screen": "s7",
+   "sel": "p.s7-quote",
+   "text": "\"지금, 상상하는 그곳이 이미 가까워요.\"",
+   "note": "",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s7 revealed-liner",
+    "screen": "s7",
+    "owner": "src/screens/s7.css",
+    "sel": "p.s7-quote",
+    "text": "\"모르는 길이 더 멋진 풍경을 보여줄지 몰라요.\"",
+    "numbers": {
+     "layer": 0.612,
+     "layerRange": [
+      0.584,
+      0.639
+     ],
+     "overPicturePct": 100,
+     "fontPx": 12,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 3.29,
+     "contrastMin": 3.15,
+     "color": [
+      244,
+      201,
+      93
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      112,
+      112,
+      112
+     ],
+     "shadow": false,
+     "control": "div.s7-card.is-in.is-lit"
+    },
+    "crop": "shots/crops/s7_revealed-liner__320x568__contrast__500815ed.png",
+    "note": ""
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 106.0,
+   "n": 12
+  },
+  {
+   "owner": "src/screens/s7.css",
+   "check": "control-contrast",
+   "screen": "s7",
+   "sel": "p.s7-tag",
+   "text": "A BOLDER ME",
+   "note": "inside the 40-60% rule but still under 4.5:1",
+   "sev": 92,
+   "worst": {
+    "check": "control-contrast",
+    "sev": 92,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s7 revealed-elevator",
+    "screen": "s7",
+    "owner": "src/screens/s7.css",
+    "sel": "p.s7-tag",
+    "text": "A HIGHER PERSPECTIVE",
+    "numbers": {
+     "layer": 0.518,
+     "layerRange": [
+      0.482,
+      0.545
+     ],
+     "overPicturePct": 100,
+     "fontPx": 12,
+     "kind": "control",
+     "picture": "bright",
+     "contrastP2": 2.32,
+     "contrastMin": 1.01,
+     "color": [
+      244,
+      201,
+      93
+     ],
+     "alpha": 1.0,
+     "worstBehind": [
+      208,
+      207,
+      199
+     ],
+     "shadow": false,
+     "control": "div.s7-card.is-in.is-lit"
+    },
+    "crop": "shots/crops/s7_revealed-elevator__320x568__contrast__292414a1.png",
+    "note": "inside the 40-60% rule but still under 4.5:1"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 106.0,
+   "n": 12
+  },
+  {
+   "owner": "src/screens/s7.js",
+   "check": "cors-card",
+   "screen": "s7",
+   "sel": "s7-back canvas",
+   "text": "",
+   "note": "ride card shows the star pattern instead of her picture when files are on another origin without CORS",
+   "sev": 45,
+   "worst": {
+    "check": "cors-card",
+    "sev": 45,
+    "variant": "nocors",
+    "size": "320x568",
+    "state": "s7 face-down",
+    "screen": "s7",
+    "owner": "src/screens/s7.js",
+    "sel": "s7-back canvas",
+    "text": "",
+    "numbers": {
+     "expected": "card-back",
+     "drawn": null,
+     "why": "img.crossOrigin='anonymous' on a server without CORS headers"
+    },
+    "crop": "shots/crops/s7_face-down__320x568__cors-card__772d21b6.png",
+    "note": "ride card shows the star pattern instead of her picture when files are on another origin without CORS"
+   },
+   "variants": [
+    "nocors"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 face-down",
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 61.0,
+   "n": 14
+  },
+  {
+   "owner": "src/screens/s7.js",
+   "check": "cors-card",
+   "screen": "s7",
+   "sel": "s7-front canvas",
+   "text": "",
+   "note": "ride card shows the star pattern instead of her picture when files are on another origin without CORS",
+   "sev": 45,
+   "worst": {
+    "check": "cors-card",
+    "sev": 45,
+    "variant": "nocors",
+    "size": "320x568",
+    "state": "s7 revealed-train",
+    "screen": "s7",
+    "owner": "src/screens/s7.js",
+    "sel": "s7-front canvas",
+    "text": "",
+    "numbers": {
+     "expected": "ride-train",
+     "drawn": null,
+     "why": "img.crossOrigin='anonymous' on a server without CORS headers"
+    },
+    "crop": "shots/crops/s7_revealed-train__320x568__cors-card__427a9e0a.png",
+    "note": "ride card shows the star pattern instead of her picture when files are on another origin without CORS"
+   },
+   "variants": [
+    "nocors"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 59.0,
+   "n": 12
+  },
+  {
+   "owner": "src/screens/s7.js",
+   "check": "crop",
+   "screen": "s7",
+   "sel": "s7-back canvas (card-back)",
+   "text": "",
+   "note": "subject box cut by the cover fit",
+   "sev": 35,
+   "worst": {
+    "check": "crop",
+    "sev": 35,
+    "variant": "wide",
+    "size": "320x568",
+    "state": "s7 face-down",
+    "screen": "s7",
+    "owner": "src/screens/s7.js",
+    "sel": "s7-back canvas (card-back)",
+    "text": "",
+    "numbers": {
+     "visible": 0.74,
+     "lostPct": 26.0,
+     "picture": [
+      1800,
+      600
+     ],
+     "canvas": [
+      205,
+      308
+     ]
+    },
+    "crop": "shots/crops/s7_face-down__320x568__crop__6d81804c.png",
+    "note": "subject box cut by the cover fit"
+   },
+   "variants": [
+    "wide"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 face-down",
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 51.0,
+   "n": 14
+  },
+  {
+   "owner": "src/screens/s7.js",
+   "check": "crop",
+   "screen": "s7",
+   "sel": "s7-front canvas (ride-*)",
+   "text": "",
+   "note": "subject box cut by the cover fit",
+   "sev": 35,
+   "worst": {
+    "check": "crop",
+    "sev": 35,
+    "variant": "wide",
+    "size": "320x568",
+    "state": "s7 face-down",
+    "screen": "s7",
+    "owner": "src/screens/s7.js",
+    "sel": "s7-front canvas (ride-train)",
+    "text": "",
+    "numbers": {
+     "visible": 0.74,
+     "lostPct": 26.0,
+     "picture": [
+      1800,
+      600
+     ],
+     "canvas": [
+      205,
+      308
+     ]
+    },
+    "crop": "shots/crops/s7_face-down__320x568__crop__6d81804c.png",
+    "note": "subject box cut by the cover fit"
+   },
+   "variants": [
+    "wide"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 face-down",
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 51.0,
+   "n": 14
+  },
+  {
+   "owner": "src/screens/s7.css",
+   "check": "layer-dark",
+   "screen": "s7",
+   "sel": "p.s7-quote",
+   "text": "\"지금, 상상하는 그곳이 이미 가까워요.\"",
+   "note": "dark layer stronger than 60% (picture barely shows)",
+   "sev": 25,
+   "worst": {
+    "check": "layer-dark",
+    "sev": 25,
+    "variant": "bright",
+    "size": "320x568",
+    "state": "s7 revealed-elevator",
+    "screen": "s7",
+    "owner": "src/screens/s7.css",
+    "sel": "p.s7-quote",
+    "text": "\"지금, 한 층 더 올라가 볼까요?\"",
+    "numbers": {
+     "layer": 0.627,
+     "layerRange": [
+      0.6,
+      0.647
+     ],
+     "overPicturePct": 100,
+     "fontPx": 12,
+     "kind": "control",
+     "rule": "black 40-60%"
+    },
+    "crop": "shots/crops/s7_revealed-elevator__320x568__layer-dark__d1d488c9.png",
+    "note": "dark layer stronger than 60% (picture barely shows)"
+   },
+   "variants": [
+    "bright"
+   ],
+   "sizes": [
+    "320x568",
+    "390x844"
+   ],
+   "states": [
+    "s7 revealed-comet",
+    "s7 revealed-elevator",
+    "s7 revealed-ferry",
+    "s7 revealed-liner",
+    "s7 revealed-mist",
+    "s7 revealed-train"
+   ],
+   "score": 39.0,
+   "n": 12
+  }
+ ],
+ "failures": [],
+ "text": {
+  "boxes": 98,
+  "over": 60,
+  "unsynced": 0
+ },
+ "stats": {
+  "slots": 0,
+  "draws": 112,
+  "cards": 0,
+  "fallback": 0,
+  "staleRaw": []
+ },
+ "pageSizes": {
+  "none": 344789,
+  "bright": 345030,
+  "dark": 345008,
+  "white": 345019,
+  "black": 345019,
+  "wide": 345008,
+  "tall": 345008,
+  "nocors": 345349
+ },
+ "head": "0c9c37d",
+ "staleRaw": [],
+ "timing": {
+  "locked": 62.368979930877686,
+  "wait": 0.0045740604400634766,
+  "skipped": 0,
+  "ran": 16,
+  "wallS": 65
+ },
+ "coverage": [
+  [
+   "black",
+   "s7 face-down",
+   "320x568",
+   "shots/black/s7_face-down__320x568.png"
+  ],
+  [
+   "black",
+   "s7 face-down",
+   "390x844",
+   "shots/black/s7_face-down__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/black/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/black/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/black/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/black/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/black/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/black/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/black/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/black/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/black/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/black/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "black",
+   "s7 revealed-train",
+   "320x568",
+   "shots/black/s7_revealed-train__320x568.png"
+  ],
+  [
+   "black",
+   "s7 revealed-train",
+   "390x844",
+   "shots/black/s7_revealed-train__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 face-down",
+   "320x568",
+   "shots/bright/s7_face-down__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 face-down",
+   "390x844",
+   "shots/bright/s7_face-down__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/bright/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/bright/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/bright/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/bright/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/bright/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/bright/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/bright/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/bright/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/bright/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/bright/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-train",
+   "320x568",
+   "shots/bright/s7_revealed-train__320x568.png"
+  ],
+  [
+   "bright",
+   "s7 revealed-train",
+   "390x844",
+   "shots/bright/s7_revealed-train__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 face-down",
+   "320x568",
+   "shots/dark/s7_face-down__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 face-down",
+   "390x844",
+   "shots/dark/s7_face-down__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/dark/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/dark/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/dark/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/dark/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/dark/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/dark/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/dark/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/dark/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/dark/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/dark/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-train",
+   "320x568",
+   "shots/dark/s7_revealed-train__320x568.png"
+  ],
+  [
+   "dark",
+   "s7 revealed-train",
+   "390x844",
+   "shots/dark/s7_revealed-train__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 face-down",
+   "320x568",
+   "shots/nocors/s7_face-down__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 face-down",
+   "390x844",
+   "shots/nocors/s7_face-down__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/nocors/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/nocors/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/nocors/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/nocors/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/nocors/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/nocors/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/nocors/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/nocors/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/nocors/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/nocors/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-train",
+   "320x568",
+   "shots/nocors/s7_revealed-train__320x568.png"
+  ],
+  [
+   "nocors",
+   "s7 revealed-train",
+   "390x844",
+   "shots/nocors/s7_revealed-train__390x844.png"
+  ],
+  [
+   "none",
+   "s7 face-down",
+   "320x568",
+   "shots/none/s7_face-down__320x568.png"
+  ],
+  [
+   "none",
+   "s7 face-down",
+   "390x844",
+   "shots/none/s7_face-down__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/none/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/none/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/none/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/none/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/none/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/none/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/none/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/none/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/none/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/none/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "none",
+   "s7 revealed-train",
+   "320x568",
+   "shots/none/s7_revealed-train__320x568.png"
+  ],
+  [
+   "none",
+   "s7 revealed-train",
+   "390x844",
+   "shots/none/s7_revealed-train__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 face-down",
+   "320x568",
+   "shots/tall/s7_face-down__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 face-down",
+   "390x844",
+   "shots/tall/s7_face-down__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/tall/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/tall/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/tall/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/tall/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/tall/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/tall/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/tall/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/tall/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/tall/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/tall/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-train",
+   "320x568",
+   "shots/tall/s7_revealed-train__320x568.png"
+  ],
+  [
+   "tall",
+   "s7 revealed-train",
+   "390x844",
+   "shots/tall/s7_revealed-train__390x844.png"
+  ],
+  [
+   "white",
+   "s7 face-down",
+   "320x568",
+   "shots/white/s7_face-down__320x568.png"
+  ],
+  [
+   "white",
+   "s7 face-down",
+   "390x844",
+   "shots/white/s7_face-down__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/white/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/white/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/white/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/white/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/white/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/white/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/white/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/white/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/white/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/white/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "white",
+   "s7 revealed-train",
+   "320x568",
+   "shots/white/s7_revealed-train__320x568.png"
+  ],
+  [
+   "white",
+   "s7 revealed-train",
+   "390x844",
+   "shots/white/s7_revealed-train__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 face-down",
+   "320x568",
+   "shots/wide/s7_face-down__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 face-down",
+   "390x844",
+   "shots/wide/s7_face-down__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-comet",
+   "320x568",
+   "shots/wide/s7_revealed-comet__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-comet",
+   "390x844",
+   "shots/wide/s7_revealed-comet__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-elevator",
+   "320x568",
+   "shots/wide/s7_revealed-elevator__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-elevator",
+   "390x844",
+   "shots/wide/s7_revealed-elevator__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-ferry",
+   "320x568",
+   "shots/wide/s7_revealed-ferry__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-ferry",
+   "390x844",
+   "shots/wide/s7_revealed-ferry__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-liner",
+   "320x568",
+   "shots/wide/s7_revealed-liner__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-liner",
+   "390x844",
+   "shots/wide/s7_revealed-liner__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-mist",
+   "320x568",
+   "shots/wide/s7_revealed-mist__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-mist",
+   "390x844",
+   "shots/wide/s7_revealed-mist__390x844.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-train",
+   "320x568",
+   "shots/wide/s7_revealed-train__320x568.png"
+  ],
+  [
+   "wide",
+   "s7 revealed-train",
+   "390x844",
+   "shots/wide/s7_revealed-train__390x844.png"
+  ]
+ ]
+}

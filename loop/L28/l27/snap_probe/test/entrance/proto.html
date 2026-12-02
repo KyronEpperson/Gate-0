@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gate 0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  /* her design system (handoff section 3) */
+  --navy:#1B1A3A;
+  --card:#26254D;
+  --lavender:#C9B6E4;
+  --gold:#F4C95D;
+  --cream:#FBF9F6;
+  /* derived from those five, for edges and shadows only */
+  --outside:#100F24;
+  --card-edge:rgba(201,182,228,.22);
+  --gold-soft:rgba(244,201,93,.55);
+  --gold-glow:rgba(244,201,93,.28);
+  --lav-quiet:rgba(201,182,228,.62);
+  --scrim:rgba(0,0,0,.5);
+  --tile:#141330;
+  --tile-hinge:rgba(0,0,0,.55);
+  --ink:#1B1A3A;
+  --ko:"Gowun Batang","Noto Serif KR","Nanum Myeongjo","AppleMyungjo","Batang",serif;
+  --latin:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;
+  --ease:cubic-bezier(.33,.0,.2,1);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--outside);color:var(--cream);font-family:var(--ko);display:flex;align-items:center;justify-content:center;overflow:hidden;
+  word-break:keep-all;overflow-wrap:break-word;line-height:1.5;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:10px}
+
+/* phone: full bleed. desktop: phone-shaped frame, centred */
+#app{position:relative;width:100%;height:100%;overflow:hidden;background:var(--navy);isolation:isolate;container-type:size}
+@media (min-width:520px) and (min-height:700px){
+  #app{width:390px;height:min(844px,calc(100% - 32px));border-radius:44px;box-shadow:0 0 0 9px #0b0a1c,0 30px 80px rgba(0,0,0,.6)}
+}
+canvas.sky{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+#sky2d{z-index:1}
+#skygl{z-index:0;opacity:0;transition:opacity 1.6s ease}
+#skygl.on{opacity:1}
+
+/* screens: only one is ever displayed; the rest are display:none, so nothing can show through */
+.screen{position:absolute;inset:0;z-index:5;display:none;flex-direction:column;align-items:center;padding:56px 0 28px;opacity:0;transition:opacity .7s var(--ease)}
+.screen.shown{display:flex}
+.screen.in{opacity:1}
+.box{width:85%;max-width:85%;margin:0 auto;text-align:center}
+
+/* ---------- S1 opening monologue ---------- */
+#s1{justify-content:center;padding:40px 0 0}
+.poem{width:85%;margin:0 auto;font-size:17px;line-height:1.5;color:var(--cream);text-align:center;margin-top:-28px}
+.poem .ln{display:block;white-space:nowrap;opacity:0;transform:translateY(6px);transition:opacity 2.2s ease,transform 2.6s var(--ease)}
+.poem .ln.on{opacity:1;transform:none}
+.poem .gap{display:block;height:1.5em}
+.poem.fit .ln{white-space:normal}
+.skip{position:absolute;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);min-height:44px;min-width:96px;padding:0 18px;
+  background:none;border:0;cursor:pointer;color:var(--lav-quiet);font-size:14px;letter-spacing:.06em}
+.skip:hover{color:var(--lavender)}
+
+/* ---------- S2 greeting ---------- */
+#s2{justify-content:center}
+.greet{font-size:20px;line-height:1.6;color:var(--cream);margin:0 0 44px}
+.btn{min-height:52px;min-width:180px;padding:0 34px;border-radius:999px;cursor:pointer;font-size:17px;letter-spacing:.04em;color:var(--ink);
+  background:var(--cream) var(--grain);border:1px solid var(--gold-soft);box-shadow:0 0 0 4px rgba(251,249,246,.05),0 10px 30px rgba(0,0,0,.35);transition:transform .15s,box-shadow .4s}
+.btn:active{transform:scale(.98)}
+
+/* ---------- S3 GATE 0 TERMINAL ---------- */
+#s3{justify-content:center;padding-bottom:40px}
+.img-slot{position:absolute;inset:0;z-index:0;background:center/cover no-repeat;display:none}
+.scrim{position:absolute;inset:0;z-index:1;background:var(--scrim);display:none}
+#s3.has-img .img-slot,#s3.has-img .scrim{display:block}
+#s3>.box{position:relative;z-index:2}
+.sign{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0 auto 34px}
+.sign .row{display:flex;gap:4px}
+.tile{position:relative;width:min(38px,9.4cqw);height:min(54px,13.4cqw);border-radius:5px;background:var(--tile) var(--grain);
+  box-shadow:inset 0 0 0 1px rgba(201,182,228,.14),0 3px 0 rgba(0,0,0,.35);perspective:200px;overflow:hidden}
+.row.small .tile{width:min(32px,8.4cqw);height:min(44px,11.4cqw)}
+.tile::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--tile-hinge);z-index:3}
+.tile .ch{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--latin);font-weight:600;
+  font-size:min(34px,8.6cqw);color:var(--cream);letter-spacing:0}
+.row.small .tile .ch{font-size:min(27px,7cqw);color:var(--gold)}
+.tile.blank{background:none;box-shadow:none;width:min(14px,3.4cqw)}
+.tile.blank::after{display:none}
+.tile .flap{position:absolute;left:0;right:0;top:0;height:50%;overflow:hidden;transform-origin:50% 100%;background:var(--tile);z-index:2;backface-visibility:hidden}
+.tile .flap span{position:absolute;left:0;right:0;top:0;height:200%;display:flex;align-items:center;justify-content:center;font-family:var(--latin);font-weight:600;font-size:inherit;color:inherit}
+.tile .flap.go{animation:flapdown .16s ease-in forwards}
+@keyframes flapdown{to{transform:rotateX(-90deg)}}
+.sign-glow{filter:drop-shadow(0 0 14px var(--gold-glow))}
+.say{font-size:18px;line-height:1.6;margin:0;color:var(--cream);opacity:0;transition:opacity 1.6s ease}
+.say.sub{color:var(--lavender);font-size:16px;margin-bottom:14px}
+.say.on{opacity:1}
+.lights{display:flex;flex-direction:column;align-items:center;gap:13px;margin:26px 0 18px;opacity:0;transition:opacity 1.2s ease}
+.lights.on{opacity:1}
+.lights i{width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.22;box-shadow:0 0 6px var(--gold-glow)}
+.lights.on i{animation:runway 3.2s ease-in-out infinite}
+.lights i:nth-child(2){animation-delay:.32s}.lights i:nth-child(3){animation-delay:.64s}.lights i:nth-child(4){animation-delay:.96s}.lights i:nth-child(5){animation-delay:1.28s}
+@keyframes runway{0%,100%{opacity:.18;transform:scale(.85)}30%{opacity:.95;transform:scale(1.15)}60%{opacity:.3;transform:scale(.9)}}
+#btn-door{opacity:0;pointer-events:none;transition:opacity 1.2s ease}
+#btn-door.on{opacity:1;pointer-events:auto;animation:doorglow 4s ease-in-out infinite 1.2s}
+@keyframes doorglow{50%{box-shadow:0 0 0 4px rgba(251,249,246,.05),0 0 34px 6px var(--gold-glow)}}
+
+/* ---------- S4 night choice ---------- */
+#s4{padding-top:64px;overflow-y:auto;scrollbar-width:none}
+#s4::-webkit-scrollbar{display:none}
+.title{font-size:21px;line-height:1.5;font-weight:400;margin:0 0 22px;color:var(--cream)}
+.choices{display:flex;flex-direction:column;gap:12px;text-align:left}
+.choice{display:block;width:100%;min-height:76px;padding:15px 18px;border-radius:16px;cursor:pointer;text-align:left;
+  background:var(--card) var(--grain);border:1px solid var(--card-edge);box-shadow:0 6px 18px rgba(0,0,0,.25);transition:border-color .3s,box-shadow .3s}
+.choice .nm{display:block;font-size:18px;line-height:1.5;color:var(--cream)}
+.choice .ds{display:block;font-size:14.5px;line-height:1.5;color:var(--lavender);margin-top:3px}
+.choice[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold-soft),0 0 26px var(--gold-glow)}
+.later{margin:22px 0 0;opacity:0;transition:opacity 1.2s ease;visibility:hidden}
+.later.on{opacity:1;visibility:visible}
+.later p{margin:0;font-size:15px;color:var(--lavender)}
+.textbtn{min-height:44px;padding:0 14px;margin-top:6px;background:none;border:0;cursor:pointer;color:var(--cream);font-size:15px;text-decoration:underline;text-decoration-color:var(--gold-soft);text-underline-offset:5px}
+
+/* reduced motion: still stars, simple fades */
+.reduced .poem .ln{transform:none;transition:opacity 1.2s ease}
+.reduced .tile .flap{display:none}
+.reduced .lights.on i{animation:none;opacity:.6}
+.reduced #btn-door.on{animation:none}
+.reduced .screen{transition:opacity .4s ease}
+</style>
+
+<div id="app">
+  <canvas class="sky" id="skygl" aria-hidden="true"></canvas>
+  <canvas class="sky" id="sky2d" aria-hidden="true"></canvas>
+
+  <!-- S1: opening monologue. Stars and text only. -->
+  <section class="screen shown in" id="s1" aria-label="Gate 0">
+    <div class="poem" id="poem" aria-live="polite"></div>
+    <button class="skip" id="btn-skip" type="button">건너뛰기</button>
+  </section>
+
+  <!-- S2: greeting + 입장하기 -->
+  <section class="screen" id="s2">
+    <div class="box">
+      <p class="greet" id="greet"></p>
+      <button class="btn" id="btn-enter" type="button">입장하기</button>
+    </div>
+  </section>
+
+  <!-- S3: GATE 0 TERMINAL. Image slot for her terminal illustration (none yet). -->
+  <section class="screen" id="s3">
+    <div class="img-slot" id="terminal-img" aria-hidden="true"></div>
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="box">
+      <div class="sign" id="sign" role="img" aria-label="GATE 0 TERMINAL"></div>
+      <p class="say sub" id="say1">마지막 출발 안내입니다.</p>
+      <p class="say" id="say2">오늘 밤도 입장하시겠습니까?</p>
+      <div class="lights" id="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <button class="btn" id="btn-door" type="button" tabindex="-1">문 열기</button>
+    </div>
+  </section>
+
+  <!-- S4: night choice -->
+  <section class="screen" id="s4">
+    <div class="box">
+      <h1 class="title">오늘 밤은 어떤 여행인가요?</h1>
+      <div class="choices" id="choices"></div>
+      <div class="later" id="later" aria-live="polite">
+        <p>여정은 다음 단계에서 이어집니다.</p>
+        <button class="textbtn" id="btn-back" type="button">처음 인사로 돌아가기</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+'use strict';
+
+/* =========================================================
+   Her copy, verbatim from the handoff (section 4). Do not edit.
+   ========================================================= */
+var POEM =
+'공항의 모든 게이트에는 번호가 있고,\n' +
+'각자 정해진 목적지로 향합니다.\n' +
+'하지만 Gate 0은 다릅니다.\n' +
+'\n' +
+'어떤 항공사의 시간표에도, 어떤 지도에도 없습니다.\n' +
+'이 문 너머는 아직 정해지지 않은,\n' +
+'당신이 만들어가는 차원이기 때문이에요.\n' +
+'\n' +
+'존재하지 않는 문,\n' +
+'그래서 무엇이든 될 수 있는 문.\n' +
+'\n' +
+'모든 가능성이 다시 0에서 시작되는 곳,\n' +
+'Gate 0은 매일 밤 당신을 위해 열립니다.';
+
+var GREETINGS = [
+  '좋은 밤이에요. 오늘 밤도 여행할 준비 되셨나요?',
+  '어서 오세요. 오늘 밤도 문이 열렸어요.',
+  '여행자님, 오늘 밤도 무사히 도착하셨네요.'
+];
+
+var NIGHTS = [
+  ['평범한 밤', '그냥 편안하게 쉬고 싶어요'],
+  ['기대되는 밤', '내일의 좋은 가능성을 만나고 싶어요'],
+  ['무거운 밤', '오늘의 마음을 조금 내려놓고 싶어요'],
+  ['간절한 밤', '정말 이루고 싶은 것이 있어요']
+];
+
+/* Her terminal illustration goes here later (a file she uploads). Empty = stars only. */
+var TERMINAL_IMAGE = '';
+
+/* Pacing (ms) */
+var LINE_GAP = 2300, STANZA_GAP = 1500, FIRST_DELAY = 1200, HOLD_AFTER = 4500;
+
+/* =========================================================
+   Basics
+   ========================================================= */
+var $ = function (id) { return document.getElementById(id); };
+var app = $('app');
+var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+var reduced = !!mq.matches;
+app.classList.toggle('reduced', reduced);
+
+/* Pausable clock: sequences stop while the page is hidden and resume where they were */
+var hiddenTotal = 0, hiddenSince = document.hidden ? performance.now() : 0, jobs = [];
+function vnow() { var n = performance.now(); return n - hiddenTotal - (hiddenSince ? n - hiddenSince : 0); }
+function after(ms, fn) { var j = { at: vnow() + ms, fn: fn }; jobs.push(j); return j; }
+function cancelAll() { jobs = []; }
+setInterval(function () {
+  if (document.hidden || !jobs.length) return;
+  var t = vnow(), due = jobs.filter(function (j) { return j.at <= t; });
+  if (!due.length) return;
+  jobs = jobs.filter(function (j) { return j.at > t; });
+  due.forEach(function (j) { j.fn(); });
+}, 80);
+document.addEventListener('visibilitychange', function () {
+  if (document.hidden) hiddenSince = performance.now();
+  else if (hiddenSince) { hiddenTotal += performance.now() - hiddenSince; hiddenSince = 0; }
+  sky.wake();
+});
+
+/* =========================================================
+   Screens: one displayed at a time (others are display:none)
+   ========================================================= */
+var current = 's1', switching = null;
+function show(id, fast) {
+  if (id === current) return;
+  cancelAll();
+  var from = $(current), to = $(id);
+  if (switching) { clearTimeout(switching); switching = null; }
+  var swap = function () {
+    from.classList.remove('shown', 'in');
+    to.classList.add('shown'); void to.offsetWidth; to.classList.add('in');
+    current = id; to.scrollTop = 0;
+    if (ENTER[id]) ENTER[id]();
+  };
+  from.classList.remove('in');
+  if (fast) swap(); else switching = setTimeout(function () { switching = null; swap(); }, reduced ? 350 : 650);
+}
+
+/* ---------- S1 ---------- */
+function buildPoem() {
+  var box = $('poem');
+  POEM.split('\n').forEach(function (line) {
+    var el = document.createElement('span');
+    if (line === '') el.className = 'gap';
+    else { el.className = 'ln'; el.textContent = line; }
+    box.appendChild(el);
+  });
+}
+/* keep her line breaks: shrink the type until her longest line fits in the 85% box */
+function fitPoem() {
+  var box = $('poem'), lines = box.querySelectorAll('.ln'), size = 17;
+  box.classList.remove('fit'); box.style.fontSize = size + 'px';
+  var avail = box.clientWidth, widest = 0;
+  for (var i = 0; i < lines.length; i++) widest = Math.max(widest, lines[i].scrollWidth);
+  if (widest > avail && widest > 0) size = Math.max(13, Math.floor(size * avail / widest * 10) / 10);
+  box.style.fontSize = size + 'px';
+  widest = 0; for (i = 0; i < lines.length; i++) widest = Math.max(widest, lines[i].scrollWidth);
+  if (widest > box.clientWidth + 1) box.classList.add('fit'); // very narrow screens only: wrap rather than overflow
+}
+function playPoem() {
+  var lines = $('poem').children, t = FIRST_DELAY;
+  for (var i = 0; i < lines.length; i++) {
+    (function (el) {
+      if (el.className === 'gap') { t += STANZA_GAP; return; }
+      after(t, function () { el.classList.add('on'); });
+      t += LINE_GAP;
+    })(lines[i]);
+  }
+  after(t - LINE_GAP + 2200 + HOLD_AFTER, function () { show('s2'); });
+}
+
+/* ---------- S2 ---------- */
+function enterS2() { $('greet').textContent = GREETINGS[Math.floor(Math.random() * GREETINGS.length)]; }
+
+/* ---------- S3 ---------- */
+var FLAP_CHARS = 'ABCDEGILMNORT0';
+function buildSign() {
+  var sign = $('sign'); sign.innerHTML = '';
+  [['GATE 0', ''], ['TERMINAL', 'small']].forEach(function (r) {
+    var row = document.createElement('div'); row.className = 'row ' + r[1]; row.setAttribute('aria-hidden', 'true');
+    Array.from(r[0]).forEach(function (c) {
+      var t = document.createElement('span'); t.className = 'tile' + (c === ' ' ? ' blank' : ''); t.setAttribute('data-c', c);
+      t.innerHTML = '<span class="ch"></span>'; row.appendChild(t);
+    });
+    sign.appendChild(row);
+  });
+}
+function setTile(t, c) { t.querySelector('.ch').textContent = c; }
+function flipTo(t, c, steps, delay) {
+  if (reduced) { setTile(t, c); return; }
+  var i = 0, prev = '';
+  var step = function () {
+    var next = i < steps ? FLAP_CHARS[Math.floor(Math.random() * FLAP_CHARS.length)] : c;
+    var flap = document.createElement('span'); flap.className = 'flap';
+    flap.innerHTML = '<span></span>'; flap.firstChild.textContent = prev; t.appendChild(flap);
+    setTile(t, next); void flap.offsetWidth; flap.classList.add('go');
+    setTimeout(function () { if (flap.parentNode) flap.parentNode.removeChild(flap); }, 200);
+    prev = next; i++;
+    if (i <= steps) after(170, step);
+  };
+  after(delay, step);
+}
+function enterS3() {
+  var s3 = $('s3');
+  if (TERMINAL_IMAGE) { $('terminal-img').style.backgroundImage = 'url("' + TERMINAL_IMAGE + '")'; s3.classList.add('has-img'); }
+  buildSign();
+  ['say1', 'say2', 'lights', 'btn-door'].forEach(function (id) { $(id).classList.remove('on'); });
+  $('btn-door').setAttribute('tabindex', '-1'); $('sign').classList.remove('sign-glow');
+  var tiles = Array.prototype.slice.call(s3.querySelectorAll('.tile:not(.blank)'));
+  tiles.forEach(function (t, k) { setTile(t, ''); flipTo(t, t.getAttribute('data-c'), 3 + (k % 3), 500 + k * 120); });
+  var signDone = reduced ? 600 : 500 + tiles.length * 120 + 6 * 170 + 300;
+  after(signDone, function () { $('sign').classList.add('sign-glow'); });
+  after(signDone + 700, function () { $('say1').classList.add('on'); });
+  after(signDone + 700 + 2600, function () { $('say2').classList.add('on'); });
+  after(signDone + 700 + 2600 + 1800, function () {
+    $('lights').classList.add('on'); var b = $('btn-door'); b.classList.add('on'); b.removeAttribute('tabindex');
+  });
+}
+
+/* ---------- S4 ---------- */
+var picked = null;
+function buildChoices() {
+  var box = $('choices'); box.innerHTML = '';
+  NIGHTS.forEach(function (n, i) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'choice'; b.setAttribute('aria-pressed', picked === i ? 'true' : 'false');
+    b.innerHTML = '<span class="nm"></span><span class="ds"></span>';
+    b.querySelector('.nm').textContent = n[0]; b.querySelector('.ds').textContent = n[1];
+    b.addEventListener('click', function () { picked = i; buildChoices(); $('later').classList.add('on'); });
+    box.appendChild(b);
+  });
+}
+function enterS4() { picked = null; buildChoices(); $('later').classList.remove('on'); }
+
+var ENTER = { s2: enterS2, s3: enterS3, s4: enterS4 };
+
+/* =========================================================
+   Starfield. One seeded star list, drawn by a 2D canvas (always ready, nothing waits)
+   and, when Three.js r128 + WebGL are available, by a soft WebGL points layer with depth.
+   Shooting stars are always drawn on the 2D canvas. Reduced motion: still stars.
+   ========================================================= */
+function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var x = Math.imul(a ^ a >>> 15, 1 | a); x = x + Math.imul(x ^ x >>> 7, 61 | x) ^ x; return ((x ^ x >>> 14) >>> 0) / 4294967296; }; }
+var STAR_N = 240;
+var STARS = (function () {
+  var r = mulberry(20260), out = [];
+  var tints = [[251, 249, 246], [251, 249, 246], [251, 249, 246], [201, 182, 228], [244, 201, 93]];
+  for (var i = 0; i < STAR_N; i++) {
+    var d = r(), c = tints[Math.floor(r() * tints.length)];
+    var ti = Math.floor(r() * tints.length), c = tints[ti];
+    out.push({ x: r(), y: r(), d: d, s: 0.5 + (1 - d) * 1.2 + (r() < 0.05 ? 1.1 : 0), a: 0.35 + r() * 0.55, ph: r() * 6.283, sp: 0.25 + r() * 0.7, c: c, ti: ti, big: r() < 0.035 });
+  }
+  return out;
+})();
+/* one soft round sprite per tint, made once (no per-frame allocation) */
+var SPR = [[251, 249, 246], [251, 249, 246], [251, 249, 246], [201, 182, 228], [244, 201, 93]].map(function (c) {
+  var cv = document.createElement('canvas'); cv.width = cv.height = 32; var x = cv.getContext('2d'), g = x.createRadialGradient(16, 16, 0, 16, 16, 16);
+  g.addColorStop(0, 'rgba(' + c + ',1)'); g.addColorStop(0.35, 'rgba(' + c + ',.55)'); g.addColorStop(1, 'rgba(' + c + ',0)');
+  x.fillStyle = g; x.fillRect(0, 0, 32, 32); return cv;
+});
+
+var sky = (function () {
+  var c2 = $('sky2d'), ctx = c2.getContext('2d'), W = 1, H = 1, DPR = 1, t0 = performance.now(), raf = 0, glOn = false, gl = null;
+  var shoot = { on: false, x: 0, y: 0, vx: 0, vy: 0, life: 0, next: 9 + Math.random() * 14 };
+  function size() {
+    var rct = app.getBoundingClientRect(); W = Math.max(1, rct.width); H = Math.max(1, rct.height); DPR = Math.min(2, window.devicePixelRatio || 1);
+    c2.width = Math.round(W * DPR); c2.height = Math.round(H * DPR);
+    if (gl) gl.resize(W, H, DPR);
+  }
+  function drift(t, d) { return Math.sin(t * 0.018) * (1 - d) * 10; }
+  function draw2D(t, moving) {
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0); ctx.clearRect(0, 0, W, H);
+    if (!glOn) {
+      for (var i = 0; i < STAR_N; i++) {
+        var s = STARS[i], tw = moving ? 0.72 + 0.28 * Math.sin(t * s.sp + s.ph) : 0.86;
+        var x = (s.x * W + (moving ? drift(t, s.d) : 0) + W) % W, y = s.y * H, a = s.a * tw, r = s.s * 2.4;
+        ctx.globalAlpha = a; ctx.drawImage(SPR[s.ti], x - r, y - r, r * 2, r * 2);
+        if (s.big) { // soft hand-drawn cross on a few stars
+          ctx.globalAlpha = a * 0.5; ctx.strokeStyle = '#FBF9F6'; ctx.lineWidth = 0.7;
+          ctx.beginPath(); ctx.moveTo(x - 6, y); ctx.lineTo(x + 6, y); ctx.moveTo(x, y - 6); ctx.lineTo(x, y + 6); ctx.stroke();
+        }
+      }
+      ctx.globalAlpha = 1;
+    }
+    if (shoot.on) {
+      var k = shoot.life, al = Math.sin(Math.min(1, k) * Math.PI) * 0.75;
+      var tx = shoot.x - shoot.vx * 0.22, ty = shoot.y - shoot.vy * 0.22;
+      var lg = ctx.createLinearGradient(shoot.x, shoot.y, tx, ty);
+      lg.addColorStop(0, 'rgba(251,249,246,' + al.toFixed(3) + ')'); lg.addColorStop(1, 'rgba(244,201,93,0)');
+      ctx.strokeStyle = lg; ctx.lineWidth = 1.2; ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.moveTo(shoot.x, shoot.y); ctx.lineTo(tx, ty); ctx.stroke();
+    }
+  }
+  function frame(now) {
+    raf = 0; if (document.hidden) return;
+    var t = (now - t0) / 1000, dt = Math.min(0.05, (now - (frame.last || now)) / 1000); frame.last = now;
+    // rare, slow shooting star
+    shoot.next -= dt;
+    if (!shoot.on && shoot.next <= 0) {
+      shoot.on = true; shoot.life = 0; shoot.x = W * (0.25 + Math.random() * 0.7); shoot.y = H * (0.05 + Math.random() * 0.35);
+      var ang = Math.PI * (0.78 + Math.random() * 0.1), sp = 170 + Math.random() * 60; shoot.vx = Math.cos(ang) * sp; shoot.vy = Math.sin(ang) * sp;
+    }
+    if (shoot.on) { shoot.life += dt / 1.6; shoot.x += shoot.vx * dt; shoot.y += shoot.vy * dt; if (shoot.life >= 1) { shoot.on = false; shoot.next = 16 + Math.random() * 22; } }
+    if (gl && $('skygl').classList.contains('on')) gl.render(t);
+    draw2D(t, true);
+    raf = requestAnimationFrame(frame);
+  }
+  function still() { draw2D(0, false); }
+  function wake() { if (reduced) { still(); return; } if (!raf && !document.hidden) { frame.last = 0; raf = requestAnimationFrame(frame); } }
+  function setReduced() { if (reduced) { if (raf) cancelAnimationFrame(raf); raf = 0; useGL(false); still(); } else wake(); }
+  var glTimer = 0;
+  function useGL(on) {
+    var want = !!(on && gl); clearTimeout(glTimer);
+    $('skygl').classList.toggle('on', want);
+    if (!want) { glOn = false; return; }
+    if (gl) gl.render(0);
+    glTimer = setTimeout(function () { glOn = !!gl; }, 1700); // 2D stars stay until the GL layer has faded in
+  }
+  window.addEventListener('resize', function () { size(); if (reduced) still(); });
+  size(); if (reduced) still(); else wake();
+  return {
+    wake: wake, setReduced: setReduced,
+    attachGL: function (layer) { gl = layer; gl.resize(W, H, DPR); if (!reduced) { useGL(true); wake(); } },
+    dropGL: function () { useGL(false); gl = null; }
+  };
+})();
+
+/* Optional WebGL layer (Three.js r128, global THREE). Soft round points, matched to the same star list. */
+function makeGLStars() {
+  var canvas = $('skygl'), THREE = window.THREE;
+  var renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: false, alpha: false, powerPreference: 'low-power' });
+  renderer.setClearColor(0x1B1A3A, 1);
+  var scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(50, 1, 0.1, 100);
+  var pos = new Float32Array(STAR_N * 3), col = new Float32Array(STAR_N * 3), siz = new Float32Array(STAR_N), ph = new Float32Array(STAR_N), al = new Float32Array(STAR_N);
+  var geo = new THREE.BufferGeometry();
+  var mat = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    uniforms: { uTime: { value: 0 }, uDpr: { value: 1 } },
+    vertexShader: [
+      'attribute vec3 color; attribute float size; attribute float phase; attribute float alpha;',
+      'uniform float uTime; uniform float uDpr; varying vec3 vC; varying float vA;',
+      'void main(){ vC = color; vA = alpha * (0.72 + 0.28 * sin(uTime * (0.25 + fract(phase * 7.13) * 0.7) + phase));',
+      ' vec4 mv = modelViewMatrix * vec4(position, 1.0); gl_Position = projectionMatrix * mv;',
+      ' gl_PointSize = size * uDpr * 4.8; }'
+    ].join('\n'),
+    fragmentShader: [
+      'varying vec3 vC; varying float vA;',
+      'void main(){ vec2 p = gl_PointCoord - 0.5; float r = length(p) * 2.0;',
+      ' float a = smoothstep(1.0, 0.0, r); a = a * a * vA; if (a < 0.003) discard;',
+      ' gl_FragColor = vec4(vC * a, a); }'
+    ].join('\n')
+  });
+  function place(W, H) {
+    var aspect = W / H, vfov = cam.fov * Math.PI / 180;
+    for (var i = 0; i < STAR_N; i++) {
+      var s = STARS[i], z = -(4 + s.d * 10), hh = Math.tan(vfov / 2) * -z, hw = hh * aspect;
+      pos[i * 3] = (s.x * 2 - 1) * hw * 1.08; pos[i * 3 + 1] = (1 - s.y * 2) * hh * 1.04; pos[i * 3 + 2] = z;
+      col[i * 3] = s.c[0] / 255; col[i * 3 + 1] = s.c[1] / 255; col[i * 3 + 2] = s.c[2] / 255;
+      siz[i] = s.s; ph[i] = s.ph; al[i] = s.a;
+    }
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+    geo.setAttribute('size', new THREE.BufferAttribute(siz, 1)); geo.setAttribute('phase', new THREE.BufferAttribute(ph, 1)); geo.setAttribute('alpha', new THREE.BufferAttribute(al, 1));
+    geo.attributes.position.needsUpdate = true;
+  }
+  var pts = new THREE.Points(geo, mat); pts.frustumCulled = false; scene.add(pts);
+  canvas.addEventListener('webglcontextlost', function (e) { e.preventDefault(); sky.dropGL(); });
+  // make sure the shader really compiled before anyone relies on it (otherwise keep the 2D stars)
+  renderer.compile(scene, cam);
+  var progs = (renderer.info && renderer.info.programs) || [];
+  if (renderer.getContext().isContextLost() || !progs.length || progs.some(function (p) { return p.diagnostics && p.diagnostics.runnable === false; })) throw new Error('star shader did not compile');
+  return {
+    resize: function (W, H, dpr) { renderer.setPixelRatio(dpr); renderer.setSize(W, H, false); cam.aspect = W / H; cam.updateProjectionMatrix(); mat.uniforms.uDpr.value = dpr; place(W, H); },
+    render: function (t) {
+      mat.uniforms.uTime.value = t;
+      cam.position.x = Math.sin(t * 0.018) * 0.55; cam.position.y = Math.cos(t * 0.013) * 0.18; // slow drift: near stars move more than far ones
+      renderer.render(scene, cam);
+    }
+  };
+}
+function loadThree() {
+  var s = document.createElement('script');
+  s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'; s.async = true; s.crossOrigin = 'anonymous';
+  s.onload = function () {
+    if (!window.THREE) return;
+    try { sky.attachGL(makeGLStars()); } catch (err) { console.warn('WebGL unavailable; 2D stars stay', err); }
+  };
+  s.onerror = function () { /* 2D stars stay */ };
+  document.head.appendChild(s);
+}
+
+/* =========================================================
+   Wire up
+   ========================================================= */
+buildPoem(); fitPoem();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitPoem);
+window.addEventListener('resize', fitPoem);
+if (reduced) app.classList.add('reduced');
+playPoem();
+
+$('btn-skip').addEventListener('click', function () { show('s2', true); });
+$('btn-enter').addEventListener('click', function () { show('s3'); });
+$('btn-door').addEventListener('click', function () { show('s4'); });
+$('btn-back').addEventListener('click', function () { show('s2'); });
+if (mq.addEventListener) mq.addEventListener('change', function (e) { reduced = e.matches; app.classList.toggle('reduced', reduced); sky.setReduced(); });
+
+loadThree();
+})();
+</script>
+
+</head><body></body></html>

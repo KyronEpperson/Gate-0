@@ -1,0 +1,8 @@
+audit: /home/claude/gate0_app/test/art/audit.py --page /home/claude/gate0_app/loop/L29/index.html --work /home/claude/gate0_app/loop/L29/art2/work --jobs 2
+  run: 140 job(s) run, 0 reused (--resume); locked work 265 s, lock wait 847 s
+  report: /home/claude/gate0_app/loop/L29/art2/work/report.txt  (18 issues)
+  total 1119 s
+
+
+art: 420 states, 85 findings; baseline 85, matched 85; new 0, gone 0, not driven 0; 1120 s; report /home/claude/gate0_app/loop/L29/art2/work/report.txt
+art: PASS

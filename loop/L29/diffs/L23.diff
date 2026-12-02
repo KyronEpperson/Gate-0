@@ -1,0 +1,38 @@
+--- loop/L23/check.py	2026-11-16 08:40:47.929240964 +0900
++++ test/regress/checks/L23/check.py	2026-11-16 12:39:03.910441237 +0900
+@@ -24,13 +24,16 @@
+           >= 12px, within 85% of the width and inside the screen, and over the slot's scrim (40-60% black).
+ Usage: python3 loop/L23/check.py [--page loop/L23/index.html] [--group hide|fail|a11y|layout|all]
+        [--only plain-normal,...]   exit 1 on any failure."""
++import os as _os  # regress: page/tree/output come from test/regress/run.py
++G0_ROOT = _os.environ.get('G0_ROOT', '')
++G0_OUT = _os.environ.get('G0_OUT') or __import__('tempfile').mkdtemp(prefix='g0_regress_')
+ import argparse
+ import json
+ import sys
+ from pathlib import Path
+ 
+ HERE = Path(__file__).resolve().parent
+-APP = HERE.parent.parent
++APP = HERE.parents[3]
+ sys.path.insert(0, str(APP / "test"))
+ from full_flow import serve, page_for  # read only
+ 
+@@ -413,7 +416,7 @@
+                 if not good:
+                     bad.append((i, m))
+                 if i == 2 and (w, h) in ((320, 568), (844, 390)):
+-                    run.pg.screenshot(path=str(HERE / f"shot_{w}x{h}{'_slot' if slot else ''}_line3.png"))
++                    run.pg.screenshot(path=str(Path(G0_OUT) / f"shot_{w}x{h}{'_slot' if slot else ''}_line3.png"))
+             ok(not bad, f"{tag}: 4 lines >= 12px, within 85% width, inside the screen{', over the 40-60% scrim' if slot else ''}"
+                + (f" BAD {bad}" if bad else ""))
+             ok(not run.errors, f"{tag}: no page errors {run.errors[:2]}")
+@@ -422,7 +425,7 @@
+ 
+ def main():
+     ap = argparse.ArgumentParser()
+-    ap.add_argument("--page", default=str(HERE / "index.html"))
++    ap.add_argument("--page", required=True)
+     ap.add_argument("--group", default="all")
+     ap.add_argument("--only", default="")
+     ap.add_argument("-v", action="store_true")

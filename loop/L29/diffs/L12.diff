@@ -1,0 +1,58 @@
+--- loop/L12/check.py	2026-11-12 20:12:15.979439059 +0900
++++ test/regress/checks/L12/check.py	2026-11-16 12:39:03.908563891 +0900
+@@ -27,6 +27,9 @@
+ Exit 1 on any failure. Writes loop/L12/walk.json and screenshots to loop/L12/shots/.
+ Usage: python3 loop/L12/check.py [--page built_fragment.html]
+ """
++import os as _os  # regress: page/tree/output come from test/regress/run.py
++G0_ROOT = _os.environ.get('G0_ROOT', '')
++G0_OUT = _os.environ.get('G0_OUT') or __import__('tempfile').mkdtemp(prefix='g0_regress_')
+ import functools
+ import http.server
+ import json
+@@ -38,8 +41,8 @@
+ from playwright.sync_api import sync_playwright
+ 
+ HERE = Path(__file__).resolve().parent
+-APP = HERE.parent.parent
+-SHOTS = HERE / "shots"
++APP = HERE.parents[3]
++SHOTS = Path(G0_OUT) / "shots"
+ CDN = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+ FROZEN = "2026-11-12T22:00:00"
+ SHELL = ('<!doctype html>\n<html lang="ko"><head><meta charset="utf-8">\n'
+@@ -518,20 +521,16 @@
+ 
+ 
+ def main():
+-    SHOTS.mkdir(exist_ok=True)
++    SHOTS.mkdir(parents=True, exist_ok=True)
+     for f in SHOTS.glob("*.png"):
+         f.unlink()
+     if len(sys.argv) > 2 and sys.argv[1] == "--page":   # drive an already-built fragment (e.g. the pre-L12 core)
+         frag = Path(sys.argv[2]).read_text(encoding="utf-8")
+     else:
+-        r = subprocess.run([sys.executable, str(APP / "build.py"), "--out", str(HERE / "index.html")], capture_output=True, text=True)
+-        if r.returncode:
+-            print(r.stdout, r.stderr)
+-            sys.exit(1)
+-        frag = (HERE / "index.html").read_text(encoding="utf-8")
+-    (HERE / "page.html").write_text(SHELL.format(frag=frag), encoding="utf-8")
+-    httpd = serve(APP)
+-    url = f"http://127.0.0.1:{httpd.server_address[1]}/loop/L12/page.html"
++        sys.exit("regress copy: --page PAGE is required")
++    (Path(G0_OUT) / "page.html").write_text(SHELL.format(frag=frag), encoding="utf-8")
++    httpd = serve(G0_OUT)
++    url = f"http://127.0.0.1:{httpd.server_address[1]}/page.html"
+     out = {}
+     with sync_playwright() as p:
+         w = Walk(p, url, "keys")
+@@ -556,7 +555,7 @@
+         w.close()
+         out["pointer"] = pointer_pass(p, url)
+     httpd.shutdown()
+-    (HERE / "walk.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
++    (Path(G0_OUT) / "walk.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+     print(f"L12 check: {passes} passed, {len(fails)} failed")
+     sys.exit(1 if fails else 0)
+ 
