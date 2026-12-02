@@ -264,6 +264,31 @@ position: absolute;
 inset: 0;
 background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6));
 }
+.g0-onpic > .g0-slot .g0-slot__scrim {
+background: linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42));
+}
+.g0-onpic > .g0-slot { animation: g0-pic-in 0.9s ease backwards; }
+@keyframes g0-pic-in { from { opacity: 0; } }
+.g0-onpic .g0-backed,
+.g0-onpic .g0-btn--primary,
+.g0-onpic .g0-btn--text {
+background-color: rgba(0, 0, 0, 0.3);
+box-shadow: 0 0 14px 8px rgba(0, 0, 0, 0.3);
+border-radius: 999px;
+}
+.g0-onpic .g0-backed { color: var(--cream); }
+.g0-onpic .g0-btn--primary,
+.g0-onpic .g0-btn--primary:hover,
+.g0-onpic .g0-btn--primary:active {
+color: var(--cream);
+background-color: rgba(0, 0, 0, 0.3);
+border-color: var(--gold);
+box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3);
+}
+.g0-onpic .g0-btn--text,
+.g0-onpic .g0-btn--text:hover { color: var(--cream); opacity: 1; }
+.g0-onpic .g0-backed .g0-btn--text { background-color: transparent; box-shadow: none; }
+.g0-onpic .g0-btn[disabled] { opacity: 0.4; }
 :where(.g0-screen) > :where(:not(.g0-slot, .g0-fxcanvas)) { position: relative; z-index: 1; }
 .g0-screen { z-index: 0; }
 .g0-placeholder { justify-content: center; align-items: center; }
@@ -525,6 +550,23 @@ animation: s3-doorglow 4s ease-in-out infinite 1.2s;
 .s3-flap { display: none; }
 .s3-lights.s3-on i { animation: none; opacity: 0.6; }
 .g0-btn.s3-door.s3-on { animation: none; }
+}
+.g0-onpic .s3-say {
+width: fit-content;
+margin-left: auto;
+margin-right: auto;
+background-color: rgba(0, 0, 0, 0.3);
+box-shadow: 0 0 14px 8px rgba(0, 0, 0, 0.3);
+border-radius: 999px;
+}
+.g0-onpic .s3-say--sub { color: var(--cream); }
+.g0-onpic .g0-btn.s3-door.s3-on { animation-name: s3-doorglow-pic; }
+@keyframes s3-doorglow-pic {
+0%, 100% { box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3), 0 0 34px 6px rgba(244, 201, 93, 0); }
+50% { box-shadow: 0 0 14px 12px rgba(0, 0, 0, 0.3), 0 0 34px 6px rgba(244, 201, 93, 0.28); }
+}
+@media (prefers-reduced-motion: reduce) {
+.g0-onpic .g0-btn.s3-door.s3-on { animation: none; }
 }
 /* screens/s4.css */
 .g0-screen.s4 {
@@ -932,9 +974,10 @@ text-align: right;
 color: var(--gold);
 }
 .s7-front.has-art .s7-tag {
-padding: 2px 8px;
-border-radius: 999px;
-background: rgba(0, 0, 0, 0.45);
+padding: 3px 9px;
+border-radius: 9px;
+background: rgba(0, 0, 0, 0.58);
+box-shadow: 0 0 9px 3px rgba(0, 0, 0, 0.42);
 }
 .s7-words {
 position: absolute;
@@ -948,6 +991,7 @@ overflow-wrap: break-word;
 line-height: 1.5;
 }
 .s7-words p { margin: 0; }
+.s7-words { --s7-fade: max(28px, calc(var(--cw) * 0.14)); }
 .s7-front.has-art .s7-words::before {
 content: "";
 position: absolute;
@@ -955,10 +999,20 @@ z-index: -1;
 left: calc(-1 * var(--ix));
 right: calc(-1 * var(--ix));
 bottom: calc(-1 * var(--iy));
-top: calc(-1 * max(28px, var(--cw) * 0.14));
-background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5) max(28px, calc(var(--cw) * 0.14)), rgba(0, 0, 0, 0.58));
+top: calc(-1 * var(--s7-fade));
+background: linear-gradient(to bottom,
+rgba(0, 0, 0, 0) 0,
+rgba(0, 0, 0, 0.06) calc(var(--s7-fade) * 0.25),
+rgba(0, 0, 0, 0.2) calc(var(--s7-fade) * 0.45),
+rgba(0, 0, 0, 0.4) calc(var(--s7-fade) * 0.65),
+rgba(0, 0, 0, 0.53) calc(var(--s7-fade) * 0.82),
+rgba(0, 0, 0, 0.58) calc(var(--s7-fade) - 6px),
+rgba(0, 0, 0, 0.58) 100%);
 pointer-events: none;
 }
+.s7-front.has-art .s7-tag,
+.s7-front.has-art .s7-ko,
+.s7-front.has-art .s7-quote { color: var(--cream); }
 .s7-en {
 font-family: var(--font-sign);
 font-size: max(17px, calc(var(--cw) * 0.08));
@@ -1119,6 +1173,7 @@ padding: 0;
 background: var(--bg);
 }
 .g0-screen.s8.is-still { background: transparent; }
+.g0-screen.s8.is-bare { background: transparent; }
 .s8-fx {
 position: absolute;
 inset: 0;
@@ -1161,6 +1216,13 @@ word-break: keep-all;
 overflow-wrap: break-word;
 text-shadow: 0 0 14px rgba(0, 0, 0, 0.7), 0 0 3px rgba(0, 0, 0, 0.6);
 opacity: 0;
+}
+.g0-screen.s8 .s8-line.g0-line,
+.g0-screen.s8 .s8-line.g0-line.g0-pending,
+.g0-screen.s8 .s8-line.g0-line.g0-shown {
+display: block;
+transition: none;
+transform: none;
 }
 .s8-black { z-index: 4; background: #000; }
 .s8-light {
@@ -1206,6 +1268,10 @@ max-width: 85%; line-height: 1.5; word-break: keep-all; overflow-wrap: break-wor
 .s9-step.is-in .s9-part { opacity: 1; }
 .s9-part + .s9-part { margin-top: .5em; }
 .s9-backdrop ~ .s9-stage .s9-arrival { text-shadow: 0 1px 12px rgba(0,0,0,.6); }
+.s9-backdrop .g0-slot__scrim { background: linear-gradient(rgba(0,0,0,.42), rgba(0,0,0,.42)); }
+.g0-onpic .s9-arrival {
+background-color: rgba(0,0,0,.3); box-shadow: 0 0 14px 8px rgba(0,0,0,.3); border-radius: 28px;
+}
 .s9-label { font-size: 14px; letter-spacing: .14em; color: var(--text2); }
 .s9-paper {
 position: relative; box-sizing: border-box;
@@ -1313,7 +1379,7 @@ color: var(--gold); font-size: 15px; text-decoration: underline; text-underline-
 .s9-box, .s9-box::after { transition: none; }
 }
 .s9-sr {
-position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+position: absolute !important; left: -10000px; top: 0; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
 overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
 }
 /* screens/home.css */
@@ -1351,6 +1417,7 @@ flex-wrap: wrap;
 gap: 2px;
 }
 .home__dot { color: var(--text2); opacity: 0.5; }
+.g0-onpic .home__dot { color: var(--cream); opacity: 1; }
 /* screens/universe.css */
 .g0r-head { display: flex; flex-direction: column; gap: 4px; }
 .g0r-summary {
@@ -1734,6 +1801,8 @@ var G = (window.Gate0 = window.Gate0 || {});
 G.config = G.config || {};
 var FLOW = ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "home"];
 var FADE_MS = 700;
+var SLOT_WAIT_MS = 4000;
+var SLOT_QUICK_MS = 150;
 var memory = {};
 var ls = null;
 try {
@@ -1882,15 +1951,80 @@ step();
 });
 },
 imageSlot: function (slotId) {
-var url = G.assets.url(slotId);
+var url = G.assets.url(slotId, "image");
 if (!url) return null;
+var s = scope;
 var layer = ui.el("div", "g0-slot");
 layer.setAttribute("data-slot", slotId);
 layer.setAttribute("aria-hidden", "true");
+layer.setAttribute("data-g0-slot", "loading");
 var img = ui.el("div", "g0-slot__img");
 img.style.backgroundImage = "url(\"" + String(url).replace(/"/g, "%22") + "\")";
+var scrim = ui.el("div", "g0-slot__scrim");
+var parts = [img, scrim];
+var fadeMs = ui.reduced() ? 250 : FADE_MS;
+parts.forEach(function (n) {
+n.style.opacity = "0";
+n.style.transition = "opacity " + fadeMs + "ms ease";
+});
 layer.appendChild(img);
-layer.appendChild(ui.el("div", "g0-slot__scrim"));
+layer.appendChild(scrim);
+var state = "loading", failedFired = false, madeAt = shownNow(), timer = null;
+var resolveFailed, resolveLoaded;
+layer.failed = new Promise(function (r) { resolveFailed = r; });
+layer.loaded = new Promise(function (r) { resolveLoaded = r; });
+layer.onfail = null;
+var spot = null;
+function show(quick) {
+parts.forEach(function (n) {
+if (quick) n.style.transition = "";
+else { try { void n.offsetWidth; if (typeof getComputedStyle === "function") getComputedStyle(n).opacity; } catch (e) {   } }
+n.style.opacity = "";
+});
+}
+function fail(reason) {
+if (state !== "loading" || s.dead) return;
+state = "failed";
+if (timer) { ui.cancel(timer); timer = null; }
+layer.setAttribute("data-g0-slot", "failed");
+try {
+var parent = layer.parentNode;
+if (parent && typeof parent.removeChild === "function") {
+spot = { parent: parent, next: layer.nextSibling || null };
+parent.removeChild(layer);
+}
+} catch (e) { report(e, "slot"); }
+if (!failedFired) {
+failedFired = true;
+resolveFailed({ slot: slotId, reason: reason });
+if (typeof layer.onfail === "function") { try { layer.onfail(reason); } catch (e) { report(e, "slot"); } }
+}
+}
+function loaded() {
+if (s.dead || state === "loaded") return;
+var late = state === "failed";
+state = "loaded";
+if (timer) { ui.cancel(timer); timer = null; }
+layer.setAttribute("data-g0-slot", "loaded");
+if (late && spot && !layer.parentNode) {
+try {
+var p = spot.parent, nx = spot.next && spot.next.parentNode === p ? spot.next : null;
+if (nx) p.insertBefore(layer, nx); else p.appendChild(layer);
+} catch (e) { report(e, "slot"); }
+}
+spot = null;
+show(!late && shownNow() - madeAt <= SLOT_QUICK_MS);
+resolveLoaded({ slot: slotId, late: late });
+}
+var Img = typeof Image === "function" ? Image : null;
+if (!Img) { show(true); state = "loaded"; layer.setAttribute("data-g0-slot", "loaded"); resolveLoaded({ slot: slotId, late: false }); return layer; }
+try {
+var probe = new Img();
+probe.onload = function () { loaded(); };
+probe.onerror = function () { fail("error"); };
+probe.src = url;
+} catch (e) { report(e, "slot"); fail("error"); return layer; }
+timer = ui.later(function () { timer = null; fail("timeout"); }, SLOT_WAIT_MS, { pausable: true });
 return layer;
 },
 later: function (fn, ms, opts) {
@@ -1923,6 +2057,7 @@ function each(list, name) { list.slice().forEach(function (x) { try { x[name]();
 function tell(list, v) { list.slice().forEach(function (fn) { try { fn(v); } catch (e) { report(e, "away"); } }); }
 function pageHide() {
 var was = pageAway;
+if (!was) shownBase += nowMs() - shownMark;
 pageAway = true;
 each(live, "away");
 each(holds, "away");
@@ -1930,6 +2065,7 @@ if (!was) tell(awayFns, true);
 }
 function pageBack() {
 var was = pageAway;
+if (was) shownMark = nowMs();
 pageAway = false;
 each(live, "back");
 each(holds, "back");
@@ -1960,11 +2096,14 @@ s.cleanups.push(release);
 return release;
 }
 ui.away = function () { return pageAway; };
+var shownBase = 0, shownMark = nowMs();
+function shownNow() { return pageAway ? shownBase : shownBase + (nowMs() - shownMark); }
 ui.onAway = function (fn) {
 if (typeof fn !== "function") return function () {};
 return register(scope, awayFns, fn, null);
 };
-ui.hold = function (root) {
+ui.hold = function (root) { return makeHold(root, scope, true); };
+function makeHold(root, s, subtree) {
 var noop = function () {};
 try {
 if (!root || typeof root !== "object" || !root.classList) return noop;
@@ -1973,7 +2112,7 @@ var paused = [], held = false, mo = null;
 var sweep = function () {
 if (!held || !useApi) return;
 var list;
-try { list = root.getAnimations({ subtree: true }); } catch (e) { return; }
+try { list = subtree ? root.getAnimations({ subtree: true }) : root.getAnimations(); } catch (e) { return; }
 list.forEach(function (a) {
 if (a.playState === "running" && paused.indexOf(a) < 0) {
 try { a.pause(); paused.push(a); } catch (e) {   }
@@ -1991,7 +2130,7 @@ EVTS.forEach(function (t) { on(root, t, onStart, true); });
 try {
 if (typeof MutationObserver === "function") {
 mo = new MutationObserver(sweep);
-mo.observe(root, { subtree: true, childList: true, attributes: true });
+mo.observe(root, subtree ? { subtree: true, childList: true, attributes: true } : { attributes: true });
 }
 } catch (e) { mo = null; }
 }
@@ -2008,11 +2147,11 @@ paused = [];
 list.forEach(function (a) { try { if (a.playState === "paused") a.play(); } catch (e) {   } });
 }
 };
-var release = register(scope, holds, item, item.back);
+var release = register(s, holds, item, item.back);
 if (pageAway) item.away();
 return release;
 } catch (e) { report(e, "hold"); return noop; }
-};
+}
 function pausable(s, fn, ms) {
 var left = ms, startedAt = 0, t = null, done = false;
 var me = { away: away, back: back };
@@ -2062,10 +2201,12 @@ return out;
 }
 G.assets = {
 manifest: window.GATE0_MANIFEST || { images: {}, audio: {} },
-url: function (slotId) {
+url: function (slotId, kind) {
 var m = G.assets.manifest || {};
-var v = (m.images && m.images[slotId]) || (m.audio && m.audio[slotId]) || null;
-return typeof v === "string" && v ? v : null;
+var pick = function (t) { var v = m[t] && m[t][slotId]; return typeof v === "string" && v ? v : null; };
+if (kind === "image") return pick("images");
+if (kind === "audio") return pick("audio");
+return pick("images") || pick("audio");
 }
 };
 var gestured = false;
@@ -2073,11 +2214,15 @@ function markGesture() { gestured = true; }
 ["pointerdown", "keydown", "touchstart"].forEach(function (t) {
 on(doc, t, markGesture, { capture: true, passive: true });
 });
-var silent = { stop: function () {}, playing: false };
+var silent = {
+stop: function () {}, pause: function () {}, resume: function () { return undefined; },
+playing: false, paused: false
+};
+try { Object.freeze(silent); } catch (e) {   }
 G.audio = {
 play: function (slotId, opts) {
 opts = opts || {};
-var url = G.assets.manifest && G.assets.manifest.audio && G.assets.manifest.audio[slotId];
+var url = G.assets.url(slotId, "audio");
 if (!url || !gestured || typeof Audio === "undefined") return silent;
 var a;
 try {
@@ -2087,14 +2232,32 @@ a.volume = opts.volume != null ? opts.volume : 0.6;
 var p = a.play();
 if (p && p.catch) p.catch(function () {   });
 } catch (e) { return silent; }
+var playing = true, paused = false;
 var handle = {
-playing: true,
 stop: function () {
-if (!handle.playing) return;
-handle.playing = false;
+if (!playing) return;
+playing = false;
+paused = false;
 try { a.pause(); a.src = ""; } catch (e) {   }
+},
+pause: function () {
+if (!playing || paused) return;
+paused = true;
+try { a.pause(); } catch (e) {   }
+},
+resume: function () {
+if (!playing || !paused) return undefined;
+paused = false;
+try {
+var r = a.play();
+if (r && typeof r.then === "function") return r.then(null, function () {   });
+} catch (e) {   }
+return undefined;
 }
 };
+Object.defineProperty(handle, "playing", { enumerable: true, get: function () { return playing; } });
+Object.defineProperty(handle, "paused", { enumerable: true, get: function () { return paused; } });
+if (!a.loop) on(a, "ended", function () { playing = false; paused = false; });
 if (a.loop) G._onUnmount(handle.stop);
 return handle;
 }
@@ -2194,7 +2357,25 @@ return G.go(to, params);
 };
 var PLAIN = { s1: true };
 var leavingUntil = 0;
-var pendingMount = 0;
+var pendingMount = null;
+var coreScope = newScope();
+var leaving = [];
+function navLater(fn, ms) { return pausable(coreScope, fn, ms); }
+function navCancel(h) { if (h && typeof h.cancel === "function") { try { h.cancel(); } catch (e) {   } } }
+function dropLeaving(rec, remove) {
+var i = leaving.indexOf(rec);
+if (i >= 0) leaving.splice(i, 1);
+navCancel(rec.timer);
+rec.timer = null;
+try { rec.release(); } catch (e) { report(e, "hold"); }
+if (remove && rec.node.parentNode) rec.node.parentNode.removeChild(rec.node);
+}
+function dropEnter(entry) {
+if (!entry) return;
+navCancel(entry.enterTimer);
+entry.enterTimer = null;
+if (entry.enterRelease) { var r = entry.enterRelease; entry.enterRelease = null; try { r(); } catch (e) { report(e, "hold"); } }
+}
 function now() { return window.performance ? performance.now() : Date.now(); }
 function fadeOutMs(node) {
 try {
@@ -2209,7 +2390,7 @@ return Math.max(0, sec(durs[k % durs.length]) + sec(dels[k % dels.length]));
 } catch (e) { return ui.reduced() ? 250 : FADE_MS; }
 }
 var WATCHDOG_MS = 3000;
-var watchdog = 0;
+var watchdog = null;
 function hasWayOut(section) {
 return !!section.querySelector("button:not([disabled]), a[href], input, textarea, select, [role=button]");
 }
@@ -2238,8 +2419,9 @@ if (!container) { report("screen container missing", "go"); return; }
 var token = ++navToken;
 var prev = current;
 var errCountAtStart = errTotal;
-if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
-if (watchdog) { clearTimeout(watchdog); watchdog = 0; }
+navCancel(pendingMount); pendingMount = null;
+navCancel(watchdog); watchdog = null;
+if (prev) dropEnter(prev);
 if (prev && prev.mounted) {
 try { if (prev.def && prev.def.unmount) prev.def.unmount(); } catch (e) { report(e, "unmount"); }
 try {
@@ -2252,8 +2434,11 @@ Array.prototype.forEach.call(old.querySelectorAll("button, a[href], input, texta
 function (n) { n.setAttribute("tabindex", "-1"); });
 }
 var ms = fadeOutMs(old);
-leavingUntil = Math.max(leavingUntil, now() + ms);
-setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, ms + 20);
+leavingUntil = Math.max(leavingUntil, shownNow() + ms);
+var rec = { node: old, timer: null, release: function () {} };
+rec.release = makeHold(old, coreScope, true);
+rec.timer = navLater(function () { rec.timer = null; dropLeaving(rec, true); }, ms + 20);
+leaving.push(rec);
 } catch (e) { report(e, "unmount"); }
 }
 if (prev) disposeScope(scope);
@@ -2264,7 +2449,7 @@ var def = registry[id] || placeholder(id);
 var section = document.createElement("section");
 section.className = "g0-screen" + (prev ? " g0-entering" : "");
 section.setAttribute("data-screen", id);
-var entry = { id: id, def: def, section: section, mounted: false, mountedAt: 0 };
+var entry = { id: id, def: def, section: section, mounted: false, mountedAt: 0, enterRelease: null, enterTimer: null };
 current = entry;
 var ctx = {
 id: id,
@@ -2276,9 +2461,10 @@ go: G.go,
 later: ui.later
 };
 var doMount = function (forced) {
-pendingMount = 0;
 if (token !== navToken || entry.mounted) return;
+pendingMount = null;
 if (forced) {
+leaving.slice().forEach(function (rec) { dropLeaving(rec, true); });
 Array.prototype.slice.call(container.querySelectorAll(".g0-leaving")).forEach(function (n) {
 if (n.parentNode) n.parentNode.removeChild(n);
 });
@@ -2292,6 +2478,7 @@ if (PLAIN[id] || def.plain) frame.setAttribute("data-plain", ""); else frame.rem
 container.appendChild(section);
 entry.mounted = true;
 entry.mountedAt = now();
+if (prev) entry.enterRelease = makeHold(section, coreScope, false);
 try {
 var r = def.mount(section, ctx);
 if (r && typeof r.then === "function") {
@@ -2309,7 +2496,12 @@ try { fallBack(entry, ctx); } catch (e2) { report(e2, "mount"); }
 if (token === navToken) a11yEnter(entry, token, !prev);
 if (prev) {
 requestAnimationFrame(function () {
-requestAnimationFrame(function () { section.classList.remove("g0-entering"); });
+requestAnimationFrame(function () {
+section.classList.remove("g0-entering");
+if (current === entry && entry.enterRelease && !entry.enterTimer) {
+entry.enterTimer = navLater(function () { entry.enterTimer = null; dropEnter(entry); }, fadeOutMs(section) + 50);
+}
+});
 });
 }
 if (debugView) debugView.render();
@@ -2321,19 +2513,19 @@ try { if (token === navToken) { entry.mounted = true; entry.mountedAt = now(); f
 catch (e2) { report(e2, "mount"); }
 }
 };
-watchdog = setTimeout(function () {
-watchdog = 0;
+watchdog = navLater(function () {
+watchdog = null;
 if (token !== navToken) return;
 if (!entry.mounted) {
 record("screen " + id + " not mounted after " + WATCHDOG_MS + " ms", "watchdog", true);
-if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+navCancel(pendingMount); pendingMount = null;
 safeMount(true);
 return;
 }
 if (errTotal > errCountAtStart && section.parentNode && !hasWayOut(section) && !section.textContent.trim()) addWayOut(entry);
 }, WATCHDOG_MS);
-var wait = leavingUntil - now();
-if (wait > 0) pendingMount = setTimeout(safeMount, wait);
+var wait = leavingUntil - shownNow();
+if (wait > 0) pendingMount = navLater(function () { safeMount(); }, wait);
 else safeMount();
 return section;
 }
@@ -2341,7 +2533,10 @@ function rescue(id) {
 try {
 if (!container) container = document.querySelector("[data-g0-screens]");
 if (!container) return null;
-if (pendingMount) { clearTimeout(pendingMount); pendingMount = 0; }
+navCancel(pendingMount); pendingMount = null;
+navCancel(watchdog); watchdog = null;
+leaving.slice().forEach(function (rec) { dropLeaving(rec, false); });
+dropEnter(current);
 Array.prototype.slice.call(container.children).forEach(function (n) { container.removeChild(n); });
 disposeScope(scope);
 scope = newScope();
@@ -3659,11 +3854,17 @@ widest = 0;
 for (i = 0; i < lines.length; i++) widest = Math.max(widest, lines[i].scrollWidth);
 if (widest > box.clientWidth + 1) box.classList.add("s1-wrap");
 }
+function onceKeys(b) {
+b.addEventListener("keydown", function (ev) {
+if (ev.repeat && (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar")) ev.preventDefault();
+});
+}
 var live = null;
 G.screen("s1", {
 mount: function (root) {
 var ui = G.ui, copy = G.copy.s1;
 var leaving = false;
+ui.hold(root);
 root.classList.add("s1");
 root.setAttribute("aria-label", G.copy.brand.app);
 var poem = ui.text(copy.monologue, "s1-poem");
@@ -3677,6 +3878,7 @@ root.classList.add("s1-skipped");
 G.next();
 }, "text");
 skip.classList.add("s1-skip");
+onceKeys(skip);
 root.appendChild(skip);
 fit(poem);
 var refit = function () { fit(poem); };
@@ -3722,6 +3924,7 @@ G.screen("s2", {
 mount: function (root) {
 var ui = G.ui, copy = G.copy.s2;
 var gone = false;
+ui.hold(root);
 root.classList.add("s2");
 var box = ui.el("div", "s2-box");
 var pick = copy.greetings[Math.floor(Math.random() * copy.greetings.length)];
@@ -3732,6 +3935,9 @@ gone = true;
 G.next();
 }, "primary"));
 box.lastChild.classList.add("s2-enter");
+box.lastChild.addEventListener("keydown", function (ev) {
+if (ev.repeat && (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar")) ev.preventDefault();
+});
 root.appendChild(box);
 },
 unmount: function () {}
@@ -3752,15 +3958,17 @@ var ui = G.ui, copy = G.copy.s3;
 var reduced = ui.reduced();
 var state = { starsOff: false, ready: false, gone: false };
 live = state;
+ui.hold(root);
 root.classList.add("s3");
 var slot = ui.imageSlot("terminal");
-if (slot) {
+if (slot) slot.loaded.then(function (r) {
+if (r.late || live !== state || state.gone) return;
 root.insertBefore(slot, root.firstChild);
-root.classList.add("s3-has-img");
+root.classList.add("g0-onpic");
 at(900, function () {
-if (G.fx && G.fx.stars) { G.fx.stars(false); state.starsOff = true; }
+if (live === state && G.fx && G.fx.stars) { G.fx.stars(false); state.starsOff = true; }
 });
-}
+});
 var box = ui.el("div", "s3-box");
 var words = String(copy.sign).split(" ");
 var rows = [[words.slice(0, -1).join(" "), ""], [words[words.length - 1], "s3-row--small"]];
@@ -3781,6 +3989,8 @@ sign.appendChild(row);
 box.appendChild(sign);
 var say1 = ui.el("p", "s3-say s3-say--sub", copy.lines[0]);
 var say2 = ui.el("p", "s3-say", copy.lines[1]);
+say1.setAttribute("aria-hidden", "true");
+say2.setAttribute("aria-hidden", "true");
 box.appendChild(say1);
 box.appendChild(say2);
 var lights = ui.el("div", "s3-lights");
@@ -3793,6 +4003,9 @@ state.gone = true;
 G.next();
 }, "primary");
 door.classList.add("s3-door");
+door.addEventListener("keydown", function (ev) {
+if (ev.repeat && (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar")) ev.preventDefault();
+});
 door.setAttribute("tabindex", "-1");
 door.setAttribute("aria-hidden", "true");
 box.appendChild(door);
@@ -3823,8 +4036,8 @@ flipTo(t, t.getAttribute("data-c"), 3 + (k % 3), 500 + k * 120);
 });
 var signDone = (reduced ? 600 : 500 + tiles.length * 120 + 6 * FLAP_STEP + 300);
 at(signDone, function () { sign.classList.add("s3-glow"); root.setAttribute("data-s3", "sign"); });
-at(signDone + 700, function () { say1.classList.add("s3-on"); });
-at(signDone + 700 + 2600, function () { say2.classList.add("s3-on"); });
+at(signDone + 700, function () { say1.classList.add("s3-on"); say1.removeAttribute("aria-hidden"); });
+at(signDone + 700 + 2600, function () { say2.classList.add("s3-on"); say2.removeAttribute("aria-hidden"); });
 at(signDone + 700 + 2600 + 1800, function () {
 lights.classList.add("s3-on");
 door.classList.add("s3-on");
@@ -3855,6 +4068,7 @@ mount: function (root) {
 var ui = G.ui, copy = G.copy.s4;
 var chosen = false;
 root.classList.add("s4");
+ui.hold(root);
 function choose(b, id) {
 if (chosen) return;
 chosen = true;
@@ -5043,12 +5257,13 @@ roundRect(x, 9 * k, 9 * k, w - 18 * k, h - 18 * k, 8 * k); x.stroke();
 x.strokeStyle = rgba(pal.lav, a * 0.45);
 roundRect(x, 13 * k, 13 * k, w - 26 * k, h - 26 * k, 6 * k); x.stroke();
 }
-function finishFace(x, w, h, k) {
+function finishFace(x, w, h, k, noVignette) {
 var g = x.createPattern(grainTile(), "repeat");
 x.save();
 x.globalCompositeOperation = "source-atop";
 x.fillStyle = g;
 x.fillRect(0, 0, w, h);
+if (noVignette) { x.restore(); return; }
 var v = x.createRadialGradient(w / 2, h / 2, Math.min(w, h) * 0.3, w / 2, h / 2, Math.max(w, h) * 0.75);
 v.addColorStop(0, "rgba(0,0,0,0)");
 v.addColorStop(1, "rgba(0,0,0,0.28)");
@@ -5065,10 +5280,17 @@ x.setTransform(1, 0, 0, 1, 0, 0);
 x.clearRect(0, 0, cv.width, cv.height);
 return { x: x, w: cv.width, h: cv.height, k: cv.width / w };
 }
-function drawCover(x, img, w, h) {
+var SUBJ = 0.3;
+function drawCover(x, img, w, h, clear) {
 var s = Math.max(w / img.naturalWidth, h / img.naturalHeight);
 var iw = img.naturalWidth * s, ih = img.naturalHeight * s;
-x.drawImage(img, (w - iw) / 2, (h - ih) / 2, iw, ih);
+var y = (h - ih) / 2;
+if (clear > 0 && clear < h && ih > h + 0.5) {
+var sh = ih * SUBJ;
+var top = sh <= clear ? (clear - sh) / 2 : Math.min(0, Math.max(clear - sh, (h - sh) / 2));
+y = Math.min(0, Math.max(h - ih, top - ih * (1 - SUBJ) / 2));
+}
+x.drawImage(img, (w - iw) / 2, y, iw, ih);
 }
 function paintBack(cv, w, h, pal, radius, img) {
 var c = sizeCanvas(cv, w, h), x = c.x, k = c.k;
@@ -5100,20 +5322,21 @@ x.beginPath(); x.arc(cx + Math.cos(a) * R, cy + Math.sin(a) * R, 1.6 * k, 0, Mat
 finishFace(x, c.w, c.h, k);
 x.restore();
 }
-function paintFront(cv, w, h, pal, radius, img) {
+function paintFront(cv, w, h, pal, radius, img, clear) {
 var c = sizeCanvas(cv, w, h), x = c.x, k = c.k;
+var art = !!(img && img.naturalWidth);
 roundRect(x, 0, 0, c.w, c.h, radius * k);
 x.fillStyle = rgba(pal.bg, 1);
 x.fill();
 x.save();
 x.clip();
-if (img && img.naturalWidth) {
-drawCover(x, img, c.w, c.h);
+if (art) {
+drawCover(x, img, c.w, c.h, clear > 0 ? clear * k : 0);
 } else {
 starDust(x, c.w, c.h, k, pal, 23, 130, 1.25);
 }
 frameLines(x, c.w, c.h, k, pal, 0.5);
-finishFace(x, c.w, c.h, k);
+finishFace(x, c.w, c.h, k, art);
 x.restore();
 }
 function perimeter(u, w, h, r, out, o) {
@@ -5411,6 +5634,11 @@ root.appendChild(stage);
 if (reduced) card.classList.add("is-fade");
 var box = { w: 300, h: 450, r: 14 };
 var art = null, backArt = null;
+function clearTop() {
+if (!art || !words.offsetHeight) return 0;
+var fade = -parseFloat(getComputedStyle(words, "::before").top) || 0;
+return Math.max(0, words.offsetTop - Math.max(0, fade));
+}
 function layout() {
 var W = root.clientWidth || 390, H = root.clientHeight || 844;
 var wide = W > H * 1.15 && H < 640;
@@ -5423,7 +5651,7 @@ box.w = cw; box.h = Math.round(cw * 1.5);
 var rcss = parseFloat(getComputedStyle(back).borderTopLeftRadius);
 box.r = isFinite(rcss) && rcss > 0 ? rcss : 14;
 paintBack(backCv, box.w, box.h, pal, box.r, backArt);
-paintFront(frontCv, box.w, box.h, pal, box.r, art);
+paintFront(frontCv, box.w, box.h, pal, box.r, art, clearTop());
 var w = box.w, h = box.h, r = box.r, i = 1;
 var d = "M" + (r) + "," + i + "H" + (w - r) + "A" + (r - i) + "," + (r - i) + " 0 0 1 " + (w - i) + "," + r +
 "V" + (h - r) + "A" + (r - i) + "," + (r - i) + " 0 0 1 " + (w - r) + "," + (h - i) +
@@ -5469,18 +5697,28 @@ st.tl = tl;
 return tl;
 }
 function loadSlot(slotId, onLoad) {
-var url = G.assets && G.assets.url ? G.assets.url(slotId) : null;
+var url = G.assets && G.assets.url ? G.assets.url(slotId, "image") : null;
 if (!url) return;
+var cross = /^https?:/i.test(url) && url.indexOf(location.origin) !== 0;
+function attempt(cors) {
 var img = new Image();
-if (/^https?:/i.test(url) && url.indexOf(location.origin) !== 0) img.crossOrigin = "anonymous";
-img.onload = function () { if (!st.dead) onLoad(img); };
+if (cors) img.crossOrigin = "anonymous";
+img.onload = function () {
+if (st.dead) return;
+img.__g0tainted = cross && !cors;
+try { onLoad(img); } catch (e) {   }
+};
+img.onerror = function () { if (cors && !st.dead) attempt(false); };
 img.src = url;
 }
+attempt(cross);
+}
+function tainted() { return !!((art && art.__g0tainted) || (backArt && backArt.__g0tainted)); }
 loadSlot("ride-" + rideId, function (img) {
 art = img;
 front.classList.add("has-art");
-paintFront(frontCv, box.w, box.h, pal, box.r, art);
-if (st.gl) st.gl.refreshFront();
+paintFront(frontCv, box.w, box.h, pal, box.r, art, clearTop());
+if (st.gl && !img.__g0tainted) st.gl.refreshFront();
 });
 loadSlot("card-back", function (img) {
 backArt = img;
@@ -5501,6 +5739,7 @@ en.textContent = ride.en;
 ko.textContent = ride.ko;
 desc.textContent = ride.desc;
 quote.textContent = ride.quote;
+if (art) paintFront(frontCv, box.w, box.h, pal, box.r, art, clearTop());
 }
 function afterReveal(tWords, tAnn, tBtn) {
 beat(function () {
@@ -5615,7 +5854,7 @@ afterReveal(R_WORDS, R_ANNOUNCE, R_BUTTON);
 return;
 }
 var used = false;
-if (THREEref || window.THREE) {
+if ((THREEref || window.THREE) && !tainted()) {
 try { used = glFlip(THREEref || window.THREE); } catch (e) { used = false; }
 }
 if (!used) cssFlip(true);
@@ -5987,10 +6226,15 @@ while (sc.children.length) sc.remove(sc.children[0]);
 this.keep.forEach(function (d) { try { d.dispose(); } catch (e) {   } });
 this.keep.length = 0;
 };
+function startSound() {
+if (!G.audio || !G.audio.play) return null;
+try { return G.audio.play("wormhole", { loop: true }); } catch (e) { return null; }
+}
 G.screen("s8", {
 mount: function (root, ctx) {
 var ui = G.ui, C = G.copy;
-var st = { dead: false, raf: 0, last: 0, t: 0, r: null, cv: null, done: false, listeners: [], audio: null, starsOff: false };
+var st = { dead: false, raf: 0, last: 0, t: 0, r: null, cv: null, done: false, audio: null,
+soundHeld: false, starsOff: false, shown: [false, false, false, false], gone: [false, false, false, false] };
 this._st = st;
 root.classList.add("s8");
 var heavy = G.session && G.session.night === "heavy";
@@ -6000,17 +6244,15 @@ st.D = D;
 root.setAttribute("data-duration", String(D));
 if (reduced) root.classList.add("is-still");
 var slot = ui.imageSlot ? ui.imageSlot("wormhole") : null;
-if (slot) root.appendChild(slot);
+if (slot) { root.appendChild(slot); root.classList.add("has-slot"); }
 var fx = ui.el("div", "s8-fx");
 fx.setAttribute("aria-hidden", "true");
 var deep = ui.el("div", "s8-deep"), black = ui.el("div", "s8-black"), light = ui.el("div", "s8-light");
 var glow = light.appendChild(ui.el("div", "s8-glow"));
 [deep, black, light].forEach(function (n) { n.setAttribute("aria-hidden", "true"); });
 var linesBox = ui.el("div", "s8-lines");
-linesBox.setAttribute("aria-live", "polite");
 var lines = C.s8.lines.map(function (t) {
-var p = ui.el("p", "s8-line", t);
-p.setAttribute("aria-hidden", "true");
+var p = ui.el("p", "s8-line g0-line g0-pending", t);
 linesBox.appendChild(p);
 return p;
 });
@@ -6019,45 +6261,62 @@ root.appendChild(deep);
 root.appendChild(linesBox);
 root.appendChild(black);
 root.appendChild(light);
-try { st.audio = G.audio && G.audio.play ? G.audio.play("wormhole", { loop: true }) : null; } catch (e) { st.audio = null; }
+ui.hold(root);
+st.audio = startSound();
+function release(cv) {
+try { if (cv.release) cv.release(); else if (cv.parentNode) cv.parentNode.removeChild(cv); } catch (e) {   }
+}
+function bare(on) {
+root.classList.toggle("is-bare", !!on);
+if (on && st.starsOff && G.fx && G.fx.stars) { G.fx.stars(true); st.starsOff = false; }
+root.setAttribute("data-renderer", on ? "none" : (st.r && st.r instanceof Renderer2D ? "2d" : "gl"));
+}
+function make2d(pal) {
+try {
+var c2 = G.fx.canvas("2d");
+if (c2 && c2.ctx) {
+c2.setAttribute("aria-hidden", "true");
+fx.appendChild(c2);
+st.cv = c2; st.r = new Renderer2D(c2, pal);
+return true;
+}
+if (c2) release(c2);
+} catch (e) {   }
+st.r = null; st.cv = null;
+return false;
+}
 var sim = null;
 if (!reduced) {
 sim = new Sim();
 var pal = palette();
 ui.later(function () {
-if (st.dead || !G.fx || !G.fx.stars) return;
+if (st.dead || !st.r || !G.fx || !G.fx.stars) return;
 G.fx.stars(false);
 st.starsOff = true;
-}, 800);
-try {
-var cv2 = G.fx.canvas("2d");
-if (cv2 && cv2.ctx) { fx.appendChild(cv2); st.cv = cv2; st.r = new Renderer2D(cv2, pal); }
-} catch (e) { st.r = null; }
+}, 800, { pausable: true });
+bare(!make2d(pal));
 if (G.fx && G.fx.three) G.fx.three().then(function (T) {
 if (!T || st.dead || st.done || st.t / D > 0.8) return;
 var cvg = null, r3 = null;
 try {
 cvg = G.fx.canvas("gl", { direct: true });
 if (!cvg || !cvg.gl || typeof cvg.render !== "function") throw new Error("no gl");
+cvg.setAttribute("aria-hidden", "true");
 fx.appendChild(cvg);
 r3 = new Renderer3D(T, cvg, pal, sim);
 r3.draw(sim);
 } catch (e) {
-if (r3) r3.dispose();
+if (r3) { try { r3.dispose(); } catch (e2) {   } }
 if (cvg) release(cvg);
 return;
 }
 if (st.r) st.r.dispose();
 if (st.cv) release(st.cv);
 st.r = r3; st.cv = cvg;
-root.setAttribute("data-renderer", "gl");
-});
-root.setAttribute("data-renderer", st.r ? "2d" : "none");
+bare(false);
+}, function () {   });
 } else {
 root.setAttribute("data-renderer", "still");
-}
-function release(cv) {
-try { if (cv.release) cv.release(); else if (cv.parentNode) cv.parentNode.removeChild(cv); } catch (e) {   }
 }
 var lastOp = [-1, -1, -1, -1, -1, -1, -1];
 function setOp(i, node, v) {
@@ -6067,9 +6326,16 @@ lastOp[i] = r;
 node.style.opacity = String(r);
 return r;
 }
+function finish() {
+if (st.done || st.dead) return;
+st.done = true;
+if (st.raf) cancelAnimationFrame(st.raf);
+st.raf = 0;
+G.next();
+}
 function frame(now) {
 st.raf = 0;
-if (st.dead) return;
+if (st.dead || st.done || ui.away()) return;
 var dt = st.last ? Math.min(50, Math.max(0, now - st.last)) : 16;
 st.last = now;
 st.t += dt;
@@ -6081,42 +6347,76 @@ try { st.r.draw(sim); } catch (e) {
 try { st.r.dispose(); } catch (e2) {   }
 if (st.cv) release(st.cv);
 st.r = null; st.cv = null;
-try {
-var c2 = G.fx.canvas("2d");
-if (c2 && c2.ctx) { fx.appendChild(c2); st.cv = c2; st.r = new Renderer2D(c2, palette()); root.setAttribute("data-renderer", "2d"); }
-} catch (e3) {   }
+if (make2d(palette())) {
+bare(false);
+try { st.r.draw(sim); } catch (e4) {   }
+} else bare(true);
 }
 }
 setOp(4, deep, 0.5 * sim.T);
 }
 for (var i = 0; i < 4; i++) {
-var r = setOp(i, lines[i], lineAt(i, u));
-if (r !== undefined) lines[i].setAttribute("aria-hidden", r > 0.5 ? "false" : "true");
+setOp(i, lines[i], lineAt(i, u));
+if (!st.shown[i] && u >= LINE_START[i]) {
+st.shown[i] = true;
+lines[i].classList.remove("g0-pending");
+lines[i].classList.add("g0-shown");
+}
+if (st.shown[i] && !st.gone[i] && u >= LINE_START[i] + LINE_LEN) {
+st.gone[i] = true;
+lines[i].setAttribute("aria-hidden", "true");
+}
 }
 setOp(5, black, blackAt(u));
 var L = lightAt(u);
 if (setOp(6, light, L) !== undefined) glow.style.transform = "scale(" + (0.7 + 0.6 * L).toFixed(3) + ")";
 root.setAttribute("data-u", u.toFixed(3));
-if (u >= 1) {
-st.done = true;
-G.next();
-return;
-}
+if (u >= 1) { finish(); return; }
 st.raf = requestAnimationFrame(frame);
 }
-var onVis = function () {
-if (st.dead || st.done) return;
-if (document.hidden) {
-if (st.raf) cancelAnimationFrame(st.raf);
-st.raf = 0;
-} else if (!st.raf) {
+function run() {
+if (st.dead || st.done || st.raf || ui.away()) return;
 st.last = 0;
 st.raf = requestAnimationFrame(frame);
 }
-};
-document.addEventListener("visibilitychange", onVis);
-st.listeners.push(["visibilitychange", onVis, document]);
-st.raf = requestAnimationFrame(frame);
+ui.onAway(function (away) {
+if (st.dead) return;
+if (away) {
+if (st.raf) cancelAnimationFrame(st.raf);
+st.raf = 0;
+soundHold(true);
+} else {
+soundHold(false);
+run();
+}
+});
+function soundHold(on) {
+var h = st.audio;
+if (!h || h.playing === false || typeof h.pause !== "function") return;
+try {
+if (on) {
+if (st.soundHeld) return;
+h.pause(); st.soundHeld = true;
+} else if (st.soundHeld) {
+st.soundHeld = false;
+if (st.done) return;
+var p = typeof h.resume === "function" ? h.resume() : null;
+if (p && p.catch) p.catch(function () {   });
+}
+} catch (e) {   }
+}
+if (ui.away()) soundHold(true);
+var view = {};
+["t", "D", "done", "raf"].forEach(function (k) {
+Object.defineProperty(view, k, { enumerable: true, get: function () { return st[k]; } });
+});
+Object.defineProperty(view, "u", { enumerable: true, get: function () { return Math.min(1, st.t / D); } });
+Object.defineProperty(view, "simTime", { enumerable: true, get: function () { return sim ? sim.time : null; } });
+Object.defineProperty(view, "shown", { enumerable: true, get: function () { return st.shown.slice(); } });
+Object.defineProperty(view, "renderer", { enumerable: true, get: function () { return root.getAttribute("data-renderer"); } });
+Object.defineProperty(view, "soundHeld", { enumerable: true, get: function () { return st.soundHeld; } });
+try { Object.defineProperty(root, "__s8", { value: Object.freeze(view) }); } catch (e) {   }
+run();
 },
 unmount: function () {
 var st = this._st;
@@ -6131,8 +6431,6 @@ try { if (st.cv.release) st.cv.release(); else if (st.cv.parentNode) st.cv.paren
 st.cv = null;
 }
 if (st.starsOff && G.fx && G.fx.stars) G.fx.stars(true);
-st.listeners.forEach(function (l) { l[2].removeEventListener(l[0], l[1]); });
-st.listeners.length = 0;
 this._st = null;
 }
 });
@@ -6376,21 +6674,35 @@ if ("letterSpacing" in ctx) ctx.letterSpacing = "0px";
 ctx.fillStyle = TOKENS.bg; ctx.font = "500 " + fs + "px " + family;
 lines.forEach(function (l, k) { ctx.fillText(l, cw / 2, top + lh * (k + 0.5)); });
 ctx.restore();
+var by = kind === "wallpaper" ? H * 0.9 : H - 70 * u;
 ctx.textAlign = "center"; ctx.textBaseline = "middle";
-ctx.fillStyle = TOKENS.text2; ctx.globalAlpha = 0.85;
 ctx.font = "500 " + (26 * u) + "px " + family;
 if ("letterSpacing" in ctx) ctx.letterSpacing = (26 * u * 0.3) + "px";
-ctx.fillText(brand().toUpperCase(), W / 2, kind === "wallpaper" ? H * 0.9 : H - 70 * u);
+if (img) {
+var tw = ctx.measureText(brand().toUpperCase()).width;
+var rx = (tw / 2 + 40 * u) / 0.65, ry = (28 * u) / 0.65;
+ctx.save();
+ctx.translate(W / 2, by); ctx.scale(rx, ry);
+var bg = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+bg.addColorStop(0, "rgba(0,0,0,0.2)"); bg.addColorStop(0.65, "rgba(0,0,0,0.2)"); bg.addColorStop(1, "rgba(0,0,0,0)");
+ctx.fillStyle = bg; ctx.beginPath(); ctx.arc(0, 0, 1, 0, Math.PI * 2); ctx.fill();
+ctx.restore();
+ctx.fillStyle = TOKENS.cream;
+} else {
+ctx.fillStyle = TOKENS.text2; ctx.globalAlpha = 0.85;
+}
+ctx.fillText(brand().toUpperCase(), W / 2, by);
 ctx.globalAlpha = 1;
 return cv;
 }
-function renderCard(kind, text, family) {
+function renderCard(kind, text, family, img) {
 var ready = document.fonts && document.fonts.ready ? document.fonts.ready.catch(function () {}) : Promise.resolve();
-return ready.then(function () { return loadImage(G.assets && G.assets.url ? G.assets.url("arrival") : null); })
-.then(function (img) {
-var cv = drawCard(kind, text, family, img);
-try { cv.toDataURL("image/png").length; } catch (e) { cv = drawCard(kind, text, family, null); }
-return cv;
+return ready.then(function () {
+var cv = drawCard(kind, text, family, img), art = !!img;
+if (img) {
+try { cv.toDataURL("image/png").length; } catch (e) { cv = drawCard(kind, text, family, null); art = false; }
+}
+return { cv: cv, art: art };
 });
 }
 function toBlob(cv) {
@@ -6429,8 +6741,14 @@ var w = st.waiting; st.waiting = [];
 w.forEach(function (fn) { try { fn(); } catch (e) {   } });
 });
 function whenShown(fn) { if (st.away) st.waiting.push(fn); else fn(); }
-var backdrop = ui.imageSlot ? ui.imageSlot("arrival") : null;
-if (backdrop) { backdrop.classList.add("s9-backdrop"); root.appendChild(backdrop); }
+var backdrop = null;
+var artUrl = G.assets && G.assets.url ? G.assets.url("arrival", "image") : null;
+st.art = null;
+if (artUrl) loadImage(artUrl).then(function (img) {
+if (!st.alive || !img) return;
+st.art = img;
+redrawCards();
+});
 var stage = ui.el("div", "s9-stage");
 root.appendChild(stage);
 var sr = ui.el("div", "s9-sr");
@@ -6438,6 +6756,15 @@ sr.setAttribute("aria-live", "polite");
 sr.setAttribute("aria-atomic", "false");
 sr.setAttribute("aria-relevant", "additions");
 root.appendChild(sr);
+var slot = ui.imageSlot ? ui.imageSlot("arrival") : null;
+if (slot) slot.loaded.then(function (r) {
+if (r.late || !st.alive) return;
+if (at > 0) return;
+backdrop = slot;
+backdrop.classList.add("s9-backdrop");
+root.insertBefore(backdrop, stage);
+root.classList.add("g0-onpic");
+});
 function speak(text) {
 text = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
 if (text && st.alive) sr.appendChild(ui.el("p", null, text));
@@ -6454,6 +6781,7 @@ var reached = i === 1 ? "affirmation" : i === 3 ? "action" : i === 5 ? "all" : u
 var build = function () {
 if (!st.alive) return;
 if (prev && prev.parentNode) prev.parentNode.removeChild(prev);
+if (i > 0) root.classList.remove("g0-onpic");
 var box = ui.el("div", "s9-step s9-step--" + (i + 1));
 box.setAttribute("data-step", String(i + 1));
 box.__in = [];
@@ -6653,16 +6981,40 @@ done();
 }
 function prerender(kind) {
 if (st.cards[kind]) return st.cards[kind];
-st.cards[kind] = renderCard(kind, s.affirmation, st.family || "sans-serif").then(function (cv) {
-return toBlob(cv).then(function (blob) {
+return build(kind);
+}
+function build(kind) {
+var p = renderCard(kind, s.affirmation, st.family || "sans-serif", st.art).then(function (r) {
+return toBlob(r.cv).then(function (blob) {
 var name = kind === "wallpaper" ? "gate0-wallpaper.png" : "gate0-card.png";
 var file = null;
 try { if (blob) file = new File([blob], name, { type: "image/png" }); } catch (e) {}
-return { canvas: cv, blob: blob, file: file, name: name, ready: true };
+return { canvas: r.cv, blob: blob, file: file, name: name, ready: true, art: r.art };
 });
 });
-st.cards[kind].then(function (c) { st.cards[kind + "Ready"] = c; });
-return st.cards[kind];
+st.cards[kind] = p;
+p.then(function (c) { if (st.cards[kind] === p) st.cards[kind + "Ready"] = c; });
+return p;
+}
+function redrawCards() {
+["share", "wallpaper"].forEach(function (kind) {
+var old = st.cards[kind];
+if (!old) return;
+old.then(function (c) {
+if (!st.alive || c.art || st.cards[kind] !== old) return;
+build(kind).then(function (n) {
+if (!st.alive || st.cards[kind + "Ready"] !== n) return;
+if (st.preview && st.previewKind === kind) refreshPreview(n);
+});
+});
+});
+}
+function refreshPreview(c) {
+try { st.previewImg.src = c.canvas.toDataURL("image/png"); } catch (e) {}
+if (st.previewLink && c.blob && window.URL && URL.createObjectURL) {
+var u = URL.createObjectURL(c.blob); st.urls.push(u);
+st.previewLink.href = u;
+}
 }
 function canShare(file) {
 try { return !!(file && navigator.share && navigator.canShare && navigator.canShare({ files: [file] })); }
@@ -6699,16 +7051,20 @@ var u = URL.createObjectURL(c.blob); st.urls.push(u);
 var a = ui.el("a", "s9-download", UI.download);
 a.href = u; a.download = c.name;
 row.appendChild(a);
+st.previewLink = a;
 }
 row.appendChild(ui.button(UI.close, closePreview, "text"));
 ov.appendChild(row);
 root.appendChild(ov);
 st.preview = ov;
+st.previewKind = kind;
+st.previewImg = img;
 requestAnimationFrame(function () { ov.classList.add("is-in"); });
 }
 function closePreview() {
 if (st.preview && st.preview.parentNode) st.preview.parentNode.removeChild(st.preview);
 st.preview = null;
+st.previewKind = st.previewImg = st.previewLink = null;
 }
 show(0);
 }
@@ -6731,25 +7087,41 @@ G.screen("home", {
 mount: function (root) {
 var ui = G.ui, copy = G.copy;
 root.classList.add("home");
+ui.hold(root);
+var gone = false;
+var act = function (fn) {
+return function () { if (gone) return; gone = true; fn(); };
+};
+var onceKeys = function (b) {
+b.addEventListener("keydown", function (ev) {
+if (ev.repeat && (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar")) ev.preventDefault();
+});
+return b;
+};
 var slot = ui.imageSlot("home");
-if (slot) root.appendChild(slot);
+if (slot) slot.loaded.then(function (r) {
+if (r.late) return;
+root.insertBefore(slot, root.firstChild);
+root.classList.add("g0-onpic");
+});
 var top = ui.el("header", "home__top");
-top.appendChild(ui.el("p", "g0-sign home__sign", copy.brand.app));
+top.appendChild(ui.el("p", "g0-sign home__sign g0-backed", copy.brand.app));
 root.appendChild(top);
 var nav = ui.el("nav", "home__ways");
 nav.setAttribute("aria-label", copy.brand.app);
-var trip = ui.button(NEW_TRIP, function () {
+var trip = onceKeys(ui.button(NEW_TRIP, act(function () {
 G.newNight();
 G.next();
-}, "primary");
+}), "primary"));
 trip.classList.add("home__trip");
 nav.appendChild(trip);
 var more = ui.el("div", "home__more");
-var uni = ui.button(copy.universe.title, function () { G.go("universe"); }, "text");
-var prof = ui.button(copy.futureSelf.title, function () { G.go("profile"); }, "text");
+var uni = onceKeys(ui.button(copy.universe.title, act(function () { G.go("universe"); }), "text"));
+var prof = onceKeys(ui.button(copy.futureSelf.title, act(function () { G.go("profile"); }), "text"));
 more.appendChild(uni);
 more.appendChild(ui.el("span", "home__dot", "·"));
 more.lastChild.setAttribute("aria-hidden", "true");
+more.classList.add("g0-backed");
 more.appendChild(prof);
 nav.appendChild(more);
 root.appendChild(nav);
